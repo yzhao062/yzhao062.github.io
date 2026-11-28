@@ -328,3 +328,22 @@
                 height: 80px;
             }
         }
+
+.lab-page .fellowship-awards {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem 0.7rem;
+}
+.lab-page .fellowship-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+.lab-page .fellowship-logo {
+    width: 42px;
+    height: 22px;
+    object-fit: contain;
+    border-radius: 0;
+}

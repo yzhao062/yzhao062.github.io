@@ -247,7 +247,10 @@
     "name": "Yi Fan",
     "profile_url": "https://rookiye.github.io/",
     "status_text": "Master Student",
-    "email": "fanyi@usc.edu"
+    "email": "fanyi@usc.edu",
+    "publications": [
+      "StealthRank: LLM Ranking Manipulation via Stealthy Prompt Optimization, ICML Workshop on Trustworthy AI for Good (AI4GOOD), 2026"
+    ]
   },
   {
     "group": "past",

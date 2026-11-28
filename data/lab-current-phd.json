@@ -30,10 +30,14 @@
     "year_info": "5th year, with Fortis since Jan 2024",
     "research": "OOD Detection / Automated Model Selection / Reliable LLMs & Agents",
     "status_label": "Ph.D. Candidate",
+    "awards": [
+      "USC Viterbi Fellowship"
+    ],
     "email": "yuehanqi@usc.edu"
   },
   {
     "name": "Tiankai Yang",
+    "status_label": "Ph.D. Candidate",
     "profile_url": "https://raymondy.github.io/",
     "image": "images/others/tiankai.webp",
     "alt": "Tiankai Yang",
@@ -72,6 +76,9 @@
     "year_info": "4th year, with Fortis since Fall 2026",
     "research": "Agentic LLMs / Multi-Agent Systems / Multi-Agent RL",
     "status_label": "Ph.D. Candidate",
+    "awards": [
+      "USC Viterbi Fellowship"
+    ],
     "email": "wyang930@usc.edu",
     "co_advised_by": [
       {

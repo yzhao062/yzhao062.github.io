@@ -268,10 +268,21 @@ def render_awards(member: Mapping[str, Any]) -> str:
     awards = member.get("awards")
     if not isinstance(awards, list) or not awards:
         return ""
-    return (
-        '<p><i class="fas fa-award" style="font-size:18px; color:#990000"></i> '
-        f"{escaped(', '.join(str(award) for award in awards))}</p>"
-    )
+    logos = {
+        "Amazon ML Fellowship": "images/sponsors/amazon.webp",
+        "Capital One Fellowship": "images/sponsors/Capital_One.webp",
+    }
+    items = []
+    for award in awards:
+        award = str(award)
+        icon = (
+            f'<img src="{logos[award]}" class="fellowship-logo" alt="" loading="lazy">'
+            if award in logos
+            else '<i class="fas fa-award" style="font-size:18px; color:#990000" aria-hidden="true"></i>'
+        )
+        items.append(f'<span class="fellowship-item">{icon} {escaped(award)}</span>')
+    return '<p class="fellowship-awards">' + ' '.join(items) + '</p>'
+
 
 
 def render_member_publications(member: Mapping[str, Any]) -> str:
