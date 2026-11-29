@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-27T19:02:05Z",
+  "generated_at": "2026-11-29T17:44:16Z",
   "source": "meta-finder citation-tracker, Semantic Scholar Graph API",
   "paper_count": 142,
-  "total_citations": 9870,
+  "total_citations": 9886,
   "papers": [
     {
       "id": "preprint-interpreting-deepstack",
@@ -532,8 +532,8 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 552,
-      "influential_citations": 84
+      "citation_count": 555,
+      "influential_citations": 85
     },
     {
       "id": "conference-bond-benchmarking-unsupervised-outlier-node-detection-on-static-attributed-graphs",
@@ -604,8 +604,8 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 581,
-      "influential_citations": 70
+      "citation_count": 583,
+      "influential_citations": 71
     },
     {
       "id": "conference-data-denoising-scrna",
@@ -703,8 +703,8 @@
       "year": 2018,
       "venue": "KDD Workshop, 2018",
       "section": "workshop",
-      "citation_count": 27,
-      "influential_citations": 2
+      "citation_count": 28,
+      "influential_citations": 3
     },
     {
       "id": "conference-employee-turnover",
@@ -721,7 +721,7 @@
       "year": 2018,
       "venue": "IJCNN, 2018",
       "section": "conference",
-      "citation_count": 162,
+      "citation_count": 163,
       "influential_citations": 19
     },
     {
@@ -784,7 +784,7 @@
       "year": 2023,
       "venue": "ACM Computing Surveys, 2023",
       "section": "journal",
-      "citation_count": 2586,
+      "citation_count": 2589,
       "influential_citations": 79
     },
     {
@@ -802,8 +802,8 @@
       "year": 2022,
       "venue": "Nature Chemical Biology, 2022",
       "section": "journal",
-      "citation_count": 234,
-      "influential_citations": 13
+      "citation_count": 235,
+      "influential_citations": 14
     },
     {
       "id": "journal-ecod-unsupervised-outlier-detection-using-empirical-cumulative-distribution-functions",
@@ -811,7 +811,7 @@
       "year": 2022,
       "venue": "TKDE, 2022",
       "section": "journal",
-      "citation_count": 604,
+      "citation_count": 607,
       "influential_citations": 52
     },
     {
@@ -820,7 +820,7 @@
       "year": 2019,
       "venue": "JMLR, 2019.",
       "section": "journal",
-      "citation_count": 1002,
+      "citation_count": 1004,
       "influential_citations": 67
     },
     {
@@ -854,7 +854,7 @@
       "id": "preprint-auditable-claims",
       "title": "Auditable Claims about AI Agents",
       "year": 2026,
-      "venue": "arXiv preprint",
+      "venue": "arXiv preprint; conditionally accepted as a chapter in Safe, Secure and Sovereign Agents (Springer); revisions pending",
       "section": "preprint",
       "citation_count": 3,
       "influential_citations": 1
