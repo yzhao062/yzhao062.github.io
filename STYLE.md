@@ -9,9 +9,9 @@ The look in one line: a white page with hairlines, one cardinal accent, and circ
 - **One accent.** USC cardinal `#990000` is the only accent color. Kinds of work, states, and categories are told apart by icons, labels, and position, never by extra hues.
 - **Hairlines over fills.** Structure comes from 1px rules and thin strokes. Text blocks have no background and no card border; a tinted or ruled box is kept for a callout.
 - **Circles as the motif.** The background, the heading mark, the bullets, and the diagrams all use circles. Do not add a second motif such as hexagons, waves, or gradients.
-- **Names before sentences.** A heading names the thing. The sentence that describes it sits underneath, smaller and grey.
+- **Names before sentences.** A heading names the thing. The sentence that describes it sits underneath, smaller and gray.
 - **Composition over grids.** Parallel items are arranged around a figure or in a deliberate layout. Three identical columns or three identical rows of cards read as monotone.
-- **Quiet text, active figure.** Text stays in ink and greys, links keep the link blue, and the accent appears in labels, rules, and figure strokes.
+- **Quiet text, active figure.** Text stays in ink and grays, links keep the link blue, and the accent appears in labels, rules, and figure strokes.
 
 ## Tokens
 
@@ -54,7 +54,7 @@ Two web fonts are self-hosted and loaded on every page through `css/common.css`:
 
 ### Strokes
 
-Figure strokes stay between 1 and 1.5 CSS pixels, so a figure reads at the weight of the text rules around it. Connectors are 1.15px (1.6px on hover), kind circles about 1.3px, and the outer ring about 1.5px; the grey packing behind them is about 0.8px at `rgba(0, 0, 0, 0.14)`. Line icons use stroke 1.8 on a 24-unit grid, with round caps and joins.
+Figure strokes stay between 1 and 1.5 CSS pixels, so a figure reads at the weight of the text rules around it. Connectors are 1.15px (1.6px on hover), kind circles about 1.3px, and the outer ring about 1.5px; the gray packing behind them is about 0.8px at `rgba(0, 0, 0, 0.14)`. Line icons use stroke 1.8 on a 24-unit grid, with round caps and joins.
 
 ## Page Structure
 
@@ -72,24 +72,24 @@ The page look lives in `css/page-style.css`, linked after `css/common.css`. It s
 
 A component used on more than one page is a shared `pg-*` class in `css/page-style.css`; a page defines its own class, under a page prefix (`eco-`, `rq-`, `about-`, `aa-`), only for what no shared class covers. Bootstrap already defines `.row`, `.media`, `.mark`, `.card`, and more, and reusing one of those names changes layout without warning: a `.media` block turns into a flex row, and `.mark` gets a yellow background.
 
-- **Block heading** (`header.eco-head`). The block's name as a Poppins title that links to its detail page, with one grey description line under it. Use the block's name as the heading, a noun phrase such as "The Auditable AI Ecosystem".
-- **Text block** (`.eco-note`). No fill and no border apart from a 1px top rule. Inside, in order: a head row with an 18px line icon and the kind label; the item name as a bold link with its venue tag; one grey line stating the question the item answers; and a "Supporting" label followed by related links separated by `&nbsp;&middot;`. When a diagram connector joins the block, the script draws the top rule as part of the connector; otherwise the rule is CSS at `rgba(153, 0, 0, 0.35)`.
+- **Block heading** (`header.eco-head`). The block's name as a Poppins title that links to its detail page, with one gray description line under it. Use the block's name as the heading, a noun phrase such as "The Auditable AI Ecosystem".
+- **Text block** (`.eco-note`). No fill and no border apart from a 1px top rule. Inside, in order: a head row with an 18px line icon and the kind label; the item name as a bold link with its venue tag; one gray line stating the question the item answers; and a "Supporting" label followed by related links separated by `&nbsp;&middot;`. When a diagram connector joins the block, the script draws the top rule as part of the connector; otherwise the rule is CSS at `rgba(153, 0, 0, 0.35)`.
 - **Venue tag** (`.pg-venue`). A bracketed short venue after the link, such as `[EMNLP'26]`, in the venue color and never wrapped. Take venues from `data/publications.json` and shorten them the same way each time: `EMNLP'26`, `EMNLP Findings'26`, `ACL Findings'26`, `ACM AI Summit'26`. Preprints carry no tag, and a conditional acceptance is spelled out (`[Springer, cond. accepted]`). The research-question chips (`.rq-work`) show the same short venue without brackets, and `arXiv` for a preprint.
-- **Media row** (`.eco-mline`). A 24px square tile (the project logo, a dark `#232323` tile with a white brand icon, or an accent tile for press), a bold name, and one grey line.
-- **Tagline** (`.pg-tag`). One grey line under a page title, smaller than the body text, such as a project's one-sentence description.
-- **Code panel** (`.pg-code`). White, with a grey hairline frame and no shadow. `pyod.html` keeps its dark code blocks as the project's own look.
-- **Caption** (`.pg-cap`). Small grey text under a figure or a table.
+- **Media row** (`.eco-mline`). A 24px square tile (the project logo, a dark `#232323` tile with a white brand icon, or an accent tile for press), a bold name, and one gray line.
+- **Tagline** (`.pg-tag`). One gray line under a page title, smaller than the body text, such as a project's one-sentence description.
+- **Code panel** (`.pg-code`). White, with a gray hairline frame and no shadow. `pyod.html` keeps its dark code blocks as the project's own look.
+- **Caption** (`.pg-cap`). Small gray text under a figure or a table.
 - **Lists.** Content lists (`ul.vert`) use hollow accent circles as bullets, on every page.
 - **Disclosure.** `details.smart-details` chevrons are thin accent strokes.
-- **Biography** (`details.about-bio`, homepage). `scripts/prerender_pages.py` builds it from `files/bio.txt`. When closed it shows a kind label ("Biography" with a person line icon), the bio's first sentence in grey, and a bold "Read the full biography" control in the link color with a chevron; opening it swaps the sentence for the full text and the control for "Show less". It takes no rule of its own, because the About heading already draws one.
-- **Callout** (`.pg-callout`). A notice that must stand out gets a 2px accent hairline on the left and no fill; a leading `<strong>` label takes the accent. `.pg-callout-star` adds a star icon for the request to star a repository, and the homepage recruiting notice (`.about-callout`) adds its own icon. Warnings drop Bootstrap's yellow fill and keep a grey left hairline.
+- **Biography** (`details.about-bio`, homepage). `scripts/prerender_pages.py` builds it from `files/bio.txt`. When closed it shows a kind label ("Biography" with a person line icon), the bio's first sentence in gray, and a bold "Read the full biography" control in the link color with a chevron; opening it swaps the sentence for the full text and the control for "Show less". It takes no rule of its own, because the About heading already draws one.
+- **Callout** (`.pg-callout`). A notice that must stand out gets a 2px accent hairline on the left and no fill; a leading `<strong>` label takes the accent. `.pg-callout-star` adds a star icon for the request to star a repository, and the homepage recruiting notice (`.about-callout`) adds its own icon. Warnings drop Bootstrap's yellow fill and keep a gray left hairline.
 - **Icons.** Font Awesome serves inline UI such as external-link arrows and brand marks. Kind labels use custom line icons on a 24-unit grid, in the accent: a flag (position), bars (benchmark), sigma (theory), a three-node graph (method), code brackets (software), and a page of lines (media). Their paths are in `index.html`. `ecosystem.html` adds a checklist, a shield, a magnifier, and a database drawn the same way. Do not mix icon families within one block.
 
 ## Diagrams
 
 A diagram is drawn from geometry that a script computes and is embedded as static SVG, so it renders without JavaScript and stays sharp at any size.
 
-**Packing.** The ecosystem diagram is a Steiner chain of six circles inside an outer circle, moved off-center so that the largest circle is about 1.5 times the radius of the smallest; the gaps are filled by the Apollonian recursion in grey hairline. `scripts/gen_eco_packing.py` computes it with arguments `0.16 65 0 0.014`; the last one drops circles smaller than 0.014 of the outer radius. There is no center hub and no text in the middle. The three largest circles hold the three core directions (Position, Theory, Benchmark), and each circle sits on the side of the figure where its text block is. Kind circles are white discs with an accent stroke, the outer ring is accent, and the filling circles are grey.
+**Packing.** The ecosystem diagram is a Steiner chain of six circles inside an outer circle, moved off-center so that the largest circle is about 1.5 times the radius of the smallest; the gaps are filled by the Apollonian recursion in gray hairline. `scripts/gen_eco_packing.py` computes it with arguments `0.16 65 0 0.014`; the last one drops circles smaller than 0.014 of the outer radius. There is no center hub and no text in the middle. The three largest circles hold the three core directions (Position, Theory, Benchmark), and each circle sits on the side of the figure where its text block is. Kind circles are white discs with an accent stroke, the outer ring is accent, and the filling circles are gray.
 
 **Lettering.** Inside each kind circle, centered: the kind in small tracked capitals (Roboto 700, accent), a short accent hairline, and the core work's name in the system serif, regular weight, in ink, on two lines when one line would crowd the circle. Circles hold no icons and no counts. The names still link to their works, without an underline and with `tabindex="-1"`, because the text block carries the same link for keyboard and screen-reader users; the SVG itself is `aria-hidden`.
 
@@ -100,7 +100,7 @@ A diagram is drawn from geometry that a script computes and is embedded as stati
 Each of these was built, viewed, and judged worse: the owner judged the homepage items during the redesign, and the last three were decided in the site-wide restyle of December 2026. Bring one back only with a new reason.
 
 - A separate color for each kind of work: busier than one accent, and weaker as a set.
-- Grey filled cards with a thick left rule beside the diagram: the cards and the figure read as two separate objects.
+- Gray filled cards with a thick left rule beside the diagram: the cards and the figure read as two separate objects.
 - A center circle labeled "AUDITABLE AI" inside a ring of six equal circles: forced symmetry, and the label repeats the heading.
 - A gasket whose labeled circles differ about threefold in radius: the small circles look unimportant.
 - S-shaped curved connectors: they read as flagella.
@@ -118,6 +118,6 @@ Each of these was built, viewed, and judged worse: the owner judged the homepage
 
 1. Link `css/page-style.css` after `css/common.css`, and add the `bg-gasket` layer as the first element of `<body>`.
 2. Use an `h1` for the page title, with `gasket-mark` unless the title already shows a logo, and give each major section an `h2` with an `id`.
-3. Replace page-local inline styles that restate a token (red borders, tinted boxes, one-off greys) with the shared `pg-*` components, and add a page-prefixed class only for what they do not cover. The content and its order stay as they are.
+3. Replace page-local inline styles that restate a token (red borders, tinted boxes, one-off grays) with the shared `pg-*` components, and add a page-prefixed class only for what they do not cover. The content and its order stay as they are.
 4. If `includes/` changed, rerun `scripts/prerender_pages.py`. Then run `scripts/ci_check_site.py` on a checkout that holds only the files to publish (for example the output of `git checkout-index -a --prefix=<dir>/`), because local agent folders such as `.claude/` add false errors.
 5. Compare screenshots at 1440px, at about 1100px, and at 390px against the page before the change and against the homepage.
