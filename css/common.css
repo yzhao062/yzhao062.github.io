@@ -113,8 +113,95 @@
             color: #2B5597;
         }
 
-        .navbar-toggler-icon {
-            filter: brightness(0) invert(1);
+        /* Navbar: white ground with a hairline below, ink links, the name in the accent.
+           includes/navbar.html sets a red ground and white text inline (and the prerendered
+           copies must match it byte for byte), so these rules carry !important. */
+        nav.navbar {
+            background-color: transparent !important;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+        }
+
+        nav.navbar .navbar-brand {
+            color: #990000 !important;
+        }
+
+        nav.navbar .nav-link {
+            color: #444 !important;
+            position: relative;
+        }
+
+        nav.navbar .nav-link:hover {
+            color: #990000 !important;
+        }
+
+        nav.navbar span[style*="255,255,255"] {
+            background: rgba(0, 0, 0, 0.12) !important;
+        }
+
+        @media (min-width: 1200px) {
+            /* a hairline in the accent grows under the hovered link */
+            nav.navbar .nav-link::after {
+                content: "";
+                position: absolute;
+                left: 0.5rem;
+                right: 0.5rem;
+                bottom: 0.3rem;
+                height: 1px;
+                background: #990000;
+                transform: scaleX(0);
+                transition: transform 0.2s ease;
+            }
+
+            nav.navbar .nav-link:hover::after {
+                transform: scaleX(1);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            nav.navbar .nav-link::after {
+                transition: none;
+            }
+        }
+
+        /* Wide screens: Bootstrap caps .container at 1320px, which leaves about a third of a
+           1920px screen empty; let it grow with the window up to 1600px, never below 1320px. */
+        @media (min-width: 1400px) {
+            .container {
+                max-width: clamp(1320px, 92vw, 1600px);
+            }
+        }
+
+        /* Sidebar (includes/sidebar.html): a circular headshot with a hairline ring;
+           the red follower and star counts go muted (they are set inline, hence !important). */
+        #sidebar .headshot {
+            border-radius: 50%;
+            outline: 1px solid rgba(153, 0, 0, 0.30);
+            outline-offset: 5px;
+            margin-bottom: 12px;
+        }
+
+        #sidebar span[style*="color:#990000"],
+        #sidebar span[style*="color:#990000"] a {
+            color: #6b6b6b !important;
+        }
+
+        /* Footer (includes/footer.html): no text, only a closing hairline with air above and below. */
+        #myFooter footer {
+            margin-top: 30px;
+            padding-bottom: 28px;
+            border-top: 1px solid rgba(0, 0, 0, 0.12);
+        }
+
+        /* Page-title mark: the four circles that generate the homepage gasket
+           (images/gasket-mark.svg, see scripts/gen_gasket.py). */
+        .gasket-mark::before {
+            content: "";
+            display: inline-block;
+            width: 0.78em;
+            height: 0.78em;
+            margin-right: 0.42em;
+            vertical-align: -0.04em;
+            background: url("../images/gasket-mark.svg") center / contain no-repeat;
         }
 
         .nav-highlight-link {
