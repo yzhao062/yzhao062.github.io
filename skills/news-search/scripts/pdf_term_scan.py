@@ -47,9 +47,11 @@ def load_terms(repo_root=REPO_ROOT):
             value = str(row.get(field, "")).strip()
             if value:
                 terms.add(value)
-            arxiv = _arxiv_id(str(row.get("paper_url", "")))
-            if arxiv:
-                terms.add(arxiv)
+            urls = [row.get("paper_url")] + [link.get("url") for link in row.get("links", [])]
+            for url in urls:
+                arxiv = _arxiv_id(url)
+                if arxiv:
+                    terms.add(arxiv)
     # Sort by length desc so multi-word titles match before substrings; tie-break by name.
     return sorted(terms, key=lambda t: (-len(t), t.lower()))
 

@@ -351,12 +351,18 @@ def load_papers(project_root: str):
         lower = title.lower()
         if any(exc in lower for exc in EXCLUDE_TITLES_CONTAINING):
             continue
+        paper_url = p.get("paper_url", "")
+        if not (normalize_arxiv_id(paper_url) or normalize_doi(paper_url)):
+            paper_url = next(
+                (link["url"] for link in p.get("links", []) if normalize_arxiv_id(link.get("url"))),
+                paper_url,
+            )
         papers.append({
             "title": title,
             "venue": p.get("venue", ""),
             "year": p.get("year"),
             "id": p.get("id", ""),
-            "paper_url": p.get("paper_url", ""),
+            "paper_url": paper_url,
         })
     return papers
 

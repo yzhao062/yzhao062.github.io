@@ -1,5 +1,49 @@
 [
   {
+    "id": "workshop-frontierpro-gsrvlm",
+    "section": "workshop",
+    "title": "FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across Digital and Physical Worlds",
+    "paper_url": "https://openreview.net/forum?id=caZWUQGPpt",
+    "authors": "Prince Zizhuang Wang, Yingtao Luo, Zelong Xu, Yuding Wang, Chenhao Liang, Defu Cao, Chaorui Yao, Xueying Ding, Xiaolin Zhou, Aojie Yuan, Haiyue Zhang, Yifu Lu, Yuhang Yao, Yiyue Qian, Yue Zhao, Xiyang Hu, Shuli Jiang.",
+    "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+    "year": 2027,
+    "links": [],
+    "abstract": "FrontierPro tests whether computer-use agents can plan scientific and engineering work in software, test their designs in the physical world, and revise them using the results."
+  },
+  {
+    "id": "workshop-liveworldbench-gsrvlm",
+    "section": "workshop",
+    "title": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?",
+    "paper_url": "https://openreview.net/forum?id=0Sfux07F6y",
+    "authors": "Prince Zizhuang Wang, Yuding Wang, Yingtao Luo, Zelong Xu, Aojie Yuan, Xiaolin Zhou, Xueying Ding, Chenhao Liang, Haiyue Zhang, Chaorui Yao, Defu Cao, Yifu Lu, Yuhang Yao, Yiyue Qian, Yue Zhao, Xiyang Hu, Shuli Jiang.",
+    "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+    "year": 2027,
+    "links": [],
+    "abstract": "LiveWorldBench tests computer-use agents on tasks where the environment keeps changing while the agent observes, plans, and acts."
+  },
+  {
+    "id": "workshop-final-state-sufficiency-gsrvlm",
+    "section": "workshop",
+    "title": "Testing Final-State Sufficiency in Multimodal Graph Reasoning",
+    "paper_url": "https://openreview.net/forum?id=JPX8O8I3af",
+    "authors": "Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao.",
+    "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+    "year": 2027,
+    "links": [],
+    "abstract": "This work tests whether multimodal models give the same answer distribution when different sequences of graph updates lead to the same final state."
+  },
+  {
+    "id": "workshop-recursive-self-improvement-agenticse",
+    "section": "workshop",
+    "title": "Auditing Recursive Self-Improvement from Its Own Records",
+    "paper_url": "https://openreview.net/forum?id=rPgWlvf9X7",
+    "authors": "Yue Zhao, Defu Cao, Mengyuan Li, Xiongye Xiao, Hua Wei, Xiyang Hu.",
+    "venue": "AAAI 2027 Workshop on Agentic Software Engineering (AgenticSE)",
+    "year": 2027,
+    "links": [],
+    "abstract": "This study traces how a self-modifying coding agent uses SWE-bench outcomes to promote agents, select parents, and choose tasks for the next round."
+  },
+  {
     "id": "preprint-interpreting-deepstack",
     "section": "preprint",
     "title": "Interpreting DeepStack-Style Vision-Language Models: Do Input or Deeper-Layer Visual Tokens Drive Answers?",
@@ -123,7 +167,7 @@
     "id": "workshop-grid-bench-gsrvlm",
     "section": "workshop",
     "title": "Grid-Bench: Evaluating Spatial State Prediction in LLMs",
-    "paper_url": "https://arxiv.org/abs/2610.22312",
+    "paper_url": "https://openreview.net/forum?id=rPR9mcfI5Q",
     "authors": "Zixiang Xu, Zirui Song, Wanrong Zheng, Chiyu Zhang, Yue Huang, Yuyang Peng, Kexin Zhang, Jinkun Chen, Xiuying Chen, Xiangliang Zhang, Yan Liu, Laurent Itti, Frank Shyu, Xiaoqiang Luo, Sandeep Pandey, Xi Liu, Luke Simon, Xiyang Hu, Yue Zhao.",
     "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
     "year": 2027,
@@ -135,6 +179,10 @@
       {
         "type": "github",
         "url": "https://github.com/grid-bench/Grid-Bench"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2610.22312"
       }
     ],
     "abstract": "Grid-Bench evaluates whether large language models can predict how a discrete world changes. Each task provides an initial grid, explicit textual rules, and a history of events, and the model must output the entire final grid. The benchmark covers eight operation families across 2D, 3D, and 4D worlds, and a simulator reference checks every cell. Evaluating six large language models, we find that complete-state accuracy falls sharply as event histories lengthen. Models with similar exact-match accuracy can also differ in how many cells they get wrong."
@@ -1454,11 +1502,11 @@
   },
   {
     "id": "preprint-auditable-claims",
-    "section": "preprint",
+    "section": "book-chapter",
     "title": "Auditable Claims about AI Agents",
     "paper_url": "https://arxiv.org/abs/2610.07459",
     "authors": "Yue Zhao, Jiate Li, Li Li, Yi Nian, Jinbo Liu, Xiaolin Zhou, and Xiyang Hu.",
-    "venue": "arXiv preprint; conditionally accepted as a chapter in Safe, Secure and Sovereign Agents (Springer); revisions pending",
+    "venue": "Book chapter in Safe, Secure and Sovereign Agents (Springer), conditionally accepted pending revisions",
     "year": 2026,
     "sort_date": "2026-10-05",
     "links": [
@@ -1502,7 +1550,7 @@
     "id": "workshop-cua-swe-gsrvlm",
     "section": "workshop",
     "title": "CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering",
-    "paper_url": "https://arxiv.org/abs/2609.32600",
+    "paper_url": "https://openreview.net/forum?id=Sg2zOYL6WR",
     "authors": "Prince Zizhuang Wang†, Chenhao Liang†, Zelong Xu†, Aojie Yuan†, Xiaolin Zhou†, Haiyue Zhang, Yue Zhao, Xiyang Hu, Shuli Jiang.",
     "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
     "year": 2027,
@@ -1510,6 +1558,10 @@
       {
         "type": "github",
         "url": "https://github.com/kingofspace0wzz/cua-swe"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2609.32600"
       }
     ],
     "abstract": "CUA-SWE benchmarks software engineering agents that edit code and use running visual interfaces in the same task. Its 105 tasks span web, game, mobile, and DevOps domains, with independent task-specific tests for requested behavior and preservation of existing functionality."
@@ -2004,12 +2056,17 @@
     "id": "workshop-saed-net-gsrvlm",
     "section": "workshop",
     "title": "SAED-Net: Learning Spatial Dynamics through Amplitude–Phase Factorization for Weather Forecasting",
-    "paper_url": "https://arxiv.org/abs/2502.11059",
-    "authors": "Shixuan Li, Wei Yang, Peiyu Zhang, Xiongye Xiao, Defu Cao, Yuehan Qin, Xiaole Zhang, Yue Zhao, Paul Bogdan",
+    "paper_url": "https://openreview.net/forum?id=ixU7x2HI1q",
+    "authors": "Shixuan Li, Wei Yang, Yuehan Qin, Peiyu Zhang, Xiongye Xiao, Defu Cao, Xiaole Zhang, Yue Zhao, Paul Bogdan",
     "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
     "year": 2027,
-    "links": [],
-    "abstract": "Weather forecasting is crucial for public safety, disaster prevention and mitigation, agricultural production, and energy management, with global relevance. Although deep learning has significantly advanced weather prediction, current methods face critical limitations: (i) they often struggle to capture both dynamic temporal dependencies and short-term abrupt changes, making extreme weather modeling difficult; (ii) they incur high computational costs due to extensive training and resource requirements; (iii) they have limited adaptability to multi-scale frequencies, leading to challenges when separating global trends from local fluctuations. To address these issues, we propose ClimateLLM, a foundation model for weather forecasting. It captures spatiotemporal dependencies via a cross-temporal and cross-spatial collaborative modeling framework that integrates Fourier-based frequency decomposition with Large Language Models (LLMs) to strengthen spatial and temporal modeling. Our framework uses a Mixture-of-Experts (MoE) mechanism that adaptively processes different frequency components, enabling efficient handling of both global signals and localized extreme events. In addition, we introduce a cross-temporal and cross-spatial dynamic prompting mechanism, allowing LLMs to incorporate meteorological patterns across multiple scales effectively. Extensive experiments on real-world datasets show that ClimateLLM outperforms state-of-the-art approaches in accuracy and efficiency, as a scalable solution for global weather forecasting."
+    "links": [
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2502.11059"
+      }
+    ],
+    "abstract": "SAED-Net models how weather patterns change in intensity and move through space. Its spectral forecasting framework represents these two processes separately."
   },
   {
     "id": "preprint-glip-ood",

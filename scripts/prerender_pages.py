@@ -224,7 +224,7 @@ def publication_regions(
         if item.get("section") in {"conference", "workshop"}
     )
     journals = sort_publications(
-        item for item in visible if item.get("section") == "journal"
+        item for item in visible if item.get("section") in {"journal", "book-chapter"}
     )
 
     def split_recent(
