@@ -436,143 +436,61 @@
                     <h1 class="visually-hidden">Yue Zhao, USC - Auditable AI Systems</h1>
                         <h2 id="research">Research</h2>
                         <div class="rq-frame">
-                          <p style="margin:0 0 9px 0;">
-                            <strong>Auditable AI Systems.</strong> Our lab develops theory, methods, benchmarks, and open-source
-                            tools for checking AI behavior and informing deployment decisions. We study what evidence
-                            can establish when labels, reference answers, or complete records are unavailable.
-                            Four questions organize this work:
-                          </p>
+                          <p style="margin:0 0 9px 0;"><strong>Auditable AI Systems.</strong> When an AI system gives advice or takes action, how can we check its work? Our lab develops theory, methods, benchmarks, and open-source tools to find out what the evidence supports. Four questions guide us. The fourth, on risk, is a developing direction.</p>
                           <div class="rq-list">
                             <details class="rq smart-details">
                               <summary>
-                                <span class="rq-label">Input</span>
-                                Does the system receive an anomalous or unfamiliar input?
-                                <span class="rq-works">
+                                <span class="rq-label">Input</span> Is the system seeing something unfamiliar? <span class="rq-works">
                                   <span class="rq-work"><a href="pyod.html">PyOD</a> <span class="eco-venue">JMLR'19</span></span>
-                                  <span class="rq-work"><a href="https://arxiv.org/abs/2605.03410" target="_blank" rel="noopener">UFCOD</a> <span class="eco-venue">NeurIPS'26</span></span>
+                                  <span class="rq-work"><a href="https://arxiv.org/abs/2605.03410" rel="noopener" target="_blank">UFCOD</a> <span class="eco-venue">NeurIPS'26</span></span>
                                 </span>
                               </summary>
                               <div class="rq-detail">
                                 <h3>Detection in Data: Anomaly, Outlier, and Out-of-Distribution Detection</h3>
-                                <p>
-                                  Here the question is whether an input departed from the conditions
-                                  represented during development and evaluation. That boundary is hard to estimate when
-                                  labels or representative examples are sparse. This is our methodological and
-                                  open-source base. It includes the <a href="pyod.html">PyOD</a> ecosystem and ADBench,
-                                  plus benchmark infrastructure for NLP. It also covers automatic OOD detector selection,
-                                  modality-specific OOD methods for graphs, multimodal data, and video, and few-shot
-                                  cross-domain OOD detection. PyOD is the
-                                  flagship open-source artifact and is now in its third major release. When an incident
-                                  involves distribution shift, these methods supply the evidence for whether unfamiliar
-                                  input conditions contributed to it.
-                                  <a href="https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html" target="_blank" rel="noopener">SUOD</a>
-                                  and the GPU-accelerated
-                                  <a href="https://www.vldb.org/pvldb/vol16/p546-zhao.pdf" target="_blank" rel="noopener">TOD</a>
-                                  cut the compute cost of running many detectors at scale.
-                                </p>
-                                <p class="rq-keywords"><strong>Keywords:</strong> Anomaly Detection, Outlier Detection, Out-of-Distribution Detection, PyOD Ecosystem, Benchmark Design, Multimodal OOD, Graph OOD, Few-Shot OOD, OOD Detector Selection, Scalable Detection</p>
+                                <p>A system tested on one kind of data may encounter something quite different in use. How can we spot the change if few examples are labeled? <a href="pyod.html">PyOD</a> helps researchers find unusual cases. ADBench helps them compare which methods work best for their data.</p>
+                                <details class="smart-details"><summary>Research keywords</summary><p class="rq-keywords">Anomaly Detection, Outlier Detection, Out-of-Distribution Detection, PyOD Ecosystem, Benchmark Design, Multimodal OOD, Graph OOD, Few-Shot OOD, OOD Detector Selection, Scalable Detection</p></details>
                               </div>
                             </details>
                             <details class="rq smart-details">
                               <summary>
-                                <span class="rq-label">Output</span>
-                                Does what a model says hold up against the evidence?
-                                <span class="rq-works">
-                                  <span class="rq-work"><a href="https://openreview.net/forum?id=bWUU0LwwMp" target="_blank" rel="noopener">TrustLLM</a> <span class="eco-venue">ICML'24</span></span>
-                                  <span class="rq-work"><a href="https://arxiv.org/abs/2504.06438" target="_blank" rel="noopener">Premise Verification</a> <span class="eco-venue">TMLR'26</span></span>
+                                <span class="rq-label">Output</span> What evidence supports the answer? <span class="rq-works">
+                                  <span class="rq-work"><a href="https://openreview.net/forum?id=bWUU0LwwMp" rel="noopener" target="_blank">TrustLLM</a> <span class="eco-venue">ICML'24</span></span>
+                                  <span class="rq-work"><a href="https://arxiv.org/abs/2504.06438" rel="noopener" target="_blank">Premise Verification</a> <span class="eco-venue">TMLR'26</span></span>
                                 </span>
                               </summary>
                               <div class="rq-detail">
                                 <h3>Verification of Output: LLM Evaluation, Hallucination, Jailbreaks, and Guardrails</h3>
-                                <p>
-                                  Between the data going in and the action taken, foundation models add their own failure surface: behavior under attack,
-                                  hallucination of fact and reasoning, and adversarial robustness of retrieval. Failures on any of
-                                  these surfaces can propagate downstream when the model's output is passed to an agent or a
-                                  user-facing system. We
-                                  measure these surfaces through jailbreak detection for vision-language models,
-                                  causal analysis of hallucination, query-agnostic attacks on retrieval-augmented generation, and
-                                  LLM-as-anomaly-detector benchmarks. This direction also covers category-adaptive safety alignment, which
-                                  targets the harm categories a single safety score leaves behind.
-                                  <a href="https://trustllmbenchmark.github.io/TrustLLM-Website/">TrustLLM</a> benchmarks the
-                                  trustworthiness of large language models. Choosing which model
-                                  answers is part of the same question:
-                                  <a href="https://arxiv.org/abs/2510.07429" target="_blank" rel="noopener">BaRP</a>
-                                  treats model choice as an online decision under shifting prices and accuracy needs.
-                                </p>
-                                <p class="rq-keywords"><strong>Keywords:</strong> Foundation-Model Trust, Trustworthiness Benchmarks, LLM Hallucination, Jailbreak Detection, RAG Security, Adversarial Retrieval, Vision-Language Models, LLM-as-Judge, Safety Alignment, LLM Routing</p>
+                                <p>Ask a question that assumes something false, and a model may give a convincing answer without noticing the mistake. We study how to catch errors like these, even when nobody has written down the right answer. <a href="https://trustllmbenchmark.github.io/TrustLLM-Website/">TrustLLM</a> is one way we test how reliably models behave across different tasks.</p>
+                                <details class="smart-details"><summary>Research keywords</summary><p class="rq-keywords">Foundation-Model Trust, Trustworthiness Benchmarks, LLM Hallucination, Jailbreak Detection, RAG Security, Adversarial Retrieval, Vision-Language Models, LLM-as-Judge, Safety Alignment, LLM Routing</p></details>
                               </div>
                             </details>
                             <details class="rq smart-details">
                               <summary>
-                                <span class="rq-label">Action</span>
-                                Does what an agent does stay within the authority it was granted?
-                                <span class="rq-works">
-                                  <span class="rq-work"><a href="https://arxiv.org/abs/2608.03499" target="_blank" rel="noopener">WeClawArena</a> <span class="eco-venue">EMNLP Findings'26</span></span>
-                                  <span class="rq-work"><a href="https://arxiv.org/abs/2603.19423" target="_blank" rel="noopener">The Autonomy Tax</a> <span class="eco-venue">EMNLP'26</span></span>
+                                <span class="rq-label">Action</span> Did the agent do only what it was allowed to do? <span class="rq-works">
+                                  <span class="rq-work"><a href="https://arxiv.org/abs/2608.03499" rel="noopener" target="_blank">WeClawArena</a> <span class="eco-venue">EMNLP Findings'26</span></span>
+                                  <span class="rq-work"><a href="https://arxiv.org/abs/2603.19423" rel="noopener" target="_blank">The Autonomy Tax</a> <span class="eco-venue">EMNLP'26</span></span>
                                 </span>
                               </summary>
                               <div class="rq-detail">
                                 <h3>Auditing of Action: AI Agent Security, Audit Trails, and MCP Security</h3>
-                                <p>
-                                  Here deployed systems act through tools, APIs, and shared state, so what a
-                                  system does becomes the primary failure surface. Whether an action stayed within the
-                                  authority a user granted cannot be read from the model's text alone, as
-                                  <a href="https://arxiv.org/abs/2606.28739" target="_blank" rel="noopener">Agent Safety Is Action Alignment</a>
-                                  argues. We build auditability frameworks for
-                                  reconstructing, checking, and attributing agent behavior after deployment, and runtime
-                                  control surfaces that intercept tool calls before they fire. Further work covers
-                                  agent-specific failure modes such as over-privilege and cross-user contamination. These span
-                                  the full lifecycle: pre-deployment audit, runtime tool-call mediation, and post-run
-                                  attribution and recovery. Our <a href="auditable-agents.html">Auditable Agents</a> position
-                                  paper organizes these into five dimensions of auditability and three mechanism classes (detect,
-                                  enforce, recover). These methods are moving from research into deployable open-source infrastructure that audits agents from before deployment to after a run. <a href="ecosystem.html">The Auditable AI Ecosystem</a> gathers this work in one place.
-                                </p>
-                                <p>
-                                  Efficiency is part of the same question. A trace logs what each step did;
-                                  <a href="https://arxiv.org/abs/2606.22741" target="_blank" rel="noopener">GRADE</a>
-                                  adds the dependencies and reused results it omits.
-                                  <a href="https://openreview.net/forum?id=0pbUfmwNTy" target="_blank" rel="noopener">DyFlow</a>
-                                  constructs and adjusts agent workflows as a run proceeds. Defenses carry their own cost:
-                                  across 97 agent tasks,
-                                  <a href="https://arxiv.org/abs/2603.19423" target="_blank" rel="noopener">The Autonomy Tax</a>
-                                  reports that, among the open 7B to 8B models studied, the worst defended case
-                                  (SecAlign on Mistral-7B) times out on 99% of tasks, compared with about 50% for its
-                                  undefended base.
-                                </p>
-                                <p class="rq-keywords"><strong>Keywords:</strong> Agent Auditability, Runtime Audit, Pre-Execution Mediation, Agent Failure Modes, Over-Privilege, Cross-User Contamination, Action Alignment, Behavior Verification, Multi-Agent Systems, AI Agent Security, Agent Efficiency, Cost of Defense Training, Dependency Analysis</p>
+                                <p>An AI assistant might be able to send a shared file to someone else even though its user only has permission to read it. We study how to spot that risk before the assistant starts, check what it is about to do, and trace what happened if something goes wrong. We also measure what safeguards cost, including whether an assistant can still finish its task.</p>
+                                <details class="smart-details"><summary>Research keywords</summary><p class="rq-keywords">Agent Auditability, Runtime Audit, Pre-Execution Mediation, Agent Failure Modes, Over-Privilege, Cross-User Contamination, Action Alignment, Behavior Verification, Multi-Agent Systems, AI Agent Security, Agent Efficiency, Cost of Defense Training, Dependency Analysis</p></details>
                               </div>
                             </details>
                             <details class="rq smart-details" id="modeling-of-risk">
                               <summary>
-                                <span class="rq-label">Risk</span>
-                                What could a deployment lose, with what likelihood and severity, and how does that change over time?
-                                <span class="rq-works">
-                                  <span class="rq-work"><a href="https://arxiv.org/abs/2610.16280" target="_blank" rel="noopener">agent-risk</a> <span class="eco-venue">arXiv</span></span>
+                                <span class="rq-label">Risk</span> What could go wrong here, how likely is it, and how much harm could it cause? <span class="rq-works">
+                                  <span class="rq-work"><a href="https://arxiv.org/abs/2610.16280" rel="noopener" target="_blank">agent-risk</a> <span class="eco-venue">arXiv</span></span>
                                 </span>
                               </summary>
                               <div class="rq-detail">
                                 <h3>Modeling of Risk: Agent Risk, Loss, and Decision-Making</h3>
-                                <p>
-                                  We are developing risk models for agentic AI that connect behavioral evidence to
-                                  the likelihood and severity of losses in a specified deployment. These models must
-                                  account for permissions, controls, exposure, and the time horizon. We study how risk
-                                  changes as agents, tools, memory, and workflows evolve, and how estimates could inform
-                                  deployment decisions, risk controls, and insurance underwriting. Losses include harm
-                                  from a wrong action and the cost of work that was not needed. Drawing on the other
-                                  three directions, we ask what observed behavior can establish about future losses and
-                                  where uncertainty remains.
-                                </p>
-                                <p class="rq-keywords"><strong>Keywords:</strong> Agent Risk Modeling, Loss Estimation, Dynamic Risk Assessment, Deployment Decisions, Insurance Underwriting</p>
+                                <p>Suppose an assistant that could only read files can now edit them. Its past runs tell us how it used files, but leave open what it might change. Risk modeling is a developing direction in our lab. We study what those records can tell us about the likelihood and severity of harm, and what we need to test before deploying the change.</p>
+                                <details class="smart-details"><summary>Research keywords</summary><p class="rq-keywords">Agent Risk Modeling, Loss Estimation, Dynamic Risk Assessment, Deployment Decisions, Insurance Underwriting</p></details>
                               </div>
                             </details>
                           </div>
-                          <p style="margin:0;">
-                            Detection, verification, and auditing research provide evidence about how AI systems
-                            behave. Our developing risk-modeling direction asks what that evidence can establish
-                            about future losses under specific deployment conditions. Each direction also asks
-                            whether the models, tools, and compute a system used were necessary. Across them, we
-                            study how LLMs and agents can affect people and the decisions made with them.
-                          </p>
+                          <p>Across these questions, we also study how AI systems affect people and their decisions.</p><p style="margin:0;">The projects below show how we put these ideas to work for AI agents. Auditable Agents explains what an audit should check. CatchBench tests when problems can be spotted. Our open-source library, <a href="auditable.html">auditable</a>, gives developers tools to run those checks themselves.</p>
                         </div>
 
                         <!-- The Auditable AI Ecosystem: a circle packing of the six kinds of work, each joined to its text.
@@ -649,7 +567,7 @@
                             <span class="about-bio-teaser">Dr. Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California, where he leads the FORTIS Lab.</span>
                             <span class="about-bio-more"><span class="about-bio-open">Read the full biography</span><span class="about-bio-close">Show less</span></span>
                           </summary>
-                          <p>Dr. Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California, where he leads the FORTIS Lab. He serves as Associate Co-Director of the USC Institute on Ethics and Trust in Computing for 2026-2027. He received his Ph.D. from Carnegie Mellon University's Heinz College of Information Systems and Public Policy in 2023. His lab develops theory, methods, benchmarks, and open-source tools for Auditable AI Systems across four directions: detection in data, verification of output, auditing of action, and modeling of risk. The program spans anomaly detection, LLM evaluation, agent security and efficiency, and a developing direction connecting behavioral evidence to deployment risks and potential losses. Its current focus is the Auditable AI Ecosystem, open-source infrastructure for auditing AI agents from before deployment to after a run. His lab also studies how LLMs and agents can affect people and the decisions made with them.</p>
+                          <p>Dr. Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California, where he leads the FORTIS Lab. He serves as Associate Co-Director of the USC Institute on Ethics and Trust in Computing for 2026-2027. He received his Ph.D. from Carnegie Mellon University's Heinz College of Information Systems and Public Policy in 2023. His lab develops theory, methods, benchmarks, and open-source tools for Auditable AI Systems. Its four directions are detection in data, verification of output, auditing of action, and modeling of risk. The lab studies how to detect unfamiliar inputs, check the evidence for model answers, and determine whether agents act within their permissions. Risk modeling is a developing direction that asks what existing records can tell us about the likelihood and severity of harm in a particular deployment. The Auditable AI Ecosystem brings together the lab's work on checking agents before, during, and after a run. His lab also studies how AI systems affect people and their decisions.</p>
                           <p>Dr. Zhao has authored over 80 peer-reviewed papers. The open-source projects he leads or co-develops, including PyOD, ADBench, TrustLLM, agent-audit, and Aegis, together exceed 65 million downloads and 30,000 GitHub stars. PyOD is named by OpenAI, used by Apache Beam, Walmart, Databricks, and the European Space Agency, and discussed in five books. The anomaly-detection tools are named or cited in 233 patents. TrustLLM is cited in a U.S. Senate committee report, a NIST special publication on adversarial machine learning, and the 2025 and 2026 editions of the International AI Safety Report.</p>
                           <p>His honors include the NVIDIA Academic Grant Program Award, multiple Amazon Research Awards, the Capital One Research Award, and the Foresight Institute AI for Safety &amp; Science Nodes Grant. A Meta-sponsored research agreement also supports the lab. AAAI selected him for New Faculty Highlights, and his papers have won a Best Short Paper Award at ACM SIGSPATIAL and a Second Prize CCC Award at the IEEE ICDM BlueSky Track. He is an Action Editor for Transactions on Machine Learning Research and the Journal of Data-centric Machine Learning Research, and an Associate Editor for ACM Transactions on AI for Science and IEEE Transactions on Neural Networks and Learning Systems.</p>
                         </details>
@@ -702,6 +620,10 @@
                         </div>
 
                         <h2 id="news">News and Travel</h2>
+
+                        <p><strong>[Dec 2026]</strong> The <a href="https://sites.usc.edu/ietc/">USC Institute on Ethics and Trust in Computing</a> selected our workshop on auditing AI agents for funding. Angela Huyue Zhang and I will explore what financial audits can teach us about the evidence needed to assess liability and insurance claims when AI agents cause harm.</p>
+
+                        <p><strong>[Dec 2026]</strong> <a href="https://xzx34.github.io/">Zixiang Xu</a> and our lab are inviting mathematicians to try <a href="https://insight-arena.org/"><b>MathInsight Arena</b></a>. Bring a problem from your own research, compare the questions two anonymous models propose, and refine the one you would like to pursue. <a href="https://insight-arena.org/#apply">Apply to participate</a> (Ph.D. students and beyond, all areas of mathematics).</p>
 
                         <p><strong>[Dec 2026]</strong> Meet FORTIS at <i>NeurIPS 2026</i> in Atlanta, December 9&ndash;13. Six of our Ph.D. students will be there with their papers. In the main track: <a href="https://aihemaotai.github.io/">Chenxiao Yu</a> with <a href="https://arxiv.org/abs/2601.05437"><b>Tracing Moral Foundations in Large Language Models</b></a>, <a href="https://lili0415.github.io/">Shawn Li</a> with <a href="https://arxiv.org/abs/2605.03410"><b>Geometry over Density: Few-Shot Cross-Domain OOD Detection</b></a>, <a href="https://raymondy.github.io/">Tiankai Yang</a> with <a href="https://arxiv.org/abs/2604.17299"><b>Cat-DPO: Category-Adaptive Safety Alignment</b></a>, and <a href="https://yqin43.github.io/">Yuehan Qin</a> with <a href="https://arxiv.org/abs/2606.02976"><b>Memory Retrieval for Changing Preferences</b></a>. At the workshops: <a href="https://weiyang930.github.io/">Wei Yang</a> with <a href="https://arxiv.org/abs/2610.11345"><b>SynCo</b></a> (TTCL) and <a href="https://xzx34.github.io/">Zixiang Xu</a> with <a href="https://arxiv.org/abs/2609.30243"><b>JevOut</b></a> (Agenthon). Connect with them at the conference for research conversations and collaborations, or through <a href="lab.html">our lab page</a>.</p>
 
@@ -781,6 +703,7 @@
 
                             <h3 style="font-size:1.25rem;">Since August 2023</h3>
                             <ul class="vert">
+                                <li><a href="https://sites.usc.edu/ietc/">USC Institute on Ethics and Trust in Computing, Workshop Funding</a>, 2026</li>
                                 <li><a href="https://survivalandflourishing.fund/">Survival and Flourishing Fund (SFF), Speculation Grant</a>, 2026</li>
                                 <li><a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2623936">NSF FIRE (co-PI)</a>, 2026</li>
                                 <li><a href="https://research.facebook.com/">Meta</a>, sponsored research, 2026</li>
