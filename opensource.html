@@ -74,199 +74,109 @@
   <link rel="preload" href="assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.onerror=null;this.rel='stylesheet';this.href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css';">
   <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
   <style>
-    .open-source-page {
-      --os-accent: #F2C6A7;
-      --os-accent-strong: #F26178;
-      --os-accent-soft: #FFF7F2;
-    }
+    /* Open Source page (STYLE.md): the project directory and the adoption-evidence blocks.
+       One accent (#990000), hairlines in place of fills, no card border around plain text.
+       The repo-*, role-* and impact-* class names stay as they are: the project blocks are built by the
+       script at the foot of this file, and skills/news-search/SKILL.md tells agents to add table rows
+       with impact-type and type-*. New classes carry the os- prefix. The page title takes the shared
+       h1.gasket-mark look, and sections take h2[id] from css/page-style.css. */
 
-    .repo-card {
-      border: 1px solid #e5e5e5;
-      border-top: 3px solid var(--os-accent);
-      border-radius: 10px;
-      padding: 16px;
-      margin-bottom: 16px;
-      background: #fff;
-      height: 100%;
+    /* ---- Project directory: header lines and the sort toggle ---- */
+    .repo-meta { color: #6a6a6a; font-size: 0.92rem; margin-bottom: 8px; }
+    #meta-sync-status { margin-bottom: 6px; }
+    .os-sort { margin: 10px 0 8px; }
+    .os-sort .repo-meta { margin: 0 8px 0 0; }
+    /* two pills; the script swaps btn-secondary (selected) and btn-outline-secondary between them */
+    .open-source-page .os-sort .btn {
+      background: transparent; color: #555; border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 999px;
+      font-size: 0.82rem; line-height: 1.5; padding: 2px 13px; box-shadow: none;
+      transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
     }
-
-    .repo-title {
-      font-size: 1.1rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .repo-meta {
-      color: #555;
-      font-size: 0.92rem;
-      margin-bottom: 8px;
-    }
-
-    .role-chip {
-      display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 999px;
-      margin-bottom: 8px;
-      border: 1px solid transparent;
-    }
-
-    .role-leadership {
-      background: #fff2f2;
-      color: #990000;
-      border-color: #e7bcbc;
-    }
-
-    .role-core {
-      background: #f2f6ff;
-      color: #1f4b99;
-      border-color: #bfd0ee;
-    }
-
-    .role-contributor {
-      background: #f5f5f5;
-      color: #555;
-      border-color: #ddd;
-    }
-
-    .repo-tags {
-      margin-top: 10px;
-    }
-
-    .repo-tags .badge {
-      margin-right: 6px;
-      margin-bottom: 6px;
-      background: #f1f1f1;
-      color: #444;
-      border: 1px solid #ddd;
-    }
-
+    .open-source-page .os-sort .btn:hover { color: #990000; border-color: rgba(153, 0, 0, 0.35); background: transparent; }
+    .open-source-page .os-sort .btn:focus-visible { outline: 0; box-shadow: 0 0 0 2px rgba(153, 0, 0, 0.25); }
+    .open-source-page .os-sort .btn.btn-secondary { color: #990000; border-color: rgba(153, 0, 0, 0.55); background: #fbf1f1; }
+    /* the project blocks carry their own top rules, so the grey rule above the list would double them */
+    #repo-summary + hr { display: none; }
     .empty-state {
-      background: var(--os-accent-soft);
-      border-left: 4px solid var(--os-accent-strong);
-      padding: 12px 16px;
-      margin: 12px 0;
+      margin: 12px 0; padding: 4px 0 4px 16px;
+      border-left: 2px solid rgba(0, 0, 0, 0.12); color: #6b6b6b;
+    }
+    .empty-state code { color: #555; }
+
+    /* ---- Project blocks (built by the script below): a text block with a top rule, no card ---- */
+    .repo-card { height: 100%; padding: 10px 0 14px; border-top: 1px solid rgba(153, 0, 0, 0.35); }
+    .repo-title { margin: 0 0 3px; font-size: 1.12rem; font-weight: 700; line-height: 1.25; color: #1f1f1f; }
+    /* the role reads as a kind label; only the lead roles take the accent, the others stay grey */
+    .role-chip {
+      display: inline-block; margin: 0 10px 0 0;
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: #6a6a6a;
+    }
+    .role-leadership { color: #990000; }
+    .repo-card .repo-meta { display: inline-block; margin: 0; font-size: 0.86rem; }
+    .repo-card p { margin: 6px 0 9px; font-size: 0.92rem; line-height: 1.5; color: #555; }
+    .repo-card > div > a { font-size: 0.85rem; font-weight: 700; }
+    .repo-tags { margin-top: 8px; }
+    .repo-tags .badge {
+      margin: 0 5px 6px 0; padding: 1px 8px; background: transparent; color: #555;
+      border: 1px solid rgba(0, 0, 0, 0.12); font-size: 0.76rem; font-weight: 400; line-height: 1.5;
     }
 
-    .open-source-page #open-source {
-      color: #990000;
-      border-bottom: 2px solid var(--os-accent);
-      display: inline-block;
-      padding-bottom: 2px;
-    }
-
-    .open-source-page .btn-secondary {
-      background-color: var(--os-accent-strong);
-      border-color: var(--os-accent-strong);
-    }
-
-    .open-source-page .btn-secondary:hover,
-    .open-source-page .btn-secondary:focus {
-      background-color: #e14a66;
-      border-color: #e14a66;
-    }
-
-    /* Impact section */
-    .impact-card {
-      border: 1px solid #e5e5e5;
-      border-left: 4px solid #990000;
-      border-radius: 8px;
-      padding: 18px 20px;
-      margin-bottom: 18px;
-      background: #fff;
-    }
-
+    /* ---- Adoption evidence: one block per project family under #impact ----
+       A block is a heading, a grey line, and a Type / Evidence / Source table on hairlines.
+       The table answers the width of its own block: below 640px the rows stack, so the evidence
+       column is not squeezed to one word per line. */
+    .impact-card { container-type: inline-size; margin: 0 0 34px; padding: 14px 0 0; border-top: 1px solid rgba(153, 0, 0, 0.35); }
+    h2#impact + .impact-card { padding-top: 0; border-top: 0; }
     .impact-card h3 {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: #990000;
-      margin: 0 0 4px 0;
+      margin: 0 0 6px; font-family: 'Poppins', 'Roboto', sans-serif; font-size: 1.55rem; font-weight: 700;
+      line-height: 1.2; letter-spacing: -0.005em; color: #1f1f1f;
     }
+    .impact-card h3 > span { font-family: 'Roboto', sans-serif; font-size: 0.98rem; font-weight: 400; letter-spacing: 0; color: #6a6a6a; }
+    @media (max-width: 575.98px) { .impact-card h3 { font-size: 1.3rem; } }
+    .os-stat { margin: 8px 0 2px; font-size: 1.12rem; font-weight: 700; line-height: 1.3; color: #222; }
+    .impact-subtitle { margin: 0 0 10px; font-size: 0.9rem; color: #6a6a6a; }
 
-    .impact-card .impact-subtitle {
-      font-size: 0.88rem;
-      color: #777;
-      margin-bottom: 12px;
-    }
-
-    .impact-table {
-      width: 100%;
-      font-size: 0.9rem;
-      border-collapse: collapse;
-      table-layout: fixed;
-    }
-
-    .impact-table colgroup .col-type { width: 110px; }
+    .impact-table { width: 100%; font-size: 0.9rem; border-collapse: collapse; table-layout: fixed; }
+    .impact-table colgroup .col-type { width: 132px; }
     .impact-table colgroup .col-evidence { width: auto; }
-    .impact-table colgroup .col-source { width: 120px; }
-
+    .impact-table colgroup .col-source { width: 132px; }
     .impact-table th {
-      text-align: left;
-      font-weight: 600;
-      color: #555;
-      padding: 5px 10px 5px 0;
-      border-bottom: 1px solid #eee;
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
+      padding: 5px 10px 6px 0; text-align: left; border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: #6a6a6a;
     }
-
-    .impact-table td {
-      padding: 6px 10px 6px 0;
-      border-bottom: 1px solid #f5f5f5;
-      vertical-align: top;
-      overflow-wrap: break-word;
-    }
-
-    .impact-table tr:last-child td {
-      border-bottom: none;
-    }
-
+    .impact-table td { padding: 7px 10px 7px 0; border-bottom: 1px solid rgba(0, 0, 0, 0.08); vertical-align: top; overflow-wrap: break-word; }
+    .impact-table tr:last-child td { border-bottom: 0; }
+    /* the kind of source reads as a kind label in the one accent; the type-* hues carry no style */
     .impact-type {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      line-height: 1.3;
-      padding: 2px 7px;
-      border-radius: 4px;
-      white-space: normal;
-      overflow-wrap: break-word;
-      min-width: 80px;
-      text-align: center;
+      display: block; padding-top: 4px;
+      font-size: 0.68rem; font-weight: 700; line-height: 1.4; letter-spacing: 0.09em; text-transform: uppercase;
+      color: #990000; overflow-wrap: break-word;
     }
+    .impact-source { font-size: 0.82rem; color: #6a6a6a; }
+    .impact-table code { font-size: 0.84em; color: #555; }
 
-    .type-gov { background: #fff2f2; color: #990000; }
-    .type-policy { background: #f3f0ff; color: #5a3d8a; }
-    .type-enterprise { background: #f0f7ff; color: #1a5276; }
-    .type-education { background: #f0faf0; color: #2d6a2e; }
-    .type-patent { background: #fff8ee; color: #8a6d3b; }
-    .type-pharma { background: #fef0f5; color: #8a3d5c; }
-    .type-journal { background: #f5f5f5; color: #444; }
-    .type-media { background: #fff8f0; color: #8a5c2a; }
-    .type-consulting { background: #f7f3ec; color: #6d4d20; }
-    .type-institute { background: #eef7f6; color: #17665d; }
-    .type-fmco { background: #ecf4f3; color: #0a4a44; }
-    .type-platform { background: #f4f0fa; color: #4a3d6d; }
-
-    .impact-source {
-      font-size: 0.82rem;
-    }
-
-    .impact-source a {
-      color: #990000;
-      text-decoration: none;
-    }
-
-    .impact-source a:hover {
-      text-decoration: underline;
+    @container (max-width: 639.98px) {
+      .impact-table, .impact-table tbody, .impact-table tr, .impact-table td { display: block; }
+      .impact-table colgroup { display: none; }
+      .impact-table thead {
+        position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+        clip-path: inset(50%); white-space: nowrap; border: 0;
+      }
+      .impact-table tr { padding: 9px 0 10px; border-bottom: 1px solid rgba(0, 0, 0, 0.08); }
+      .impact-table tr:last-child { border-bottom: 0; }
+      .impact-table td { padding: 0; border: 0; }
+      .impact-type { padding-top: 0; margin-bottom: 2px; }
+      .impact-table td.impact-source { margin-top: 4px; }
     }
   </style>
 </head>
 
 <body class="open-source-page">
+    <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
+
     <div id="navbar"></div>
 
     <script src="assets/js/webstat-tracker.js" defer></script>
@@ -293,8 +203,8 @@
                       Each direction also covers efficiency, such as scalable detection, model routing, and the cost of defense training. These methods apply in science and
                       high-stakes domains.
                     </p>
-                    <h2 id="projects" class="h3" style="color:#990000; margin-top:18px; margin-bottom:10px;">Project Directory</h2>
-                    <p class="repo-meta" style="margin-bottom: 8px;">
+                    <h2 id="projects">Project Directory</h2>
+                    <p class="repo-meta">
                       Flagship project pages:
                       <a href="auditable.html">auditable</a>,
                       <a href="agent-style.html">agent-style</a>,
@@ -303,12 +213,12 @@
                       <a href="aegis.html">Aegis</a>,
                       <a href="pyod.html">PyOD 3</a>.
                     </p>
-                    <div style="margin: 10px 0 8px 0;">
-                      <span class="repo-meta" style="margin-right: 8px;">Sort by:</span>
+                    <div class="os-sort">
+                      <span class="repo-meta">Sort by:</span>
                       <button id="sort-attention" class="btn btn-sm btn-outline-secondary" type="button">Attention</button>
                       <button id="sort-update" class="btn btn-sm btn-outline-secondary" type="button">Last Update</button>
                     </div>
-                    <div id="meta-sync-status" class="repo-meta" style="margin-bottom: 6px;"></div>
+                    <div id="meta-sync-status" class="repo-meta"></div>
                     <div id="repo-summary" class="repo-meta"></div>
                     <hr>
                     <div id="repo-empty" class="empty-state" style="display:none;">
@@ -335,8 +245,8 @@
                       <a href="agent-audit.html">agent-audit</a> and <a href="aegis.html">Aegis</a>
                       are maintained in their authors' own repositories.
                     </p>
-                    <div style="background:#fff7f7; border-left:4px solid #990000; padding:10px 14px; margin:10px 0 14px 0; font-size:0.95rem;">
-                      <strong style="color:#990000;">Who builds on it:</strong>
+                    <div class="pg-callout">
+                      <strong>Who builds on it:</strong>
                       PyOD is named by
                       <a href="#pyod-impact">OpenAI</a>
                       as expected operational tooling in its Technical Intelligence Analyst role,
@@ -354,12 +264,12 @@
                       DoD CDAO lists PyOD and TrustLLM; ESA OPS-SAT uses PyOD; NIST AI 100-2e2025 and the FLI AI Safety Index cite TrustLLM.
                       On the agent-auditing line, Aegis is used as a quantitative baseline (Praetor, arXiv:2604.26274) and Auditable Agents has drawn third-party citations and editorial coverage within weeks of release.
                     </div>
-                    <h2 id="impact" class="h3" style="color:#990000; margin-top:18px; margin-bottom:14px;">Open-Source Ecosystem Reach and Recognition</h2>
+                    <h2 id="impact">Open-Source Ecosystem Reach and Recognition</h2>
 
                     <!-- PyOD -->
                     <div id="pyod-impact" class="impact-card">
-                      <h3>PyOD <span style="font-weight:400; color:#555; font-size:0.9rem;">— Python Library for Outlier Detection</span></h3>
-                      <div style="font-size:1.08rem; font-weight:700; color:#333; margin:8px 0 2px 0;">Approximately 5,567 public repositories and 160 packages depend on PyOD</div>
+                      <h3>PyOD <span>— Python Library for Outlier Detection</span></h3>
+                      <div class="os-stat">Approximately 5,567 public repositories and 160 packages depend on PyOD</div>
                       <div class="impact-subtitle"><a href="https://github.com/yzhao062/pyod/network/dependents">GitHub Dependents</a>, September 2026 &middot; 59M+ downloads &middot; 10K stars &middot; <a href="https://github.com/yzhao062/pyod">GitHub</a></div>
                       <table class="impact-table">
                         <colgroup><col class="col-type"><col class="col-evidence"><col class="col-source"></colgroup><thead><tr><th>Type</th><th>Evidence</th><th>Source</th></tr></thead>
@@ -555,15 +465,45 @@
 
                     <!-- Agent Auditing line -->
                     <div id="agent-auditing-impact" class="impact-card">
-                      <h3>Agent Auditability Line <span style="font-weight:400; color:#555; font-size:0.9rem;">&mdash; auditable, Aegis, agent-audit, Auditable Agents, GRADE, Implicit Execution Tracing</span></h3>
-                      <div class="impact-subtitle">External coverage, comparisons, and research use (2026 releases)</div>
+                      <h3>Agent Auditability Line <span>&mdash; auditable, Aegis, agent-audit, Auditable Agents, GRADE, Implicit Execution Tracing</span></h3>
+                      <div class="impact-subtitle">External coverage, teaching, comparisons, and research use (2026 releases)</div>
                       <table class="impact-table">
                         <colgroup><col class="col-type"><col class="col-evidence"><col class="col-source"></colgroup><thead><tr><th>Type</th><th>Evidence</th><th>Source</th></tr></thead>
                         <tbody>
                           <tr>
+                            <td><span class="impact-type type-education">Education</span></td>
+                            <td>Two University of Washington Tacoma cybersecurity courses, one senior undergraduate and one graduate, teach students to judge AI agent skills as authorization decisions. In class, students run <a href="agent-audit.html">agent-audit</a> on three example skills and revise their recommendations from its findings.</td>
+                            <td class="impact-source"><a href="https://arxiv.org/abs/2611.15170">Experience report</a></td>
+                          </tr>
+                          <tr>
+                            <td><span class="impact-type type-journal">Benchmark Use</span></td>
+                            <td>Purdue University Northwest researchers evaluate their least-privilege policies for terminal and MCP agents, before and after training, on both <a href="fortis-benchmark.html">FORTIS</a> tasks (600 and 1,543 items).</td>
+                            <td class="impact-source"><a href="https://arxiv.org/abs/2608.18351">Tu and Tu</a></td>
+                          </tr>
+                          <tr>
+                            <td><span class="impact-type type-platform">Downstream Code</span></td>
+                            <td>Agent Exchange implements a scoring function based on Auditable Agents' five dimensions to compare tool-call gates. OpenClaw Aegis Signer credits AEGIS as inspiration for signing records after tool execution. Both are independent open-source projects; their code was read but not run.</td>
+                            <td class="impact-source"><a href="https://github.com/open-experiments/agent-exchange/blob/c0fa748c6eb06844c9926212def0d5805f43e6db/src/internal/toolgate/score.go">Agent Exchange</a> &middot; <a href="https://github.com/msbel5/openclaw-aegis-signer">Aegis Signer</a></td>
+                          </tr>
+                          <tr>
                             <td><span class="impact-type type-journal">Benchmark Baseline</span></td>
                             <td>Praetor (arXiv:2604.26274) deploys <a href="aegis.html">Aegis</a> as a quantitative baseline behavioral firewall, reporting 12.8% attack success for Aegis versus 2.2% for their method, and cites the Aegis paper by title and arXiv ID</td>
                             <td class="impact-source"><a href="https://arxiv.org/abs/2604.26274">arXiv</a></td>
+                          </tr>
+                          <tr>
+                            <td><span class="impact-type type-journal">Benchmark Baseline</span></td>
+                            <td>Researchers at Nanyang Technological University, Shandong University, and the Chinese Academy of Sciences run <a href="agent-audit.html">agent-audit</a> as a baseline for their AgentLens auditor on the Langflow and Aider agents (Section IV-C, Table III).</td>
+                            <td class="impact-source"><a href="https://arxiv.org/abs/2611.34380">AgentLens</a></td>
+                          </tr>
+                          <tr>
+                            <td><span class="impact-type type-platform">Downstream Code</span></td>
+                            <td>OPAAS, an open-source tool for auditing self-hosted models and agents, merged agent audit modules built on <a href="auditable-agents.html">Auditable Agents</a>: a hash-chained audit log, policies with three-valued verdicts, and metrics for the five dimensions. A later change adds an auditability coverage matrix to its dashboard.</td>
+                            <td class="impact-source"><a href="https://github.com/onpremialabs/opaas/pull/30">PR 30</a> &middot; <a href="https://github.com/onpremialabs/opaas/pull/88">PR 88</a></td>
+                          </tr>
+                          <tr>
+                            <td><span class="impact-type type-journal">Framework Extension</span></td>
+                            <td>An independent technical report tests the policy checkability of <a href="auditable-agents.html">Auditable Agents</a> on redacted agent logs with a three-valued reviewer. After redaction, a reviewer can confirm an authorized action only when the log establishes every condition of the rule; one condition visibly failing still establishes a violation.</td>
+                            <td class="impact-source"><a href="https://doi.org/10.5281/zenodo.24163832">Prashun</a></td>
                           </tr>
                           <tr>
                             <td><span class="impact-type type-journal">Vendor Comparison</span></td>
@@ -589,11 +529,6 @@
                             <td><span class="impact-type type-media">Media</span></td>
                             <td>Rivista AI's October 2026 feature explains Auditable Agents' five dimensions, Aegis results, and the need for independent replication.</td>
                             <td class="impact-source"><a href="https://www.rivista.ai/2026/10/08/auditable-agents/">Rivista AI</a></td>
-                          </tr>
-                          <tr>
-                            <td><span class="impact-type type-platform">Downstream Code</span></td>
-                            <td>Agent Exchange implements a scoring function based on Auditable Agents' five dimensions to compare tool-call gates. OpenClaw Aegis Signer credits AEGIS as inspiration for signing records after tool execution. Both are independent open-source projects; their code was read but not run.</td>
-                            <td class="impact-source"><a href="https://github.com/open-experiments/agent-exchange/blob/c0fa748c6eb06844c9926212def0d5805f43e6db/src/internal/toolgate/score.go">Agent Exchange</a> &middot; <a href="https://github.com/msbel5/openclaw-aegis-signer">Aegis Signer</a></td>
                           </tr>
                           <tr>
                             <td><span class="impact-type type-media">Media</span></td>
@@ -656,7 +591,7 @@
 
                     <!-- ADBench -->
                     <div id="adbench-impact" class="impact-card">
-                      <h3>ADBench <span style="font-weight:400; color:#555; font-size:0.9rem;">&mdash; Anomaly Detection Benchmark</span></h3>
+                      <h3>ADBench <span>&mdash; Anomaly Detection Benchmark</span></h3>
                       <div class="impact-subtitle">1,000+ stars &middot; NeurIPS 2022 &middot; <a href="https://github.com/Minqi824/ADBench">GitHub</a></div>
                       <table class="impact-table">
                         <colgroup><col class="col-type"><col class="col-evidence"><col class="col-source"></colgroup><thead><tr><th>Type</th><th>Evidence</th><th>Source</th></tr></thead>
@@ -692,7 +627,7 @@
 
                     <!-- TrustLLM -->
                     <div id="trustllm-impact" class="impact-card">
-                      <h3>TrustLLM <span style="font-weight:400; color:#555; font-size:0.9rem;">— Trustworthiness Benchmark for LLMs</span></h3>
+                      <h3>TrustLLM <span>— Trustworthiness Benchmark for LLMs</span></h3>
                       <div class="impact-subtitle">620+ stars &middot; ICML 2024 &middot; <a href="https://github.com/HowieHwong/TrustLLM">GitHub</a></div>
                       <table class="impact-table">
                         <colgroup><col class="col-type"><col class="col-evidence"><col class="col-source"></colgroup><thead><tr><th>Type</th><th>Evidence</th><th>Source</th></tr></thead>
@@ -793,7 +728,7 @@
 
                     <!-- Recent institutional visibility -->
                     <div id="recent-institutional-impact" class="impact-card">
-                      <h3>Selected Research Visibility <span style="font-weight:400; color:#555; font-size:0.9rem;">&mdash; media, policy, and institutions</span></h3>
+                      <h3>Selected Research Visibility <span>&mdash; media, policy, and institutions</span></h3>
                       <div class="impact-subtitle">Selected external coverage and institutional references</div>
                       <table class="impact-table">
                         <colgroup><col class="col-type"><col class="col-evidence"><col class="col-source"></colgroup><thead><tr><th>Type</th><th>Evidence</th><th>Source</th></tr></thead>
@@ -829,7 +764,7 @@
 
                     <!-- TDC -->
                     <div id="tdc-impact" class="impact-card">
-                      <h3>TDC <span style="font-weight:400; color:#555; font-size:0.9rem;">— Therapeutics Data Commons</span></h3>
+                      <h3>TDC <span>— Therapeutics Data Commons</span></h3>
                       <div class="impact-subtitle">1,200+ stars &middot; NeurIPS 2021 &middot; with Harvard &amp; Stanford &middot; <a href="https://github.com/mims-harvard/TDC">GitHub</a></div>
                       <table class="impact-table">
                         <colgroup><col class="col-type"><col class="col-evidence"><col class="col-source"></colgroup><thead><tr><th>Type</th><th>Evidence</th><th>Source</th></tr></thead>
@@ -880,7 +815,7 @@
 
                     <!-- DoxBench -->
                     <div id="doxbench-impact" class="impact-card">
-                      <h3>DoxBench <span style="font-weight:400; color:#555; font-size:0.9rem;">— Geolocation Privacy Leakage Benchmark</span></h3>
+                      <h3>DoxBench <span>— Geolocation Privacy Leakage Benchmark</span></h3>
                       <div class="impact-subtitle">ICLR 2026 &middot; <a href="https://doxbench.github.io/">Project page</a></div>
                       <table class="impact-table">
                         <colgroup><col class="col-type"><col class="col-evidence"><col class="col-source"></colgroup><thead><tr><th>Type</th><th>Evidence</th><th>Source</th></tr></thead>

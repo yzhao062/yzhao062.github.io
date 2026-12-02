@@ -103,7 +103,7 @@ Change `"group": "current"` to `"group": "past"` in `data/lab-members.json`. Opt
 
 ## Maintainer Reference
 
-The rest of this document is for the repo maintainer (Yue Zhao).
+The rest of this document is for the repo maintainer (Yue Zhao). Before changing how a page looks, read [STYLE.md](STYLE.md), which records the visual style: colors, type, components, diagrams, and the choices already rejected.
 
 ### Repository Structure
 

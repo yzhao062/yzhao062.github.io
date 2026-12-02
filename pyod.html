@@ -42,37 +42,39 @@
   <link rel="preload" href="assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.onerror=null;this.rel='stylesheet';this.href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css';">
   <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
   <style>
-    .pyod-layer-table {
+    /* PyOD: centered captions and tables on hairlines with no fills; the dark code blocks keep the
+       project's look. The tagline and the callout come from css/page-style.css. */
+    .pyod-caption { margin: 4px 0 18px; text-align: center; }
+    .pyod-layer-table,
+    .pyod-impact-table {
       width: 100%;
       border-collapse: collapse;
       margin: 10px 0 18px 0;
-      font-size: 0.95rem;
     }
+    .pyod-layer-table { font-size: 0.95rem; }
+    .pyod-impact-table { font-size: 0.92rem; }
     .pyod-layer-table th,
-    .pyod-layer-table td {
+    .pyod-layer-table td,
+    .pyod-impact-table td {
       padding: 10px 14px;
-      border-bottom: 1px solid #f0eded;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
       vertical-align: top;
       text-align: left;
     }
     .pyod-layer-table th {
-      background: #fafafa;
+      border-bottom-color: rgba(0, 0, 0, 0.12);
+      font-size: 0.68rem; letter-spacing: 0.09em; text-transform: uppercase;
       font-weight: 700;
-      color: #444;
+      color: #6a6a6a;
     }
-    .pyod-layer-table td:first-child {
+    .pyod-layer-table td:first-child,
+    .pyod-impact-table td:first-child {
       font-weight: 700;
       color: #990000;
       white-space: nowrap;
-    }
-    .pyod-pillar-card {
-      border-left: 4px solid #F26178;
-      background: #fff7f2;
-      padding: 14px 18px;
-      margin: 10px 0;
-      border-radius: 0 6px 6px 0;
     }
     pre.pyod-code-block {
       background: #1e1e1e;
@@ -90,33 +92,10 @@
     pre.pyod-code-block .kw { color: #c586c0; }
     pre.pyod-code-block .fn { color: #dcdcaa; }
     pre.pyod-code-block .co { color: #6a9955; font-style: italic; }
-    .pyod-impact-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 10px 0 18px 0;
-      font-size: 0.92rem;
-    }
-    .pyod-impact-table th,
-    .pyod-impact-table td {
-      padding: 10px 14px;
-      border-bottom: 1px solid #f0eded;
-      vertical-align: top;
-      text-align: left;
-    }
-    .pyod-impact-table th {
-      background: #fafafa;
-      font-weight: 700;
-      color: #444;
-      white-space: nowrap;
-    }
-    .pyod-impact-table td:first-child {
-      font-weight: 700;
-      color: #7a2a2a;
-      white-space: nowrap;
-    }
   </style>
 </head>
 <body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
   <div id="navbar"></div>
   <script src="assets/js/webstat-tracker.js" defer></script>
   <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
@@ -125,8 +104,8 @@
     <div class="row">
       <div id="sidebar" class="col-md-3 col-12 content-spacing"></div>
       <div class="col-md-9 col-12 content-spacing">
-        <h1 style="color:#990000;">PyOD 3</h1>
-        <p style="font-size:1.1rem; font-weight:700; color:#7a2a2a; margin-top:-4px;">Agentic anomaly detection at scale.</p>
+        <h1 class="gasket-mark">PyOD 3</h1>
+        <p class="pg-tag">Agentic anomaly detection at scale.</p>
 
         <p>
           <strong>PyOD</strong>, established in 2017, is the longest-running and most widely used Python library for
@@ -155,7 +134,7 @@
           <a href="opensource.html"><i class="fas fa-wrench" aria-hidden="true"></i> Back to Open Source</a>
         </p>
 
-        <p style="background:#fff7f2; border-left:4px solid #F26178; padding:10px 14px; margin:10px 0 14px 0;">
+        <p class="pg-callout pg-callout-star">
           If PyOD is useful in your research or product, please
           <a href="https://github.com/yzhao062/pyod"><strong>star the GitHub repository</strong></a>
           to help more practitioners discover it.
@@ -167,7 +146,7 @@
              alt="PyOD 3 agentic investigation demo: a 4-turn conversation between an AI agent and PyOD on the diabetes screening (PIMA) dataset, with side-callout od-expert decision panels"
              style="width:100%; max-width:720px; display:block; margin:12px auto;"
              loading="lazy" decoding="async">
-        <p style="font-size:0.88rem; color:#666; margin-top:4px; margin-bottom:18px; text-align:center;">
+        <p class="pg-cap pyod-caption">
           <strong>Figure:</strong> A 4-turn agentic investigation on the diabetes screening (PIMA) dataset,
           with side-callout <em>od-expert decisions</em> panels. The agent plans the run, compares detectors
           through <code>ADEngine</code>, assesses quality, and iterates, all in plain English. See the
@@ -176,7 +155,7 @@
           <a href="https://htmlpreview.github.io/?https://github.com/yzhao062/pyod/blob/development/examples/agentic_demo.html">interactive HTML demo</a>.
         </p>
 
-        <h2 style="color:#990000;">Three Ways to Use PyOD</h2>
+        <h2 id="three-ways-to-use-pyod">Three Ways to Use PyOD</h2>
         <p>
           PyOD 3 is organized around three layers. You can start at any layer and drop down when you need finer control,
           or move up when you want the library to do the orchestration for you.
@@ -217,7 +196,7 @@
           MCP-compatible LLM out of the box.
         </p>
 
-        <h2 style="color:#990000;">Inside the od-expert skill</h2>
+        <h2 id="od-expert-skill">Inside the od-expert skill</h2>
         <p>
           Shipped in PyOD v3.2.x, <code>od-expert</code> is an expert distillation rather than a thin
           wrapper over <code>ADEngine</code>. The top-level <code>SKILL.md</code> always loads a
@@ -246,7 +225,7 @@
           <code>docs/skill_maintenance.rst</code>.
         </p>
 
-        <h2 style="color:#990000;">Outlier Detection with 5 Lines of Code</h2>
+        <h2 id="five-lines-of-code">Outlier Detection with 5 Lines of Code</h2>
 <pre class="pyod-code-block"><span class="co"># pip install pyod</span>
 <span class="kw">from</span> pyod.models.iforest <span class="kw">import</span> IForest
 clf = <span class="fn">IForest</span>()
@@ -254,7 +233,7 @@ clf.<span class="fn">fit</span>(X_train)
 y_train_scores = clf.decision_scores_          <span class="co"># training anomaly scores</span>
 y_test_scores  = clf.<span class="fn">decision_function</span>(X_test)  <span class="co"># test anomaly scores</span></pre>
 
-        <h2 style="color:#990000;">Multi-Modal Coverage</h2>
+        <h2 id="multi-modal-coverage">Multi-Modal Coverage</h2>
         <p>
           PyOD 3 ships 60+ detectors under one consistent API. You no longer need separate libraries for different
           data modalities.
@@ -290,7 +269,7 @@ y_test_scores  = clf.<span class="fn">decision_function</span>(X_test)  <span cl
           can recommend appropriate detectors for the data at hand rather than defaulting to one family.
         </p>
 
-        <h2 style="color:#990000;">Impact and Recognition</h2>
+        <h2 id="impact-and-recognition">Impact and Recognition</h2>
         <p>
           Selected highlights. The
           <a href="https://pyod.readthedocs.io/en/latest/impact.html">full impact page</a>
@@ -356,7 +335,7 @@ y_test_scores  = clf.<span class="fn">decision_function</span>(X_test)  <span cl
           </tbody>
         </table>
 
-        <h2 style="color:#990000;">Citing PyOD</h2>
+        <h2 id="citing-pyod">Citing PyOD</h2>
         <p>
           If you use PyOD in a scientific publication, please cite the PyOD 2 paper (the companion paper for the
           intelligent model selection work) and, for the original library, the JMLR paper.

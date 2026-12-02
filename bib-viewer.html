@@ -38,11 +38,18 @@
   </script>
   <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css';">
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
+  <style>
+    /* this page has no navbar, so main's top margin would collapse through the positioned body
+       and pull the hidden skip link into view; a new block formatting context keeps it inside */
+    body { display: flow-root; }
+  </style>
 </head>
 <body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <main id="main-content" class="container content-spacing">
-    <h1 style="color:#990000; font-size:1.75rem;">BibTeX Entry</h1>
+    <h1 class="gasket-mark" style="font-size:1.75rem;">BibTeX Entry</h1>
     <p style="margin-bottom:12px;">Citation entries for Yue Zhao's publications in Auditable AI Systems and related machine learning areas.</p>
     <p id="query-title" style="margin-bottom:12px;"></p>
     <div style="margin-bottom:12px;">
@@ -50,9 +57,9 @@
       <a href="files/yue-zhao.bib">View Full BibTeX File</a>
     </div>
     <button id="copy-btn" class="btn btn-sm btn-outline-dark" style="margin-bottom:12px;" disabled>Copy BibTeX</button>
-    <pre id="bib-content" style="background:#f8f8f8; border:1px solid #ddd; border-radius:8px; padding:14px; white-space:pre-wrap;"></pre>
+    <pre id="bib-content" class="pg-code" style="white-space:pre-wrap;"></pre>
     <div id="abstract-section" style="display:none; margin-top:20px;">
-      <h2 style="color:#990000; font-size:1.4rem;">Abstract</h2>
+      <h2 id="abstract">Abstract</h2>
       <p id="abstract-content" style="line-height:1.6;"></p>
     </div>
   </main>
@@ -229,6 +236,10 @@
 
           var resolvedTitle = fallbackTitle;
           var matchedPublication = null;
+          // ids the three AAAI 2027 GSR-VLM papers had while they were preprints
+          var MOVED = { 'preprint-grid-bench': 'workshop-grid-bench-gsrvlm', 'preprint-cua-swe': 'workshop-cua-swe-gsrvlm',
+                        'preprint-climatellm': 'workshop-saed-net-gsrvlm' };
+          if (id && MOVED[id]) id = MOVED[id];
           if (id) {
             matchedPublication = publications.find(function(item) {
               return item && item.id === id;

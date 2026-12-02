@@ -54,60 +54,26 @@
   <link rel="preload" href="assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.onerror=null;this.rel='stylesheet';this.href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css';">
   <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
   <style>
-    .collaboration-page {
-      --collab-accent: #F2C6A7;
-      --collab-accent-strong: #F26178;
-      --collab-accent-soft: #FFF7F2;
+    /* Collaboration: section headings are h2.pg-sec and the status notice is .pg-callout, both from
+       css/page-style.css. Each heading carries its own Font Awesome icon, which takes the slot of the gasket mark. */
+    .container h2.pg-sec::before { content: none; }
+    .pg-sec > i {
+      display: inline-block; width: 1.3em; margin-right: 0.1em; text-align: center;
+      font-size: 0.85em; color: #990000; opacity: 0.85;
     }
-
-    .collaboration-page #collaboration {
-      color: #990000;
-      border-bottom: 2px solid var(--collab-accent);
-      display: inline-block;
-      padding-bottom: 2px;
-    }
-
-    .collab-status {
-      background: var(--collab-accent-soft);
-      border-left: 4px solid var(--collab-accent-strong);
-      padding: 12px 16px;
-      margin: 12px 0;
-      border-radius: 4px;
-    }
-
-    .collab-track {
-      background: #fff;
-      border: 1px solid #e5e5e5;
-      border-top: 3px solid var(--collab-accent);
-      border-radius: 10px;
-      padding: 14px 16px;
-      margin: 14px 0;
-    }
-
-    .collaboration-page h2 {
-      margin: 22px 0 8px 0;
-      color: #990000;
-      font-size: 1.35rem;
-    }
-
-    .collaboration-page h2 i {
-      color: var(--collab-accent-strong);
-      margin-right: 6px;
-    }
-
-    .collab-track p {
-      margin-bottom: 8px;
-    }
-
-    .collab-track ul {
-      margin-bottom: 0;
-    }
+    .collab-aside { font-size: 0.95rem; color: #555; }
+    .collab-track { margin: 0 0 14px; }
+    .collab-track p { margin-bottom: 8px; }
+    .collab-track ul { margin-bottom: 0; }
   </style>
 </head>
 
 <body class="collaboration-page">
+    <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
+
     <div id="navbar"></div>
 
     <script src="assets/js/webstat-tracker.js" defer></script>
@@ -120,8 +86,8 @@
                 <div class="col">
                     <h1 id="collaboration" class="gasket-mark">Collaboration</h1>
 
-                    <div class="collab-status">
-                      <strong style="color:#990000;">Current status (August 2026): industry collaboration is the priority.</strong>
+                    <div class="pg-callout">
+                      <strong>Current status (August 2026): industry collaboration is the priority.</strong>
                       <!-- [Auditable AI paused 2026-09] To restore, uncomment and change "I serve" below back to "and serve".
                       I am founding <a href="https://auditable.run" target="_blank" rel="noopener">Auditable AI</a> -->
                       I serve as Chief Scientific Advisor to
@@ -137,7 +103,7 @@
                       piece applies.
                     </p>
 
-                    <p style="font-size:0.95rem; color:#555;">
+                    <p class="collab-aside">
                       Academic collaboration needs no explanation and continues as usual: papers, shared
                       infrastructure, and joint open-source releases with faculty, students, and industry research
                       labs. The part worth naming is the reach.
@@ -146,39 +112,39 @@
                       professors, and I can make introductions through it.
                     </p>
 
-                    <h2 id="industry-startup-collaboration"><i class="fas fa-industry" aria-hidden="true"></i> Industry and Startup Collaboration</h2>
+                    <h2 class="pg-sec" id="industry-startup-collaboration"><i class="fas fa-industry" aria-hidden="true"></i> Industry and Startup Collaboration</h2>
                     <div class="collab-track">
                       <p>
                         I work with product and leadership teams on evaluation, guardrails, and the transferability
                         of enterprise agent skills, particularly where a team needs auditable evidence and
                         verifiable policy checks before a skill runs in a new agent system.
                       </p>
-                      <ul>
+                      <ul class="vert">
                         <li><strong>Open to:</strong> part-time advising, sponsored research, strategy sprints, and targeted work with founders, product leads, and research leads.</li>
                         <li><strong>Current industry role:</strong> <!-- [Auditable AI paused 2026-09] To restore, uncomment and change "role" back to "roles": founding Auditable AI, and --> Chief Scientific Advisor to Figwork. Earlier industry work spans Siemens, PwC, Norton, Microsoft, and a stealth startup, including financing, operations, and hiring.</li>
                         <li><strong>Typical output:</strong> a judgment on whether a system is ready to ship, the evidence behind it, and a plan for re-checking it as the system changes.</li>
                       </ul>
                     </div>
 
-                    <h2 id="open-source-impact"><i class="fas fa-code-branch" aria-hidden="true"></i> Open-Source and Ecosystem Impact</h2>
+                    <h2 class="pg-sec" id="open-source-impact"><i class="fas fa-code-branch" aria-hidden="true"></i> Open-Source and Ecosystem Impact</h2>
                     <div class="collab-track">
                       <p>
                         Partners can build on distribution that already exists. The sourced record, with the
                         organizations and governments that name these tools, is on the
                         <a href="opensource.html">open source</a> page.
                       </p>
-                      <ul>
+                      <ul class="vert">
                         <li><strong>Enterprise usage:</strong> documented integrations include Databricks, Walmart, IQVIA, Apache Beam, PostHog, MLflow, and Genentech (Roche). Teams at Tesla, Microsoft, and Amazon have told me directly that they use these tools.</li>
                         <li><strong>What a partner gains:</strong> where the fit is right, a release path into libraries that already have users.</li>
                       </ul>
                     </div>
 
-                    <h2 id="conference-journal-collaboration"><i class="fas fa-users" aria-hidden="true"></i> Conference and Journal Collaboration</h2>
+                    <h2 class="pg-sec" id="conference-journal-collaboration"><i class="fas fa-users" aria-hidden="true"></i> Conference and Journal Collaboration</h2>
                     <div class="collab-track">
                       <p>
                         I am open to community work that raises quality standards and outlasts a single program.
                       </p>
-                      <ul>
+                      <ul class="vert">
                         <li><strong>Open to:</strong> co-organizing workshops, tracks, and challenges, and selected editorial initiatives.</li>
                         <li><strong>Relevant service:</strong> area chair and editorial roles at major venues, listed on the <a href="services.html">services</a> page.</li>
                         <li><strong>Preference:</strong> programs with a committed team, a clear goal, and benefit beyond the organizers.</li>

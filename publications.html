@@ -73,35 +73,53 @@
 
   <!-- Use self-hosted fonts declared in css/common.css -->
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
   <style>
-    .author-toggle {
-      color: #b34760;
-      text-decoration: none;
-      border: 1px solid transparent;
-      border-radius: 4px;
-      padding: 0 6px;
-      margin-left: 4px;
-      line-height: 1.3;
+    /* ---- Publications (see STYLE.md). The lists are generated, in the PRERENDER regions and by the
+            script at the end of the page, so every rule here is CSS only and covers both renderings. ---- */
+
+    /* a section heading carries its own hairline, so the divider rules between sections are not drawn */
+    .pub-page > hr { display: none; }
+
+    /* an entry reads title first (a bold link), then authors in secondary grey with the page owner in ink,
+       then the venue; conference and journal entries get air between them, the single-line preprints stay tight */
+    .pub-page #conference-papers-list > li,
+    .pub-page #conference-papers-older-list > li,
+    .pub-page #journal-papers-list > li,
+    .pub-page #journal-papers-older-list > li { color: #555; margin-bottom: 0.55rem; }
+    .author-self { color: #222; font-weight: 700; border-bottom: 1px solid rgba(153, 0, 0, 0.35); padding-bottom: 1px; }
+
+    /* venue line: the venue-tag colour at a size that fits a full venue name */
+    .pub-venue, .pub-page [itemprop="isPartOf"] { color: #8a5a2a; font-size: 0.88rem; }
+
+    /* year groups in the preprint lists; the inline 1.25rem is generated, so !important is needed */
+    #preprint-papers-container h3, #preprint-papers-older-container h3 {
+      font-size: 1rem !important; font-weight: 400; color: #6b6b6b; letter-spacing: 0.06em;
+      line-height: 1.3; margin: 16px 0 6px;
     }
 
-    .author-toggle:hover,
-    .author-toggle:focus {
-      color: #b34760;
-      background-color: #fff3f6;
-      border-color: #f26178;
-      text-decoration: none;
+    /* "Impact" chip: an accent hairline and accent text on white, no fill */
+    .pub-impact {
+      display: inline-block; margin-left: 4px; padding: 0 8px; vertical-align: middle;
+      border: 1px solid rgba(153, 0, 0, 0.30); border-radius: 999px;
+      color: #990000; font-size: 0.78rem; font-weight: 700; line-height: 1.5; text-decoration: none;
     }
+    .pub-impact:hover { color: #990000; border-color: #990000; }
 
-    .author-self {
-      font-weight: 600;
-      border-bottom: 1px solid #d8b07a;
-      padding-bottom: 1px;
+    /* "Show all authors": a small text link in the link blue; .btn.author-toggle outranks Bootstrap's button rules */
+    .btn.author-toggle {
+      margin-left: 4px; padding: 0; border-radius: 0; vertical-align: baseline;
+      color: #2B5597; font-size: 0.78rem; font-weight: 400; line-height: 1.3;
+      text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px;
+      text-decoration-color: rgba(43, 85, 151, 0.35);
     }
+    .btn.author-toggle:hover { color: #2B5597; text-decoration-color: currentColor; }
   </style>
 </head>
 
 <body>
+    <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
 
     <!-- Navigation -->
     <div id="navbar" data-prerendered="true">
@@ -194,21 +212,22 @@
                         <a href="files/bio.txt">Short Bio</a> |
                         <a href="https://github.com/yzhao062">GitHub</a> |
                         <a href="https://www.linkedin.com/in/yzhao062/"> LinkedIn</a> |
+                        <a href="https://x.com/yzhao010">X</a> |
                         <a href="https://www.zhihu.com/people/breaknever/">&#30693;&#20046; (&#24494;&#35843;)</a> |
                         <a href="https://www.xiaohongshu.com/user/profile/61716aad000000000201caae?xhsshare=CopyLink&appuid=61716aad000000000201caae&apptime=1693197943">&#23567;&#32418;&#20070;</a> |
                         <a href="images/ID_yzhao062.jpg">&#24494;&#20449;</a> |
                         <span title="Combined followers across all platforms" style="color:#990000;">
                             <i class="fas fa-users"></i> 300k+ followers in total
                         </span><br>
-                        <span title="Stars across projects Yue leads or co-authors; Gitstar Ranking counts repositories he owns" style="color:#990000;">
-                            30k+ GitHub &#11088; &middot; 24k+ owned, <a href="https://gitstar-ranking.com/yzhao062" target="_blank" style="color:#990000; text-decoration: underline;">Gitstar Ranking</a>
+                        <span title="Stars across projects Yue leads or co-develops, and in repositories he owns" style="color:#990000;">
+                            30k+ GitHub &#11088; &middot; 24k+ owned
                         </span>
                     </div>
                 <!-- PRERENDER:layout-sidebar END -->
             </div>
             <!-- Entries Column -->
             <div class="col-md-9 col-12 content-spacing">
-                <div class="col">
+                <div class="col pub-page">
                     <h1 id="publications" class="gasket-mark">Publications</h1>
                     <p>See my <a href="https://scholar.google.com/citations?user=zoGDYsoAAAAJ">Google Scholar</a>,
                         <a href="https://dblp.org/pid/48/76-16.html">DBLP</a>,
@@ -226,7 +245,7 @@
                         Modeling of risk is a developing direction on agent risk, loss, and deployment decisions.
                     </p>
                     <hr>
-                    <h2 class="h4" id="preprints--working-papers">Preprints &amp; Working Papers</h2>
+                    <h2 id="preprints--working-papers">Preprints &amp; Working Papers</h2>
                     <div id="preprint-papers-container">
                         <!-- PRERENDER:publications-preprint-recent START -->
                         <h3 style="font-size:1.25rem;">2026</h3>
@@ -271,11 +290,6 @@
                                 <span itemprop="author">Shixuan Li<sup>&dagger;</sup>, Wei Yang<sup>&dagger;</sup>, Peiyu Zhang, Anzhe Cheng, Heng Ping, Xiaole Zhang, Jesse Thomason, Xuezhe Ma, <span class="author-self">Yue Zhao</span>, Paul Bogdan.</span><br>
                                 <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2026">2026</time>)</span>
                             </li>
-                            <li class="prerendered-publication" data-publication-id="preprint-grid-bench" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://arxiv.org/abs/2610.22312"><span itemprop="name">Grid-Bench: Can LLMs Predict How Discrete Worlds Change?</span></a></strong>.<br>
-                                <span itemprop="author">Zixiang Xu, Zirui Song, Wanrong Zheng, Chiyu Zhang, Yue Huang, Yuyang Peng, Kexin Zhang, Jinkun Chen, Xiuying Chen, Xiangliang Zhang, Yan Liu, Laurent Itti, Frank Shyu, Xiaoqiang Luo, Sandeep Pandey, Xi Liu, Luke Simon, Xiyang Hu, <span class="author-self">Yue Zhao</span>.</span><br>
-                                <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2026">2026</time>)</span>
-                            </li>
                             <li class="prerendered-publication" data-publication-id="preprint-agent-risk" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://arxiv.org/abs/2610.16280"><span itemprop="name">agent-risk: Risk Assessment for Changes to AI Agents</span></a></strong>.<br>
                                 <span itemprop="author"><span class="author-self">Yue Zhao</span>, Zixiang Xu, Angela Huyue Zhang, S. Alex Yang, Xiyang Hu.</span><br>
@@ -299,11 +313,6 @@
                             <li class="prerendered-publication" data-publication-id="preprint-controlled-decoding-attacks" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://arxiv.org/abs/2609.36956"><span itemprop="name">Controlled Decoding Attacks on Black-Box LLMs</span></a></strong>.<br>
                                 <span itemprop="author">Jesson Wang<sup>&dagger;</sup>, Shawn Li<sup>&dagger;</sup>, Wei Yang, Franck Dernoncourt, Ryan A. Rossi, Charith Peris, <span class="author-self">Yue Zhao</span>.</span><br>
-                                <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2026">2026</time>)</span>
-                            </li>
-                            <li class="prerendered-publication" data-publication-id="preprint-cua-swe" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://arxiv.org/abs/2609.32600"><span itemprop="name">CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering</span></a></strong>.<br>
-                                <span itemprop="author">Prince Zizhuang Wang<sup>&dagger;</sup>, Chenhao Liang<sup>&dagger;</sup>, Zelong Xu<sup>&dagger;</sup>, Aojie Yuan<sup>&dagger;</sup>, Xiaolin Zhou<sup>&dagger;</sup>, Haiyue Zhang, <span class="author-self">Yue Zhao</span>, Xiyang Hu, Shuli Jiang.</span><br>
                                 <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2026">2026</time>)</span>
                             </li>
                             <li class="prerendered-publication" data-publication-id="preprint-qemscore" itemscope itemtype="https://schema.org/ScholarlyArticle">
@@ -378,7 +387,7 @@
                             </li>
                             <li class="prerendered-publication" data-publication-id="preprint-agent-banana" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://arxiv.org/abs/2602.09084"><span itemprop="name">Agent Banana: High-Fidelity Image Editing with Agentic Thinking and Tooling</span></a></strong>.<br>
-                                <span itemprop="author">Ruijie Ye, Jiayi Zhang, Zhuoxin Liu, Zihao Zhu, Siyuan Yang, Li Li, Tianfu Fu, Franck Dernoncourt, <span class="author-self">Yue Zhao</span>, Jiacheng Zhu, Ryan Rossi, Wenhao Chai, Zhengzhong Tu</span><br>
+                                <span itemprop="author">Ruijie Ye<sup>&dagger;</sup>, Jiayi Zhang<sup>&dagger;</sup>, Zhuoxin Liu<sup>&dagger;</sup>, Zihao Zhu, Siyuan Yang, Li Li, Tianfu Fu, Franck Dernoncourt, <span class="author-self">Yue Zhao</span>, Jiacheng Zhu, Ryan Rossi, Wenhao Chai, Zhengzhong Tu</span><br>
                                 <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2026">2026</time>)</span>
                             </li>
                             <li class="prerendered-publication" data-publication-id="preprint-fairness-or-fluency" itemscope itemtype="https://schema.org/ScholarlyArticle">
@@ -432,17 +441,12 @@
                                 </li>
                                 <li class="prerendered-publication" data-publication-id="preprint-glip-ood" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                     <strong><a itemprop="url" href="https://arxiv.org/abs/2504.21186"><span itemprop="name">GLIP-OOD: Zero-Shot Graph OOD Detection with Graph Foundation Model</span></a></strong>.<br>
-                                    <span itemprop="author">Haoyan Xu, Zhengtao Yao, Xuzhi Zhang, Ziyi Wang, Langzhou He, Yushun Dong, Philip S. Yu, Mengyuan Li, <span class="author-self">Yue Zhao</span></span><br>
+                                    <span itemprop="author">Haoyan Xu<sup>&dagger;</sup>, Zhengtao Yao<sup>&dagger;</sup>, Xuzhi Zhang, Ziyi Wang, Langzhou He, Yushun Dong, Philip S. Yu, Mengyuan Li, <span class="author-self">Yue Zhao</span></span><br>
                                     <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2025">2025</time>)</span>
                                 </li>
                                 <li class="prerendered-publication" data-publication-id="preprint-survey-mea-distributed" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                     <strong><a itemprop="url" href="https://arxiv.org/abs/2502.16065"><span itemprop="name">A Survey of Model Extraction Attacks and Defenses in Distributed Computing Environments</span></a></strong>.<br>
                                     <span itemprop="author">Kaixiang Zhao, Lincan Li, Kaize Ding, Neil Zhenqiang Gong, <span class="author-self">Yue Zhao</span>, Yushun Dong</span><br>
-                                    <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2025">2025</time>)</span>
-                                </li>
-                                <li class="prerendered-publication" data-publication-id="preprint-climatellm" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                    <strong><a itemprop="url" href="https://arxiv.org/abs/2502.11059"><span itemprop="name">ClimateLLM: Efficient Weather Forecasting via Frequency-Aware Large Language Models</span></a></strong>.<br>
-                                    <span itemprop="author">Shixuan Li, Wei Yang, Peiyu Zhang, Xiongye Xiao, Defu Cao, Yuehan Qin, Xiaole Zhang, <span class="author-self">Yue Zhao</span>, Paul Bogdan</span><br>
                                     <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2025">2025</time>)</span>
                                 </li>
                             </ul>
@@ -468,9 +472,24 @@
                         </div>
                     </details>
                     <hr>
-                    <h2 class="h4" id="conference-papers">Conference and Workshop Papers</h2>
+                    <h2 id="conference-papers">Conference and Workshop Papers</h2>
                     <ul class="vert" id="conference-papers-list">
                         <!-- PRERENDER:publications-conference-recent START -->
+                        <li class="prerendered-publication" data-publication-id="workshop-grid-bench-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://arxiv.org/abs/2610.22312"><span itemprop="name">Grid-Bench: Evaluating Spatial State Prediction in LLMs</span></a></strong>.<br>
+                            <span itemprop="author">Zixiang Xu, Zirui Song, Wanrong Zheng, Chiyu Zhang, Yue Huang, Yuyang Peng, Kexin Zhang, Jinkun Chen, Xiuying Chen, Xiangliang Zhang, Yan Liu, Laurent Itti, Frank Shyu, Xiaoqiang Luo, Sandeep Pandey, Xi Liu, Luke Simon, Xiyang Hu, <span class="author-self">Yue Zhao</span>.</span><br>
+                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-cua-swe-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://arxiv.org/abs/2609.32600"><span itemprop="name">CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering</span></a></strong>.<br>
+                            <span itemprop="author">Prince Zizhuang Wang<sup>&dagger;</sup>, Chenhao Liang<sup>&dagger;</sup>, Zelong Xu<sup>&dagger;</sup>, Aojie Yuan<sup>&dagger;</sup>, Xiaolin Zhou<sup>&dagger;</sup>, Haiyue Zhang, <span class="author-self">Yue Zhao</span>, Xiyang Hu, Shuli Jiang.</span><br>
+                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-saed-net-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://arxiv.org/abs/2502.11059"><span itemprop="name">SAED-Net: Learning Spatial Dynamics through Amplitude–Phase Factorization for Weather Forecasting</span></a></strong>.<br>
+                            <span itemprop="author">Shixuan Li, Wei Yang, Peiyu Zhang, Xiongye Xiao, Defu Cao, Yuehan Qin, Xiaole Zhang, <span class="author-self">Yue Zhao</span>, Paul Bogdan</span><br>
+                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
+                        </li>
                         <li class="prerendered-publication" data-publication-id="workshop-jevout-agenthon" itemscope itemtype="https://schema.org/ScholarlyArticle">
                             <strong><a itemprop="url" href="https://arxiv.org/abs/2609.30243"><span itemprop="name">JevOut: Natural Context Can Flip Decision Models</span></a></strong>.<br>
                             <span itemprop="author">Zixiang Xu, Zirui Song, Chiyu Zhang, Xiuying Chen, Xi Liu, Xiyang Hu, <span class="author-self">Yue Zhao</span>.</span><br>
@@ -577,7 +596,7 @@
                             <span itemprop="isPartOf">ICML Workshop on Trustworthy AI for Good (AI4GOOD), <time itemprop="datePublished" datetime="2026">2026</time></span>
                         </li>
                         <li class="prerendered-publication" data-publication-id="conference-someone-hid-it-query-agnostic-black-box-attacks-on-llm-based-retrieval" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://arxiv.org/abs/2602.00364"><span itemprop="name">&quot;Someone Hid It&quot;: Query-Agnostic Black-Box Attacks on LLM-Based Retrieval</span></a></strong>.<br>
+                            <strong><a itemprop="url" href="https://arxiv.org/abs/2602.00364"><span itemprop="name">&quot;Someone Hid It!&quot;: Query-Agnostic Black-Box Attacks on LLM-Based Retrieval</span></a></strong>.<br>
                             <span itemprop="author">Jiate Li, Defu Cao, Li Li, Wei Yang, Yuehan Qin, Chenxiao Yu, Tiannuo Yang, Ryan A. Rossi, Yan Liu, Xiyang Hu, <span class="author-self">Yue Zhao</span></span><br>
                             <span itemprop="isPartOf">ICML, <time itemprop="datePublished" datetime="2026">2026</time></span>
                         </li>
@@ -628,7 +647,7 @@
                         </li>
                         <li class="prerendered-publication" data-publication-id="conference-trustgen-a-platform-of-dynamic-benchmarking-on-the-trustworthiness-of-generative-foundation-models" itemscope itemtype="https://schema.org/ScholarlyArticle">
                             <strong><a itemprop="url" href="https://arxiv.org/abs/2502.14296"><span itemprop="name">TrustGen: A Platform of Dynamic Benchmarking on the Trustworthiness of Generative Foundation Models</span></a></strong>.<br>
-                            <span itemprop="author">Yue Huang, Chujie Gao, Siyuan Wu, Haoran Wang, Xiangqi Wang, Yujun Zhou, Yanbo Wang, Jiayi Ye, Jiawen Shi, Qihui Zhang, Yuan Li, Han Bao, Zhaoyi Liu, Tianrui Guan, Dongping Chen, Ruoxi Chen, <span class="author-self">Yue Zhao</span>, many other authors, Xiangliang Zhang.</span><br>
+                            <span itemprop="author">Yue Huang, Chujie Gao, Siyuan Wu, Haoran Wang, Xiangqi Wang, Jiayi Ye, Yujun Zhou, Yanbo Wang, Jiawen Shi, Qihui Zhang, Han Bao, Zhaoyi Liu, Yuan Li, Tianrui Guan, Peiran Wang, Haomin Zhuang, Dongping Chen, many other authors, <span class="author-self">Yue Zhao</span>, many other authors, Xiangliang Zhang.</span><br>
                             <span itemprop="isPartOf">ICLR, <time itemprop="datePublished" datetime="2026">2026</time></span>
                         </li>
                         <li class="prerendered-publication" data-publication-id="conference-mitigating-hallucinations-in-large-language-models-via-causal-reasoning" itemscope itemtype="https://schema.org/ScholarlyArticle">
@@ -829,7 +848,7 @@
                             </li>
                             <li class="prerendered-publication" data-publication-id="conference-revisiting-time-series-outlier-detection-definitions-and-benchmarks" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://openreview.net/forum?id=r8IvOsnHchr"><span itemprop="name">Revisiting Time Series Outlier Detection: Definitions and Benchmarks</span></a></strong>.<br>
-                                <span itemprop="author">Kwei-Herng Lai<sup>&dagger;</sup>, Daochen Zha<sup>&dagger;</sup>, Junjie Xu, <span class="author-self">Yue Zhao</span>, Guanchu Wang, Xia Hu.</span><br>
+                                <span itemprop="author">Kwei-Herng Lai, Daochen Zha, Junjie Xu, <span class="author-self">Yue Zhao</span>, Guanchu Wang, Xia Hu.</span><br>
                                 <span itemprop="isPartOf">NeurIPS, <time itemprop="datePublished" datetime="2021">2021</time></span>
                             </li>
                             <li class="prerendered-publication" data-publication-id="conference-therapeutics-data-commons-machine-learning-datasets-and-tasks-for-drug-discovery-and-development" itemscope itemtype="https://schema.org/ScholarlyArticle">
@@ -839,7 +858,7 @@
                             </li>
                             <li class="prerendered-publication" data-publication-id="workshop-tods" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://ojs.aaai.org/index.php/AAAI/article/view/18012"><span itemprop="name">TODS: An Automated Time Series Outlier Detection System</span></a></strong>.<br>
-                                <span itemprop="author">Kwei-Herng Lai, Daochen Zha, Guanchu Wang, Junjie Xu, <span class="author-self">Yue Zhao</span>, Devesh Kumar, Yile Chen, Purav Zumkhawaka, Minyang Wan, Diego Martinez, Xia Hu</span><br>
+                                <span itemprop="author">Kwei-Herng Lai<sup>&dagger;</sup>, Daochen Zha<sup>&dagger;</sup>, Guanchu Wang, Junjie Xu, <span class="author-self">Yue Zhao</span>, Devesh Kumar, Yile Chen, Purav Zumkhawaka, Minyang Wan, Diego Martinez, Xia Hu</span><br>
                                 <span itemprop="isPartOf">AAAI (Demo), <time itemprop="datePublished" datetime="2021">2021</time></span>
                             </li>
                             <li class="prerendered-publication" data-publication-id="conference-suod-accelerating-large-scale-unsupervised-heterogeneous-outlier-detection" itemscope itemtype="https://schema.org/ScholarlyArticle">
@@ -864,7 +883,7 @@
                             </li>
                             <li class="prerendered-publication" data-publication-id="workshop-suod-aaai2020" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://arxiv.org/abs/2002.03222"><span itemprop="name">SUOD: Toward Scalable Unsupervised Outlier Detection</span></a></strong>.<br>
-                                <span itemprop="author"><span class="author-self">Yue Zhao</span>, Xiyang Hu, Cheng Cheng, Cong Wang, Changlin Wan, Wen Wang, Jianing Yang, Haoping Bai, Zheng Li, Cao Xiao, Yunlong Wang, Zhi Qiao, Jiaze Sun, Leman Akoglu</span><br>
+                                <span itemprop="author"><span class="author-self">Yue Zhao</span>, Xueying Ding, Jianing Yang, Haoping Bai</span><br>
                                 <span itemprop="isPartOf">AAAI Workshop, <time itemprop="datePublished" datetime="2020">2020</time></span>
                             </li>
                             <li class="prerendered-publication" data-publication-id="workshop-sync-aaai" itemscope itemtype="https://schema.org/ScholarlyArticle">
@@ -914,14 +933,14 @@
                             </li>
                             <li class="prerendered-publication" data-publication-id="conference-touch-auth-smartwatch" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://arxiv.org/abs/1710.04608"><span itemprop="name">An Empirical Study of Touch-based Authentication Methods on Smartwatches</span></a></strong>.<br>
-                                <span itemprop="author"><span class="author-self">Yue Zhao</span>, Zhongtian Qiu, Yiqing Yang, Weiwei Li, Mingming Fan</span><br>
+                                <span itemprop="author"><span class="author-self">Yue Zhao</span><sup>&dagger;</sup>, Zhongtian Qiu<sup>&dagger;</sup>, Yiqing Yang<sup>&dagger;</sup>, Weiwei Li<sup>&dagger;</sup>, Mingming Fan</span><br>
                                 <span itemprop="isPartOf">ISWC, <time itemprop="datePublished" datetime="2017">2017</time></span>
                             </li>
                             <!-- PRERENDER:publications-conference-older END -->
                         </ul>
                     </details>
 
-                    <h2 class="h4" id="journal-papers">Journal Papers</h2>
+                    <h2 id="journal-papers">Journal Papers</h2>
                     <ul class="vert" id="journal-papers-list">
                         <!-- PRERENDER:publications-journal-recent START -->
                         <li class="prerendered-publication" data-publication-id="preprint-m3ood" itemscope itemtype="https://schema.org/ScholarlyArticle">
@@ -1069,7 +1088,7 @@
                                 var impactLink = links.filter(function(link) { return link.type === 'impact'; })[0];
                                 if (impactLink) {
                                     linkHtml.push(
-                                        '<a href="' + escapeHtml(impactLink.url || '#') + '" style="display:inline-block; padding:1px 9px; background:#fff2f2; color:#990000; border:1px solid #e7bcbc; border-radius:999px; font-size:0.78rem; font-weight:600; text-decoration:none; vertical-align:middle; margin-left:4px;">' +
+                                        '<a class="pub-impact" href="' + escapeHtml(impactLink.url || '#') + '">' +
                                         '<i class="fas fa-chart-line" style="font-size:11px; margin-right:2px;"></i>Impact</a>'
                                     );
                                 }
@@ -1080,7 +1099,7 @@
                                             ? '<strong><a href="' + paperUrl + '">' + escapeHtml(title) + '</a></strong>. <br>'
                                             : '<strong>' + escapeHtml(title) + '</strong>. <br>') +
                                         authorsHtml + (badgeHtml ? (' ' + badgeHtml) : '') + '<br>' +
-                                        escapeHtml(item.venue || '') +
+                                        '<span class="pub-venue">' + escapeHtml(item.venue || '') + '</span>' +
                                         '\n                            ' + linkHtml.join('\n                            ') +
                                     '</li>'
                                 );

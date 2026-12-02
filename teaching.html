@@ -154,11 +154,19 @@
 
   <!-- Use self-hosted fonts declared in css/common.css -->
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
+  <style>
+    /* Teaching: the expandable course list. Section headings are h2.pg-sec from css/page-style.css. */
+    .tch-more { margin: 12px 0 10px; }
+    .tch-more-body { margin-top: 4px; }
+  </style>
 </head>
 
 
 <body>
+    <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
+
     <!-- Navigation -->
     <div id="navbar"></div>
 
@@ -183,8 +191,8 @@
                         trails.
                         Modeling of risk is a developing direction on agent risk, loss, and deployment decisions.
                     </p>
-                    <h2 class="h4">USC (as instructor):</h2>
-                    <ul>
+                    <h2 class="pg-sec" id="usc">USC (as instructor):</h2>
+                    <ul class="vert">
                         <li>CSCI 430: Computer and Network Security (Spring 2027, scheduled; co-taught with Mengyuan Li)</li>
                         <li>CSCI 566: Deep Learning and its Applications (Fall 2026; ~300 students);
                             See <a href="https://usc-fortis.github.io/CSCI566-S25/">Course website</a>.
@@ -199,17 +207,17 @@
 <!--                            See <a href="https://usc-asap.github.io/CSCI566-S24/">Course website</a>-->
                         </li>
                     </ul>
-                    <details class="smart-details" style="margin: 8px 0 10px 0;">
-                        <summary style="cursor: pointer;">Show previous teaching experience (non-USC)</summary>
-                        <div style="margin-top: 10px;">
-                            <h2 class="h4">CMU (as teaching assistant):</h2>
-                            <ul>
+                    <details class="smart-details tch-more">
+                        <summary>Show previous teaching experience (non-USC)</summary>
+                        <div class="tch-more-body">
+                            <h2 class="pg-sec" id="cmu">CMU (as teaching assistant):</h2>
+                            <ul class="vert">
                                 <li>Intro to Artificial Intelligence (Spring 2020-Spring 2022)</li>
                                 <li>Digital Transformation (Spring 2022)</li>
                                 <li>Statistics for IT Managers (Fall 2021)</li>
                             </ul>
-                            <h2 class="h4">University of Toronto (as teaching assistant):</h2>
-                            <ul>
+                            <h2 class="pg-sec" id="toronto">University of Toronto (as teaching assistant):</h2>
+                            <ul class="vert">
                                 <li>Embedded Systems (Fall 2015)</li>
                             </ul>
                         </div>

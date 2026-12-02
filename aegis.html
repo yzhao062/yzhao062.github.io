@@ -41,9 +41,11 @@
   <link rel="preload" href="assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.onerror=null;this.rel='stylesheet';this.href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css';">
   <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
 </head>
 <body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
   <div id="navbar"></div>
   <script src="assets/js/webstat-tracker.js" defer></script>
   <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
@@ -52,8 +54,8 @@
     <div class="row">
       <div id="sidebar" class="col-md-3 col-12 content-spacing"></div>
       <div class="col-md-9 col-12 content-spacing">
-        <h1 style="color:#990000;">Aegis</h1>
-        <p style="font-size:1.1rem; font-weight:700; color:#7a2a2a; margin-top:-4px;">The firewall for AI agents.</p>
+        <h1 class="gasket-mark">Aegis</h1>
+        <p class="pg-tag">The firewall for AI agents.</p>
         <p>
           <strong>Aegis</strong> is an open-source firewall for AI agents.
           It sits on the execution path between agents and tools, classifies tool calls, enforces policies before
@@ -79,14 +81,14 @@
           <a href="opensource.html"><i class="fas fa-wrench" aria-hidden="true"></i> Back to Open Source</a>
         </p>
 
-        <p style="background:#fff7f2; border-left:4px solid #F26178; padding:10px 14px; margin:10px 0 14px 0;">
+        <p class="pg-callout pg-callout-star">
           If this project is useful in your workflow, please
           <a href="https://github.com/Justin0504/Aegis"><strong>star the GitHub repository</strong></a>
           to help more practitioners discover it.
         </p>
 
         <hr>
-        <h2 style="color:#990000;">Why this project</h2>
+        <h2 id="why-this-project">Why this project</h2>
         <p>
           Agent systems make high-speed tool decisions without a human in the loop by default. That creates practical
           risks around unsafe commands, prompt injection, sensitive file access, unintended data exfiltration, and weak
@@ -94,15 +96,15 @@
           checkable policy enforcement during execution.
         </p>
 
-        <h2 style="color:#990000;">Core capabilities</h2>
-        <ul>
+        <h2 id="core-capabilities">Core capabilities</h2>
+        <ul class="vert">
           <li>Pre-execution policy checks for tool calls before they are executed.</li>
           <li>Human-in-the-loop approval flows for higher-risk actions.</li>
           <li>Tamper-evident audit trails for security, compliance, and post-incident review.</li>
           <li>Support for dashboards, policy management, and operational monitoring around agent behavior.</li>
         </ul>
 
-        <h2 style="color:#990000;">Why it matters for agent safety</h2>
+        <h2 id="why-it-matters">Why it matters for agent safety</h2>
         <p>
           Aegis complements model-side safety work with runtime enforcement. It is relevant when teams need guardrails
           not only at the prompt layer, but also at the tool invocation and policy enforcement layers for real
@@ -114,14 +116,14 @@
           agent systems, while anywhere-agents applies the same pattern at the coding-workflow layer.
         </p>
 
-        <h2 style="color:#990000;">Project highlights</h2>
-        <ul>
+        <h2 id="project-highlights">Project highlights</h2>
+        <ul class="vert">
           <li>Designed for policy enforcement across modern agent frameworks and tool integrations.</li>
           <li>Includes approval workflows, policy evaluation, and operational visibility through a compliance cockpit.</li>
           <li>Supports practical deployment paths, including Docker-based setup and multi-language SDK integration.</li>
         </ul>
 
-        <h2 style="color:#990000;">Demo</h2>
+        <h2 id="demo">Demo</h2>
         <p>
           A quick visual walkthrough is available in the repository:
           <a href="https://github.com/Justin0504/Aegis/blob/main/docs/images/readme_demo1.gif">Aegis demo GIF</a>.

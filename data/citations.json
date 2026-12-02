@@ -77,11 +77,11 @@
       "influential_citations": 0
     },
     {
-      "id": "preprint-grid-bench",
-      "title": "Grid-Bench: Can LLMs Predict How Discrete Worlds Change?",
-      "year": 2026,
-      "venue": "arXiv preprint",
-      "section": "preprint",
+      "id": "workshop-grid-bench-gsrvlm",
+      "title": "Grid-Bench: Evaluating Spatial State Prediction in LLMs",
+      "year": 2027,
+      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+      "section": "workshop",
       "citation_count": 2,
       "influential_citations": 0
     },
@@ -204,7 +204,7 @@
     },
     {
       "id": "conference-someone-hid-it-query-agnostic-black-box-attacks-on-llm-based-retrieval",
-      "title": "\"Someone Hid It\": Query-Agnostic Black-Box Attacks on LLM-Based Retrieval",
+      "title": "\"Someone Hid It!\": Query-Agnostic Black-Box Attacks on LLM-Based Retrieval",
       "year": 2026,
       "venue": "ICML, 2026",
       "section": "conference",
@@ -878,11 +878,11 @@
       "influential_citations": 0
     },
     {
-      "id": "preprint-cua-swe",
+      "id": "workshop-cua-swe-gsrvlm",
       "title": "CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering",
-      "year": 2026,
-      "venue": "arXiv preprint",
-      "section": "preprint",
+      "year": 2027,
+      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+      "section": "workshop",
       "citation_count": 2,
       "influential_citations": 0
     },
@@ -1175,11 +1175,11 @@
       "influential_citations": 0
     },
     {
-      "id": "preprint-climatellm",
-      "title": "ClimateLLM: Efficient Weather Forecasting via Frequency-Aware Large Language Models",
-      "year": 2025,
-      "venue": "arXiv preprint",
-      "section": "preprint",
+      "id": "workshop-saed-net-gsrvlm",
+      "title": "SAED-Net: Learning Spatial Dynamics through Amplitude–Phase Factorization for Weather Forecasting",
+      "year": 2027,
+      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+      "section": "workshop",
       "citation_count": 12,
       "influential_citations": 1
     },

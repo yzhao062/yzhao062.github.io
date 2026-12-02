@@ -496,6 +496,22 @@ def render_page(page: Path, regions: Mapping[str, str]) -> tuple[str, bool]:
     return rendered, rendered != source
 
 
+_ABBREVIATIONS = ("Dr.", "Ph.D.", "U.S.", "Mr.", "Ms.", "Prof.", "e.g.", "i.e.")
+
+
+def _first_sentence(paragraph: str) -> str:
+    """Return the first sentence, skipping the periods of common abbreviations."""
+    i = 0
+    while True:
+        j = paragraph.find(". ", i)
+        if j < 0:
+            return paragraph
+        if any(paragraph[: j + 1].endswith(a) for a in _ABBREVIATIONS):
+            i = j + 2
+            continue
+        return paragraph[: j + 1]
+
+
 def bio_regions(bio_path: Path) -> dict[str, str]:
     """Render files/bio.txt into the homepage biography block.
 
@@ -512,10 +528,23 @@ def bio_regions(bio_path: Path) -> dict[str, str]:
     if not paragraphs:
         raise ValueError(f"{bio_path.relative_to(ROOT)}: no paragraphs found")
 
-    indent = " " * 24
+    indent = ""
+    # The collapsed block shows the first sentence of the bio as a teaser and a visible
+    # "Read the full biography" control, so readers see that it opens (index.html, .about-bio).
+    teaser = _first_sentence(paragraphs[0])
+    icon = (
+        '<svg class="eco-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" '
+        'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        '<circle cx="12" cy="8.5" r="3.6"/><path d="M5 20.5c0-3.7 3.1-6.3 7-6.3s7 2.6 7 6.3"/></svg>'
+    )
     rendered = [
-        f'{indent}<details class="smart-details" style="margin:16px 0 14px 0;">',
-        f'{indent}  <summary><h3 style="display:inline; color:#990000; font-size:1rem; font-weight:700; line-height:inherit; margin:0;">Biography</h3></summary>',
+        f'{indent}<details class="about-bio">',
+        f'{indent}  <summary>',
+        f'{indent}    <h3 class="eco-kh">{icon}<span>Biography</span></h3>',
+        f'{indent}    <span class="about-bio-teaser">{html.escape(teaser, quote=False)}</span>',
+        f'{indent}    <span class="about-bio-more"><span class="about-bio-open">Read the full biography</span>'
+        '<span class="about-bio-close">Show less</span></span>',
+        f'{indent}  </summary>',
     ]
     for paragraph in paragraphs:
         escaped = html.escape(paragraph, quote=False)

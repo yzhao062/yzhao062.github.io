@@ -46,9 +46,28 @@
   <link rel="preload" href="assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.onerror=null;this.rel='stylesheet';this.href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css';">
   <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
+  <style>
+    /* ---- agent-style page: page-only rules under the as- prefix. The tagline, sub-headings, code
+            panels, captions, and the star callout are pg-* classes from css/page-style.css.
+            Section headings come from h2[id] in css/page-style.css. ---- */
+    hr + h2[id] { margin-top: 26px; }
+
+    .as-page code { color: #222; }
+
+    /* figures: a hairline frame around the picture; the caption is .pg-cap */
+    .as-fig { margin: 12px 0 16px; }
+    .as-fig img { display: block; width: 100%; max-width: 100%; height: auto; border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 4px; }
+    figcaption.pg-cap { margin-top: 6px; }
+    p.as-cap-up { margin-top: -4px; }
+
+    /* result deltas read in ink, in bold */
+    .as-delta { font-weight: 700; }
+  </style>
 </head>
 <body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
   <div id="navbar"></div>
   <script src="assets/js/webstat-tracker.js" defer></script>
   <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
@@ -56,16 +75,15 @@
   <div class="container">
     <div class="row">
       <div id="sidebar" class="col-md-3 col-12 content-spacing"></div>
-      <div class="col-md-9 col-12 content-spacing">
-        <h1 style="color:#990000;">agent-style</h1>
-        <p style="font-size:1.1rem; font-weight:700; color:#7a2a2a; margin-top:-4px;">Make AI agents write like a tech pro.</p>
+      <div class="col-md-9 col-12 content-spacing as-page">
+        <h1 class="gasket-mark">agent-style</h1>
+        <p class="pg-tag">Make AI agents write like a tech pro.</p>
 
-        <figure style="margin:12px 0 18px 0;">
+        <figure class="as-fig">
           <img src="images/agent-style-hero.png"
                alt="agent-style hero: the 21 writing rules on the top row (RULE-01 through RULE-12 canonical plus RULE-A through RULE-I field-observed), and on the bottom row a PR description as drafted by an AI agent with rule-violation highlights, next to the revised version at the same length budget."
-               loading="lazy" decoding="async"
-               style="max-width:100%; width:100%; height:auto; border:1px solid #e5e5e5; border-radius:8px;">
-          <figcaption style="font-size:0.88rem; color:#666; margin-top:6px;">
+               loading="lazy" decoding="async">
+          <figcaption class="pg-cap">
             The 21 rules at a glance, and the kind of change they produce: an AI-drafted PR description on the left, the rules that fire in the middle, and the revised version on the right at the same length budget.
           </figcaption>
         </figure>
@@ -94,14 +112,14 @@
           <a href="opensource.html"><i class="fas fa-wrench" aria-hidden="true"></i> Back to Open Source</a>
         </p>
 
-        <p style="background:#fff7f2; border-left:4px solid #F26178; padding:10px 14px; margin:10px 0 14px 0;">
+        <p class="pg-callout pg-callout-star">
           If this ruleset improves your agent output, please
           <a href="https://github.com/yzhao062/agent-style"><strong>star the GitHub repository</strong></a>
           to help more practitioners discover it.
         </p>
 
         <hr>
-        <h2 style="color:#990000;">Why rules at generation time</h2>
+        <h2 id="why-rules-at-generation-time">Why rules at generation time</h2>
         <p>
           Most writing-style tools run after the draft exists: the agent writes something, a linter flags issues, and
           someone (usually you) reconciles the two. That loop is slow, and it treats AI-tell vocabulary as a cosmetic
@@ -112,7 +130,7 @@
         <p>
           The rules are split by origin. The agent reads both groups as peers.
         </p>
-        <ul>
+        <ul class="vert">
           <li><strong><code>RULE-01..12</code> (canonical).</strong> Distilled from Strunk &amp; White, Orwell, Pinker,
               and Gopen &amp; Swan; each rule cites its source by chapter, section, or essay rule. Covers tacit
               knowledge, passive voice, concrete versus abstract language, needless words, dying metaphors, jargon,
@@ -123,27 +141,26 @@
               closers, term drift, title-case headings, citation discipline (the critical one), and contraction use.</li>
         </ul>
 
-        <figure style="margin:10px 0 16px 0;">
+        <figure class="as-fig">
           <img src="images/agent-style-sources.png"
                alt="The four writing authorities cited by RULE-01 through RULE-12: Strunk and White, The Elements of Style (1959); Orwell, Politics and the English Language (1946); Pinker, The Sense of Style (2014); Gopen and Swan, The Science of Scientific Writing (1990), with the rule IDs distilled from each source shown alongside."
-               loading="lazy" decoding="async"
-               style="max-width:100%; width:100%; height:auto; border:1px solid #e5e5e5; border-radius:8px;">
-          <figcaption style="font-size:0.88rem; color:#666; margin-top:6px;">
+               loading="lazy" decoding="async">
+          <figcaption class="pg-cap">
             Canonical sources behind <code>RULE-01..12</code>. Each rule cites its source by chapter, section, or essay rule; every citation was verified against the original work.
           </figcaption>
         </figure>
 
-        <h2 style="color:#990000;">Two ways to use it</h2>
+        <h2 id="two-ways-to-use-it">Two ways to use it</h2>
         <p>
           Install the CLI once (<code>pip install agent-style</code> or <code>npm install -g agent-style</code>), then
           pick the paths you want. The two paths are complementary, not alternatives.
         </p>
 
-        <h3 style="color:#990000; font-size:1.08rem; margin-top:14px;">A. Soft enforcement at generation time</h3>
+        <h3 class="pg-h3">A. Soft enforcement at generation time</h3>
         <p>
           One command per tool wires the ruleset into the agent's instruction file:
         </p>
-        <pre style="background:#f8f8f8; border:1px solid #ddd; border-radius:8px; padding:12px;"><code>agent-style enable claude-code        # Claude Code
+        <pre class="pg-code"><code>agent-style enable claude-code        # Claude Code
 agent-style enable agents-md          # Codex, Jules, Zed, Warp, Gemini CLI, VS Code, and other AGENTS.md tools
 agent-style enable cursor             # Cursor
 agent-style enable copilot            # GitHub Copilot (repo-wide)
@@ -158,13 +175,13 @@ agent-style list-tools                # see all supported surfaces</code></pre>
           over a couple of hundred words. That is what the second path is for.
         </p>
 
-        <h3 style="color:#990000; font-size:1.08rem; margin-top:14px;">B. style-review skill (opt-in second pass)</h3>
+        <h3 class="pg-h3">B. style-review skill (opt-in second pass)</h3>
         <p>
           After a draft exists, ask for a review. The <code>style-review</code> skill runs a deterministic audit of the
           draft against the 21 rules, reports per-rule counts and first violations, and on your confirmation writes a
           polished copy beside the original.
         </p>
-        <pre style="background:#f8f8f8; border:1px solid #ddd; border-radius:8px; padding:12px;"><code># Inside Claude Code (skill-host path):
+        <pre class="pg-code"><code># Inside Claude Code (skill-host path):
 /style-review DESIGN.md
 
 # Anywhere pip or npm runs (CLI path):
@@ -178,37 +195,36 @@ agent-style review --compare a.md b.md      # A/B delta per rule</code></pre>
           are deterministic and work from the CLI with no model needed.
         </p>
 
-        <h2 style="color:#990000;">Does it work?</h2>
+        <h2 id="does-it-work">Does it work?</h2>
         <p>
           Sanity bench on 10 fixed prose tasks (5 PR descriptions, 3 design-doc sections, 2 commit messages), 2
           generations each, flagship models drafting with <code>agent-style</code> loaded at generation time versus not.
         </p>
 
-        <figure style="margin:10px 0 12px 0;">
+        <figure class="as-fig">
           <img src="images/agent-style-bench.png"
                alt="agent-style v0.2.0 sanity bench: Claude Opus 4.7 goes from 62 AI-tell violations to 33 (minus 47 percent) and OpenAI GPT-5.4 goes from 26 to 20 (minus 23 percent) across 10 fixed prose tasks, with per-rule breakdown."
-               loading="lazy" decoding="async"
-               style="max-width:100%; width:100%; height:auto; border:1px solid #e5e5e5; border-radius:8px;">
-          <figcaption style="font-size:0.88rem; color:#666; margin-top:6px;">
+               loading="lazy" decoding="async">
+          <figcaption class="pg-cap">
             Sanity bench on two flagship models, v0.2.0 release. Per-rule breakdown and full scorecard are in the repository under <code>docs/bench-0.2.0.md</code>.
           </figcaption>
         </figure>
 
-        <ul>
-          <li><strong>Claude Opus 4.7:</strong> 62 to 33 mechanical AI-tell violations (<span style="color:#990000;">&minus;47%</span>).</li>
-          <li><strong>OpenAI GPT-5.4:</strong> 26 to 20 violations (<span style="color:#990000;">&minus;23%</span>).</li>
+        <ul class="vert">
+          <li><strong>Claude Opus 4.7:</strong> 62 to 33 mechanical AI-tell violations (<span class="as-delta">&minus;47%</span>).</li>
+          <li><strong>OpenAI GPT-5.4:</strong> 26 to 20 violations (<span class="as-delta">&minus;23%</span>).</li>
         </ul>
-        <p style="font-size:0.88rem; color:#666; margin-top:-4px;">
+        <p class="pg-cap as-cap-up">
           Numbers are directional, not statistically significant (40 calls per model). The ruleset reduces AI-tell
           density on models where it matters; the size of the drop varies with the baseline. Gemini 2.5 Pro baseline is
           already clean, so the ruleset has little headroom there; archived separately in the repository.
         </p>
 
-        <h2 style="color:#990000;">Supported surfaces</h2>
+        <h2 id="supported-surfaces">Supported surfaces</h2>
         <p>
           v0.2.0 primary set ships adapters for:
         </p>
-        <ul>
+        <ul class="vert">
           <li><strong>Claude Code</strong>, via an import marker in <code>CLAUDE.md</code>.</li>
           <li><strong>AGENTS.md-compliant tools</strong> (Codex, Jules, Zed, Warp, Gemini CLI, VS Code, and others), via a
               safe-append block in the existing <code>AGENTS.md</code>.</li>
@@ -224,7 +240,7 @@ agent-style review --compare a.md b.md      # A/B delta per rule</code></pre>
           and OpenAI Agents SDK skills are planned for v1.1; tracked in the repository's adapter matrix.
         </p>
 
-        <h2 style="color:#990000;">Positioning</h2>
+        <h2 id="positioning">Positioning</h2>
         <p>
           agent-style sits next to <a href="anywhere-agents.html"><strong>anywhere-agents</strong></a> in the
           <strong>Developer Tools for AI</strong> direction. anywhere-agents ships the full agent configuration stack
@@ -233,7 +249,7 @@ agent-style review --compare a.md b.md      # A/B delta per rule</code></pre>
           adopt the writing discipline. The same 21 rules are used in both places.
         </p>
 
-        <h2 style="color:#990000;">Fork and contribute</h2>
+        <h2 id="fork-and-contribute">Fork and contribute</h2>
         <p>
           Everything is plain Markdown with SPDX headers. Fork the repository, swap in your own rules or adapters, and
           keep pulling upstream with <code>git merge upstream/main</code>. Contributions that add a canonical rule must
@@ -242,7 +258,7 @@ agent-style review --compare a.md b.md      # A/B delta per rule</code></pre>
           <code>CONTRIBUTING.md</code> in the repository for the full contribution guide.
         </p>
 
-        <h2 style="color:#990000;">License</h2>
+        <h2 id="license">License</h2>
         <p>
           Dual-licensed with file-level SPDX boundaries: <code>RULES.md</code>, source lists, notices, and adapter
           files are <a href="https://creativecommons.org/licenses/by/4.0/"><strong>CC BY 4.0</strong></a>; enforcement

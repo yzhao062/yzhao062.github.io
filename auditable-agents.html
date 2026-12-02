@@ -37,7 +37,7 @@
       {"@type": "Person", "name": "Chaowei Xiao"},
       {"@type": "Person", "name": "Yue Zhao"}
     ],
-    "datePublished": "2026-04-07",
+    "datePublished": "2026-08-31",
     "identifier": "10.1145/3806096.3844816",
     "sameAs": "https://doi.org/10.1145/3806096.3844816",
     "pagination": "1–5",
@@ -108,9 +108,70 @@
   <link rel="preload" href="assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.onerror=null;this.rel='stylesheet';this.href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css';">
   <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
+  <style>
+    /* ---- Auditable Agents page: page-only rules under the aa- prefix. The tagline, captions, and FAQ
+            questions are pg-* classes from css/page-style.css.
+            Section headings come from h2[id] in css/page-style.css. ---- */
+
+    /* title block: bold words in the tagline, and the publication line */
+    .pg-tag strong { color: #444; }
+    .aa-pub { margin-top: -6px; color: #6a6a6a; font-size: 0.95rem; line-height: 1.5; }
+    .aa-pub b { color: #444; }
+    .aa-pub > i { color: #990000; opacity: 0.8; }
+    .aa-page code { color: #222; }
+
+    /* figure and notes under it */
+    /* the paper's Figure 1 at the full column width, linked to the full-size image */
+    .aa-fig { display: block; width: 100%; height: auto; margin: 12px 0; border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 4px; }
+    .aa-cap-fig { margin: 4px 0 18px; }
+
+    /* the five dimensions: a name, then its description on a hairline row */
+    .aa-dl { margin: 4px 0 18px; border-bottom: 1px solid rgba(0, 0, 0, 0.08); }
+    .aa-dl dt { padding-top: 9px; border-top: 1px solid rgba(0, 0, 0, 0.08); font-weight: 700; color: #1f1f1f; }
+    .aa-dl dd { margin: 0; padding-bottom: 9px; color: #555; font-size: 0.95rem; line-height: 1.5; }
+    @media (min-width: 992px) {
+      .aa-dl { display: grid; grid-template-columns: 14rem minmax(0, 1fr); }
+      .aa-dl dt, .aa-dl dd { padding: 9px 0; border-top: 1px solid rgba(0, 0, 0, 0.08); }
+      .aa-dl dt { padding-right: 20px; }
+    }
+
+    /* mechanism notes: no fill, one accent rule on top, the kind as a small tracked label */
+    .aa-note { margin: 18px 0 0; padding: 9px 0 14px; border-top: 1px solid rgba(153, 0, 0, 0.35); }
+    .aa-note p { margin: 6px 0 0; font-size: 0.95rem; line-height: 1.55; }
+    .aa-note .aa-kh { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.45em; margin: 0 0 4px; }
+    .aa-kind { font-size: 0.68rem; letter-spacing: 0.09em; text-transform: uppercase; font-weight: 700; color: #990000; }
+    .aa-when { font-size: 0.85rem; color: #6a6a6a; }
+    .aa-stat { margin-left: auto; font-size: 0.95rem; font-weight: 700; color: #1f1f1f; }
+
+    /* the Auditability Card: a hairline frame in the accent, no fill, no shadow */
+    .aa-card { max-width: 640px; margin: 16px 0; border: 1px solid rgba(153, 0, 0, 0.30); border-radius: 4px; }
+    .aa-card-head {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 0 12px; flex-wrap: wrap;
+      padding: 10px 16px; border-bottom: 1px solid rgba(153, 0, 0, 0.30);
+    }
+    .aa-card-head strong { font-family: 'Poppins', 'Roboto', sans-serif; font-size: 1.05rem; color: #1f1f1f; }
+    .aa-card-head span { font-size: 0.85rem; color: #6a6a6a; }
+    .aa-card-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    .aa-card-table th {
+      padding: 9px 16px; text-align: left; border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+      font-size: 0.68rem; letter-spacing: 0.09em; text-transform: uppercase; font-weight: 700; color: #6a6a6a;
+    }
+    .aa-card-table th:nth-child(1) { width: 30%; }
+    .aa-card-table th:nth-child(2), .aa-card-table th:nth-child(3) { width: 35%; }
+    .aa-card-table td { padding: 10px 16px; vertical-align: top; border-bottom: 1px solid rgba(0, 0, 0, 0.08); }
+    .aa-card-table td:last-child { color: #555; }
+    .aa-card-table tbody tr:last-child td { border-bottom: 0; }
+    .aa-qsub { font-size: 0.8rem; color: #6a6a6a; }
+    @media (max-width: 575.98px) {
+      .aa-card-head { padding: 10px 9px; }
+      .aa-card-table th, .aa-card-table td { padding-left: 9px; padding-right: 9px; }
+    }
+  </style>
 </head>
 <body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
   <div id="navbar"></div>
   <script src="assets/js/webstat-tracker.js" defer></script>
   <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
@@ -118,14 +179,14 @@
   <div class="container">
     <div class="row">
       <div id="sidebar" class="col-md-3 col-12 content-spacing"></div>
-      <div class="col-md-9 col-12 content-spacing">
-        <h1 id="agent-auditability" style="color:#990000;">Agent Auditability</h1>
-        <p style="font-size:1.1rem; font-weight:700; color:#7a2a2a; margin-top:-4px;"><strong>Auditable Agents</strong>: A Framework for Accountable AI Agent Systems</p>
+      <div class="col-md-9 col-12 content-spacing aa-page">
+        <h1 id="agent-auditability" class="gasket-mark">Agent Auditability</h1>
+        <p class="pg-tag"><strong>Auditable Agents</strong>: A Framework for Accountable AI Agent Systems</p>
         <p>
           <strong>Agent auditability</strong> is the enabling system property through which an agent system
           produces, preserves, and exposes enough trustworthy evidence to make accountability possible.
         </p>
-        <p style="font-size:0.95rem; color:#7a2a2a; margin-top:-6px;"><i class="fas fa-award" aria-hidden="true"></i> Published in the proceedings of the <b>ACM AI Leadership Summit 2026</b>, Atlanta, pp. 1–5. An earlier version was presented non-archivally at the <b>ACL 2026 KnowFM Workshop</b>.</p>
+        <p class="aa-pub"><i class="fas fa-award" aria-hidden="true"></i> Published in the proceedings of the <b>ACM AI Leadership Summit 2026</b>, Atlanta, pp. 1–5. An earlier version was presented non-archivally at the <b>ACL 2026 KnowFM Workshop</b>.</p>
 
         <p>
           LLM agents call tools, query databases, delegate tasks, and trigger external side effects.
@@ -160,22 +221,24 @@
 
         <hr>
 
-        <img src="images/auditable-agents-overview.png"
-             alt="The auditability framework: five dimensions (Action Recoverability, Lifecycle Coverage, Policy Checkability, Responsibility Attribution, Evidence Integrity) and three mechanism classes (Detect, Enforce, Recover)"
-             style="width:100%; max-width:680px; display:block; margin:12px 0;"
-             loading="lazy" decoding="async">
-        <p style="font-size:0.88rem; color:#666; margin-top:4px; margin-bottom:18px;">
-          <strong>Figure:</strong> A defensible audit verdict requires five jointly necessary dimensions
-          (center), rooted in Evidence Integrity. Three mechanism classes (bottom) realize
-          these dimensions at successive temporal points. No single class suffices.
+        <a href="images/auditable-agents-overview.png"><img src="images/auditable-agents-overview.png"
+             alt="Figure 1 of the paper. Panel (a): five auditability dimensions (Action Recoverability, Lifecycle Coverage, Policy Checkability, Responsibility Attribution, Evidence Integrity) support a defensible audit verdict, illustrated on an agent that queries customer records and sends a message. Panel (b): Detect, Enforce, and Recover act before deployment, during execution, and after execution, each with its own limit."
+             class="aa-fig" width="2400" height="1380"
+             loading="lazy" decoding="async"></a>
+        <p class="pg-cap aa-cap-fig">
+          <strong>Figure:</strong> (a) The five dimensions support a defensible audit verdict. Action and
+          lifecycle evidence support policy checking, and a missing required field makes the assessment
+          undecidable; evidence integrity protects the supporting record at increasing assurance levels.
+          (b) Detect, Enforce, and Recover inspect or produce evidence before deployment, during execution,
+          and after execution, and each keeps a distinct limit. Records and policy examples are illustrative.
         </p>
 
-        <h2 style="color:#990000;">The Five Dimensions of Agent Auditability</h2>
+        <h2 id="five-dimensions">The Five Dimensions of Agent Auditability</h2>
         <p>
           The framework treats these five conditions as jointly necessary for a defensible
           post-deployment audit verdict.
         </p>
-        <dl>
+        <dl class="aa-dl">
           <dt id="action-recoverability">Action Recoverability</dt>
           <dd>The record captures policy-relevant actions and enough fields to reconstruct what happened.</dd>
 
@@ -200,13 +263,13 @@
         </p>
 
         <!-- Detect block -->
-        <div style="border-left:4px solid #2c5f8a; background:#f4f8fc; padding:14px 18px; margin:14px 0; border-radius:0 6px 6px 0;">
-          <p style="margin:0 0 4px 0;">
-            <strong style="color:#2c5f8a; font-size:1.05rem;">Detect</strong>
-            <span style="color:#888; font-size:0.9rem;"> &middot; Pre-deployment</span>
-            <span style="float:right; font-size:1.15rem; font-weight:700; color:#2c5f8a;">617 findings</span>
+        <div class="aa-note">
+          <p class="aa-kh">
+            <strong class="aa-kind">Detect</strong>
+            <span class="aa-when"> &middot; Pre-deployment</span>
+            <span class="aa-stat">617 findings</span>
           </p>
-          <p style="margin:4px 0;">
+          <p>
             <a href="agent-audit.html"><strong>agent-audit</strong></a>
             is the underlying scanning tool
             (<a href="https://arxiv.org/abs/2603.22853">arXiv</a>).
@@ -219,13 +282,13 @@
         </div>
 
         <!-- Enforce block -->
-        <div style="border-left:4px solid #c67b30; background:#fef9f3; padding:14px 18px; margin:14px 0; border-radius:0 6px 6px 0;">
-          <p style="margin:0 0 4px 0;">
-            <strong style="color:#c67b30; font-size:1.05rem;">Enforce</strong>
-            <span style="color:#888; font-size:0.9rem;"> &middot; Runtime</span>
-            <span style="float:right; font-size:1.15rem; font-weight:700; color:#c67b30;">8.3 ms overhead</span>
+        <div class="aa-note">
+          <p class="aa-kh">
+            <strong class="aa-kind">Enforce</strong>
+            <span class="aa-when"> &middot; Runtime</span>
+            <span class="aa-stat">8.3 ms overhead</span>
           </p>
-          <p style="margin:4px 0;">
+          <p>
             <a href="aegis.html"><strong>Aegis</strong></a>
             is a pre-execution firewall that sits between agents and tools, enforcing policies and
             generating tamper-evident audit trails
@@ -234,7 +297,7 @@
             <em>Action Recoverability</em>, <em>Policy Checkability</em>, and
             <em>Evidence Integrity</em> in a single pass, at 8.3 ms median overhead.
           </p>
-          <p style="margin:4px 0;">
+          <p>
             <a href="anywhere-agents.html"><strong>anywhere-agents</strong></a>
             is a practitioner-facing analog of pre-execution mediation for coding workflows: a lightweight
             PreToolUse guard that stops destructive Git and GitHub commands
@@ -244,13 +307,13 @@
         </div>
 
         <!-- Recover block -->
-        <div style="border-left:4px solid #3a7d44; background:#f4faf5; padding:14px 18px; margin:14px 0; border-radius:0 6px 6px 0;">
-          <p style="margin:0 0 4px 0;">
-            <strong style="color:#3a7d44; font-size:1.05rem;">Recover</strong>
-            <span style="color:#888; font-size:0.9rem;"> &middot; Post-hoc</span>
-            <span style="float:right; font-size:1.15rem; font-weight:700; color:#3a7d44;">0.82 to 0.87 accuracy</span>
+        <div class="aa-note">
+          <p class="aa-kh">
+            <strong class="aa-kind">Recover</strong>
+            <span class="aa-when"> &middot; Post-hoc</span>
+            <span class="aa-stat">0.82 to 0.87 accuracy</span>
           </p>
-          <p style="margin:4px 0;">
+          <p>
             <a href="https://arxiv.org/abs/2603.17445"><strong>Implicit Execution Tracing</strong></a>
             embeds agent-specific signals into token distributions, enabling post-hoc recovery of
             which agent produced which output even when identity metadata and orchestration logs
@@ -260,18 +323,18 @@
         </div>
 
         <!-- Failure modes block -->
-        <div style="border-left:4px solid #990000; background:#fff7f7; padding:14px 18px; margin:14px 0; border-radius:0 6px 6px 0;">
-          <p style="margin:0 0 4px 0;">
-            <strong style="color:#990000; font-size:1.05rem;">Why auditability is needed</strong>
-            <span style="color:#888; font-size:0.9rem;"> &middot; Failure modes</span>
+        <div class="aa-note">
+          <p class="aa-kh">
+            <strong class="aa-kind">Why auditability is needed</strong>
+            <span class="aa-when"> &middot; Failure modes</span>
           </p>
-          <p style="margin:4px 0;">
+          <p>
             <a href="https://arxiv.org/abs/2604.01350"><strong>Cross-user contamination</strong></a>:
             shared-state agents silently propagate information across user boundaries without any
             attacker. Without <em>Action Recoverability</em> and <em>Lifecycle Coverage</em>,
             these events are invisible after the fact.
           </p>
-          <p style="margin:4px 0;">
+          <p>
             <a href="https://arxiv.org/abs/2603.19423"><strong>The Autonomy Tax</strong></a>:
             defense training degrades agent task performance. This tension motivates why Enforce
             mechanisms must be lightweight; 8.3 ms overhead is practical precisely because it
@@ -279,139 +342,130 @@
           </p>
         </div>
 
-        <h2 id="agent-auditability-faq" style="color:#990000;">Agent Auditability FAQ</h2>
-        <h3>What Is Agent Auditability?</h3>
+        <h2 id="agent-auditability-faq">Agent Auditability FAQ</h2>
+        <h3 class="pg-h3">What Is Agent Auditability?</h3>
         <p>
           Agent auditability is the enabling system property through which an agent system produces,
           preserves, and exposes enough trustworthy evidence to make accountability possible.
         </p>
 
-        <h3>How Does Agent Auditability Differ From AI Auditing?</h3>
+        <h3 class="pg-h3">How Does Agent Auditability Differ From AI Auditing?</h3>
         <p>
           Agent auditability is an enabling property of an agent system. AI auditing is the process that
           uses available evidence to reconstruct behavior, check policy, and assign responsibility.
         </p>
 
-        <h3>Why Is Auditability Necessary for Accountability?</h3>
+        <h3 class="pg-h3">Why Is Auditability Necessary for Accountability?</h3>
         <p>
           Accountability requires an auditor to determine compliance and assign responsibility. Those
           determinations depend on trustworthy evidence across all five dimensions of agent auditability.
         </p>
 
-        <h3>What Are the Five Dimensions of Agent Auditability?</h3>
+        <h3 class="pg-h3">What Are the Five Dimensions of Agent Auditability?</h3>
         <p>
           The five dimensions are action recoverability, lifecycle coverage, policy checkability,
           responsibility attribution, and evidence integrity. Together they support a defensible audit verdict.
         </p>
 
-        <h2 style="color:#990000;">The Auditability Card</h2>
+        <h2 id="auditability-card">The Auditability Card</h2>
         <p>
           A compact reporting artifact, analogous to model cards, that forces disclosure of auditability
           properties. A system can answer these questions well or badly, but it should not be allowed
           to answer them ambiguously.
         </p>
 
-        <div style="
-          background: #fff;
-          border: 2px solid #990000;
-          border-radius: 10px;
-          padding: 0;
-          margin: 16px 0;
-          max-width: 640px;
-          box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-          overflow: hidden;
-        ">
+        <div class="aa-card">
           <!-- Card header -->
-          <div style="background:#990000; color:#fff; padding:12px 20px;">
-            <strong style="font-size:1.1rem;">Auditability Card</strong>
-            <span style="float:right; font-size:0.85rem; opacity:0.85;">for Agent Systems</span>
+          <div class="aa-card-head">
+            <strong>Auditability Card</strong>
+            <span>for Agent Systems</span>
           </div>
           <!-- Card body -->
-          <table style="width:100%; border-collapse:collapse; font-size:0.92rem;">
+          <table class="aa-card-table">
             <thead>
-              <tr style="background:#f5f0f0;">
-                <th style="text-align:left; padding:10px 16px; border-bottom:1px solid #e0d5d5; width:30%;">Question</th>
-                <th style="text-align:left; padding:10px 16px; border-bottom:1px solid #e0d5d5; width:35%;">What to disclose</th>
-                <th style="text-align:left; padding:10px 16px; border-bottom:1px solid #e0d5d5; width:35%;">Example (Aegis)</th>
+              <tr>
+                <th>Question</th>
+                <th>What to disclose</th>
+                <th>Example (Aegis)</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top;">
+                <td>
                   <strong>Q1: Actions</strong><br>
-                  <span style="font-size:0.8rem; color:#888;">Action Recoverability</span>
+                  <span class="aa-qsub">Action Recoverability</span>
                 </td>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top;">
+                <td>
                   What policy-relevant actions does the system record?
                 </td>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top; color:#555;">
+                <td>
                   Tool calls with name, full arguments, output, timestamp, and policy decision
                 </td>
               </tr>
               <tr>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top;">
+                <td>
                   <strong>Q2: Phases</strong><br>
-                  <span style="font-size:0.8rem; color:#888;">Lifecycle Coverage</span>
+                  <span class="aa-qsub">Lifecycle Coverage</span>
                 </td>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top;">
+                <td>
                   Which execution phases are covered?
                 </td>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top; color:#555;">
+                <td>
                   Allow, block, pending, and approval as distinct states; delegation chains not covered
                 </td>
               </tr>
               <tr>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top;">
+                <td>
                   <strong>Q3: Policies</strong><br>
-                  <span style="font-size:0.8rem; color:#888;">Policy Checkability</span>
+                  <span class="aa-qsub">Policy Checkability</span>
                 </td>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top;">
+                <td>
                   What policies can be mechanically checked?
                 </td>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top; color:#555;">
+                <td>
                   Configurable structural rules; decision stored alongside each call
                 </td>
               </tr>
               <tr>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top;">
+                <td>
                   <strong>Q4: Attribution</strong><br>
-                  <span style="font-size:0.8rem; color:#888;">Responsibility Attribution</span>
+                  <span class="aa-qsub">Responsibility Attribution</span>
                 </td>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top;">
+                <td>
                   What responsibility chain is available?
                 </td>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top; color:#555;">
+                <td>
                   Immediate executor and session context; upstream delegation chain partial
                 </td>
               </tr>
               <tr>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top;">
+                <td>
                   <strong>Q5: Integrity</strong><br>
-                  <span style="font-size:0.8rem; color:#888;">Evidence Integrity</span>
+                  <span class="aa-qsub">Evidence Integrity</span>
                 </td>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top;">
+                <td>
                   What protects the record from modification?
                 </td>
-                <td style="padding:10px 16px; border-bottom:1px solid #f0eded; vertical-align:top; color:#555;">
+                <td>
                   Level 3: Ed25519-signed, SHA-256 hash-chained records
                 </td>
               </tr>
               <tr>
-                <td style="padding:10px 16px; vertical-align:top;">
+                <td>
                   <strong>Q6: Missing logs</strong><br>
-                  <span style="font-size:0.8rem; color:#888;">Stress test</span>
+                  <span class="aa-qsub">Stress test</span>
                 </td>
-                <td style="padding:10px 16px; vertical-align:top;">
+                <td>
                   What happens when logs are missing or detached?
                 </td>
-                <td style="padding:10px 16px; vertical-align:top; color:#555;">
+                <td>
                   No built-in recovery; depends on external evidence
                 </td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p style="font-size:0.88rem; color:#666;">
+        <p class="pg-cap">
           Q1 through Q5 map to the five auditability dimensions; Q6 stress-tests what happens when
           logging assumptions break. The Aegis column is an illustrative partial card, not a canonical answer.
         </p>

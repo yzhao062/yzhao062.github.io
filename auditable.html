@@ -43,9 +43,15 @@
   <link rel="preload" href="assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.onerror=null;this.rel='stylesheet';this.href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css';">
   <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
+  <style>
+    /* auditable: a grey-hairline note. The tagline, the callout, and the code panel come from css/page-style.css. */
+    .aud-note { border-left: 2px solid rgba(0, 0, 0, 0.12); padding-left: 16px; color: #6b6b6b; }
+  </style>
 </head>
 <body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
   <div id="navbar"></div>
   <script src="assets/js/webstat-tracker.js" defer></script>
   <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
@@ -54,8 +60,8 @@
     <div class="row">
       <div id="sidebar" class="col-md-3 col-12 content-spacing"></div>
       <div class="col-md-9 col-12 content-spacing">
-        <h1 style="color:#990000;">auditable</h1>
-        <p style="font-size:1.05rem; color:#7a2a2a; font-weight:600; margin-bottom:14px;">
+        <h1 class="gasket-mark">auditable</h1>
+        <p class="pg-tag">
           Audit any agent decision across its past, present, and future, on one typed graph.
         </p>
         <p>
@@ -85,14 +91,14 @@
           <a href="opensource.html"><i class="fas fa-wrench" aria-hidden="true"></i> Back to Open Source</a>
         </p>
 
-        <p style="background:#fff7f2; border-left:4px solid #F26178; padding:10px 14px; margin:10px 0 14px 0;">
+        <p class="pg-callout pg-callout-star">
           If this project is useful in your workflow, please
           <a href="https://github.com/yzhao062/auditable"><strong>star the GitHub repository</strong></a>
           to help more practitioners discover it.
         </p>
 
         <hr>
-        <h2 style="color:#990000;">Why this project</h2>
+        <h2 id="why-this-project">Why this project</h2>
         <p>
           Agents act on dependency state that quietly drifts. A budget read minutes ago can fall below an amount already
           committed; a price pinned at plan time can move before the action lands. Most tools log what happened, but they
@@ -101,29 +107,29 @@
           committed action when it no longer holds.
         </p>
 
-        <h2 style="color:#990000;">The three pillars</h2>
+        <h2 id="three-pillars">The three pillars</h2>
         <p>
           The same detection-and-report pass runs over one typed decision graph at three moments in an agent's life. The
           graph kernel stays constant; only the pillar changes.
         </p>
-        <ul>
+        <ul class="vert">
           <li><strong>PRE</strong> (before deploy, <code>analyze_plan</code>): read-only structural lints on a declared plan, naming the control-flow chokepoint the plan rests on.</li>
           <li><strong>LIVE</strong> (while running, <code>audit</code> + <code>replay</code> + <code>ActionGate</code>): capture a decision, re-decide under live state, and route a fix (allow, block, review, or roll back) through a rail.</li>
           <li><strong>POST</strong> (after a run, <code>analyze_run</code>): rank a finished run by structural blast share and name the keystone step to review first.</li>
         </ul>
 
-        <h2 style="color:#990000;">The flagship moment</h2>
+        <h2 id="flagship-moment">The flagship moment</h2>
         <p>
           One payment, walked through the whole lifecycle. An agent approves a $2,083.20 vendor payment against a budget
           snapshot that covered it. Six days later the live budget has dropped below the amount. <code>replay</code>
           re-decides on the live state, and the gate reverses the committed payment. This is recovery, not a log line.
         </p>
-        <p style="color:#7a2a2a;">
+        <p class="aud-note">
           <em>Note:</em> the shipped <code>ReferenceLedger</code> is an in-process reference rail for demos and tests;
           production use needs a real compensation rail behind the same gate interface.
         </p>
 
-        <h2 style="color:#990000;">What GRADE adds to a trace</h2>
+        <h2 id="grade-adds-to-a-trace">What GRADE adds to a trace</h2>
         <p>
           A trace records what each step did but omits what it relied on and which earlier results it reused. GRADE
           (<a href="https://arxiv.org/abs/2606.22741">arXiv:2606.22741</a>) recovers that dependency layer and grades
@@ -133,22 +139,22 @@
           runs at Top-3 0.614, against 0.516 for a position prior.
         </p>
 
-        <h2 style="color:#990000;">Quick start</h2>
+        <h2 id="quick-start">Quick start</h2>
         <p>Install from PyPI:</p>
-        <pre style="background:#f8f8f8; border:1px solid #ddd; border-radius:8px; padding:12px;"><code>pip install auditable</code></pre>
+        <pre class="pg-code"><code>pip install auditable</code></pre>
         <p>
           The core is dependency-free and torch-free. Structural-graph analysis (<code>analyze_plan</code> for PRE,
           <code>analyze_run</code> for POST) needs the optional graph extra:
         </p>
-        <pre style="background:#f8f8f8; border:1px solid #ddd; border-radius:8px; padding:12px;"><code>pip install "auditable[graph]"</code></pre>
+        <pre class="pg-code"><code>pip install "auditable[graph]"</code></pre>
 
-        <h2 style="color:#990000;">Built on GRADE</h2>
+        <h2 id="built-on-grade">Built on GRADE</h2>
         <p>
           auditable productizes the typed two-layer graph model introduced in
           <a href="https://arxiv.org/abs/2606.22741">GRADE: Graph Representation of LLM Agent Dependency and Execution</a>.
           If you use auditable in your work, please cite GRADE:
         </p>
-        <pre style="background:#f8f8f8; border:1px solid #ddd; border-radius:8px; padding:12px;"><code>@article{zhao2026grade,
+        <pre class="pg-code"><code>@article{zhao2026grade,
   title   = {GRADE: Graph Representation of LLM Agent Dependency and Execution},
   author  = {Zhao, Yue},
   journal = {arXiv preprint arXiv:2606.22741},

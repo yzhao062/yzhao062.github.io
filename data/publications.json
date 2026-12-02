@@ -120,14 +120,13 @@
     "abstract": "Long-term memory enables LLM agents to reuse past experiences, yet retrieving relevant memories does not necessarily provide sufficient evidence for answering a query. Essential information may remain fragmented across memory records, obscured by abstraction, or disconnected from the relations required for reasoning. We identify this relevance-sufficiency gap and propose QEMem, a framework that reformulates memory utilization as the construction of query-specific evidence sets, shifting the focus from individual retrieval relevance to collective evidential support. QEMem integrates three complementary mechanisms: query-guided discovery retrieves evidence across multiple memory granularities; source-grounded reification organizes it into structured ViewCards with explicit evidential roles and source references; and sufficiency-guided refinement selectively recovers missing information. Operating on existing memory stores without modifying memory formation, QEMem achieves 91.43% LLM-judge accuracy on LoCoMo with Claude Opus 4.5, outperforming the strongest evaluated baseline, MemR$^3$, by 7.6 percentage points and NEMORI by 10.7 points under a shared memory store. Further analyses demonstrate improved evidence coverage and strong performance on questions requiring cross-session evidence integration."
   },
   {
-    "id": "preprint-grid-bench",
-    "section": "preprint",
-    "title": "Grid-Bench: Can LLMs Predict How Discrete Worlds Change?",
+    "id": "workshop-grid-bench-gsrvlm",
+    "section": "workshop",
+    "title": "Grid-Bench: Evaluating Spatial State Prediction in LLMs",
     "paper_url": "https://arxiv.org/abs/2610.22312",
     "authors": "Zixiang Xu, Zirui Song, Wanrong Zheng, Chiyu Zhang, Yue Huang, Yuyang Peng, Kexin Zhang, Jinkun Chen, Xiuying Chen, Xiangliang Zhang, Yan Liu, Laurent Itti, Frank Shyu, Xiaoqiang Luo, Sandeep Pandey, Xi Liu, Luke Simon, Xiyang Hu, Yue Zhao.",
-    "venue": "arXiv preprint",
-    "year": 2026,
-    "sort_date": "2026-10-15",
+    "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+    "year": 2027,
     "links": [
       {
         "type": "project",
@@ -385,7 +384,7 @@
   {
     "id": "conference-someone-hid-it-query-agnostic-black-box-attacks-on-llm-based-retrieval",
     "section": "conference",
-    "title": "\"Someone Hid It\": Query-Agnostic Black-Box Attacks on LLM-Based Retrieval",
+    "title": "\"Someone Hid It!\": Query-Agnostic Black-Box Attacks on LLM-Based Retrieval",
     "paper_url": "https://arxiv.org/abs/2602.00364",
     "authors": "Jiate Li, Defu Cao, Li Li, Wei Yang, Yuehan Qin, Chenxiao Yu, Tiannuo Yang, Ryan A. Rossi, Yan Liu, Xiyang Hu, Yue Zhao",
     "venue": "ICML, 2026",
@@ -422,7 +421,7 @@
     "section": "conference",
     "title": "TrustGen: A Platform of Dynamic Benchmarking on the Trustworthiness of Generative Foundation Models",
     "paper_url": "https://arxiv.org/abs/2502.14296",
-    "authors": "Yue Huang, Chujie Gao, Siyuan Wu, Haoran Wang, Xiangqi Wang, Yujun Zhou, Yanbo Wang, Jiayi Ye, Jiawen Shi, Qihui Zhang, Yuan Li, Han Bao, Zhaoyi Liu, Tianrui Guan, Dongping Chen, Ruoxi Chen, Yue Zhao, many other authors, Xiangliang Zhang.",
+    "authors": "Yue Huang, Chujie Gao, Siyuan Wu, Haoran Wang, Xiangqi Wang, Jiayi Ye, Yujun Zhou, Yanbo Wang, Jiawen Shi, Qihui Zhang, Han Bao, Zhaoyi Liu, Yuan Li, Tianrui Guan, Peiran Wang, Haomin Zhuang, Dongping Chen, many other authors, Yue Zhao, many other authors, Xiangliang Zhang.",
     "venue": "ICLR, 2026",
     "year": 2026,
     "links": [
@@ -1051,7 +1050,7 @@
     "section": "conference",
     "title": "Revisiting Time Series Outlier Detection: Definitions and Benchmarks",
     "paper_url": "https://openreview.net/forum?id=r8IvOsnHchr",
-    "authors": "Kwei-Herng Lai†, Daochen Zha†, Junjie Xu, Yue Zhao, Guanchu Wang, Xia Hu.",
+    "authors": "Kwei-Herng Lai, Daochen Zha, Junjie Xu, Yue Zhao, Guanchu Wang, Xia Hu.",
     "venue": "NeurIPS, 2021",
     "year": 2021,
     "links": [
@@ -1083,7 +1082,7 @@
     "section": "workshop",
     "title": "TODS: An Automated Time Series Outlier Detection System",
     "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/18012",
-    "authors": "Kwei-Herng Lai, Daochen Zha, Guanchu Wang, Junjie Xu, Yue Zhao, Devesh Kumar, Yile Chen, Purav Zumkhawaka, Minyang Wan, Diego Martinez, Xia Hu",
+    "authors": "Kwei-Herng Lai†, Daochen Zha†, Guanchu Wang, Junjie Xu, Yue Zhao, Devesh Kumar, Yile Chen, Purav Zumkhawaka, Minyang Wan, Diego Martinez, Xia Hu",
     "venue": "AAAI (Demo), 2021",
     "year": 2021,
     "links": [],
@@ -1169,7 +1168,7 @@
     "section": "workshop",
     "title": "SUOD: Toward Scalable Unsupervised Outlier Detection",
     "paper_url": "https://arxiv.org/abs/2002.03222",
-    "authors": "Yue Zhao, Xiyang Hu, Cheng Cheng, Cong Wang, Changlin Wan, Wen Wang, Jianing Yang, Haoping Bai, Zheng Li, Cao Xiao, Yunlong Wang, Zhi Qiao, Jiaze Sun, Leman Akoglu",
+    "authors": "Yue Zhao, Xueying Ding, Jianing Yang, Haoping Bai",
     "venue": "AAAI Workshop, 2020",
     "year": 2020,
     "links": [],
@@ -1257,7 +1256,7 @@
     "section": "conference",
     "title": "An Empirical Study of Touch-based Authentication Methods on Smartwatches",
     "paper_url": "https://arxiv.org/abs/1710.04608",
-    "authors": "Yue Zhao, Zhongtian Qiu, Yiqing Yang, Weiwei Li, Mingming Fan",
+    "authors": "Yue Zhao†, Zhongtian Qiu†, Yiqing Yang†, Weiwei Li†, Mingming Fan",
     "venue": "ISWC, 2017",
     "year": 2017,
     "links": [],
@@ -1500,14 +1499,13 @@
     "abstract": "This paper studies decoding-time jailbreaks against black-box LLM interfaces that return only sampled text. It combines sampled-output distribution reconstruction, risk-gated intervention, and speculative multi-token execution to reduce target queries, with evaluation on four endpoints and three benchmarks."
   },
   {
-    "id": "preprint-cua-swe",
-    "section": "preprint",
+    "id": "workshop-cua-swe-gsrvlm",
+    "section": "workshop",
     "title": "CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering",
     "paper_url": "https://arxiv.org/abs/2609.32600",
     "authors": "Prince Zizhuang Wang†, Chenhao Liang†, Zelong Xu†, Aojie Yuan†, Xiaolin Zhou†, Haiyue Zhang, Yue Zhao, Xiyang Hu, Shuli Jiang.",
-    "venue": "arXiv preprint",
-    "year": 2026,
-    "sort_date": "2026-09-26",
+    "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+    "year": 2027,
     "links": [
       {
         "type": "github",
@@ -1863,7 +1861,7 @@
     "section": "preprint",
     "title": "Agent Banana: High-Fidelity Image Editing with Agentic Thinking and Tooling",
     "paper_url": "https://arxiv.org/abs/2602.09084",
-    "authors": "Ruijie Ye, Jiayi Zhang, Zhuoxin Liu, Zihao Zhu, Siyuan Yang, Li Li, Tianfu Fu, Franck Dernoncourt, Yue Zhao, Jiacheng Zhu, Ryan Rossi, Wenhao Chai, Zhengzhong Tu",
+    "authors": "Ruijie Ye†, Jiayi Zhang†, Zhuoxin Liu†, Zihao Zhu, Siyuan Yang, Li Li, Tianfu Fu, Franck Dernoncourt, Yue Zhao, Jiacheng Zhu, Ryan Rossi, Wenhao Chai, Zhengzhong Tu",
     "venue": "arXiv preprint",
     "year": 2026,
     "links": [
@@ -2003,13 +2001,13 @@
     "abstract": "Molecular foundation models are rapidly advancing scientific discovery, but their unreliability on out-of-distribution (OOD) samples severely limits their application in high-stakes domains such as drug discovery and protein design. A critical failure mode is chemical hallucination, where models make high-confidence yet entirely incorrect predictions for unknown molecules. To address this challenge, we introduce Molecular Preference-Aligned Instance Ranking (Mole-PAIR), a simple, plug-and-play module that can be flexibly integrated with existing foundation models to improve their reliability on OOD data through cost-effective post-training. Specifically, our method formulates the OOD detection problem as a preference optimization over the estimated OOD affinity between in-distribution (ID) and OOD samples, achieving this goal through a pairwise learning objective. We show that this objective essentially optimizes AUROC, which measures how consistently ID and OOD samples are ranked by the model. Extensive experiments across five real-world molecular datasets demonstrate that our approach significantly improves the OOD detection capabilities of existing molecular foundation models, achieving up to 45.8%, 43.9%, and 24.3% improvements in AUROC under distribution shifts of size, scaffold, and assay, respectively."
   },
   {
-    "id": "preprint-climatellm",
-    "section": "preprint",
-    "title": "ClimateLLM: Efficient Weather Forecasting via Frequency-Aware Large Language Models",
+    "id": "workshop-saed-net-gsrvlm",
+    "section": "workshop",
+    "title": "SAED-Net: Learning Spatial Dynamics through Amplitude–Phase Factorization for Weather Forecasting",
     "paper_url": "https://arxiv.org/abs/2502.11059",
     "authors": "Shixuan Li, Wei Yang, Peiyu Zhang, Xiongye Xiao, Defu Cao, Yuehan Qin, Xiaole Zhang, Yue Zhao, Paul Bogdan",
-    "venue": "arXiv preprint",
-    "year": 2025,
+    "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+    "year": 2027,
     "links": [],
     "abstract": "Weather forecasting is crucial for public safety, disaster prevention and mitigation, agricultural production, and energy management, with global relevance. Although deep learning has significantly advanced weather prediction, current methods face critical limitations: (i) they often struggle to capture both dynamic temporal dependencies and short-term abrupt changes, making extreme weather modeling difficult; (ii) they incur high computational costs due to extensive training and resource requirements; (iii) they have limited adaptability to multi-scale frequencies, leading to challenges when separating global trends from local fluctuations. To address these issues, we propose ClimateLLM, a foundation model for weather forecasting. It captures spatiotemporal dependencies via a cross-temporal and cross-spatial collaborative modeling framework that integrates Fourier-based frequency decomposition with Large Language Models (LLMs) to strengthen spatial and temporal modeling. Our framework uses a Mixture-of-Experts (MoE) mechanism that adaptively processes different frequency components, enabling efficient handling of both global signals and localized extreme events. In addition, we introduce a cross-temporal and cross-spatial dynamic prompting mechanism, allowing LLMs to incorporate meteorological patterns across multiple scales effectively. Extensive experiments on real-world datasets show that ClimateLLM outperforms state-of-the-art approaches in accuracy and efficiency, as a scalable solution for global weather forecasting."
   },
@@ -2018,7 +2016,7 @@
     "section": "preprint",
     "title": "GLIP-OOD: Zero-Shot Graph OOD Detection with Graph Foundation Model",
     "paper_url": "https://arxiv.org/abs/2504.21186",
-    "authors": "Haoyan Xu, Zhengtao Yao, Xuzhi Zhang, Ziyi Wang, Langzhou He, Yushun Dong, Philip S. Yu, Mengyuan Li, Yue Zhao",
+    "authors": "Haoyan Xu†, Zhengtao Yao†, Xuzhi Zhang, Ziyi Wang, Langzhou He, Yushun Dong, Philip S. Yu, Mengyuan Li, Yue Zhao",
     "venue": "arXiv preprint",
     "year": 2025,
     "links": [],

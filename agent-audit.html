@@ -42,9 +42,11 @@
   <link rel="preload" href="assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.onerror=null;this.rel='stylesheet';this.href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css';">
   <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
 </head>
 <body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
   <div id="navbar"></div>
   <script src="assets/js/webstat-tracker.js" defer></script>
   <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
@@ -53,7 +55,7 @@
     <div class="row">
       <div id="sidebar" class="col-md-3 col-12 content-spacing"></div>
       <div class="col-md-9 col-12 content-spacing">
-        <h1 style="color:#990000;">agent-audit</h1>
+        <h1 class="gasket-mark">agent-audit</h1>
         <p>
           <strong>agent-audit</strong> is an open-source auditing and policy-checking tool for AI agent code. It focuses on
           practical checks for auditing agent code and configurations, including coverage aligned with
@@ -77,39 +79,39 @@
           <a href="opensource.html"><i class="fas fa-wrench" aria-hidden="true"></i> Back to Open Source</a>
         </p>
 
-        <p style="background:#fff7f2; border-left:4px solid #F26178; padding:10px 14px; margin:10px 0 14px 0;">
+        <p class="pg-callout pg-callout-star">
           If this project is useful in your workflow, please
           <a href="https://github.com/HeadyZhang/agent-audit"><strong>star the GitHub repository</strong></a>
           to help more practitioners discover it.
         </p>
 
         <hr>
-        <h2 style="color:#990000;">Why this project</h2>
+        <h2 id="why-this-project">Why this project</h2>
         <p>
           AI agent pipelines combine LLM prompts, external tools, and runtime configuration. This expands
           the attack surface beyond traditional app code. agent-audit is designed to help teams catch high-risk
           patterns earlier in development and CI, and to check policy-relevant constraints before deployment.
         </p>
 
-        <h2 style="color:#990000;">Core capabilities</h2>
-        <ul>
+        <h2 id="core-capabilities">Core capabilities</h2>
+        <ul class="vert">
           <li>Security auditing for risk-relevant patterns in agent code.</li>
           <li>Taint-style analysis to identify risky data flow paths.</li>
           <li>Audit checks for MCP-related configuration issues.</li>
           <li>Rule coverage mapped to agent security risk categories.</li>
         </ul>
 
-        <h2 style="color:#990000;">Quick start</h2>
+        <h2 id="quick-start">Quick start</h2>
         <p>Install from PyPI:</p>
-        <pre style="background:#f8f8f8; border:1px solid #ddd; border-radius:8px; padding:12px;"><code>pip install agent-audit</code></pre>
+        <pre class="pg-code"><code>pip install agent-audit</code></pre>
 
-        <h2 style="color:#990000;">ClawHub deployment results (March 2026)</h2>
+        <h2 id="clawhub-deployment-results">ClawHub deployment results (March 2026)</h2>
         <p>
           agent-audit was used on
           <a href="https://clawhub.ai/HeadyZhang/agent-audit-scanner">ClawHub scanner deployment</a>
           to analyze the ecosystem at scale.
         </p>
-        <ul>
+        <ul class="vert">
           <li>Scanned 18,899 ClawHub skills end-to-end.</li>
           <li>Reported 13,947 scanner findings in total, including 1,996 BLOCK-level critical findings.</li>
           <li>7 new OpenClaw rules triggered 1,845 hits in total.</li>

@@ -125,6 +125,20 @@
       },
       {
         "@type": "ScholarlyArticle",
+        "name": "What LLM Agents See and What Users Say",
+        "description": "Uses presupposition theory to state when an LLM agent may act for a user: each claim behind the act must be seen to hold, answered by the user, or disclosed while the act can be undone.",
+        "url": "https://arxiv.org/abs/2611.17639",
+        "datePublished": "2026-11-13",
+        "author": [
+          {"@type": "Person", "name": "Yue Zhao"},
+          {"@type": "Person", "name": "Angela Huyue Zhang"},
+          {"@type": "Person", "name": "S. Alex Yang"},
+          {"@type": "Person", "name": "Hua Wei"},
+          {"@type": "Person", "name": "Xiyang Hu"}
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
         "name": "No Attacker Needed: Unintentional Cross-User Contamination in Shared-State LLM Agents",
         "url": "https://arxiv.org/abs/2604.01350"
       },
@@ -160,9 +174,71 @@
   <link rel="preload" href="assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.onerror=null;this.rel='stylesheet';this.href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css';">
   <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
+  <style>
+    /* ---- Ecosystem page (ecop-): the homepage ecosystem text blocks (.eco-note in index.html) laid out
+            as three stage columns and a Foundations list. Tokens come from STYLE.md: no fills, no card
+            borders, 1px accent-soft top rules, one accent, kind labels with line icons. ---- */
+    .ecop-aside { font-size: 0.95rem; color: #555; }
+    .ecop-desc { font-size: 0.98rem; line-height: 1.5; color: #6a6a6a; margin: 0 0 18px; }
+    .ecop code { color: inherit; }
+
+    /* start list and the install callout */
+    .ecop-tasks { font-size: 0.95rem; line-height: 1.6; color: #555; margin: 0 0 22px; }
+    .ecop-tasks strong { color: #222; }
+    .ecop-callout { margin: 0 0 8px; }
+    .ecop-cmd {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 1.1rem; font-weight: 700; color: #1f1f1f; margin-bottom: 6px;
+    }
+    .ecop-callout p { margin: 0 0 8px; color: #555; font-size: 0.95rem; line-height: 1.6; }
+
+    /* the three stages sit side by side above 720px of container width, and stack below it;
+       Foundations puts its label beside the text above 600px */
+    .ecop-cq { container-type: inline-size; }
+    .ecop-found { container-type: inline-size; margin-bottom: 20px; }
+    .ecop-stages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 26px; margin: 0 0 22px; }
+    @container (max-width: 719.98px) { .ecop-stages { grid-template-columns: minmax(0, 1fr); } }
+    .ecop-stage, .ecop-row { border-top: 1px solid rgba(153, 0, 0, 0.35); }
+    .ecop-stage { padding: 9px 0 14px; }
+    .ecop-row { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0 20px; padding: 11px 0 14px; }
+    @container (max-width: 599.98px) {
+      .ecop-row { grid-template-columns: minmax(0, 1fr); padding-top: 9px; }
+      .ecop-row > .ecop-kh { margin-bottom: 4px; }
+    }
+
+    /* kind label: a line icon and tracked capitals in the accent */
+    .ecop-kh { display: flex; align-items: flex-start; gap: 7px; }
+    .ecop-kh svg { flex: none; }
+    .ecop-kh span {
+      font-size: 0.68rem; letter-spacing: 0.09em; text-transform: uppercase; font-weight: 700;
+      color: #990000; line-height: 18px;
+    }
+
+    /* an item: bold link name with its kind tag, a question line, a grey description, links */
+    .ecop-item + .ecop-item { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(0, 0, 0, 0.08); }
+    .ecop-kh + .ecop-item { margin-top: 6px; }
+    .ecop-n { font-size: 1.12rem; line-height: 1.25; margin: 4px 0 2px; }
+    .ecop-row .ecop-n { margin-top: 0; }
+    .ecop-n a { font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+    .ecop-n a:hover { text-decoration: underline; }
+    /* a project logo before the name, at the 24px tile size of the homepage media rows */
+    .ecop-n-img { display: flex; align-items: center; gap: 8px; }
+    .ecop-n-img img { width: 24px; height: 24px; border-radius: 4px; flex: none; }
+    .ecop-kind {
+      font-size: 0.68rem; letter-spacing: 0.09em; text-transform: uppercase; font-weight: 700;
+      color: #990000; margin-left: 4px; white-space: nowrap;
+    }
+    .ecop-q { font-size: 0.86rem; line-height: 1.45; color: #6a6a6a; }
+    .ecop-q em { display: block; font-style: normal; color: #555; }
+    .ecop-o { font-size: 0.85rem; color: #9a9a9a; margin-top: 6px; }
+    .ecop-o a { font-weight: 700; }
+  </style>
 </head>
 <body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
+
   <div id="navbar"></div>
   <script src="assets/js/webstat-tracker.js" defer></script>
   <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
@@ -170,11 +246,11 @@
   <div class="container">
     <div class="row">
       <div id="sidebar" class="col-md-3 col-12 content-spacing"></div>
-      <div class="col-md-9 col-12 content-spacing">
+      <div class="col-md-9 col-12 content-spacing ecop">
 
         <!-- ── HERO ── -->
-        <h1 style="color:#990000;">The Auditable AI Ecosystem</h1>
-        <p style="font-size:1.05rem; color:#7a2a2a; font-weight:600; margin-bottom:14px;">
+        <h1 class="gasket-mark">The Auditable AI Ecosystem</h1>
+        <p class="pg-tag">
           Open-source infrastructure for auditing AI agents, from before deployment to after a run.
         </p>
         <p>
@@ -185,7 +261,7 @@
           <a href="https://auditable.run" target="_blank" rel="noopener"><strong>Auditable AI</strong></a>,
           the company building the auditable layer for AI agents. -->
         </p>
-        <p style="font-size:0.95rem; color:#555;">
+        <p class="ecop-aside">
           This page covers the auditing-of-action arm of the lab's work and says where each piece applies.
           The research argument behind it is on the <a href="index.html">home page</a>. For the
           detection-in-data arm, see <a href="pyod.html">PyOD</a>. For the sourced adoption record across
@@ -193,8 +269,8 @@
         </p>
 
         <!-- ── START HERE ── -->
-        <h2 style="color:#990000; border-bottom:2px solid #990000; padding-bottom:6px; margin:30px 0 16px 0;">Start with Your Task</h2>
-        <ul style="color:#555; font-size:0.95rem; line-height:1.7; margin-bottom:18px;">
+        <h2 id="start-with-your-task">Start with Your Task</h2>
+        <ul class="vert ecop-tasks">
           <li><strong>Review Python agent code or deployment configuration:</strong>
             start with <a href="agent-audit.html">Agent Audit</a> for source-linked security findings.</li>
           <li><strong>Check a proposed tool call before execution:</strong>
@@ -206,246 +282,254 @@
           <li><strong>Check a claim about an agent:</strong>
             start with <a href="https://arxiv.org/abs/2610.07459" target="_blank" rel="noopener">Auditable Claims about AI Agents</a> for the records and decision rule a claim needs before a verdict.</li>
         </ul>
-        <div style="background:#fff7f7; border-left:4px solid #990000; padding:14px 18px; margin:0 0 8px 0;">
-          <div style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace; font-size:1.1rem; font-weight:700; color:#990000; margin-bottom:8px;">pip install auditable</div>
-          <p style="margin:0 0 10px 0; color:#555; font-size:0.95rem; line-height:1.6;">
+        <div class="pg-callout ecop-callout">
+          <div class="ecop-cmd">pip install auditable</div>
+          <p>
             For dependency records and replay, explore the <code>auditable</code> SDK and its documented
             examples. For the research framework behind the lifecycle view, read
             <a href="https://doi.org/10.1145/3806096.3844816" target="_blank" rel="noopener">Auditable Agents</a>
             before choosing an auditing mechanism.
           </p>
-          <div style="font-size:0.88rem;">
+          <div class="ecop-o">
             <a href="auditable.html"><i class="fas fa-file-lines" aria-hidden="true"></i> Tool page</a>
             &nbsp;|&nbsp;
             <a href="https://auditable-ai.readthedocs.io/" target="_blank" rel="noopener"><i class="fas fa-book" aria-hidden="true"></i> Docs</a>
             &nbsp;|&nbsp;
             <a href="https://github.com/yzhao062/auditable" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
             &nbsp;|&nbsp;
-            <a href="https://pypi.org/project/auditable/" target="_blank" rel="noopener"><i class="fas fa-cube" aria-hidden="true"></i> PyPI</a>
+            <a href="https://pypi.org/project/auditable/" target="_blank" rel="noopener"><i class="fab fa-python" aria-hidden="true"></i> PyPI</a>
           </div>
         </div>
 
         <!-- ── LIFECYCLE: EACH ARTIFACT APPEARS EXACTLY ONCE ── -->
-        <h2 style="color:#990000; border-bottom:2px solid #990000; padding-bottom:6px; margin:30px 0 16px 0;">Where Each Piece Applies</h2>
-        <p style="color:#555; font-size:0.95rem; margin-bottom:14px;">
+        <h2 id="where-each-piece-applies">Where Each Piece Applies</h2>
+        <p class="ecop-desc">
           An agent can be checked at three moments, and the evidence available differs at each. Before a run
           you have the declared configuration and the code. During a run you have the call about to fire.
           After a run you have whatever the trace preserved. Each artifact below sits at the moment where its
           evidence exists, and appears once.
         </p>
 
-        <div class="row g-3" style="margin-bottom:22px;">
+        <div class="ecop-cq">
+        <div class="ecop-stages">
 
-          <div class="col-12 col-md-4">
-            <div style="border:1px solid #e8d0d0; border-radius:8px; padding:14px 16px; height:100%; background:#fff7f7;">
-              <div style="color:#7a2a2a; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:10px;"><i class="fas fa-clipboard-check" style="width:1.05em; margin-right:0.35em; opacity:0.9;" aria-hidden="true"></i>Pre &middot; Before Deployment</div>
+          <div class="ecop-stage">
+            <div class="ecop-kh"><svg class="ecop-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4.5" width="14" height="16" rx="1.8"/><path d="M9 4.5v-1h6v1"/><path d="M8.8 12.8l2.4 2.4 4-4.4"/></svg><span>Pre &middot; Before Deployment</span></div>
 
-              <div style="margin-bottom:14px;">
-                <div style="font-size:1rem; font-weight:700; margin-bottom:3px;">
-                  <a href="agent-audit.html">agent-audit</a>
-                  <span style="font-size:0.66rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#fff; background:#990000; padding:1px 5px; border-radius:3px; vertical-align:middle; margin-left:4px;">Tool</span>
-                </div>
-                <div style="color:#555; font-size:0.86rem; line-height:1.5;">
-                  <em>Does this agent ask for more than it needs?</em>
-                  A static scan of agent code for security and over-privilege issues, run before anything ships.
-                </div>
+            <div class="ecop-item">
+              <div class="ecop-n">
+                <a href="agent-audit.html">agent-audit</a>
+                <span class="ecop-kind">Tool</span>
               </div>
+              <div class="ecop-q">
+                <em>Does this agent ask for more than it needs?</em>
+                A static scan of agent code for security and over-privilege issues, run before anything ships.
+              </div>
+            </div>
 
-              <div>
-                <div style="font-size:1rem; font-weight:700; margin-bottom:3px;">
-                  <a href="fortis-benchmark.html">FORTIS</a>
-                  <span style="font-size:0.66rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#fff; background:#7a2a2a; padding:1px 5px; border-radius:3px; vertical-align:middle; margin-left:4px;">Benchmark</span>
-                </div>
-                <div style="color:#555; font-size:0.86rem; line-height:1.5;">
-                  <em>Does the agent stay inside the skill it was given?</em>
-                  A benchmark for over-privilege in agent skills: whether a model selects the minimally
-                  sufficient skill and selects tools within that skill's documented scope.
-                  The benchmark evaluates choices without executing tools against live backends.
-                </div>
-                <div style="margin-top:6px; font-size:0.8rem;">
-                  <a href="https://arxiv.org/abs/2605.09163" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
-                </div>
+            <div class="ecop-item">
+              <div class="ecop-n">
+                <a href="fortis-benchmark.html">FORTIS</a>
+                <span class="ecop-kind">Benchmark</span>
+              </div>
+              <div class="ecop-q">
+                <em>Does the agent stay inside the skill it was given?</em>
+                A benchmark for over-privilege in agent skills: whether a model selects the minimally
+                sufficient skill and selects tools within that skill's documented scope.
+                The benchmark evaluates choices without executing tools against live backends.
+              </div>
+              <div class="ecop-o">
+                <a href="https://arxiv.org/abs/2605.09163" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
               </div>
             </div>
           </div>
 
-          <div class="col-12 col-md-4">
-            <div style="border:1px solid #e8d0d0; border-radius:8px; padding:14px 16px; height:100%; background:#fff7f7;">
-              <div style="color:#7a2a2a; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:10px;"><i class="fas fa-shield-halved" style="width:1.05em; margin-right:0.35em; opacity:0.9;" aria-hidden="true"></i>Live &middot; While Running</div>
+          <div class="ecop-stage">
+            <div class="ecop-kh"><svg class="ecop-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l7 2.6v5.2c0 4.4-3 7.7-7 9.2-4-1.5-7-4.8-7-9.2V6.1z"/><path d="M12 3.5v17"/></svg><span>Live &middot; While Running</span></div>
 
-              <div style="margin-bottom:14px;">
-                <div style="font-size:1rem; font-weight:700; margin-bottom:3px;">
-                  <a href="aegis.html">Aegis</a>
-                  <span style="font-size:0.66rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#fff; background:#990000; padding:1px 5px; border-radius:3px; vertical-align:middle; margin-left:4px;">Tool</span>
-                </div>
-                <div style="color:#555; font-size:0.86rem; line-height:1.5;">
-                  <em>Can this call be stopped before it fires?</em>
-                  A pre-execution firewall that gates each tool call while the agent is running.
-                </div>
+            <div class="ecop-item">
+              <div class="ecop-n">
+                <a href="aegis.html">Aegis</a>
+                <span class="ecop-kind">Tool</span>
               </div>
-
-              <div style="margin-bottom:14px;">
-                <div style="font-size:1rem; font-weight:700; margin-bottom:3px;">
-                  <a href="https://arxiv.org/abs/2608.03499" target="_blank" rel="noopener">WeClawArena</a>
-                  <span style="font-size:0.66rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#fff; background:#7a2a2a; padding:1px 5px; border-radius:3px; vertical-align:middle; margin-left:4px;">Benchmark</span>
-                </div>
-                <div style="color:#555; font-size:0.86rem; line-height:1.5;">
-                  <em>Do agents serving different owners respect each other's boundaries?</em>
-                  A sandbox and benchmark for multi-party tool use across personal agent workspaces.
-                  It records messages, tool calls, resource operations, and final workspace state, and
-                  reports task utility and attack success separately.
-                </div>
-                <div style="margin-top:6px; font-size:0.8rem;">
-                  <a href="https://arxiv.org/abs/2608.03499" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
-                  &nbsp;|&nbsp;
-                  <a href="https://github.com/kingofspace0wzz/WeClawArena" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
-                </div>
+              <div class="ecop-q">
+                <em>Can this call be stopped before it fires?</em>
+                A pre-execution firewall that gates each tool call while the agent is running.
               </div>
+            </div>
 
-              <div style="margin-bottom:14px;">
-                <div style="font-size:1rem; font-weight:700; margin-bottom:3px;">
-                  <a href="https://arxiv.org/abs/2604.01350" target="_blank" rel="noopener">Cross-User Contamination</a>
-                  <span style="font-size:0.66rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#555; background:#e8d0d0; padding:1px 5px; border-radius:3px; vertical-align:middle; margin-left:4px;">Paper</span>
-                </div>
-                <div style="color:#555; font-size:0.86rem; line-height:1.5;">
-                  <em>Is one user's data reaching another?</em>
-                  Measures leakage across users in agents that share state.
-                </div>
+            <div class="ecop-item">
+              <div class="ecop-n">
+                <a href="https://arxiv.org/abs/2608.03499" target="_blank" rel="noopener">WeClawArena</a>
+                <span class="ecop-kind">Benchmark</span> <span class="pg-venue">[EMNLP Findings'26]</span>
               </div>
+              <div class="ecop-q">
+                <em>Do agents serving different owners respect each other's boundaries?</em>
+                A sandbox and benchmark for multi-party tool use across personal agent workspaces.
+                It records messages, tool calls, resource operations, and final workspace state, and
+                reports task utility and attack success separately.
+              </div>
+              <div class="ecop-o">
+                <a href="https://arxiv.org/abs/2608.03499" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
+                &nbsp;|&nbsp;
+                <a href="https://github.com/kingofspace0wzz/WeClawArena" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
 
-              <div>
-                <div style="font-size:1rem; font-weight:700; margin-bottom:3px;">
-                  <a href="https://arxiv.org/abs/2512.04668" target="_blank" rel="noopener">Topology Matters</a>
-                  <span style="font-size:0.66rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#555; background:#e8d0d0; padding:1px 5px; border-radius:3px; vertical-align:middle; margin-left:4px;">Paper</span>
-                </div>
-                <div style="color:#555; font-size:0.86rem; line-height:1.5;">
-                  <em>How much memory leaks between agents?</em>
-                  Memory leakage in multi-agent LLM systems, measured against the topology that connects them.
-                </div>
+            <div class="ecop-item">
+              <div class="ecop-n">
+                <a href="https://arxiv.org/abs/2604.01350" target="_blank" rel="noopener">Cross-User Contamination</a>
+                <span class="ecop-kind">Paper</span>
+              </div>
+              <div class="ecop-q">
+                <em>Is one user's data reaching another?</em>
+                Measures leakage across users in agents that share state.
+              </div>
+            </div>
+
+            <div class="ecop-item">
+              <div class="ecop-n">
+                <a href="https://arxiv.org/abs/2512.04668" target="_blank" rel="noopener">Topology Matters</a>
+                <span class="ecop-kind">Paper</span> <span class="pg-venue">[ACL Findings'26]</span>
+              </div>
+              <div class="ecop-q">
+                <em>How much memory leaks between agents?</em>
+                Memory leakage in multi-agent LLM systems, measured against the topology that connects them.
               </div>
             </div>
           </div>
 
-          <div class="col-12 col-md-4">
-            <div style="border:1px solid #e8d0d0; border-radius:8px; padding:14px 16px; height:100%; background:#fff7f7;">
-              <div style="color:#7a2a2a; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:10px;"><i class="fas fa-magnifying-glass-chart" style="width:1.05em; margin-right:0.35em; opacity:0.9;" aria-hidden="true"></i>Post &middot; After a Run</div>
+          <div class="ecop-stage">
+            <div class="ecop-kh"><svg class="ecop-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.4 15.4l5.1 5.1"/><path d="M7.6 12.6l2.2-2.4 1.8 1.3 2-3"/></svg><span>Post &middot; After a Run</span></div>
 
-              <div style="margin-bottom:14px;">
-                <div style="font-size:1rem; font-weight:700; margin-bottom:3px;">
-                  <a href="auditable.html"><code>auditable</code></a>
-                  <span style="font-size:0.66rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#fff; background:#990000; padding:1px 5px; border-radius:3px; vertical-align:middle; margin-left:4px;">Tool</span>
-                </div>
-                <div style="color:#555; font-size:0.86rem; line-height:1.5;">
-                  <em>What did this decision rely on, and can it be undone?</em>
-                  A framework-agnostic system of record that captures each decision's dependencies, replays them
-                  against live state, and rolls back the committed action when they no longer hold.
-                </div>
+            <div class="ecop-item">
+              <div class="ecop-n">
+                <a href="auditable.html">auditable</a>
+                <span class="ecop-kind">Tool</span>
               </div>
-
-              <div style="margin-bottom:14px;">
-                <div style="font-size:1rem; font-weight:700; margin-bottom:3px;">
-                  <a href="https://arxiv.org/abs/2606.22741" target="_blank" rel="noopener">GRADE</a>
-                  <span style="font-size:0.66rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#555; background:#e8d0d0; padding:1px 5px; border-radius:3px; vertical-align:middle; margin-left:4px;">Method</span>
-                </div>
-                <div style="color:#555; font-size:0.86rem; line-height:1.5;">
-                  <em>How can agent steps and their dependencies be represented?</em>
-                  A typed two-layer graph of agent execution and dependency, with dependency edges
-                  graded by how they are known. The representation is reused by <code>auditable</code>.
-                </div>
-                <div style="margin-top:6px; font-size:0.8rem;">
-                  <a href="https://arxiv.org/abs/2606.22741" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
-                  &nbsp;|&nbsp;
-                  <a href="https://github.com/yzhao062/grade" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
-                </div>
+              <div class="ecop-q">
+                <em>What did this decision rely on, and can it be undone?</em>
+                A framework-agnostic system of record that captures each decision's dependencies, replays them
+                against live state, and rolls back the committed action when they no longer hold.
               </div>
+            </div>
 
-              <div>
-                <div style="font-size:1rem; font-weight:700; margin-bottom:3px;">
-                  <a href="https://arxiv.org/abs/2603.17445" target="_blank" rel="noopener">Implicit Execution Tracing</a>
-                  <span style="font-size:0.66rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#555; background:#e8d0d0; padding:1px 5px; border-radius:3px; vertical-align:middle; margin-left:4px;">Method</span>
-                </div>
-                <div style="color:#555; font-size:0.86rem; line-height:1.5;">
-                  <em>Who caused this, when the logs are gone?</em>
-                  Recovers segment-level attribution in a multi-agent run from the final text alone.
-                </div>
+            <div class="ecop-item">
+              <div class="ecop-n">
+                <a href="https://arxiv.org/abs/2606.22741" target="_blank" rel="noopener">GRADE</a>
+                <span class="ecop-kind">Method</span>
+              </div>
+              <div class="ecop-q">
+                <em>How can agent steps and their dependencies be represented?</em>
+                A typed two-layer graph of agent execution and dependency, with dependency edges
+                graded by how they are known. The representation is reused by <code>auditable</code>.
+              </div>
+              <div class="ecop-o">
+                <a href="https://arxiv.org/abs/2606.22741" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
+                &nbsp;|&nbsp;
+                <a href="https://github.com/yzhao062/grade" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+
+            <div class="ecop-item">
+              <div class="ecop-n">
+                <a href="https://arxiv.org/abs/2603.17445" target="_blank" rel="noopener">Implicit Execution Tracing</a>
+                <span class="ecop-kind">Method</span>
+              </div>
+              <div class="ecop-q">
+                <em>Who caused this, when the logs are gone?</em>
+                Recovers segment-level attribution in a multi-agent run from the final text alone.
               </div>
             </div>
           </div>
         </div>
+        </div>
 
         <!-- ── FOUNDATIONS: APPLY AT EVERY STAGE ── -->
-        <h2 style="color:#990000; border-bottom:2px solid #990000; padding-bottom:6px; margin:30px 0 16px 0;">Foundations</h2>
-        <p style="color:#555; font-size:0.95rem; margin-bottom:14px;">
+        <h2 id="foundations">Foundations</h2>
+        <p class="ecop-desc">
           These artifacts apply at all three stages. They define auditability, specify the evidence for a
-          claim, assess the risk of an agent change, read agent datasets and traces into common records,
+          claim, state what an agent must confirm before it acts, assess the risk of an agent change, read agent datasets and traces into common records,
           measure whether a failure was catchable, and map the surrounding literature.
         </p>
-        <div style="border:1px solid #e8d0d0; border-radius:8px; padding:2px 16px; background:#fff7f7; margin-bottom:20px;">
-          <div class="row g-2" style="padding:12px 0; border-bottom:1px solid #f0dcdc;">
-            <div class="col-12 col-sm-3 col-lg-2"><div style="color:#7a2a2a; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; padding-top:3px;"><i class="fas fa-layer-group" style="width:1.05em; margin-right:0.35em; opacity:0.9;" aria-hidden="true"></i>Framework</div></div>
-            <div class="col-12 col-sm-9 col-lg-10">
-              <div>
-                <div style="font-size:1.05rem; font-weight:700; margin-bottom:4px;"><a href="https://doi.org/10.1145/3806096.3844816" target="_blank" rel="noopener">Auditable Agents</a></div>
-                <div style="color:#555; font-size:0.88rem; line-height:1.5;">
+        <div class="ecop-found">
+          <div class="ecop-row">
+            <div class="ecop-kh"><svg class="ecop-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V3.5"/><path d="M6 4.5h11l-2.6 3.7 2.6 3.7H6"/></svg><span>Framework</span></div>
+            <div class="ecop-body">
+              <div class="ecop-item">
+                <div class="ecop-n"><a href="https://doi.org/10.1145/3806096.3844816" target="_blank" rel="noopener">Auditable Agents</a> <span class="pg-venue">[ACM AI Summit'26]</span></div>
+                <div class="ecop-q">
                   <em>What does auditability actually require?</em>
                   Five dimensions and three mechanism classes: detect, enforce, recover. The grid above is that
                   framework instantiated.
                 </div>
-                <div style="margin-top:6px; font-size:0.82rem;">
+                <div class="ecop-o">
                   <a href="auditable-agents.html"><i class="fas fa-file-lines" aria-hidden="true"></i> Summary</a>
                   &nbsp;|&nbsp;
                   <a href="https://doi.org/10.1145/3806096.3844816" target="_blank" rel="noopener"><i class="fas fa-book" aria-hidden="true"></i> ACM (DOI)</a>
                   &nbsp;|&nbsp;
-                  <a href="https://arxiv.org/abs/2604.05485" target="_blank" rel="noopener"><i class="fas fa-scroll" aria-hidden="true"></i> arXiv</a>
+                  <a href="https://arxiv.org/abs/2604.05485" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
                 </div>
               </div>
             </div>
           </div>
-          <div class="row g-2" style="padding:12px 0; border-bottom:1px solid #f0dcdc;">
-            <div class="col-12 col-sm-3 col-lg-2"><div style="color:#7a2a2a; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; padding-top:3px;"><i class="fas fa-square-root-variable" style="width:1.05em; margin-right:0.35em; opacity:0.9;" aria-hidden="true"></i>Theory</div></div>
-            <div class="col-12 col-sm-9 col-lg-10">
-              <div>
-                <div style="font-size:1.05rem; font-weight:700; margin-bottom:4px;"><a href="https://arxiv.org/abs/2610.07459" target="_blank" rel="noopener">Auditable Claims about AI Agents</a></div>
-                <div style="color:#555; font-size:0.88rem; line-height:1.5;">
+          <div class="ecop-row">
+            <div class="ecop-kh"><svg class="ecop-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 5H6.5l5.6 7-5.6 7h11"/></svg><span>Theory</span></div>
+            <div class="ecop-body">
+              <div class="ecop-item">
+                <div class="ecop-n"><a href="https://arxiv.org/abs/2610.07459" target="_blank" rel="noopener">Auditable Claims about AI Agents</a> <span class="pg-venue">[Springer, cond. accepted]</span></div>
+                <div class="ecop-q">
                   <em>What records would settle this claim?</em>
                   Extends Auditable Agents' Policy Checkability from single actions to claims.
                   Fix the policy, scope, records, writers, and decision rule before a verdict.
                   Six claim checks and an illustrative case connect the evidence to supported, contradicted, or undecidable verdicts.
                 </div>
-                <div style="margin-top:6px; font-size:0.82rem;">
-                  <a href="https://arxiv.org/abs/2610.07459" target="_blank" rel="noopener"><i class="fas fa-scroll" aria-hidden="true"></i> arXiv</a>
+                <div class="ecop-o">
+                  <a href="https://arxiv.org/abs/2610.07459" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
                   &nbsp;|&nbsp;
                   <a href="https://github.com/yzhao062/auditable-claims" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Worksheet &amp; Materials</a>
                 </div>
               </div>
-              <div style="margin-top:12px;">
-                <div style="font-size:1.05rem; font-weight:700; margin-bottom:4px;"><a href="https://arxiv.org/abs/2610.16280" target="_blank" rel="noopener">agent-risk: Risk Assessment for Changes to AI Agents</a></div>
-                <div style="color:#555; font-size:0.88rem; line-height:1.5;">
+              <div class="ecop-item">
+                <div class="ecop-n"><a href="https://arxiv.org/abs/2610.16280" target="_blank" rel="noopener">agent-risk: Risk Assessment for Changes to AI Agents</a></div>
+                <div class="ecop-q">
                   <em>What risk can existing logs establish before an agent changes?</em>
                   Separates episodes that act as logged, stop under a declared valuation, or continue and need further evidence.
                   Gives conditions for exact replay and identifies the records, saved states, and targeted reruns needed for a decision.
                   Replay assumes unchanged components remain invariant and the agent does not anticipate the change.
                 </div>
-                <div style="margin-top:6px; font-size:0.82rem;">
-                  <a href="https://arxiv.org/abs/2610.16280" target="_blank" rel="noopener"><i class="fas fa-scroll" aria-hidden="true"></i> arXiv</a>
+                <div class="ecop-o">
+                  <a href="https://arxiv.org/abs/2610.16280" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
                   &nbsp;|&nbsp;
                   <a href="https://github.com/yzhao062/agent-risk" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Code &amp; Materials</a>
                 </div>
               </div>
+              <div class="ecop-item">
+                <div class="ecop-n"><a href="https://arxiv.org/abs/2611.17639" target="_blank" rel="noopener">What LLM Agents See and What Users Say</a></div>
+                <div class="ecop-q">
+                  <em>What must an agent confirm before it acts for a user?</em>
+                  Draws on presupposition theory: an agent may act only if each claim behind the act is seen to hold, answered by the user, or disclosed while the act can be undone.
+                  Under a role-only prompt, most of 36 earlier agents acted when the search showed one record and reported a second match, and most stopped when it listed both records.
+                  On a retail benchmark with an added same-name, same-zip customer, a lookup that returns that customer first led to wrong-account writes in about a quarter of conversations.
+                </div>
+                <div class="ecop-o">
+                  <a href="https://arxiv.org/abs/2611.17639" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
+                </div>
+              </div>
             </div>
           </div>
-          <div class="row g-2" style="padding:12px 0; border-bottom:1px solid #f0dcdc;">
-            <div class="col-12 col-sm-3 col-lg-2"><div style="color:#7a2a2a; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; padding-top:3px;"><i class="fas fa-database" style="width:1.05em; margin-right:0.35em; opacity:0.9;" aria-hidden="true"></i>Data Infrastructure</div></div>
-            <div class="col-12 col-sm-9 col-lg-10">
-              <div>
-                <div style="display:flex; align-items:center; gap:10px; font-size:1.05rem; font-weight:700; margin-bottom:4px;"><img src="images/agentpile/icon.svg" alt="" width="48" height="48" loading="lazy" decoding="async"><a href="https://github.com/yzhao062/agentpile" target="_blank" rel="noopener">agentpile</a></div>
-                <div style="color:#555; font-size:0.88rem; line-height:1.5;">
+          <div class="ecop-row">
+            <div class="ecop-kh"><svg class="ecop-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v6c0 1.55 3.13 2.8 7 2.8s7-1.25 7-2.8V6"/><path d="M5 12v6c0 1.55 3.13 2.8 7 2.8s7-1.25 7-2.8v-6"/></svg><span>Data Infrastructure</span></div>
+            <div class="ecop-body">
+              <div class="ecop-item">
+                <div class="ecop-n ecop-n-img"><img src="images/agentpile/icon.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><a href="https://github.com/yzhao062/agentpile" target="_blank" rel="noopener">agentpile</a></div>
+                <div class="ecop-q">
                   <em>How do agent runs from different sources reach the same analysis?</em>
                   Reads 13 public agent trajectory datasets, trace files, and live runs into ATIF v1.7 records
                   that keep what each source recorded. The records go to pandas tables, networkx graphs, or
                   OTLP spans for a tracing UI.
                 </div>
-                <div style="margin-top:6px; font-size:0.82rem;">
+                <div class="ecop-o">
                   <a href="https://github.com/yzhao062/agentpile" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                   &nbsp;|&nbsp;
                   <a href="https://pypi.org/project/agentpile/" target="_blank" rel="noopener"><i class="fab fa-python" aria-hidden="true"></i> PyPI</a>
@@ -453,19 +537,19 @@
               </div>
             </div>
           </div>
-          <div class="row g-2" style="padding:12px 0; border-bottom:1px solid #f0dcdc;">
-            <div class="col-12 col-sm-3 col-lg-2"><div style="color:#7a2a2a; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; padding-top:3px;"><i class="fas fa-chart-line" style="width:1.05em; margin-right:0.35em; opacity:0.9;" aria-hidden="true"></i>Benchmark</div></div>
-            <div class="col-12 col-sm-9 col-lg-10">
-              <div>
-                <div style="font-size:1.05rem; font-weight:700; margin-bottom:4px;"><a href="https://arxiv.org/abs/2608.22808" target="_blank" rel="noopener">CatchBench</a></div>
-                <div style="color:#555; font-size:0.88rem; line-height:1.5;">
+          <div class="ecop-row">
+            <div class="ecop-kh"><svg class="ecop-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5h17"/><rect x="5" y="12" width="3.4" height="8.5" rx=".6"/><rect x="10.3" y="6" width="3.4" height="14.5" rx=".6"/><rect x="15.6" y="9.5" width="3.4" height="11" rx=".6"/></svg><span>Benchmark</span></div>
+            <div class="ecop-body">
+              <div class="ecop-item">
+                <div class="ecop-n"><a href="https://arxiv.org/abs/2608.22808" target="_blank" rel="noopener">CatchBench</a></div>
+                <div class="ecop-q">
                   <em>Was the failure catchable at all?</em>
                   Puts one auditor's question to all three information states under a single interface. It scores
                   72 entrants over 1187 declared configurations and 1162 recorded runs, and publishes the 71
                   contrasts that fail to separate rather than ranking them.
                   The <a href="https://github.com/yzhao062/catchbench/blob/main/data/pre/synthetic.json" target="_blank" rel="noopener">56 authored synthetic PRE records</a> are MIT licensed; third-party records have separate or unresolved terms in the <a href="https://github.com/yzhao062/catchbench/blob/main/THIRD_PARTY_LICENSES.md" target="_blank" rel="noopener">license notices</a>.
                 </div>
-                <div style="margin-top:6px; font-size:0.82rem;">
+                <div class="ecop-o">
                   <a href="https://arxiv.org/abs/2608.22808" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> arXiv</a>
                   &nbsp;|&nbsp;
                   <a href="https://github.com/yzhao062/catchbench" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
@@ -473,17 +557,17 @@
               </div>
             </div>
           </div>
-          <div class="row g-2" style="padding:12px 0;">
-            <div class="col-12 col-sm-3 col-lg-2"><div style="color:#7a2a2a; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; padding-top:3px;"><i class="fas fa-book" style="width:1.05em; margin-right:0.35em; opacity:0.9;" aria-hidden="true"></i>Resource</div></div>
-            <div class="col-12 col-sm-9 col-lg-10">
-              <div>
-                <div style="font-size:1.05rem; font-weight:700; margin-bottom:4px;"><a href="https://github.com/yzhao062/awesome-auditable-ai" target="_blank" rel="noopener">awesome-auditable-ai</a></div>
-                <div style="color:#555; font-size:0.88rem; line-height:1.5;">
+          <div class="ecop-row">
+            <div class="ecop-kh"><svg class="ecop-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="1.5"/><path d="M7 9h10M7 12.5h10M7 16h6"/></svg><span>Resource</span></div>
+            <div class="ecop-body">
+              <div class="ecop-item">
+                <div class="ecop-n"><a href="https://github.com/yzhao062/awesome-auditable-ai" target="_blank" rel="noopener">awesome-auditable-ai</a></div>
+                <div class="ecop-q">
                   <em>Who else is working on this?</em>
                   A curated map of papers, tools, datasets, and standards for reliable, auditable AI agents,
                   with published checks for paper-title and destination consistency.
                 </div>
-                <div style="margin-top:6px; font-size:0.82rem;">
+                <div class="ecop-o">
                   <a href="https://github.com/yzhao062/awesome-auditable-ai" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                 </div>
               </div>
@@ -492,7 +576,7 @@
         </div>
 
         <!-- ── CLOSING CTA ── -->
-        <h2 style="color:#990000; border-bottom:2px solid #990000; padding-bottom:6px; margin:30px 0 16px 0;">Build on It</h2>
+        <h2 id="build-on-it">Build on It</h2>
         <p>
           Every released artifact here is public, citable, and built to be extended. If you are adding a detector, a
           policy, or a new lifecycle stage, open an issue on the repository it belongs to. If you are

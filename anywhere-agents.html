@@ -43,9 +43,27 @@
   <link rel="preload" href="assets/vendor/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" onerror="this.onerror=null;this.rel='stylesheet';this.href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css';">
   <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
   <script src="assets/js/layout-shell.js" defer></script>
+  <style>
+    /* ---- anywhere-agents page: page-only rules under the aw- prefix. The tagline, sub-headings, code
+            panels, captions, and the star callout are pg-* classes from css/page-style.css.
+            Section headings come from h2[id] in css/page-style.css. ---- */
+    hr + h2[id] { margin-top: 26px; }
+
+    .aw-page code { color: #222; }
+
+    /* the before and after example: two quotes told apart by their rule, never by a fill or a hue */
+    .aw-lead { margin-bottom: 4px; }
+    .aw-lead-2 { margin-top: 10px; }
+    .aw-quote { margin: 4px 0 6px; padding: 4px 0 4px 16px; border-left: 2px solid rgba(0, 0, 0, 0.12); }
+    .aw-quote-bad { font-style: italic; color: #555; }
+    .aw-quote-good { border-left-color: rgba(153, 0, 0, 0.30); }
+    .aw-cap { margin-top: 0; }
+  </style>
 </head>
 <body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
   <div id="navbar"></div>
   <script src="assets/js/webstat-tracker.js" defer></script>
   <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
@@ -53,9 +71,9 @@
   <div class="container">
     <div class="row">
       <div id="sidebar" class="col-md-3 col-12 content-spacing"></div>
-      <div class="col-md-9 col-12 content-spacing">
-        <h1 style="color:#990000;">anywhere-agents</h1>
-        <p style="font-size:1.1rem; font-weight:700; color:#7a2a2a; margin-top:-4px;">One config to rule all your AI agents: portable, effective, safer.</p>
+      <div class="col-md-9 col-12 content-spacing aw-page">
+        <h1 class="gasket-mark">anywhere-agents</h1>
+        <p class="pg-tag">One config to rule all your AI agents: portable, effective, safer.</p>
         <p>
           <strong>anywhere-agents</strong> is a maintained, opinionated configuration that follows your AI coding
           agents across every project, every machine, and every session. It ships shared skills, session hooks,
@@ -91,14 +109,14 @@
           <a href="opensource.html"><i class="fas fa-wrench" aria-hidden="true"></i> Back to Open Source</a>
         </p>
 
-        <p style="background:#fff7f2; border-left:4px solid #F26178; padding:10px 14px; margin:10px 0 14px 0;">
+        <p class="pg-callout pg-callout-star">
           If this project is useful in your workflow, please
           <a href="https://github.com/yzhao062/anywhere-agents"><strong>star the GitHub repository</strong></a>
           to help more practitioners discover it.
         </p>
 
         <hr>
-        <h2 style="color:#990000;">Why this project</h2>
+        <h2 id="why-this-project">Why this project</h2>
         <p>
           AI coding agents are now used across many repositories by the same person or team. Without a shared
           configuration, preferences drift: per-repo <code>CLAUDE.md</code> files fall out of sync, copy-pasted
@@ -107,14 +125,14 @@
           lines of setup. The maintainer improves one file; every consuming repository picks it up on the next session.
         </p>
 
-        <h2 style="color:#990000;">What it does in practice</h2>
+        <h2 id="what-it-does-in-practice">What it does in practice</h2>
         <p>
           Five concrete scenarios capture what changes when a project adopts this config.
         </p>
 
-        <h3 style="color:#990000; font-size:1.08rem; margin-top:14px;">A. Add to any project</h3>
+        <h3 class="pg-h3">A. Add to any project</h3>
         <p>Run the installer once in the project root:</p>
-        <pre style="background:#f8f8f8; border:1px solid #ddd; border-radius:8px; padding:12px;"><code>pipx run anywhere-agents   # Python (zero-install with pipx)
+        <pre class="pg-code"><code>pipx run anywhere-agents   # Python (zero-install with pipx)
 npx anywhere-agents        # Node.js (zero-install with Node 14+)</code></pre>
         <p>
           The next Claude Code session reads the shared <code>AGENTS.md</code> automatically and inherits every
@@ -123,7 +141,7 @@ npx anywhere-agents        # Node.js (zero-install with Node 14+)</code></pre>
           <code>AGENTS.local.md</code>, which bootstrap never touches.
         </p>
 
-        <h3 style="color:#990000; font-size:1.08rem; margin-top:14px;">B. Review before you push</h3>
+        <h3 class="pg-h3">B. Review before you push</h3>
         <p>
           Ask Claude Code: <em>"review this."</em> The router picks the <code>implement-review</code> skill, which
           picks a content lens (code, paper, proposal, or general) based on the staged diff. Codex reads the diff and
@@ -132,7 +150,7 @@ npx anywhere-agents        # Node.js (zero-install with Node 14+)</code></pre>
           is left to flag.
         </p>
 
-        <h3 style="color:#990000; font-size:1.08rem; margin-top:14px;">C. Writing that does not sound like an AI</h3>
+        <h3 class="pg-h3">C. Writing that does not sound like an AI</h3>
         <p>
           The shared <code>AGENTS.md</code> bans roughly 40 AI-tell words (including <code>delve</code>,
           <code>pivotal</code>, <code>underscore</code>, <code>paramount</code>, <code>groundbreaking</code>,
@@ -140,34 +158,34 @@ npx anywhere-agents        # Node.js (zero-install with Node 14+)</code></pre>
           preserves the input format (LaTeX stays LaTeX, prose stays prose), and stops the agent from appending a tidy
           summary sentence to every paragraph.
         </p>
-        <p style="margin-bottom:4px;"><strong>Without this config</strong> (default AI voice):</p>
-        <blockquote style="border-left:4px solid #F26178; background:#fff7f2; padding:10px 14px; margin:4px 0 6px 0; font-style:italic;">
+        <p class="aw-lead"><strong>Without this config</strong> (default AI voice):</p>
+        <blockquote class="aw-quote aw-quote-bad">
           We delve into a pivotal realm, a multifaceted endeavor that underscores a paramount facet of outlier
           detection, paving the way for groundbreaking advances that will reimagine the trailblazing work of our
           predecessors and, in so doing, garner unprecedented attention in this burgeoning field.
         </blockquote>
-        <p style="font-size:0.88rem; color:#666; margin-top:0;">
+        <p class="pg-cap aw-cap">
           One sentence. 43 words. Multiple banned AI-tell terms. No structure; each clause adds more filler.
         </p>
-        <p style="margin-bottom:4px; margin-top:10px;"><strong>With this config</strong>:</p>
-        <blockquote style="border-left:4px solid #3a7d44; background:#f4faf5; padding:10px 14px; margin:4px 0 6px 0;">
+        <p class="aw-lead aw-lead-2"><strong>With this config</strong>:</p>
+        <blockquote class="aw-quote aw-quote-good">
           We examine outlier detection along three dimensions: coverage, interpretability, and scale. Each matters;
           none alone is sufficient. Prior work has addressed one or two of these in isolation; this work integrates all three.
         </blockquote>
-        <p style="font-size:0.88rem; color:#666; margin-top:0;">
+        <p class="pg-cap aw-cap">
           Three sentences. 33 words. Zero banned words. Semicolons and colons in place of dashes. One idea per
           sentence; the last sentence actually says something about the contribution.
         </p>
 
-        <h3 style="color:#990000; font-size:1.08rem; margin-top:14px;">D. Git safety catches mistakes before they happen</h3>
+        <h3 class="pg-h3">D. Git safety catches mistakes before they happen</h3>
         <p>
           Every destructive Git or GitHub command (<code>push --force</code>, <code>reset --hard</code>,
           <code>gh pr merge</code>, <code>git branch -D</code>, <code>git rebase</code>, and similar) passes through
           a PreToolUse hook (<code>guard.py</code>) that refuses to proceed silently. Read-only operations
           (<code>status</code>, <code>diff</code>, <code>log</code>) stay fast.
         </p>
-        <p style="font-size:0.88rem; color:#666; margin-bottom:4px;">Example guard prompt (illustrative; the actual hook formats decision reasons at runtime):</p>
-        <pre style="background:#f8f8f8; border:1px solid #ddd; border-radius:8px; padding:12px;"><code>[guard.py] STOP. Destructive command detected.
+        <p class="pg-cap aw-cap aw-lead">Example guard prompt (illustrative; the actual hook formats decision reasons at runtime):</p>
+        <pre class="pg-code"><code>[guard.py] STOP. Destructive command detected.
   command:   git push --force origin main
   category:  destructive push
 This is destructive. Are you sure? (y/N)</code></pre>
@@ -176,13 +194,13 @@ This is destructive. Are you sure? (y/N)</code></pre>
           configured in <code>user/settings.json</code>.
         </p>
 
-        <h3 style="color:#990000; font-size:1.08rem; margin-top:14px;">E. The settings you did not know you were missing</h3>
+        <h3 class="pg-h3">E. The settings you did not know you were missing</h3>
         <p>
           Most Claude Code and Codex users never touch effort level, Codex MCP config, GitHub Actions version pins,
           or banned AI-tell vocabulary, and run suboptimal defaults without knowing. This project ships the
           recommended default stack in one install:
         </p>
-        <ul>
+        <ul class="vert">
           <li><code>CLAUDE_CODE_EFFORT_LEVEL=max</code> persisted across every session, merged into
               <code>~/.claude/settings.json</code> by bootstrap.</li>
           <li>Recommended Codex <code>config.toml</code> values (<code>model = "gpt-5.4"</code>,
@@ -194,7 +212,7 @@ This is destructive. Are you sure? (y/N)</code></pre>
               preference, without silently changing anything.</li>
         </ul>
 
-        <h2 style="color:#990000;">How updates work</h2>
+        <h2 id="how-updates-work">How updates work</h2>
         <p>
           Updates are automatic for Claude Code through the SessionStart hook: every new session runs bootstrap
           before the first turn, so the shared <code>AGENTS.md</code>, skills, and settings stay current. For Codex
@@ -203,7 +221,7 @@ This is destructive. Are you sure? (y/N)</code></pre>
           mid-session, run <code>bash .agent-config/bootstrap.sh</code> (or <code>.ps1</code> on Windows).
         </p>
 
-        <h2 style="color:#990000;">Fork and customize</h2>
+        <h2 id="fork-and-customize">Fork and customize</h2>
         <p>
           Everything is plain Markdown, Python, and JSON. Fork the repository, swap in your own skills or writing
           rules, and keep pulling upstream updates with <code>git merge upstream/main</code>. Groups and teams can
