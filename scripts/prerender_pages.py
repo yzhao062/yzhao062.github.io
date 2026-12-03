@@ -13,7 +13,6 @@ import tempfile
 import textwrap
 from collections.abc import Iterable, Mapping
 from urllib.parse import quote
-from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -243,9 +242,12 @@ def render_preprint_groups(items: Iterable[dict[str, Any]]) -> str:
     return "\n".join(blocks)
 
 
-def publication_regions(
-    items: list[dict[str, Any]], current_year: int
-) -> dict[str, str]:
+# Each section shows its newest papers up to this count; the rest go in the collapsed
+# older list. Mirrors RECENT_COUNT in publications.html.
+RECENT_COUNT = 10
+
+
+def publication_regions(items: list[dict[str, Any]]) -> dict[str, str]:
     """Split publications into the eight containers replaced by browser JavaScript."""
     visible = [item for item in items if item.get("show_on_website") is not False]
     preprints = sorted(
@@ -261,15 +263,9 @@ def publication_regions(
     )
 
     def split_recent(
-        records: Iterable[dict[str, Any]],
+        records: list[dict[str, Any]],
     ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-        recent: list[dict[str, Any]] = []
-        older: list[dict[str, Any]] = []
-        for item in records:
-            year = publication_year(item)
-            destination = older if year is not None and year < current_year else recent
-            destination.append(item)
-        return recent, older
+        return records[:RECENT_COUNT], records[RECENT_COUNT:]
 
     preprint_recent, preprint_older = split_recent(preprints)
     conference_recent, conference_older = split_recent(conferences)
@@ -687,7 +683,7 @@ def main() -> None:
         for name in ("navbar", "sidebar", "footer")
     }
     pages = {
-        PUBLICATIONS_PAGE: {**layout, **publication_regions(publications, date.today().year)},
+        PUBLICATIONS_PAGE: {**layout, **publication_regions(publications)},
         LAB_PAGE: {**layout, **lab_regions(lab_current_phd, lab_members, lab_phd_alumni)},
         INDEX_PAGE: {**layout, **bio_regions(BIO_PATH)},
     }
