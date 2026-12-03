@@ -132,6 +132,16 @@ def check_json_files(errors: list[str], warnings: list[str]) -> None:
                 ids.add(pid)
             if not title:
                 errors.append(f"publications.json item #{idx} missing non-empty title")
+            links = item.get("links", [])
+            if not isinstance(links, list):
+                errors.append(f"publications.json {pid or idx}: links is not a list")
+                continue
+            urls = [str(link.get("url", "")).rstrip("/") for link in links if isinstance(link, dict)]
+            types = [str(link.get("type", "")) for link in links if isinstance(link, dict)]
+            if len(urls) != len(set(urls)):
+                errors.append(f"publications.json {pid or idx}: the same link URL appears twice")
+            if len(types) != len(set(types)):
+                errors.append(f"publications.json {pid or idx}: a link type appears twice (keep one per type)")
 
     # --- citations.json field checks ---
     # The file is pushed by meta-finder's update-citations workflow and joins to

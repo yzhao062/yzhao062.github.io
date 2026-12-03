@@ -12,6 +12,7 @@ import subprocess
 import tempfile
 import textwrap
 from collections.abc import Iterable, Mapping
+from urllib.parse import quote
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -164,6 +165,39 @@ def format_venue_and_year(venue: str, year: int | None) -> str:
     return f"{escaped(venue)} ({time_html})"
 
 
+LINK_ICONS = {
+    "bib": '<i class="fas fa-quote-left" aria-hidden="true"></i>',
+    "github": '<i class="fab fa-github" style="font-size:18px" aria-hidden="true"></i>',
+    "project": '<i class="fas fa-globe" style="font-size:18px" aria-hidden="true"></i>',
+    "huggingface": '<span class="pub-hf" aria-hidden="true">&#129303;</span>',
+}
+LINK_LABELS = {"bib": "BibTeX", "github": "Code", "project": "Project page", "huggingface": "Hugging Face", "arxiv": "arXiv", "paper": "Paper"}
+DEFAULT_ICON = '<i class="fas fa-link" style="font-size:18px" aria-hidden="true"></i>'
+
+
+def render_material_links(item: Mapping[str, Any]) -> list[str]:
+    """The BibTeX, material, and Impact links, as the page script draws them."""
+    query = "id=" + quote(str(item["id"]), safe="") if item.get("id") else "title=" + quote(str(item["title"]), safe="")
+    anchors = [f'<a href="bib-viewer.html?{query}" aria-label="BibTeX" title="BibTeX">{LINK_ICONS["bib"]}</a>']
+    links = [link for link in item.get("links") or [] if isinstance(link, Mapping) and link.get("url")]
+    for link in links:
+        kind = str(link.get("type") or "")
+        if kind == "impact":
+            continue
+        label = LINK_LABELS.get(kind, "Link")
+        anchors.append(
+            f'<a href="{escaped(str(link["url"]))}" aria-label="{label}" title="{label}">'
+            f'{LINK_ICONS.get(kind, DEFAULT_ICON)}</a>'
+        )
+    impact = next((link for link in links if link.get("type") == "impact"), None)
+    if impact:
+        anchors.append(
+            f'<a class="pub-impact" href="{escaped(str(impact["url"]))}">'
+            '<i class="fas fa-chart-line" style="font-size:11px; margin-right:2px;" aria-hidden="true"></i>Impact</a>'
+        )
+    return ["    " + anchor for anchor in anchors]
+
+
 def render_publication(item: Mapping[str, Any]) -> str:
     """Render one crawlable ScholarlyArticle list item."""
     for field in PUBLICATION_FIELDS:
@@ -187,6 +221,7 @@ def render_publication(item: Mapping[str, Any]) -> str:
             ),
             f'    <span itemprop="author">{authors}</span><br>',
             f'    <span itemprop="isPartOf">{venue}</span>',
+            *render_material_links(item),
             "</li>",
         )
     )

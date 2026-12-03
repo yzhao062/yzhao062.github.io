@@ -93,7 +93,12 @@
     "venue": "arXiv preprint",
     "year": 2026,
     "sort_date": "2026-11-12",
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/yzhao062/agents-see-users-say"
+      }
+    ],
     "abstract": "Before an LLM agent cancels a reservation or deletes a folder for a user, what stops it from acting on a false assumption: what its tools show, or what the user says? In this work, we study this gap with presupposition theory from linguistics: an agent may act only if each claim behind the act (e.g., one reservation fits the name) is seen to hold, answered by the user, or disclosed while the act can be undone. A simple bound shows that when lookups cannot tell one record from two, any agent acts without asking first as often with two records as with one. We then vary whether a search lists, counts, or omits a second match, and whether the user states a claim that a record refutes (e.g., \"It is empty\"). Under a role-only prompt, a count of a second record leaves most of 36 earlier agents acting on the one they see, whereas listing both stops most. When the user says a record such as a folder is empty, however, a count of its one item stops agents about as often as a listing, and stating the claim mostly cuts acting when it is false. The newest Claude and GPT models always open a counted second record, then never act. When we add a same-name, same-zip customer to a retail benchmark, a lookup returning that customer first led to wrong-account writes in about a quarter of conversations, and one that checks a street the user knows kept completion near the one-customer level. Safe writes therefore need lookups that list or check competing records, and evaluations that vary what tools show."
   },
   {
@@ -173,16 +178,20 @@
     "year": 2027,
     "links": [
       {
-        "type": "project",
-        "url": "https://grid-bench.github.io/"
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2610.22312"
       },
       {
         "type": "github",
         "url": "https://github.com/grid-bench/Grid-Bench"
       },
       {
-        "type": "arxiv",
-        "url": "https://arxiv.org/abs/2610.22312"
+        "type": "project",
+        "url": "https://grid-bench.github.io/"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/xzx34/Grid-Bench"
       }
     ],
     "abstract": "Grid-Bench evaluates whether large language models can predict how a discrete world changes. Each task provides an initial grid, explicit textual rules, and a history of events, and the model must output the entire final grid. The benchmark covers eight operation families across 2D, 3D, and 4D worlds, and a simulator reference checks every cell. Evaluating six large language models, we find that complete-state accuracy falls sharply as event histories lengthen. Models with similar exact-match accuracy can also differ in how many cells they get wrong."
@@ -200,6 +209,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/agent-risk"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/yzhao062/agent-risk-logs"
       }
     ],
     "abstract": "agent-risk assesses proposed changes to AI agents using existing logs. It separates episodes that agree with the log, stop under a declared valuation, or continue and need further evidence. Replay assumes unchanged components remain invariant and the agent does not anticipate the change. The framework gives conditions for exact replay, saved-state requirements, and, for independent episodes, bounds on the reruns a decision needs. In a bash sandbox, targeted reruns reached both retry-gate decisions. Given the existing log, this used half the agent calls of a live test sized post hoc."
@@ -214,16 +227,16 @@
     "year": 2026,
     "links": [
       {
+        "type": "paper",
+        "url": "https://openreview.net/forum?id=0SbD6GdfQZ"
+      },
+      {
         "type": "github",
         "url": "https://github.com/weiyang930/SynCo"
       },
       {
-        "type": "project",
+        "type": "huggingface",
         "url": "https://huggingface.co/datasets/weiyang930/SynCo"
-      },
-      {
-        "type": "paper",
-        "url": "https://openreview.net/forum?id=0SbD6GdfQZ"
       }
     ],
     "abstract": "SynCo jointly trains a Synthesizer that adapts training tasks to a Reasoner's evolving capabilities and a Reasoner that learns from those tasks. Multiple Reasoner rollouts supply outcome feedback to both agents. The framework is evaluated on mathematical reasoning benchmarks against a frozen-Synthesizer baseline."
@@ -370,6 +383,10 @@
     "links": [
       {
         "type": "github",
+        "url": "https://github.com/taco-group/DecAlign"
+      },
+      {
+        "type": "project",
         "url": "https://taco-group.github.io/DecAlign/"
       }
     ],
@@ -403,8 +420,16 @@
     "year": 2026,
     "links": [
       {
+        "type": "github",
+        "url": "https://github.com/SaFo-Lab/DoxBench"
+      },
+      {
         "type": "project",
         "url": "https://doxbench.github.io/"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/MomoUchi/DoxBench"
       },
       {
         "type": "impact",
@@ -460,6 +485,10 @@
       {
         "type": "github",
         "url": "https://github.com/llll121/mama-eval"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/liu1111121/MAMA-SPIRIT"
       }
     ],
     "abstract": "Graph topology is a fundamental determinant of memory leakage in multi-agent LLM systems, yet its effects remain poorly quantified. We introduce MAMA (Multi-Agent Memory Attack), a controlled evaluation framework for comparing topology-conditioned memory leakage in multi-agent LLM systems. MAMA operates on synthetic documents containing labeled Personally Identifiable Information (PII) entities, from which we generate sanitized task instructions. We execute a two-phase protocol: Engram (seeding private information into a target agent's memory) and Resonance (multi-round interaction where an attacker attempts extraction). Over 10 rounds, we measure leakage using a two-stage recovery criterion that combines exact-match extraction with LLM-based inference over the attacker's final output. We evaluate six canonical topologies (complete, circle, chain, tree, star, star-ring) across $n\\in\\{4,5,6\\}$, attacker-target placements, and base models. Results are consistent: denser connectivity, shorter attacker-target distance, and higher target centrality increase leakage; most leakage occurs in early rounds and then plateaus; model choice shifts absolute rates but preserves broad structural trends; spatiotemporal/location attributes leak more readily than identity credentials or regulated identifiers. We distill practical guidance for system design: favor sparse or hierarchical connectivity, maximize attacker-target separation, and restrict hub/shortcut pathways via topology-aware access control. Our code is available at https://github.com/llll121/mama-eval."
@@ -473,6 +502,10 @@
     "venue": "ICLR, 2026",
     "year": 2026,
     "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/TrustGen/TrustEval-toolkit"
+      },
       {
         "type": "project",
         "url": "https://trustgen.github.io"
@@ -496,6 +529,10 @@
       {
         "type": "github",
         "url": "https://github.com/PERSONA-bench/PERSONA/tree/Latest"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/PERSONABench/PERSONA-Bench"
       }
     ],
     "badges": [
@@ -529,6 +566,10 @@
       {
         "type": "github",
         "url": "https://github.com/USC-FORTIS/AD-AGENT"
+      },
+      {
+        "type": "project",
+        "url": "https://usc-fortis.github.io/AD-AGENT/"
       }
     ],
     "abstract": "Anomaly detection (AD) is essential in areas such as fraud detection, network monitoring, and scientific research. However, the diversity of data modalities and the increasing number of specialized AD libraries pose challenges for non-expert users who lack in-depth library-specific knowledge and advanced programming skills. To tackle this, we present AD-AGENT, an LLM-driven multi-agent framework that turns natural-language instructions into fully executable AD pipelines. AD-AGENT coordinates specialized agents for intent parsing, data preparation, library and model selection, documentation mining, and iterative code generation and debugging. Using a shared short-term workspace and a long-term cache, the agents integrate popular AD libraries like PyOD, PyGOD, and TSLib into a unified workflow. Experiments demonstrate that AD-AGENT produces reliable scripts and recommends competitive models across libraries. The system is open-sourced to support further research and practical applications in AD."
@@ -599,6 +640,10 @@
       {
         "type": "github",
         "url": "https://github.com/wyf23187/DyFlow"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/wyf23187/DyPlanner"
       }
     ],
     "abstract": "Agent systems based on large language models (LLMs) have shown great potential in complex reasoning tasks, but building efficient and generalizable workflows remains a major challenge. Most existing approaches rely on manually designed processes, which limits their adaptability across different tasks. To address these limitations, we propose DyFlow, a dynamic workflow generation framework that adaptively constructs and adjusts reasoning procedures based on task requirements and real-time intermediate feedback, thereby enhancing cross-task generalization. DyFlow consists of two core components: a designer and an executor. We systematically evaluate DyFlow across diverse domains, including social reasoning, biomedical tasks, mathematical problem solving, and code generation. Results demonstrate that DyFlow significantly outperforms existing baselines."
@@ -681,7 +726,12 @@
     "authors": "Bolin Shen, Eren Erman Ozguven, Yue Zhao, Guang Wang, Yiqun Xie, Yushun Dong.",
     "venue": "ACM SIGSPATIAL SpatialConnect Workshop, 2025",
     "year": 2025,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/LabRAI/Hurricane-Induced-Economic-Loss-Prediction"
+      }
+    ],
     "abstract": "Florida is particularly vulnerable to hurricanes, which frequently cause substantial economic losses. While prior studies have explored specific contributors to hurricane-induced damage, few have developed a unified framework capable of integrating a broader range of influencing factors to comprehensively assess the sources of economic loss. In this study, we propose a comprehensive modeling framework that categorizes contributing factors into three key components: (1) hurricane characteristics, (2) water-related environmental factors, and (3) socioeconomic factors of affected areas. By integrating multi-source data and aggregating all variables at the finer spatial granularity of the ZIP Code Tabulation Area (ZCTA) level, we employ machine learning models to predict economic loss, using insurance claims as indicators of incurred damage. Beyond accurate loss prediction, our approach facilitates a systematic assessment of the relative importance of each component, providing practical guidance for disaster mitigation, risk assessment, and the development of adaptive urban strategies in coastal and storm-exposed areas. Our code is now available at: https://github.com/LabRAI/Hurricane-Induced-Economic-Loss-Prediction"
   },
   {
@@ -713,6 +763,10 @@
       {
         "type": "github",
         "url": "https://github.com/USC-FORTIS/NLP-ADBench"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/kendx/NLP-ADBench"
       }
     ],
     "abstract": "Anomaly detection (AD) is an important machine learning task with applications in fraud detection, content moderation, and user behavior analysis. However, AD is relatively understudied in a natural language processing (NLP) context, limiting its effectiveness in detecting harmful content, phishing attempts, and spam reviews. We introduce NLP-ADBench, the most comprehensive NLP anomaly detection (NLP-AD) benchmark to date, which includes eight curated datasets and 19 state-of-the-art algorithms. These span 3 end-to-end methods and 16 two-step approaches that adapt classical, non-AD methods to language embeddings from BERT and OpenAI. Our empirical results show that no single model dominates across all datasets, indicating a need for automated model selection. Moreover, two-step methods with transformer-based embeddings consistently outperform specialized end-to-end approaches, with OpenAI embeddings outperforming those of BERT. We release NLP-ADBench at https://github.com/USC-FORTIS/NLP-ADBench, providing a unified framework for NLP-AD and supporting future investigations."
@@ -746,6 +800,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/pyod"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
       }
     ],
     "abstract": "Outlier detection (OD), also known as anomaly detection, is a critical machine learning (ML) task with applications in fraud detection, network intrusion detection, clickstream analysis, recommendation systems, and social network moderation. Among open-source libraries for outlier detection, the Python Outlier Detection (PyOD) library is the most widely adopted, with over 8,500 GitHub stars, 25 million downloads, and diverse industry usage. However, PyOD currently faces three limitations: (1) insufficient coverage of modern deep learning algorithms, (2) fragmented implementations across PyTorch and TensorFlow, and (3) no automated model selection, making it hard for non-experts. To address these issues, we present PyOD Version 2 (PyOD 2), which integrates 12 state-of-the-art deep learning models into a unified PyTorch framework and introduces a large language model (LLM)-based pipeline for automated OD model selection. These improvements simplify OD workflows, provide access to 45 algorithms, and deliver robust performance on various datasets. In this paper, we demonstrate how PyOD 2 streamlines the deployment and automation of OD models and sets a new standard in both research and industry. PyOD 2 is accessible at [https://github.com/yzhao062/pyod](https://github.com/yzhao062/pyod). This study aligns with the Web Mining and Content Analysis track, addressing topics such as the robustness of Web mining methods and the quality of algorithmically-generated Web data."
@@ -892,6 +950,10 @@
       {
         "type": "github",
         "url": "https://github.com/donghao51/MultiOOD"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/hdong51/MultiOOD"
       }
     ],
     "badges": [
@@ -930,6 +992,14 @@
       {
         "type": "github",
         "url": "https://github.com/HowieHwong/TrustLLM"
+      },
+      {
+        "type": "project",
+        "url": "https://trustllmbenchmark.github.io/TrustLLM-Website/"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/TrustLLM/TrustLLM-dataset"
       },
       {
         "type": "impact",
@@ -995,7 +1065,12 @@
     "authors": "Peng Xu†, Lin Zhang†, Xuanzhou Liu, Jiaqi Sun, Yue Zhao, Haiqin Yang, Bei Yu.",
     "venue": "ICML, 2023",
     "year": 2023,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/shipxu123/NAC"
+      }
+    ],
     "abstract": "Neural architecture search (NAS) for Graph neural networks (GNNs), called NAS-GNNs, has achieved significant performance over manually designed GNN architectures. However, these methods inherit issues from the conventional NAS methods, such as high computational cost and optimization difficulty. We derive a novel NAS-GNNs method, namely neural architecture coding (NAC), which holds a no-update scheme on GNNs and can efficiently compute in linear time. Empirical evaluations on multiple GNN benchmark datasets demonstrate state-of-the-art performance."
   },
   {
@@ -1058,7 +1133,16 @@
     "authors": "Zhiming Xu, Xiao Huang, Yue Zhao, Yushun Dong, Jundong Li",
     "venue": "PAKDD, 2022",
     "year": 2022,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/zhiming-xu/conad"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
+      }
+    ],
     "abstract": "Detecting anomalies on attributed networks has a wide spectrum of applications such as spammer detection and fraud detection. We study the novel problem of modeling and integrating human knowledge of different anomaly types for attributed network anomaly detection. We first model prior human knowledge through a novel data augmentation strategy, then integrate the modeled knowledge in a Siamese graph neural network encoder through a well-designed contrastive loss. Experiments on five real-world datasets demonstrate that the proposed framework outperforms the state-of-the-art anomaly detection algorithms."
   },
   {
@@ -1089,6 +1173,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/metaod"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
       }
     ],
     "abstract": "Given an unsupervised outlier detection task on a new dataset, how can we automatically select a good outlier detection algorithm and its hyperparameter(s)? We tackle the unsupervised outlier model selection (UOMS) problem and propose MetaOD, a principled, data-driven approach to UOMS based on meta-learning. MetaOD capitalizes on the performances of a large body of detection models on historical outlier detection benchmark datasets. Extensive experiments show that selecting a model by MetaOD significantly outperforms no model selection as well as other meta-learning techniques."
@@ -1121,6 +1209,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/SUOD"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
       }
     ],
     "abstract": "Outlier detection (OD) is a key machine learning task for identifying abnormal objects from general samples. Due to the lack of ground truth labels, practitioners often have to build a large number of unsupervised, heterogeneous models for further combination and analysis. We propose a modular acceleration system, called SUOD, focusing on three complementary acceleration aspects while maintaining performance accuracy. Extensive experiments on more than 20 benchmark datasets demonstrate SUOD's effectiveness."
@@ -1133,7 +1225,16 @@
     "authors": "Kwei-Herng Lai†, Daochen Zha†, Guanchu Wang, Junjie Xu, Yue Zhao, Devesh Kumar, Yile Chen, Purav Zumkhawaka, Minyang Wan, Diego Martinez, Xia Hu",
     "venue": "AAAI (Demo), 2021",
     "year": 2021,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/datamllab/tods"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
+      }
+    ],
     "abstract": "We present TODS, an automated Time Series Outlier Detection System for research and industrial applications. TODS is a highly modular system that supports easy pipeline construction with 70 primitives, including data processing, time series processing, feature analysis, detection algorithms, and a reinforcement module. TODS provides a Graphical User Interface (GUI) and a data-driven searcher to automatically discover the most suitable pipelines."
   },
   {
@@ -1164,7 +1265,12 @@
     "authors": "Changlin Wan, Dongya Jia, Yue Zhao, Wennan Chang, Sha Cao, Xiao Wang, Chi Zhang",
     "venue": "IEEE BIBM, 2020",
     "year": 2020,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/clwan/CIBS"
+      }
+    ],
     "abstract": "Single cell RNA-sequencing (scRNA-seq) technology enables comprehensive transcriptomic profiling of thousands of cells with distinct phenotypic and physiological states. We developed a novel data denoising and cell clustering approach, namely CIBS, to provide biologically explainable functional classification for scRNA-seq data. Application on two scRNA-seq datasets collected from cancer tumor micro-environment successfully identified subgroups of cancer cells with distinct expression patterns."
   },
   {
@@ -1175,7 +1281,12 @@
     "authors": "Meng-Chieh Lee, Yue Zhao, Aluna Wang, Pierre Jinghong Liang, Leman Akoglu, Vincent S. Tseng, Christos Faloutsos",
     "venue": "IEEE BigData, 2020",
     "year": 2020,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/mengchillee/AutoAudit"
+      }
+    ],
     "abstract": "How can we spot money laundering in large-scale graph-like accounting datasets? We propose a flexible system called AutoAudit with four major advantages: Smurfing Detection that spots nearly 100% of injected money laundering transactions, Attention Routing to the most suspicious part of time-evolving graphs, Insight Discovery identifying similar month-pair patterns, and Scalability ensuring linear scaling."
   },
   {
@@ -1186,7 +1297,16 @@
     "authors": "Zheng Li, Yue Zhao, Nicola Botta, Cezar Ionescu, Xiyang Hu",
     "venue": "IEEE ICDM, 2020",
     "year": 2020,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/winstonll/COPOD"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
+      }
+    ],
     "abstract": "Outlier detection refers to the identification of rare items that are deviant from the general data distribution. We present a novel outlier detection algorithm called COPOD, inspired by copulas for modeling multivariate data distribution. COPOD first constructs an empirical copula, and then uses it to predict tail probabilities of each given data point to determine its level of extremeness. COPOD is both parameter-free, highly interpretable, and computationally efficient."
   },
   {
@@ -1197,7 +1317,12 @@
     "authors": "Yue Zhao, Xuejian Wang, Cheng Cheng, Xueying Ding",
     "venue": "AAAI (Demo), 2020",
     "year": 2020,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/yzhao062/combo"
+      }
+    ],
     "abstract": "Model combination, often regarded as a key sub-field of ensemble learning, has been widely used in both academic research and industry applications. To facilitate this process, we propose and implement an easy-to-use Python toolkit, combo, to aggregate models and scores under various scenarios, including classification, clustering, and anomaly detection. In a nutshell, combo provides a unified and consistent way to combine both raw and pretrained models from popular machine learning libraries, e.g., scikit-learn, XGBoost, and LightGBM. With accessibility and robustness in mind, combo is designed with detailed documentation, interactive examples, continuous integration, code coverage, and maintainability check; it can be installed easily through Python Package Index (PyPI) or {https://github.com/yzhao062/combo}."
   },
   {
@@ -1219,7 +1344,16 @@
     "authors": "Yue Zhao, Xueying Ding, Jianing Yang, Haoping Bai",
     "venue": "AAAI Workshop, 2020",
     "year": 2020,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/yzhao062/SUOD"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
+      }
+    ],
     "abstract": "Outlier detection is a key field of machine learning for identifying abnormal data objects. Due to the high expense of acquiring ground truth, unsupervised models are often chosen in practice. To compensate for the unstable nature of unsupervised algorithms, practitioners from high-stakes fields like finance, health, and security, prefer to build a large number of models for further combination and analysis. However, this poses scalability challenges in high-dimensional large datasets. In this study, we propose a three-module acceleration framework called SUOD to expedite the training and prediction with a large number of unsupervised detection models. SUOD's Random Projection module can generate lower subspaces for high-dimensional datasets while reserving their distance relationship. Balanced Parallel Scheduling module can forecast the training and prediction cost of models with high confidence---so the task scheduler could assign nearly equal amount of taskload among workers for efficient parallelization. SUOD also comes with a Pseudo-supervised Approximation module, which can approximate fitted unsupervised models by lower time complexity supervised regressors for fast prediction on unseen data. It may be considered as an unsupervised model knowledge distillation process. Notably, all three modules are independent with great flexibility to \"mix and match\"; a combination of modules can be chosen based on use cases. Extensive experiments on more than 30 benchmark datasets have shown the efficacy of SUOD, and a comprehensive future development plan is also presented."
   },
   {
@@ -1230,7 +1364,12 @@
     "authors": "Zheng Li, Yue Zhao, Jialin Fu",
     "venue": "IEEE ICDMW, 2020",
     "year": 2020,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/winstonll/SynC"
+      }
+    ],
     "abstract": "We study a specific synthetic data generation task called downscaling, a procedure to infer high-resolution information from many low-resolution easy-to-collect sources, and propose SynC (Synthetic Data Generation via Gaussian Copula). For given low-resolution datasets, SynC fits Gaussian copula models to each dataset to correctly capture dependencies and marginal distributions, and then samples from the fitted models to obtain the desired high-resolution subsets."
   },
   {
@@ -1241,7 +1380,12 @@
     "authors": "Colin Wan, Zheng Li, Alicia Guo, Yue Zhao",
     "venue": "AAAI Workshop, 2020",
     "year": 2020,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/winstonll/SynC"
+      }
+    ],
     "abstract": "Synthetic population generation is the process of combining multiple socioeconomic and demographic datasets from different sources and/or granularity levels, and downscaling them to an individual level. Although it is a fundamental step for many data science tasks, an efficient and standard framework is absent. In this study, we propose a multi-stage framework called SynC (Synthetic Population via Gaussian Copula) to fill the gap. SynC first removes potential outliers in the data and then fits the filtered data with a Gaussian copula model to correctly capture dependencies and marginal distributions of sampled survey data. Finally, SynC leverages predictive models to merge datasets into one and then scales them accordingly to match the marginal constraints. We make three key contributions in this work: 1) propose a novel framework for generating individual level data from aggregated data sources by combining state-of-the-art machine learning and statistical techniques, 2) demonstrate its value as a feature engineering tool, as well as an alternative to data collection in situations where gathering is difficult through two real-world datasets, 3) release an easy-to-use framework implementation for reproducibility, and 4) ensure the methodology is scalable at the production level and can easily incorporate new data."
   },
   {
@@ -1252,7 +1396,16 @@
     "authors": "Yue Zhao, Zain Nasrullah, Maciej K. Hryniewicki, Zheng Li",
     "venue": "SDM, 2019",
     "year": 2019,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/yzhao062/LSCP"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
+      }
+    ],
     "abstract": "In unsupervised outlier ensembles, the absence of ground truth makes the combination of base outlier detectors a challenging task. We propose LSCP which addresses the issue by defining a local region around a test instance using the consensus of its nearest neighbors in randomly selected feature subspaces. The top-performing base detectors in this local region are selected and combined. Experimental results demonstrate that LSCP_AOM consistently outperforms baselines on the majority of twenty real-world datasets."
   },
   {
@@ -1263,7 +1416,12 @@
     "authors": "Zain Nasrullah, Yue Zhao",
     "venue": "IJCNN, 2019",
     "year": 2019,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/ZainNasrullah/music-artist-classification-crnn"
+      }
+    ],
     "abstract": "This paper revisits artist classification with deep convolutional and recurrent models and empirically explores the impacts of incorporating temporal structure in the feature representation. A Convolutional Recurrent Neural Network (CRNN) is applied to the artist20 music artist identification dataset. The best performing model achieves an average F1 score of 0.937 across three independent trials."
   },
   {
@@ -1274,7 +1432,16 @@
     "authors": "Yue Zhao, Maciej K. Hryniewicki",
     "venue": "KDD Workshop, 2018",
     "year": 2018,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/yzhao062/DCSO"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
+      }
+    ],
     "abstract": "Selecting and combining the outlier scores of different base detectors used within outlier ensembles can be quite challenging in the absence of ground truth. In this paper, an unsupervised outlier detector combination framework called DCSO is proposed, demonstrated and assessed for the dynamic selection of most competent base detectors, with an emphasis on data locality. The proposed DCSO framework first defines the local region of a test instance by its k nearest neighbors and then identifies the top-performing base detectors within the local region. Experimental results on ten benchmark datasets demonstrate that DCSO provides consistent performance improvement over existing static combination approaches in mining outlying objects. To facilitate interpretability and reliability of the proposed method, DCSO is analyzed using both theoretical frameworks and visualization techniques, and presented alongside empirical parameter setting instructions that can be used to improve the overall performance."
   },
   {
@@ -1296,7 +1463,16 @@
     "authors": "Yue Zhao, Maciej K. Hryniewicki",
     "venue": "IJCNN, 2018",
     "year": 2018,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/yzhao062/XGBOD"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
+      }
+    ],
     "abstract": "A new semi-supervised ensemble algorithm called XGBOD (Extreme Gradient Boosting Outlier Detection) is proposed for the enhanced detection of outliers. The proposed framework combines the strengths of both supervised and unsupervised machine learning methods by creating a hybrid approach. XGBOD uses multiple unsupervised outlier mining algorithms to extract useful representations that augment the predictive capabilities of an embedded supervised classifier."
   },
   {
@@ -1318,7 +1494,12 @@
     "authors": "Yuehan Qin, Li Li, Defu Cao, Tiankai Yang, Jiate Li, Yue Zhao",
     "venue": "IEEE Transactions on Neural Networks and Learning Systems, 2026",
     "year": 2026,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/yqin43/M3OOD"
+      }
+    ],
     "abstract": "Out-of-distribution (OOD) robustness is a critical challenge for modern machine learning systems, particularly as they increasingly operate in multimodal settings involving inputs like video, audio, and sensor data. Currently, many OOD detection methods have been proposed, each with different designs targeting various distribution shifts. A single OOD detector may not prevail across all the scenarios; therefore, how can we automatically select an ideal OOD detection model for different distribution shifts? Due to the inherent unsupervised nature of the OOD detection task, it is difficult to predict model performance and find a universally Best model. Also, systematically comparing models on the new unseen data is costly or even impractical. To address this challenge, we introduce M3OOD, a meta-learning-based framework for OOD detector selection in multimodal settings. Meta learning offers a solution by learning from historical model behaviors, enabling rapid adaptation to new data distribution shifts with minimal supervision. Our approach combines multimodal embeddings with handcrafted meta-features that capture distributional and cross-modal characteristics to represent datasets. By leveraging historical performance across diverse multimodal benchmarks, M3OOD can recommend suitable detectors for a new data distribution shift. Experimental evaluation demonstrates that M3OOD consistently outperforms 10 competitive baselines across 12 test scenarios with minimal computational overhead.",
     "sort_date": "2026-11-04"
   },
@@ -1341,7 +1522,12 @@
     "authors": "Yuehan Qin, Shawn Li, Yi Nian, Xinyan Velocity Yu, Yue Zhao, Xuezhe Ma.",
     "venue": "Transactions on Machine Learning Research (TMLR), 2026",
     "year": 2026,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/yqin43/premise-verification"
+      }
+    ],
     "abstract": "Large language models (LLMs) have shown substantial capacity for generating fluent, contextually appropriate responses. However, they can produce hallucinated outputs, especially when a user query includes one or more false premises-claims that contradict established facts. Such premises can mislead LLMs into offering fabricated or misleading details. Existing approaches include pretraining, fine-tuning, and inference-time techniques that often rely on access to logits or address hallucinations after they occur. These methods tend to be computationally expensive, require extensive training data, or lack proactive mechanisms to prevent hallucination before generation, limiting their efficiency in real-time applications. We propose a retrieval-based framework that identifies and addresses false premises before generation. Our method first transforms a user's query into a logical representation, then applies retrieval-augmented generation (RAG) to assess the validity of each premise using factual sources. Finally, we incorporate the verification results into the LLM's prompt to maintain factual consistency in the final output. Experiments show that this approach effectively reduces hallucinations, improves factual accuracy, and does not require access to model logits or large-scale fine-tuning."
   },
   {
@@ -1352,7 +1538,12 @@
     "authors": "Haoyan Xu, Kay Liu, Zhengtao Yao, Philip S. Yu, Mengyuan Li, Kaize Ding, Yue Zhao",
     "venue": "Transactions on Machine Learning Research (TMLR), 2025",
     "year": 2025,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/zhengtaoyao/lego"
+      }
+    ],
     "abstract": "How can we train graph-based models to recognize unseen classes while keeping labeling costs low? We propose LEGO-Learn (Label-Efficient Graph Open-set Learning), a novel framework that tackles open-set node classification on graphs within a given label budget by selecting the most informative ID nodes. Experimental results on four real-world datasets demonstrate that LEGO-Learn significantly outperforms leading methods."
   },
   {
@@ -1379,7 +1570,16 @@
     "authors": "Ling Yang†, Zhilong Zhang†, Yang Song, Shenda Hong, Runsheng Xu, Yue Zhao, Wentao Zhang, Bin Cui, Ming-Hsuan Yang.",
     "venue": "ACM Computing Surveys, 2023",
     "year": 2023,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#recent-institutional-impact"
+      }
+    ],
     "badges": [
       {
         "text": "3000+ citations",
@@ -1396,7 +1596,12 @@
     "authors": "Martin Q. Ma†, Yue Zhao†, Xiaorong Zhang, Leman Akoglu.",
     "venue": "ACM SIGKDD Explorations Newsletter, 2023",
     "year": 2023,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/yzhao062/UOMS"
+      }
+    ],
     "abstract": "Given an unsupervised outlier detection task, how should one select a detection algorithm and associated hyperparameter values? We first survey internal model evaluation strategies, then investigate their effectiveness empirically. Our study reports a striking finding that none of the existing and adapted strategies would be practically useful. Our survey stresses the importance of and the standing need for effective unsupervised outlier model selection."
   },
   {
@@ -1411,6 +1616,10 @@
       {
         "type": "github",
         "url": "https://tdcommons.ai/"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#tdc-impact"
       }
     ],
     "abstract": "Artificial intelligence (AI) is poised to advance therapeutic science. Therapeutics Data Commons is an initiative to access and evaluate AI capability across therapeutic modalities and stages of discovery, establishing the foundation of which AI methods are most suitable and why."
@@ -1427,6 +1636,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/pyod/blob/master/examples/ecod_example.py"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#pyod-impact"
       }
     ],
     "abstract": "Outlier detection refers to the identification of data points that deviate from a general data distribution. Existing unsupervised approaches often suffer from high computational cost, complex hyperparameter tuning, and limited interpretability, especially when working with large, high-dimensional datasets. To address these issues, we present a simple yet effective algorithm called ECOD (Empirical-Cumulative-distribution-based Outlier Detection), which is inspired by the fact that outliers are often the \"rare events\" that appear in the tails of a distribution. In a nutshell, ECOD first estimates the underlying distribution of the input data in a nonparametric fashion by computing the empirical cumulative distribution per dimension of the data. ECOD then uses these empirical distributions to estimate tail probabilities per dimension for each data point. Finally, ECOD computes an outlier score of each data point by aggregating estimated tail probabilities across dimensions. Our contributions are as follows: (1) we propose a novel outlier detection method called ECOD, which is both parameter-free and easy to interpret; (2) we perform extensive experiments on 30 benchmark datasets, where we find that ECOD outperforms 11 state-of-the-art baselines in terms of accuracy, efficiency, and scalability; and (3) we release an easy-to-use and scalable (with distributed support) Python implementation for accessibility and reproducibility."
@@ -1463,6 +1676,10 @@
       {
         "type": "github",
         "url": "https://github.com/kingofspace0wzz/WeClawArena"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/kingofspace0wzz/WeClawArena"
       }
     ],
     "abstract": "Recent advances in persistent personal-agent frameworks are making human-centered agent networks realistic deployment targets: each user can be served by an AI agent that acts on the user's behalf, maintains state, and communicates with other agents through social and task relations. In these networks, everyday tool use becomes multi-party owned-agent collaboration over personal workspaces, where files, records, tools, and policies are not directly visible across owners. Existing agent benchmarks study tool use and collaboration, but they do not provide an end-to-end sandbox for verifiable cross-user agent collaboration with realistic user digital workspaces or test how harmful actions can travel through the human-centered agent network. We introduce WeClawArena, an auditable benchmark and runtime sandbox for multi-party owned-agent collaboration over personal workspaces. WeClawArena targets collaborative tool-use tasks in which personal workspaces serve as both operational tools and personal constraints. The benchmark contains 124 base tasks across six cross-user task domains and expands them into 620 scenario variants, with one benign control and four attack-vector variants per base task. The sandbox records peer messages, tool calls, resource operations, governed decisions, and final workspace states. WeClawArena reports utility and attack success rate separately and audits attack success from bounded runtime evidence, supporting diagnosis of task breakdown, privacy leakage, poisoned evidence, and invalid authority paths.",
@@ -1478,12 +1695,16 @@
     "year": 2026,
     "links": [
       {
+        "type": "github",
+        "url": "https://github.com/xzx34/SocialMaze"
+      },
+      {
         "type": "project",
         "url": "https://xzx34.github.io/socialmaze/"
       },
       {
-        "type": "github",
-        "url": "https://github.com/xzx34/SocialMaze"
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/xzx34/SocialMaze"
       }
     ],
     "sort_date": "2026-10-24",
@@ -1556,12 +1777,20 @@
     "year": 2027,
     "links": [
       {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2609.32600"
+      },
+      {
         "type": "github",
         "url": "https://github.com/kingofspace0wzz/cua-swe"
       },
       {
-        "type": "arxiv",
-        "url": "https://arxiv.org/abs/2609.32600"
+        "type": "project",
+        "url": "https://zelongxueric.github.io/cua-swe-website/"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/kingofspace0wzz/CUA-SWE"
       }
     ],
     "abstract": "CUA-SWE benchmarks software engineering agents that edit code and use running visual interfaces in the same task. Its 105 tasks span web, game, mobile, and DevOps domains, with independent task-specific tests for requested behavior and preservation of existing functionality."
@@ -1596,6 +1825,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/catchbench"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#agent-auditing-impact"
       }
     ],
     "abstract": "When can an agent failure be caught? An audit is usually limited by the record rather than by the method. CatchBench puts one auditor's question to three information states: the declared configuration before a run (PRE), a growing prefix of its trace (LIVE), and the finished trace (POST). Seven task contracts carry their own labels and metrics rather than one leaderboard; four are evidential and three are Gold-derived mechanism diagnostics. The release scores 72 entrants, from rule scanners and structural models to eleven LLM judges across nine model families, over 1187 declared configurations and 1162 recorded runs. Most of the arena does not order: 47 of 118 pre-declared contrasts separate, and the rest are published unresolved rather than ranked. Every ordering regenerates from released predictions with no model call."
@@ -1608,7 +1841,12 @@
     "authors": "Shawn Li, Wei Yang, Jike Zhong, Jiate Li, Jiawei Yang, You Qin, Ryan Rossi, Franck Dernoncourt, Roger Zimmermann, Yue Wang, Zhengzhong Tu, Vicente Ordonez, Mohit Bansal, and Yue Zhao",
     "venue": "arXiv preprint",
     "year": 2026,
-    "links": [],
+    "links": [
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/ShawnLi02/JigShape-Train"
+      }
+    ],
     "abstract": "Jigsaw puzzle solving requires jointly reasoning about visual content and geometric constraints, yet existing benchmarks use rectangular cuts that create ambiguous ground truth in texture-repeated regions. We introduce JigShape, a benchmark with tab-and-blank interlocking pieces where geometric constraints provide strong local compatibility requirements that, combined with visual content, yield unambiguous ground truth. Across 95K instances at four grid densities (4x4 to 16x16), we find that zero-shot VLMs largely lack geometric reasoning: only one of five frontier models (GPT-5.5) exceeds random baseline on 4x4 puzzles, while all others perform at chance level. While supervised fine-tuning achieves >97% on 4x4, all models collapse on larger grids: GPT-5.5 drops from 70% to near-random on 8x8, and even fine-tuned models fall below 5% on 12x12. This \"scaling cliff\" suggests current architectures cannot maintain consistent constraint satisfaction as the number of pieces increases. JigShape establishes scalable geometric reasoning as an open challenge for vision-language models."
   },
   {
@@ -1641,7 +1879,7 @@
         "url": "https://github.com/LabRAI/SkillCenter"
       },
       {
-        "type": "project",
+        "type": "huggingface",
         "url": "https://huggingface.co/datasets/Tommysha/skillcenter-bundles"
       }
     ],
@@ -1670,6 +1908,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/grade"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#agent-auditing-impact"
       }
     ],
     "abstract": "Traces record what LLM agents did, leaving implicit what each step relied on. GRADE holds both in one graph; six published graph views are its projections. Execution edges come free; each costly dependency edge is graded as observed in the trace, declared by added logging, or inferred under an assumption, a schema we test one grade at a time. We recover the dependency layer from six tool-use, coding, and web corpora and measure its failure-prediction gain over run size. First, over a linear run-size baseline, it improves prediction on three corpora, but the gain depends on the learner and task sampling. On held-out corpora the layer stays above chance where run size does not, under one learner, with the same task-sampling caveat. Second, structure can pass for signal it does not carry: a layer inferred under full history restates run size. Within a corpus, a preregistered test does not separate the recovered layer from a degree-matched counterfeit that rewires each step's dependencies but keeps their number. The recovered layer's largest transfer lead over it reverses when the held-out corpus's task family is withheld. Before crediting structure, grade each edge, keep a run-size baseline, and score degree-matched attachment controls."
@@ -1773,12 +2015,20 @@
     "year": 2026,
     "links": [
       {
+        "type": "github",
+        "url": "https://github.com/actava-ai/chi-bench"
+      },
+      {
         "type": "project",
         "url": "https://actava.ai/benchmarks"
       },
       {
-        "type": "github",
-        "url": "https://github.com/actava-ai/chi-bench"
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/actava/chi-bench"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#recent-institutional-impact"
       }
     ],
     "abstract": "End-to-end automation of realistic healthcare operations stresses three capabilities underrepresented in current benchmarks: policy density, decisions must be grounded in a large library of medical, insurance, and operational rules; multi-role composition, a single task requires the agent to play multiple roles with handoffs; and multilateral interaction, intermediate workflow steps are multi-turn dialogs, such as peer-to-peer review and patient outreach. We introduce $\\chi$-Bench, a benchmark of long-horizon healthcare workflows across three domains: provider prior authorization, payer utilization management, and care management. Each task hands the agent a clinical case in a high-fidelity simulator of 20 healthcare apps exposed via 87 MCP tools, which it must drive to a terminal status through tool calls and writing the role's artifacts, guided by a 1,290+ document managed-care operations handbook skill. Across 30 agent harness/models configurations, the best agent resolves only 28.0% of tasks, no agent clears 20% on strict pass^3, and executing all tasks in a single session slumps the performance to 3.8%. These results raise the hypothesis that similar gaps are likely to surface in other policy-dense, role-composed, irreversible enterprise domains."
@@ -1799,6 +2049,10 @@
       {
         "type": "project",
         "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#agent-auditing-impact"
       }
     ],
     "abstract": "Large language model agents increasingly operate through an intermediate skill layer that mediates between user intent and concrete task execution. This layer is widely treated as an organizational abstraction, but we argue it is also a privilege boundary that current models routinely exceed. We present FORTIS, a benchmark that evaluates over-privilege in agent skills across two stages: whether a model selects the minimally sufficient skill from a large overlapping library, and whether it executes that skill without expanding into broader tools or actions than the skill permits. Across ten frontier models and three domains, we find that over-privileged behavior is the norm rather than the exception. Models consistently reach for higher-privilege skills and tools than the task requires, failing at both stages at rates that remain high even for the strongest available models. Failure is especially severe under the ordinary conditions of real user interaction: incomplete specification, convenience framing, and proximity to skill boundaries. None of these requires adversarial construction. The results indicate that the skill layer, far from containing agent behavior, is itself a primary source of privilege escalation in current systems."
@@ -1815,6 +2069,14 @@
       {
         "type": "github",
         "url": "https://github.com/EndlessCG/medexagent"
+      },
+      {
+        "type": "project",
+        "url": "https://endlesscg.github.io/medexagent/"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/medagent/MedExAgent-8B"
       }
     ],
     "abstract": "Real-world clinical diagnosis is a complex process in which the doctor is required to obtain information from both interaction with the patient and conducting medical exams. Additionally, the doctor needs to adapt to different patient personas, as well as noisy and incomplete information that can happen at any time during the process. However, existing benchmarks for medical LLMs and methods for automatic diagnosis largely simplify this process by reducing it to single-turn question answering, noise-free conversations, or sequential exam making, etc., ignoring the interactive and uncertain nature of clinical diagnosis. In this paper, we aim to address this gap by formalizing clinical diagnosis as a Partially Observable Markov Decision Process (POMDP) with three action types: questioning the patient, ordering medical exams as tool calls, and issuing a diagnosis. We also introduce a systematic noise model comprising seven patient noise types and three exam noise types. Using our proposed environment, we train an effective diagnosis agent, MedExAgent, through a two-stage pipeline that first performs supervised finetuning on synthetic conversations structured after the Calgary-Cambridge model for clinical interviews, and then applies DAPO to optimize a composite reward capturing diagnostic accuracy, tool call quality, and exam cost including financial cost and patient discomfort. Through extensive experiments and ablation studies, we demonstrate that MedExAgent achieves diagnostic performance comparable to larger models while maintaining cost-efficient examination strategies."
@@ -1844,7 +2106,12 @@
     "authors": "Tiankai Yang, Yi Nian, Xinyuan Li, Ruiyao Xu, Henry Peng Zou, Kaize Ding, Xiyang Hu, Yan Liu, Yue Zhao",
     "venue": "NeurIPS, 2026",
     "year": 2026,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/RaymondY/Cat-DPO"
+      }
+    ],
     "abstract": "Aligning large language models with human preferences must balance two competing goals: responding helpfully to legitimate requests and reliably refusing harmful ones. Most preference-based safety alignment methods collapse safety into a single scalar that is applied uniformly to every preference pair. The result is a model that looks safe on average but stays relatively unsafe on a minority of harm categories. We cast safety alignment as a per-category constrained optimization problem and derive Cat-DPO, a direct-preference-optimization algorithm with a separate adaptive safety margin for each harm category. The margin tightens when the model still produces unsafe responses on a category and relaxes once the model catches up, so the training signal tracks each category's current difficulty rather than averaging under one global rate. Across two LLM backbones and six preference-learning baselines, Cat-DPO improves aggregate helpfulness and harmlessness and compresses per-category safety variance and the best-to-worst gap, offering a drop-in per-category refinement of direct preference safety alignment."
   },
   {
@@ -1861,6 +2128,10 @@
       {
         "type": "arxiv",
         "url": "https://arxiv.org/abs/2604.05485"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#agent-auditing-impact"
       }
     ],
     "abstract": "LLM agents call tools, query databases, delegate tasks, and trigger external side effects. Once an agent system can act in the world, the question is no longer only whether harmful actions can be prevented -- it is whether those actions remain answerable after deployment. We distinguish accountability (the ability to determine compliance and assign responsibility), auditability (the system property that makes accountability possible), and auditing (the process of reconstructing behavior from trustworthy evidence). Our claim is direct: no agent system can be accountable without auditability. To make this operational, we define five dimensions of agent auditability, i.e., action recoverability, lifecycle coverage, policy checkability, responsibility attribution, and evidence integrity, and identify three mechanism classes (detect, enforce, recover) whose temporal information-and-intervention constraints explain why, in practice, no single approach suffices. We support the position with layered evidence rather than a single benchmark: lower-bound ecosystem measurements suggest that even basic security prerequisites for auditability are widely unmet (617 security findings across six prominent open-source projects); runtime feasibility results show that pre-execution mediation with tamper-evident records adds only 8.3 ms median overhead; and controlled recovery experiments show that responsibility-relevant information can be partially recovered even when conventional logs are missing. We propose an Auditability Card for agent systems and identify six open research problems organized by mechanism class."
@@ -1888,6 +2159,10 @@
       {
         "type": "github",
         "url": "https://github.com/Justin0504/Aegis"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#agent-auditing-impact"
       }
     ],
     "abstract": "AI agents increasingly act through external tools: they query databases, execute shell commands, read and write files, and send network requests. Yet in most current agent stacks, model-generated tool calls are handed to the execution layer with no framework-agnostic control point in between. Post-execution observability can record these actions, but it cannot stop them before side effects occur. We present AEGIS, a pre-execution firewall and audit layer for AI agents. AEGIS interposes on the tool-execution path and applies a three-stage pipeline: (i) deep string extraction from tool arguments, (ii) content-first risk scanning, and (iii) composable policy validation. High-risk calls can be held for human approval, and all decisions are recorded in a tamper-evident audit trail based on Ed25519 signatures and SHA-256 hash chaining. In the current implementation, AEGIS supports 14 agent frameworks across Python, JavaScript, and Go with lightweight integration. On a curated suite of 48 attackinstances, AEGIS blocks all attacks in the suite before execution; on 500 benign tool calls, it yields a 1.2% false positive rate; and across 1,000 consecutive interceptions, it adds 8.3 ms median latency. The live demo will show end-to-end interception of benign, malicious, and human-escalated tool calls, allowing attendees to observe real-time blocking, approval workflows, and audit-trail generation. These results suggest that pre-execution mediation for AI agents can be practical, low-overhead, and directly deployable."
@@ -1904,6 +2179,14 @@
       {
         "type": "github",
         "url": "https://github.com/HeadyZhang/agent-audit"
+      },
+      {
+        "type": "project",
+        "url": "https://headyzhang.github.io/agent-audit/"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#agent-auditing-impact"
       }
     ],
     "abstract": "What should a developer inspect before deploying an LLM agent: the model, the tool code, the deployment configuration, or all three? In practice, many security failures in agent systems arise not from model weights alone, but from the surrounding software stack: tool functions that pass untrusted inputs to dangerous operations, exposed credentials in deployment artifacts, and over-privileged Model Context Protocol (MCP) configurations. We present Agent Audit, a security analysis system for LLM agent applications. Agent Audit analyzes Python agent code and deployment artifacts through an agent-aware pipeline that combines dataflow analysis, credential detection, structured configuration parsing, and privilege-risk checks. The system reports findings in terminal, JSON, and SARIF formats, enabling direct integration with local development workflows and CI/CD pipelines. On a benchmark of 22 samples with 42 annotated vulnerabilities, Agent Audit detects 40 vulnerabilities with 6 false positives, substantially improving recall over common SAST baselines while maintaining sub-second scan times."
@@ -1941,6 +2224,10 @@
       {
         "type": "github",
         "url": "https://github.com/charlieqi02/RAG-Knowledge-Extraction-Attack-and-Defense-Benchmark"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/charlieqi02/Extraction-Attack-Datasets"
       }
     ],
     "badges": [
@@ -2016,7 +2303,12 @@
     "authors": "Yi Nian, Haosen Cao, Shenzhe Zhu, Henry Peng Zou, Qingqing Luan, Yudi Zhang, Yue Zhao",
     "venue": "arXiv preprint",
     "year": 2026,
-    "links": [],
+    "links": [
+      {
+        "type": "impact",
+        "url": "opensource.html#agent-auditing-impact"
+      }
+    ],
     "abstract": "When a multi-agent system produces an incorrect or harmful answer, who is accountable if execution logs and agent identifiers are unavailable? Multi-agent language systems increasingly rely on structured interactions such as delegation and iterative refinement, yet the final output often obscures the underlying interaction topology and agent contributions. We introduce IET (Implicit Execution Tracing), a metadata-independent framework that enables token-level attribution directly from generated text and a simple mechanism for interaction topology reconstruction. During generation, agent-specific keyed signals are embedded into the token distribution, transforming the text into a self-describing execution trace detectable only with a secret key. At detection time, a transition-aware scoring method identifies agent handover points and reconstructs the interaction graph. Experiments show that IET recovers agent segments and coordination structure with high accuracy while preserving generation quality, enabling privacy-preserving auditing for multi-agent language systems."
   },
   {
@@ -2098,7 +2390,12 @@
     "authors": "Haoyan Xu, Ruizhi Qian, Zhengtao Yao, Ziyi Liu, Li Li, Yuqi Li, Yanshu Li, Wenqing Zheng, Daniele Rosa, Daniel Barcklow, Senthil Kumar, Jieyu Zhao, Yue Zhao",
     "venue": "arXiv preprint",
     "year": 2025,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/Flanders1914/TAG_AD"
+      }
+    ],
     "abstract": "Anomaly detection on attributed graphs plays an essential role in applications such as fraud detection, intrusion monitoring, and misinformation analysis. However, text-attributed graphs (TAGs), in which node information is expressed in natural language, remain underexplored, largely due to the absence of standardized benchmark datasets. In this work, we introduce TAG-AD, a comprehensive benchmark for anomaly node detection on TAGs. TAG-AD leverages large language models (LLMs) to generate realistic anomalous node texts directly in the raw text space, producing anomalies that are semantically coherent yet contextually inconsistent and thus more reflective of real-world irregularities. In addition, TAG-AD incorporates multiple other anomaly types, enabling thorough and reproducible evaluation of graph anomaly detection (GAD) methods. With these datasets, we further benchmark existing unsupervised GNN-based GAD methods as well as zero-shot LLMs for GAD. As part of our zero-shot detection setup, we propose a retrieval-augmented generation (RAG)-assisted, LLM-based zero-shot anomaly detection framework. The framework mitigates reliance on brittle, hand-crafted prompts by constructing a global anomaly knowledge base and distilling it into reusable analysis frameworks. Our experimental results reveal a clear division of strengths: LLMs are particularly effective at detecting contextual anomalies, whereas GNN-based methods remain superior for structural anomaly detection. Moreover, RAG-assisted prompting achieves performance comparable to human-designed prompts while eliminating manual prompt engineering, underscoring the practical value of our RAG-assisted zero-shot LLM anomaly detection framework."
   },
   {
@@ -2149,7 +2446,16 @@
     "authors": "Kay Liu, Yuwei Han, Haoyan Xu, Henry Peng Zou, Yue Zhao, Philip S. Yu",
     "venue": "arXiv preprint",
     "year": 2025,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/kayzliu/tagfn"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/kayzliu/TAGFN"
+      }
+    ],
     "abstract": "Large Language Models (LLMs) have recently revolutionized machine learning on text-attributed graphs, but the application of LLMs to graph outlier detection, particularly in the context of fake news detection, remains significantly underexplored. One of the key challenges is the scarcity of large-scale, realistic, and well-annotated datasets that can serve as reliable benchmarks for outlier detection. To bridge this gap, we introduce TAGFN, a large-scale, real-world text-attributed graph dataset for outlier detection, specifically fake news detection. TAGFN enables rigorous evaluation of both traditional and LLM-based graph outlier detection methods. Furthermore, it facilitates the development of misinformation detection capabilities in LLMs through fine-tuning. We anticipate that TAGFN will be a valuable resource for the community, fostering progress in robust graph-based outlier detection and trustworthy AI. The dataset is publicly available at https://huggingface.co/datasets/kayzliu/TAGFN and our code is available at https://github.com/kayzliu/tagfn."
   },
   {
@@ -2160,7 +2466,12 @@
     "authors": "Yuexing Hao, Yue Huang, Haoran Zhang, Chenyang Zhao, Zhenwen Liang, Paul Pu Liang, Yue Zhao, Lichao Sun, Saleh Kalantari, Xiangliang Zhang, Marzyeh Ghassemi",
     "venue": "arXiv preprint",
     "year": 2025,
-    "links": [],
+    "links": [
+      {
+        "type": "project",
+        "url": "https://mit-calc.csail.mit.edu/"
+      }
+    ],
     "abstract": "Cutting-edge research in Artificial Intelligence (AI) requires considerable resources, including Graphics Processing Units (GPUs), data, and human resources. In this paper, we evaluate of the relationship between these resources and the scientific advancement of foundation models (FM). We reviewed 6517 FM papers published between 2022 to 2024, and surveyed 229 first-authors to the impact of computing resources on scientific output. We find that increased computing is correlated with national funding allocations and citations, but our findings don't observe the strong correlations with research environment (academic or industrial), domain, or study methodology. We advise that individuals and institutions focus on creating shared and affordable computing opportunities to lower the entry barrier for under-resourced researchers. These steps can help expand participation in FM research, foster diversity of ideas and contributors, and sustain innovation and progress in AI. The data will be available at: https://mit-calc.csail.mit.edu/"
   },
   {
