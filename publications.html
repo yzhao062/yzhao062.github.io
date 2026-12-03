@@ -83,9 +83,11 @@
     .pub-page > hr { display: none; }
 
     /* an entry reads title first (a bold link), then authors in secondary grey with the page owner in ink,
-       then the venue; conference and journal entries get air between them, the single-line preprints stay tight */
+       then the venue; conference, workshop, and journal entries get air between them, the single-line preprints stay tight */
     .pub-page #conference-papers-list > li,
     .pub-page #conference-papers-older-list > li,
+    .pub-page #workshop-papers-list > li,
+    .pub-page #workshop-papers-older-list > li,
     .pub-page #journal-papers-list > li,
     .pub-page #journal-papers-older-list > li { color: #555; margin-bottom: 0.55rem; }
     .author-self { color: #222; font-weight: 700; border-bottom: 1px solid rgba(153, 0, 0, 0.35); padding-bottom: 1px; }
@@ -467,54 +469,9 @@
                         </div>
                     </details>
                     <hr>
-                    <h2 id="conference-papers">Conference and Workshop Papers</h2>
+                    <h2 id="conference-papers">Conference Papers</h2>
                     <ul class="vert" id="conference-papers-list">
                         <!-- PRERENDER:publications-conference-recent START -->
-                        <li class="prerendered-publication" data-publication-id="workshop-frontierpro-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://openreview.net/forum?id=caZWUQGPpt"><span itemprop="name">FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across Digital and Physical Worlds</span></a></strong>.<br>
-                            <span itemprop="author">Prince Zizhuang Wang, Yingtao Luo, Zelong Xu, Yuding Wang, Chenhao Liang, Defu Cao, Chaorui Yao, Xueying Ding, Xiaolin Zhou, Aojie Yuan, Haiyue Zhang, Yifu Lu, Yuhang Yao, Yiyue Qian, <span class="author-self">Yue Zhao</span>, Xiyang Hu, Shuli Jiang.</span><br>
-                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
-                        </li>
-                        <li class="prerendered-publication" data-publication-id="workshop-liveworldbench-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://openreview.net/forum?id=0Sfux07F6y"><span itemprop="name">LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?</span></a></strong>.<br>
-                            <span itemprop="author">Prince Zizhuang Wang, Yuding Wang, Yingtao Luo, Zelong Xu, Aojie Yuan, Xiaolin Zhou, Xueying Ding, Chenhao Liang, Haiyue Zhang, Chaorui Yao, Defu Cao, Yifu Lu, Yuhang Yao, Yiyue Qian, <span class="author-self">Yue Zhao</span>, Xiyang Hu, Shuli Jiang.</span><br>
-                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
-                        </li>
-                        <li class="prerendered-publication" data-publication-id="workshop-final-state-sufficiency-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://openreview.net/forum?id=JPX8O8I3af"><span itemprop="name">Testing Final-State Sufficiency in Multimodal Graph Reasoning</span></a></strong>.<br>
-                            <span itemprop="author">Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, <span class="author-self">Yue Zhao</span>.</span><br>
-                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
-                        </li>
-                        <li class="prerendered-publication" data-publication-id="workshop-recursive-self-improvement-agenticse" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://openreview.net/forum?id=rPgWlvf9X7"><span itemprop="name">Auditing Recursive Self-Improvement from Its Own Records</span></a></strong>.<br>
-                            <span itemprop="author"><span class="author-self">Yue Zhao</span>, Defu Cao, Mengyuan Li, Xiongye Xiao, Hua Wei, Xiyang Hu.</span><br>
-                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Agentic Software Engineering (AgenticSE)</span>
-                        </li>
-                        <li class="prerendered-publication" data-publication-id="workshop-grid-bench-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://openreview.net/forum?id=rPR9mcfI5Q"><span itemprop="name">Grid-Bench: Evaluating Spatial State Prediction in LLMs</span></a></strong>.<br>
-                            <span itemprop="author">Zixiang Xu, Zirui Song, Wanrong Zheng, Chiyu Zhang, Yue Huang, Yuyang Peng, Kexin Zhang, Jinkun Chen, Xiuying Chen, Xiangliang Zhang, Yan Liu, Laurent Itti, Frank Shyu, Xiaoqiang Luo, Sandeep Pandey, Xi Liu, Luke Simon, Xiyang Hu, <span class="author-self">Yue Zhao</span>.</span><br>
-                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
-                        </li>
-                        <li class="prerendered-publication" data-publication-id="workshop-cua-swe-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://openreview.net/forum?id=Sg2zOYL6WR"><span itemprop="name">CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering</span></a></strong>.<br>
-                            <span itemprop="author">Prince Zizhuang Wang<sup>&dagger;</sup>, Chenhao Liang<sup>&dagger;</sup>, Zelong Xu<sup>&dagger;</sup>, Aojie Yuan<sup>&dagger;</sup>, Xiaolin Zhou<sup>&dagger;</sup>, Haiyue Zhang, <span class="author-self">Yue Zhao</span>, Xiyang Hu, Shuli Jiang.</span><br>
-                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
-                        </li>
-                        <li class="prerendered-publication" data-publication-id="workshop-saed-net-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://openreview.net/forum?id=ixU7x2HI1q"><span itemprop="name">SAED-Net: Learning Spatial Dynamics through Amplitude–Phase Factorization for Weather Forecasting</span></a></strong>.<br>
-                            <span itemprop="author">Shixuan Li, Wei Yang, Yuehan Qin, Peiyu Zhang, Xiongye Xiao, Defu Cao, Xiaole Zhang, <span class="author-self">Yue Zhao</span>, Paul Bogdan</span><br>
-                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
-                        </li>
-                        <li class="prerendered-publication" data-publication-id="workshop-jevout-agenthon" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://arxiv.org/abs/2609.30243"><span itemprop="name">JevOut: Natural Context Can Flip Decision Models</span></a></strong>.<br>
-                            <span itemprop="author">Zixiang Xu, Zirui Song, Chiyu Zhang, Xiuying Chen, Xi Liu, Xiyang Hu, <span class="author-self">Yue Zhao</span>.</span><br>
-                            <span itemprop="isPartOf">NeurIPS <time itemprop="datePublished" datetime="2026">2026</time> Agenthon Workshop, Poster</span>
-                        </li>
-                        <li class="prerendered-publication" data-publication-id="workshop-synco-ttcl" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://arxiv.org/abs/2610.11345"><span itemprop="name">SynCo: Data Synthesis Co-Training for Self-Evolving LLMs via Multi-Agent Reinforcement Learning</span></a></strong>.<br>
-                            <span itemprop="author">Wei Yang, Shawn Li, Yuehan Qin, Yawei Wang, Mingxi Wang, Shixuan Li, Tiankai Yang, Jiate Li, Jesse Thomason, Xuezhe Ma, <span class="author-self">Yue Zhao</span>.</span><br>
-                            <span itemprop="isPartOf">NeurIPS <time itemprop="datePublished" datetime="2026">2026</time> Workshop on Towards Test-Time Continual Learning Agents (TTCL), Poster</span>
-                        </li>
                         <li class="prerendered-publication" data-publication-id="conference-maskforge" itemscope itemtype="https://schema.org/ScholarlyArticle">
                             <strong><a itemprop="url" href="https://arxiv.org/abs/2606.04027"><span itemprop="name">MaskForge: Structure-Aware Adaptive Attacks for Jailbreaking Diffusion Large Language Models</span></a></strong>.<br>
                             <span itemprop="author">Yingzi Ma, Zhengyue Zhao, Xiaogeng Liu, Minhui Xue, <span class="author-self">Yue Zhao</span>, Chaowei Xiao</span><br>
@@ -600,16 +557,6 @@
                             <span itemprop="author">Zhisheng Qi, Utkarsh Sahu, Li Ma, Haoyu Han, Ryan Rossi, Franck Dernoncourt, Mahantesh Halappanavar, Nesreen Ahmed, Yushun Dong, <span class="author-self">Yue Zhao</span>, Yu Zhang, Yu Wang</span><br>
                             <span itemprop="isPartOf">KDD D&amp;B Track, <time itemprop="datePublished" datetime="2026">2026</time></span>
                         </li>
-                        <li class="prerendered-publication" data-publication-id="workshop-seva" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://arxiv.org/abs/2606.29713"><span itemprop="name">SEVA: Self-Evolving Verification Agent with Process Reward for Fact Attribution</span></a></strong>.<br>
-                            <span itemprop="author">Aojie Yuan, Yi Nian, Haiyue Zhang, Zijian Su, <span class="author-self">Yue Zhao</span>.</span><br>
-                            <span itemprop="isPartOf">ICML <time itemprop="datePublished" datetime="2026">2026</time> Workshops (AI4GOOD and FAGEN)</span>
-                        </li>
-                        <li class="prerendered-publication" data-publication-id="workshop-stealthrank" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://arxiv.org/abs/2504.05804"><span itemprop="name">StealthRank: LLM Ranking Manipulation via Stealthy Prompt Optimization</span></a></strong>.<br>
-                            <span itemprop="author">Yiming Tang, Yi Fan, Chenxiao Yu, Tiankai Yang, <span class="author-self">Yue Zhao</span>, Xiyang Hu</span><br>
-                            <span itemprop="isPartOf">ICML Workshop on Trustworthy AI for Good (AI4GOOD), <time itemprop="datePublished" datetime="2026">2026</time></span>
-                        </li>
                         <li class="prerendered-publication" data-publication-id="conference-someone-hid-it-query-agnostic-black-box-attacks-on-llm-based-retrieval" itemscope itemtype="https://schema.org/ScholarlyArticle">
                             <strong><a itemprop="url" href="https://arxiv.org/abs/2602.00364"><span itemprop="name">&quot;Someone Hid It!&quot;: Query-Agnostic Black-Box Attacks on LLM-Based Retrieval</span></a></strong>.<br>
                             <span itemprop="author">Jiate Li, Defu Cao, Li Li, Wei Yang, Yuehan Qin, Chenxiao Yu, Tiannuo Yang, Ryan A. Rossi, Yan Liu, Xiyang Hu, <span class="author-self">Yue Zhao</span></span><br>
@@ -629,11 +576,6 @@
                             <strong><a itemprop="url" href="https://arxiv.org/abs/2512.04668"><span itemprop="name">Topology Matters: Measuring Memory Leakage in Multi-Agent LLMs</span></a></strong>.<br>
                             <span itemprop="author">Jinbo Liu, Defu Cao, Yifei Wei, Tianyao Su, Yuan Liang, Yushun Dong, Yan Liu, <span class="author-self">Yue Zhao</span>, Xiyang Hu.</span><br>
                             <span itemprop="isPartOf">ACL (Findings), <time itemprop="datePublished" datetime="2026">2026</time></span>
-                        </li>
-                        <li class="prerendered-publication" data-publication-id="conference-mgeo-knowfm" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                            <strong><a itemprop="url" href="https://arxiv.org/abs/2601.12263"><span itemprop="name">Multimodal Generative Engine Optimization: Rank Manipulation for Vision-Language Model Rankers</span></a></strong>.<br>
-                            <span itemprop="author">Yixuan Du, Chenxiao Yu, Haoyan Xu, Ziyi Wang, <span class="author-self">Yue Zhao</span>, Xiyang Hu</span><br>
-                            <span itemprop="isPartOf">ACL Workshop on Towards Knowledgeable Foundation Models (KnowFM), <time itemprop="datePublished" datetime="2026">2026</time></span>
                         </li>
                         <li class="prerendered-publication" data-publication-id="conference-can-multimodal-llms-perform-time-series-anomaly-detection" itemscope itemtype="https://schema.org/ScholarlyArticle">
                             <strong><a itemprop="url" href="https://arxiv.org/abs/2502.17812"><span itemprop="name">Can Multimodal LLMs Perform Time Series Anomaly Detection?</span></a></strong>.<br>
@@ -673,14 +615,9 @@
                         <!-- PRERENDER:publications-conference-recent END -->
                     </ul>
                     <details id="conference-papers-older-wrapper" class="smart-details" style="margin: 6px 0 12px 0;">
-                        <summary style="cursor: pointer;">Show older conference/workshop papers</summary>
+                        <summary style="cursor: pointer;">Show older conference papers</summary>
                         <ul class="vert" id="conference-papers-older-list">
                             <!-- PRERENDER:publications-conference-older START -->
-                            <li class="prerendered-publication" data-publication-id="conference-a-personalized-conversational-benchmark-towards-simulating-personalized-conversations" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://arxiv.org/abs/2505.14106"><span itemprop="name">A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations</span></a></strong>.<br>
-                                <span itemprop="author">Shawn Li, Peilin Cai, Ryan A. Rossi, Franck Dernoncourt, Branislav Kveton, Junda Wu, Tong Yu, Linxin Song, Tiankai Yang, Yuehan Qin, Nesreen K. Ahmed, Samyadeep Basu, Subhojyoti Mukherjee, Ruiyi Zhang, Zhengmian Hu, Bo Ni, Yuxiao Zhou, Zichao Wang, Yue Huang, Yu Wang, Xiangliang Zhang, Philip S. Yu, Xiyang Hu, <span class="author-self">Yue Zhao</span>.</span><br>
-                                <span itemprop="isPartOf">NeurIPS Workshop on Multi-Turn Interactions in Large Language Models (MTI-LLM), <time itemprop="datePublished" datetime="2025">2025</time></span>
-                            </li>
                             <li class="prerendered-publication" data-publication-id="conference-dyflow-dynamic-workflow-framework-for-agentic-reasoning" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://openreview.net/forum?id=0pbUfmwNTy"><span itemprop="name">DyFlow: Dynamic Workflow Framework for Agentic Reasoning</span></a></strong>.<br>
                                 <span itemprop="author">Yanbo Wang, Zixiang Xu, Yue Huang, Xiangqi Wang, Zirui Song, Lang Gao, Chenxi Wang, Xiangru Tang, <span class="author-self">Yue Zhao</span>, Arman Cohan, Xiangliang Zhang, Xiuying Chen.</span><br>
@@ -695,11 +632,6 @@
                                 <strong><a itemprop="url" href="https://openreview.net/forum?id=q7uKFPxLws"><span itemprop="name">LLM-Empowered Patient-Provider Communication: A Data-Centric Survey From a Clinical Perspective</span></a></strong>.<br>
                                 <span itemprop="author">Ruosi Shao, Md Shamim Seraj, Kangyi Zhao, Yingtao Luo, Lincan Li, Bolin Shen, Averi Bates, <span class="author-self">Yue Zhao</span>, Chongle Pan, Lisa Hightow-Weidman, Shayok Chakraborty, Yushun Dong.</span><br>
                                 <span itemprop="isPartOf">Findings of IJCNLP-AACL, <time itemprop="datePublished" datetime="2025">2025</time></span>
-                            </li>
-                            <li class="prerendered-publication" data-publication-id="conference-learning-from-the-storm-a-multivariate-machine-learning-approach-to-predicting-hurricane-induced-economic-losses" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://arxiv.org/abs/2506.17964"><span itemprop="name">Learning from the Storm: A Multivariate Machine Learning Approach to Predicting Hurricane-Induced Economic Losses</span></a></strong>.<br>
-                                <span itemprop="author">Bolin Shen, Eren Erman Ozguven, <span class="author-self">Yue Zhao</span>, Guang Wang, Yiqun Xie, Yushun Dong.</span><br>
-                                <span itemprop="isPartOf">ACM SIGSPATIAL SpatialConnect Workshop, <time itemprop="datePublished" datetime="2025">2025</time></span>
                             </li>
                             <li class="prerendered-publication" data-publication-id="conference-nlp-adbench-nlp-anomaly-detection-benchmark" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://arxiv.org/abs/2412.04784"><span itemprop="name">NLP-ADBench: NLP Anomaly Detection Benchmark</span></a></strong>.<br>
@@ -736,11 +668,6 @@
                                 <span itemprop="author">Haoyan Xu<sup>&dagger;</sup>, Zhengtao Yao<sup>&dagger;</sup>, Yushun Dong, Ziyi Wang, Ryan A. Rossi, Mengyuan Li, <span class="author-self">Yue Zhao</span>.</span><br>
                                 <span itemprop="isPartOf">ECML PKDD, <time itemprop="datePublished" datetime="2025">2025</time></span>
                             </li>
-                            <li class="prerendered-publication" data-publication-id="conference-a-survey-on-model-extraction-attacks-and-defenses-for-large-language-models" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://arxiv.org/abs/2502.16065"><span itemprop="name">A Survey on Model Extraction Attacks and Defenses for Large Language Models</span></a></strong>.<br>
-                                <span itemprop="author">Kaixiang Zhao, Lincan Li, Kaize Ding, Neil Zhenqiang Gong, <span class="author-self">Yue Zhao</span>, Yushun Dong.</span><br>
-                                <span itemprop="isPartOf">KDD (Lecture-Style Tutorial Track), <time itemprop="datePublished" datetime="2025">2025</time></span>
-                            </li>
                             <li class="prerendered-publication" data-publication-id="conference-ad-llm-benchmarking-large-language-models-for-anomaly-detection" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://arxiv.org/abs/2412.11142"><span itemprop="name">AD-LLM: Benchmarking Large Language Models for Anomaly Detection</span></a></strong>.<br>
                                 <span itemprop="author">Tiankai Yang<sup>&dagger;</sup>, Yi Nian<sup>&dagger;</sup>, Shawn Li, Ruiyao Xu, Yuangang Li, Jiaqi Li, Zhuo Xiao, Xiyang Hu, Ryan Rossi, Kaize Ding, Xia Hu, <span class="author-self">Yue Zhao</span>.</span><br>
@@ -766,25 +693,10 @@
                                 <span itemprop="author">Hanhui Wang, Yihua Zhang, Ruizheng Bai, <span class="author-self">Yue Zhao</span>, Sijia Liu, Zhengzhong Tu.</span><br>
                                 <span itemprop="isPartOf">CVPR, <time itemprop="datePublished" datetime="2025">2025</time></span>
                             </li>
-                            <li class="prerendered-publication" data-publication-id="conference-pyod-2-a-python-library-for-outlier-detection-with-llm-powered-model-selection" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://arxiv.org/abs/2412.12154"><span itemprop="name">PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection</span></a></strong>.<br>
-                                <span itemprop="author">Sihan Chen, Zhuangzhuang Qian, Wingchun Siu, Xingcan Hu, Jiaqi Li, Shawn Li, Yuehan Qin, Tiankai Yang, Zhuo Xiao, Wanghao Ye, Yichi Zhang, Yushun Dong, <span class="author-self">Yue Zhao</span>.</span><br>
-                                <span itemprop="isPartOf">The Web Conference (Demo Track), <time itemprop="datePublished" datetime="2025">2025</time></span>
-                            </li>
-                            <li class="prerendered-publication" data-publication-id="conference-trusteval-a-dynamic-evaluation-toolkit-on-trustworthiness-of-generative-foundation-models" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://aclanthology.org/2025.naacl-demo.8/"><span itemprop="name">TRUSTEVAL: A Dynamic Evaluation Toolkit on Trustworthiness of Generative Foundation Models</span></a></strong>.<br>
-                                <span itemprop="author">Yanbo Wang, Jiayi Ye, Siyuan Wu, Chujie Gao, Yue Huang, Xiuying Chen, <span class="author-self">Yue Zhao</span>, Xiangliang Zhang.</span><br>
-                                <span itemprop="isPartOf">NAACL (Demo Track), <time itemprop="datePublished" datetime="2025">2025</time></span>
-                            </li>
                             <li class="prerendered-publication" data-publication-id="conference-metaood-automatic-selection-of-ood-detection-models" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://openreview.net/forum?id=9qpdDiDQ2H"><span itemprop="name">MetaOOD: Automatic Selection of OOD Detection Models</span></a></strong>.<br>
                                 <span itemprop="author">Yuehan Qin<sup>&dagger;</sup>, Yichi Zhang<sup>&dagger;</sup>, Yi Nian<sup>&dagger;</sup>, Xueying Ding, <span class="author-self">Yue Zhao</span>.</span><br>
                                 <span itemprop="isPartOf">ICLR, <time itemprop="datePublished" datetime="2025">2025</time></span>
-                            </li>
-                            <li class="prerendered-publication" data-publication-id="conference-drugagent-automating-ai-aided-drug-discovery-programming-through-llm-multi-agent-collaboration" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://llms4science-community.github.io/aaai2025/papers/FMs4Bio25_paper_4.pdf"><span itemprop="name">DrugAgent: Automating AI-aided Drug Discovery Programming through LLM Multi-Agent Collaboration</span></a></strong>.<br>
-                                <span itemprop="author">Sizhe Liu, Yizhou Lu, Siyu Chen, Xiyang Hu, Jieyu Zhao, Tianfan Fu, <span class="author-self">Yue Zhao</span>.</span><br>
-                                <span itemprop="isPartOf">AAAI Workshop on Foundation Models for Biological Discoveries (FMs4Bio), <time itemprop="datePublished" datetime="2025">2025</time></span>
                             </li>
                             <li class="prerendered-publication" data-publication-id="conference-multiood-scaling-out-of-distribution-detection-for-multiple-modalities" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://arxiv.org/abs/2405.17419"><span itemprop="name">MultiOOD: Scaling Out-of-Distribution Detection for Multiple Modalities</span></a></strong>.<br>
@@ -871,11 +783,6 @@
                                 <span itemprop="author">Kexin Huang<sup>&dagger;</sup>, Tianfan Fu<sup>&dagger;</sup>, Wenhao Gao<sup>&dagger;</sup>, <span class="author-self">Yue Zhao</span>, Yusuf Roohani, Jure Leskovec, Connor W. Coley, Cao Xiao, Jimeng Sun, Marinka Zitnik.</span><br>
                                 <span itemprop="isPartOf">NeurIPS, <time itemprop="datePublished" datetime="2021">2021</time></span>
                             </li>
-                            <li class="prerendered-publication" data-publication-id="workshop-tods" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://ojs.aaai.org/index.php/AAAI/article/view/18012"><span itemprop="name">TODS: An Automated Time Series Outlier Detection System</span></a></strong>.<br>
-                                <span itemprop="author">Kwei-Herng Lai<sup>&dagger;</sup>, Daochen Zha<sup>&dagger;</sup>, Guanchu Wang, Junjie Xu, <span class="author-self">Yue Zhao</span>, Devesh Kumar, Yile Chen, Purav Zumkhawaka, Minyang Wan, Diego Martinez, Xia Hu</span><br>
-                                <span itemprop="isPartOf">AAAI (Demo), <time itemprop="datePublished" datetime="2021">2021</time></span>
-                            </li>
                             <li class="prerendered-publication" data-publication-id="conference-suod-accelerating-large-scale-unsupervised-heterogeneous-outlier-detection" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html"><span itemprop="name">SUOD: Accelerating Large-scale Unsupervised Heterogeneous Outlier Detection</span></a></strong>.<br>
                                 <span itemprop="author"><span class="author-self">Yue Zhao</span><sup>&dagger;</sup>, Xiyang Hu<sup>&dagger;</sup>, Cheng Cheng, Cong Wang, Changlin Wan, Wen Wang, Jianing Yang, Haoping Bai, Zheng Li, Cao Xiao, Yunlong Wang, Zhi Qiao, Jimeng Sun, Leman Akoglu.</span><br>
@@ -885,26 +792,6 @@
                                 <strong><a itemprop="url" href="https://ieeexplore.ieee.org/document/9338429/"><span itemprop="name">COPOD: Copula-Based Outlier Detection</span></a></strong>.<br>
                                 <span itemprop="author">Zheng Li, <span class="author-self">Yue Zhao</span>, Nicola Botta, Cezar Ionescu, Xiyang Hu</span><br>
                                 <span itemprop="isPartOf">IEEE ICDM, <time itemprop="datePublished" datetime="2020">2020</time></span>
-                            </li>
-                            <li class="prerendered-publication" data-publication-id="workshop-sync-icdmw" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://ieeexplore.ieee.org/document/9346329/"><span itemprop="name">SynC: A Copula based Framework for Generating Synthetic Data from Aggregated Sources</span></a></strong>.<br>
-                                <span itemprop="author">Zheng Li, <span class="author-self">Yue Zhao</span>, Jialin Fu</span><br>
-                                <span itemprop="isPartOf">IEEE ICDMW, <time itemprop="datePublished" datetime="2020">2020</time></span>
-                            </li>
-                            <li class="prerendered-publication" data-publication-id="workshop-combo" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://ojs.aaai.org/index.php/AAAI/article/view/7111"><span itemprop="name">Combining Machine Learning Models using combo Library</span></a></strong>.<br>
-                                <span itemprop="author"><span class="author-self">Yue Zhao</span>, Xuejian Wang, Cheng Cheng, Xueying Ding</span><br>
-                                <span itemprop="isPartOf">AAAI (Demo), <time itemprop="datePublished" datetime="2020">2020</time></span>
-                            </li>
-                            <li class="prerendered-publication" data-publication-id="workshop-suod-aaai2020" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://arxiv.org/abs/2002.03222"><span itemprop="name">SUOD: Toward Scalable Unsupervised Outlier Detection</span></a></strong>.<br>
-                                <span itemprop="author"><span class="author-self">Yue Zhao</span>, Xueying Ding, Jianing Yang, Haoping Bai</span><br>
-                                <span itemprop="isPartOf">AAAI Workshop, <time itemprop="datePublished" datetime="2020">2020</time></span>
-                            </li>
-                            <li class="prerendered-publication" data-publication-id="workshop-sync-aaai" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://arxiv.org/abs/1904.07998"><span itemprop="name">SynC: A Unified Framework for Generating Synthetic Population with Gaussian Copula</span></a></strong>.<br>
-                                <span itemprop="author">Colin Wan, Zheng Li, Alicia Guo, <span class="author-self">Yue Zhao</span></span><br>
-                                <span itemprop="isPartOf">AAAI Workshop, <time itemprop="datePublished" datetime="2020">2020</time></span>
                             </li>
                             <li class="prerendered-publication" data-publication-id="conference-data-denoising-scrna" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://ieeexplore.ieee.org/document/9313483/"><span itemprop="name">A Data Denoising Approach to Optimize Functional Clustering of Single Cell RNA-sequencing Data</span></a></strong>.<br>
@@ -931,11 +818,6 @@
                                 <span itemprop="author">Zain Nasrullah, <span class="author-self">Yue Zhao</span></span><br>
                                 <span itemprop="isPartOf">IJCNN, <time itemprop="datePublished" datetime="2019">2019</time></span>
                             </li>
-                            <li class="prerendered-publication" data-publication-id="workshop-dcso" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://arxiv.org/abs/1911.10418"><span itemprop="name">DCSO: Dynamic Combination of Detector Scores for Outlier Ensembles</span></a></strong>.<br>
-                                <span itemprop="author"><span class="author-self">Yue Zhao</span>, Maciej K. Hryniewicki</span><br>
-                                <span itemprop="isPartOf">KDD Workshop, <time itemprop="datePublished" datetime="2018">2018</time></span>
-                            </li>
                             <li class="prerendered-publication" data-publication-id="conference-employee-turnover" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://link.springer.com/chapter/10.1007/978-3-030-01057-7_56"><span itemprop="name">Employee Turnover Prediction with Machine Learning: A Reliable Approach</span></a></strong>.<br>
                                 <span itemprop="author"><span class="author-self">Yue Zhao</span>, Maciej K. Hryniewicki, Francesca Cheng, Boyang Fu, Xiaoyu Zhu</span><br>
@@ -952,6 +834,139 @@
                                 <span itemprop="isPartOf">ISWC, <time itemprop="datePublished" datetime="2017">2017</time></span>
                             </li>
                             <!-- PRERENDER:publications-conference-older END -->
+                        </ul>
+                    </details>
+
+                    <h2 id="workshop-papers">Workshop, Demo, and Tutorial Papers</h2>
+                    <ul class="vert" id="workshop-papers-list">
+                        <!-- PRERENDER:publications-workshop-recent START -->
+                        <li class="prerendered-publication" data-publication-id="workshop-frontierpro-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://openreview.net/forum?id=caZWUQGPpt"><span itemprop="name">FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across Digital and Physical Worlds</span></a></strong>.<br>
+                            <span itemprop="author">Prince Zizhuang Wang, Yingtao Luo, Zelong Xu, Yuding Wang, Chenhao Liang, Defu Cao, Chaorui Yao, Xueying Ding, Xiaolin Zhou, Aojie Yuan, Haiyue Zhang, Yifu Lu, Yuhang Yao, Yiyue Qian, <span class="author-self">Yue Zhao</span>, Xiyang Hu, Shuli Jiang.</span><br>
+                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-liveworldbench-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://openreview.net/forum?id=0Sfux07F6y"><span itemprop="name">LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?</span></a></strong>.<br>
+                            <span itemprop="author">Prince Zizhuang Wang, Yuding Wang, Yingtao Luo, Zelong Xu, Aojie Yuan, Xiaolin Zhou, Xueying Ding, Chenhao Liang, Haiyue Zhang, Chaorui Yao, Defu Cao, Yifu Lu, Yuhang Yao, Yiyue Qian, <span class="author-self">Yue Zhao</span>, Xiyang Hu, Shuli Jiang.</span><br>
+                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-final-state-sufficiency-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://openreview.net/forum?id=JPX8O8I3af"><span itemprop="name">Testing Final-State Sufficiency in Multimodal Graph Reasoning</span></a></strong>.<br>
+                            <span itemprop="author">Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, <span class="author-self">Yue Zhao</span>.</span><br>
+                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-recursive-self-improvement-agenticse" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://openreview.net/forum?id=rPgWlvf9X7"><span itemprop="name">Auditing Recursive Self-Improvement from Its Own Records</span></a></strong>.<br>
+                            <span itemprop="author"><span class="author-self">Yue Zhao</span>, Defu Cao, Mengyuan Li, Xiongye Xiao, Hua Wei, Xiyang Hu.</span><br>
+                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Agentic Software Engineering (AgenticSE)</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-grid-bench-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://openreview.net/forum?id=rPR9mcfI5Q"><span itemprop="name">Grid-Bench: Evaluating Spatial State Prediction in LLMs</span></a></strong>.<br>
+                            <span itemprop="author">Zixiang Xu, Zirui Song, Wanrong Zheng, Chiyu Zhang, Yue Huang, Yuyang Peng, Kexin Zhang, Jinkun Chen, Xiuying Chen, Xiangliang Zhang, Yan Liu, Laurent Itti, Frank Shyu, Xiaoqiang Luo, Sandeep Pandey, Xi Liu, Luke Simon, Xiyang Hu, <span class="author-self">Yue Zhao</span>.</span><br>
+                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-cua-swe-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://openreview.net/forum?id=Sg2zOYL6WR"><span itemprop="name">CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering</span></a></strong>.<br>
+                            <span itemprop="author">Prince Zizhuang Wang<sup>&dagger;</sup>, Chenhao Liang<sup>&dagger;</sup>, Zelong Xu<sup>&dagger;</sup>, Aojie Yuan<sup>&dagger;</sup>, Xiaolin Zhou<sup>&dagger;</sup>, Haiyue Zhang, <span class="author-self">Yue Zhao</span>, Xiyang Hu, Shuli Jiang.</span><br>
+                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-saed-net-gsrvlm" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://openreview.net/forum?id=ixU7x2HI1q"><span itemprop="name">SAED-Net: Learning Spatial Dynamics through Amplitude–Phase Factorization for Weather Forecasting</span></a></strong>.<br>
+                            <span itemprop="author">Shixuan Li, Wei Yang, Yuehan Qin, Peiyu Zhang, Xiongye Xiao, Defu Cao, Xiaole Zhang, <span class="author-self">Yue Zhao</span>, Paul Bogdan</span><br>
+                            <span itemprop="isPartOf">AAAI <time itemprop="datePublished" datetime="2027">2027</time> Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-jevout-agenthon" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://arxiv.org/abs/2609.30243"><span itemprop="name">JevOut: Natural Context Can Flip Decision Models</span></a></strong>.<br>
+                            <span itemprop="author">Zixiang Xu, Zirui Song, Chiyu Zhang, Xiuying Chen, Xi Liu, Xiyang Hu, <span class="author-self">Yue Zhao</span>.</span><br>
+                            <span itemprop="isPartOf">NeurIPS <time itemprop="datePublished" datetime="2026">2026</time> Agenthon Workshop, Poster</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-synco-ttcl" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://arxiv.org/abs/2610.11345"><span itemprop="name">SynCo: Data Synthesis Co-Training for Self-Evolving LLMs via Multi-Agent Reinforcement Learning</span></a></strong>.<br>
+                            <span itemprop="author">Wei Yang, Shawn Li, Yuehan Qin, Yawei Wang, Mingxi Wang, Shixuan Li, Tiankai Yang, Jiate Li, Jesse Thomason, Xuezhe Ma, <span class="author-self">Yue Zhao</span>.</span><br>
+                            <span itemprop="isPartOf">NeurIPS <time itemprop="datePublished" datetime="2026">2026</time> Workshop on Towards Test-Time Continual Learning Agents (TTCL), Poster</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-seva" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://arxiv.org/abs/2606.29713"><span itemprop="name">SEVA: Self-Evolving Verification Agent with Process Reward for Fact Attribution</span></a></strong>.<br>
+                            <span itemprop="author">Aojie Yuan, Yi Nian, Haiyue Zhang, Zijian Su, <span class="author-self">Yue Zhao</span>.</span><br>
+                            <span itemprop="isPartOf">ICML <time itemprop="datePublished" datetime="2026">2026</time> Workshops (AI4GOOD and FAGEN)</span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="workshop-stealthrank" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://arxiv.org/abs/2504.05804"><span itemprop="name">StealthRank: LLM Ranking Manipulation via Stealthy Prompt Optimization</span></a></strong>.<br>
+                            <span itemprop="author">Yiming Tang, Yi Fan, Chenxiao Yu, Tiankai Yang, <span class="author-self">Yue Zhao</span>, Xiyang Hu</span><br>
+                            <span itemprop="isPartOf">ICML Workshop on Trustworthy AI for Good (AI4GOOD), <time itemprop="datePublished" datetime="2026">2026</time></span>
+                        </li>
+                        <li class="prerendered-publication" data-publication-id="conference-mgeo-knowfm" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                            <strong><a itemprop="url" href="https://arxiv.org/abs/2601.12263"><span itemprop="name">Multimodal Generative Engine Optimization: Rank Manipulation for Vision-Language Model Rankers</span></a></strong>.<br>
+                            <span itemprop="author">Yixuan Du, Chenxiao Yu, Haoyan Xu, Ziyi Wang, <span class="author-self">Yue Zhao</span>, Xiyang Hu</span><br>
+                            <span itemprop="isPartOf">ACL Workshop on Towards Knowledgeable Foundation Models (KnowFM), <time itemprop="datePublished" datetime="2026">2026</time></span>
+                        </li>
+                        <!-- PRERENDER:publications-workshop-recent END -->
+                    </ul>
+                    <details id="workshop-papers-older-wrapper" class="smart-details" style="margin: 6px 0 12px 0;">
+                        <summary style="cursor: pointer;">Show older workshop, demo, and tutorial papers</summary>
+                        <ul class="vert" id="workshop-papers-older-list">
+                            <!-- PRERENDER:publications-workshop-older START -->
+                            <li class="prerendered-publication" data-publication-id="conference-a-personalized-conversational-benchmark-towards-simulating-personalized-conversations" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://arxiv.org/abs/2505.14106"><span itemprop="name">A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations</span></a></strong>.<br>
+                                <span itemprop="author">Shawn Li, Peilin Cai, Ryan A. Rossi, Franck Dernoncourt, Branislav Kveton, Junda Wu, Tong Yu, Linxin Song, Tiankai Yang, Yuehan Qin, Nesreen K. Ahmed, Samyadeep Basu, Subhojyoti Mukherjee, Ruiyi Zhang, Zhengmian Hu, Bo Ni, Yuxiao Zhou, Zichao Wang, Yue Huang, Yu Wang, Xiangliang Zhang, Philip S. Yu, Xiyang Hu, <span class="author-self">Yue Zhao</span>.</span><br>
+                                <span itemprop="isPartOf">NeurIPS Workshop on Multi-Turn Interactions in Large Language Models (MTI-LLM), <time itemprop="datePublished" datetime="2025">2025</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="conference-learning-from-the-storm-a-multivariate-machine-learning-approach-to-predicting-hurricane-induced-economic-losses" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://arxiv.org/abs/2506.17964"><span itemprop="name">Learning from the Storm: A Multivariate Machine Learning Approach to Predicting Hurricane-Induced Economic Losses</span></a></strong>.<br>
+                                <span itemprop="author">Bolin Shen, Eren Erman Ozguven, <span class="author-self">Yue Zhao</span>, Guang Wang, Yiqun Xie, Yushun Dong.</span><br>
+                                <span itemprop="isPartOf">ACM SIGSPATIAL SpatialConnect Workshop, <time itemprop="datePublished" datetime="2025">2025</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="conference-a-survey-on-model-extraction-attacks-and-defenses-for-large-language-models" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://arxiv.org/abs/2502.16065"><span itemprop="name">A Survey on Model Extraction Attacks and Defenses for Large Language Models</span></a></strong>.<br>
+                                <span itemprop="author">Kaixiang Zhao, Lincan Li, Kaize Ding, Neil Zhenqiang Gong, <span class="author-self">Yue Zhao</span>, Yushun Dong.</span><br>
+                                <span itemprop="isPartOf">KDD (Lecture-Style Tutorial Track), <time itemprop="datePublished" datetime="2025">2025</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="conference-pyod-2-a-python-library-for-outlier-detection-with-llm-powered-model-selection" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://arxiv.org/abs/2412.12154"><span itemprop="name">PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection</span></a></strong>.<br>
+                                <span itemprop="author">Sihan Chen, Zhuangzhuang Qian, Wingchun Siu, Xingcan Hu, Jiaqi Li, Shawn Li, Yuehan Qin, Tiankai Yang, Zhuo Xiao, Wanghao Ye, Yichi Zhang, Yushun Dong, <span class="author-self">Yue Zhao</span>.</span><br>
+                                <span itemprop="isPartOf">The Web Conference (Demo Track), <time itemprop="datePublished" datetime="2025">2025</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="conference-trusteval-a-dynamic-evaluation-toolkit-on-trustworthiness-of-generative-foundation-models" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://aclanthology.org/2025.naacl-demo.8/"><span itemprop="name">TRUSTEVAL: A Dynamic Evaluation Toolkit on Trustworthiness of Generative Foundation Models</span></a></strong>.<br>
+                                <span itemprop="author">Yanbo Wang, Jiayi Ye, Siyuan Wu, Chujie Gao, Yue Huang, Xiuying Chen, <span class="author-self">Yue Zhao</span>, Xiangliang Zhang.</span><br>
+                                <span itemprop="isPartOf">NAACL (Demo Track), <time itemprop="datePublished" datetime="2025">2025</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="conference-drugagent-automating-ai-aided-drug-discovery-programming-through-llm-multi-agent-collaboration" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://llms4science-community.github.io/aaai2025/papers/FMs4Bio25_paper_4.pdf"><span itemprop="name">DrugAgent: Automating AI-aided Drug Discovery Programming through LLM Multi-Agent Collaboration</span></a></strong>.<br>
+                                <span itemprop="author">Sizhe Liu, Yizhou Lu, Siyu Chen, Xiyang Hu, Jieyu Zhao, Tianfan Fu, <span class="author-self">Yue Zhao</span>.</span><br>
+                                <span itemprop="isPartOf">AAAI Workshop on Foundation Models for Biological Discoveries (FMs4Bio), <time itemprop="datePublished" datetime="2025">2025</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="workshop-tods" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://ojs.aaai.org/index.php/AAAI/article/view/18012"><span itemprop="name">TODS: An Automated Time Series Outlier Detection System</span></a></strong>.<br>
+                                <span itemprop="author">Kwei-Herng Lai<sup>&dagger;</sup>, Daochen Zha<sup>&dagger;</sup>, Guanchu Wang, Junjie Xu, <span class="author-self">Yue Zhao</span>, Devesh Kumar, Yile Chen, Purav Zumkhawaka, Minyang Wan, Diego Martinez, Xia Hu</span><br>
+                                <span itemprop="isPartOf">AAAI (Demo), <time itemprop="datePublished" datetime="2021">2021</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="workshop-sync-icdmw" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://ieeexplore.ieee.org/document/9346329/"><span itemprop="name">SynC: A Copula based Framework for Generating Synthetic Data from Aggregated Sources</span></a></strong>.<br>
+                                <span itemprop="author">Zheng Li, <span class="author-self">Yue Zhao</span>, Jialin Fu</span><br>
+                                <span itemprop="isPartOf">IEEE ICDMW, <time itemprop="datePublished" datetime="2020">2020</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="workshop-combo" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://ojs.aaai.org/index.php/AAAI/article/view/7111"><span itemprop="name">Combining Machine Learning Models using combo Library</span></a></strong>.<br>
+                                <span itemprop="author"><span class="author-self">Yue Zhao</span>, Xuejian Wang, Cheng Cheng, Xueying Ding</span><br>
+                                <span itemprop="isPartOf">AAAI (Demo), <time itemprop="datePublished" datetime="2020">2020</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="workshop-suod-aaai2020" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://arxiv.org/abs/2002.03222"><span itemprop="name">SUOD: Toward Scalable Unsupervised Outlier Detection</span></a></strong>.<br>
+                                <span itemprop="author"><span class="author-self">Yue Zhao</span>, Xueying Ding, Jianing Yang, Haoping Bai</span><br>
+                                <span itemprop="isPartOf">AAAI Workshop, <time itemprop="datePublished" datetime="2020">2020</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="workshop-sync-aaai" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://arxiv.org/abs/1904.07998"><span itemprop="name">SynC: A Unified Framework for Generating Synthetic Population with Gaussian Copula</span></a></strong>.<br>
+                                <span itemprop="author">Colin Wan, Zheng Li, Alicia Guo, <span class="author-self">Yue Zhao</span></span><br>
+                                <span itemprop="isPartOf">AAAI Workshop, <time itemprop="datePublished" datetime="2020">2020</time></span>
+                            </li>
+                            <li class="prerendered-publication" data-publication-id="workshop-dcso" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://arxiv.org/abs/1911.10418"><span itemprop="name">DCSO: Dynamic Combination of Detector Scores for Outlier Ensembles</span></a></strong>.<br>
+                                <span itemprop="author"><span class="author-self">Yue Zhao</span>, Maciej K. Hryniewicki</span><br>
+                                <span itemprop="isPartOf">KDD Workshop, <time itemprop="datePublished" datetime="2018">2018</time></span>
+                            </li>
+                            <!-- PRERENDER:publications-workshop-older END -->
                         </ul>
                     </details>
 
@@ -1209,9 +1224,6 @@
 
                                 var filtered = items.filter(function(item) {
                                     if (item.show_on_website === false) return false;
-                                    if (section === 'conference') {
-                                        return item.section === 'conference' || item.section === 'workshop';
-                                    }
                                     return item.section === section || (section === 'journal' && item.section === 'book-chapter');
                                 });
 
@@ -1345,6 +1357,8 @@
                                 'preprint-papers-older-wrapper',
                                 'conference-papers-list',
                                 'conference-papers-older-wrapper',
+                                'workshop-papers-list',
+                                'workshop-papers-older-wrapper',
                                 'journal-papers-list',
                                 'journal-papers-older-wrapper'
                             ].map(function(id) {
@@ -1368,6 +1382,13 @@
                                         'conference-papers-list',
                                         'conference-papers-older-list',
                                         'conference-papers-older-wrapper'
+                                    );
+                                    renderSection(
+                                        items,
+                                        'workshop',
+                                        'workshop-papers-list',
+                                        'workshop-papers-older-list',
+                                        'workshop-papers-older-wrapper'
                                     );
                                     renderSection(
                                         items,

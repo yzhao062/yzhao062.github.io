@@ -211,18 +211,16 @@ def render_preprint_groups(items: Iterable[dict[str, Any]]) -> str:
 def publication_regions(
     items: list[dict[str, Any]], current_year: int
 ) -> dict[str, str]:
-    """Split publications into the six containers replaced by browser JavaScript."""
+    """Split publications into the eight containers replaced by browser JavaScript."""
     visible = [item for item in items if item.get("show_on_website") is not False]
     preprints = sorted(
         (item for item in visible if item.get("section") == "preprint"),
         key=arxiv_sort_key,
         reverse=True,
     )
-    conferences = sort_publications(
-        item
-        for item in visible
-        if item.get("section") in {"conference", "workshop"}
-    )
+    conferences = sort_publications(item for item in visible if item.get("section") == "conference")
+    # workshop papers, plus the demo and tutorial tracks the data files under "workshop"
+    workshops = sort_publications(item for item in visible if item.get("section") == "workshop")
     journals = sort_publications(
         item for item in visible if item.get("section") in {"journal", "book-chapter"}
     )
@@ -240,6 +238,7 @@ def publication_regions(
 
     preprint_recent, preprint_older = split_recent(preprints)
     conference_recent, conference_older = split_recent(conferences)
+    workshop_recent, workshop_older = split_recent(workshops)
     journal_recent, journal_older = split_recent(journals)
 
     return {
@@ -247,6 +246,8 @@ def publication_regions(
         "publications-preprint-older": render_preprint_groups(preprint_older),
         "publications-conference-recent": render_publication_items(conference_recent),
         "publications-conference-older": render_publication_items(conference_older),
+        "publications-workshop-recent": render_publication_items(workshop_recent),
+        "publications-workshop-older": render_publication_items(workshop_older),
         "publications-journal-recent": render_publication_items(journal_recent),
         "publications-journal-older": render_publication_items(journal_older),
     }

@@ -1,9 +1,10 @@
 """Check that benumerate start numbers match cumulative paper counts in cv-full.tex.
 
-The CV uses three benumerate sections with reverse numbering:
+The CV uses four benumerate sections with reverse numbering, in this order:
   benumerate{N1} for Preprints (N1 = total papers)
-  benumerate{N2} for Journals (N2 = journals + conference/workshop)
-  benumerate{N3} for Conference/Workshop (N3 = conference/workshop only)
+  benumerate{N2} for Conference Papers (N2 = conference + workshop/demo/tutorial + journal)
+  benumerate{N3} for Workshop, Demo, and Tutorial Papers (N3 = workshop/demo/tutorial + journal)
+  benumerate{N4} for Journal Papers and Book Chapters (N4 = journal only)
 """
 import re, os
 
@@ -37,7 +38,7 @@ for c in reversed(counts):
     expected.insert(0, cumulative)
 
 ok = True
-labels = ["Preprints", "Journals", "Conference/Workshop"]
+labels = ["Preprints", "Conference", "Workshop/Demo/Tutorial", "Journals"]
 for i, (start, count) in enumerate(sections):
     label = labels[i] if i < len(labels) else f"Section {i}"
     exp = expected[i]

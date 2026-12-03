@@ -220,7 +220,7 @@ When adding or moving a peer-reviewed paper, run these searches before writing:
   "abstract": "..."
 }
 ```
-Use `"section": "conference"` for conference papers, `"section": "workshop"` for workshop papers, and `"section": "journal"` for journal papers. The website groups conference and workshop entries in the same rendered section, but the JSON distinguishes them. The `links` array can include entries with `type` set to `"github"` or `"project"`. Mark equal contribution with `†` in the `authors` string.
+Use `"section": "conference"` for conference papers, including Findings, Datasets and Benchmarks, and similar conference tracks; `"section": "workshop"` for workshop papers and for demo and tutorial tracks; and `"section": "journal"` for journal papers. The website and the CV list the two in separate sections, "Conference Papers" and "Workshop, Demo, and Tutorial Papers"; a conference paper that also appeared at a workshop stays a conference record and names the workshop as a second venue. The `links` array can include entries with `type` set to `"github"` or `"project"`. Mark equal contribution with `†` in the `authors` string.
 
 ### Preprints (website JSON)
 ```json
@@ -310,12 +310,13 @@ The window is about display only. Never delete a news item to satisfy it, and ne
 
 ## CV Paper Count Check
 
-**After every publication change**, verify that the `benumerate` start numbers in `cv/cv-full.tex` are correct. The CV uses three `benumerate` sections with reverse numbering:
+**After every publication change**, verify that the `benumerate` start numbers in `cv/cv-full.tex` are correct. The CV uses four `benumerate` sections with reverse numbering, in this order (the website uses the same order):
 
 - `benumerate{N1}` for Preprints (numbers N1 down to N2+1)
-- `benumerate{N2}` for Journals (numbers N2 down to N3+1)
-- `benumerate{N3}` for Conference/Workshop (numbers N3 down to 1)
+- `benumerate{N2}` for Conference Papers (numbers N2 down to N3+1)
+- `benumerate{N3}` for Workshop, Demo, and Tutorial Papers (numbers N3 down to N4+1)
+- `benumerate{N4}` for Journal Papers and Book Chapters (numbers N4 down to 1)
 
-The rule: **N1 = total papers**, **N2 = journals + conference/workshop**, **N3 = conference/workshop only**. When you add a paper to any section, increment the start numbers of that section and all sections above it.
+The rule: **N1 = total papers**, **N2 = conference + workshop/demo/tutorial + journal**, **N3 = workshop/demo/tutorial + journal**, **N4 = journal only**. When you add a paper to any section, increment the start numbers of that section and all sections above it.
 
 Run `python scripts/check_cv_paper_count.py` to verify. If it reports a mismatch, fix the `benumerate` start numbers before compiling.
