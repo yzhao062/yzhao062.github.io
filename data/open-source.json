@@ -175,7 +175,7 @@
     "description": "Official benchmark for anomaly detection with large-scale evaluations across unsupervised, semi-supervised, and supervised settings.",
     "repo_url": "https://github.com/Minqi824/ADBench",
     "docs_url": "",
-    "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/da0ddd47c18ae3dd2888ff2ea4b6ccf7-Abstract-Datasets_and_Benchmarks.html",
+    "paper_url": "https://openreview.net/forum?id=foA_SFQ9zo0",
     "demo_url": "",
     "stars": 1032,
     "tags": [
@@ -230,7 +230,7 @@
     "description": "An acceleration framework for large-scale unsupervised heterogeneous outlier detection with efficient training and inference.",
     "repo_url": "https://github.com/yzhao062/SUOD",
     "docs_url": "https://suod.readthedocs.io",
-    "paper_url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/da9d70f7f98f0f660f24f6f3d9e7b0f1-Abstract.html",
+    "paper_url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html",
     "demo_url": "",
     "stars": 395,
     "tags": [
@@ -284,7 +284,7 @@
     "description": "Therapeutics Data Commons, a platform for AI-ready therapeutic datasets, benchmarks, and evaluation workflows across drug discovery tasks.",
     "repo_url": "https://github.com/mims-harvard/TDC",
     "docs_url": "https://tdcommons.ai",
-    "paper_url": "https://proceedings.neurips.cc/paper/2021/hash/6a8d3b0f5987e0f6d3d2f5f65f02e3cc-Abstract.html",
+    "paper_url": "https://openreview.net/forum?id=8nvgnORnoWr",
     "demo_url": "",
     "stars": 1304,
     "tags": [
