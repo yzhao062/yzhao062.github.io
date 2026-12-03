@@ -1,21 +1,22 @@
 ---
 name: dual-update
-description: Add or update content that must appear across the website, the LaTeX CV, and the GitHub profile README. Use when the user mentions a new paper, award, grant, service role, teaching course, PhD student, open-source project, research direction, or headline metric. Use it for any other content that overlaps those surfaces.
+description: Add or update content that must appear across the website, the LaTeX CV, the GitHub profile README, and the USC-FORTIS organization page. Use when the user mentions a new paper, award, grant, service role, teaching course, PhD student, open-source project, research direction, lab name, or headline metric. Use it for any other content that overlaps those surfaces.
 ---
 
 # Dual Update: Website, CV, and GitHub Profile
 
 When the user adds or updates content that exists on more than one surface, **update every affected surface in the same pass**. Never update one and forget another.
 
-There are three surfaces. The first two live in this repository. Because the third is a separate repository, it is the one most easily forgotten:
+There are three surfaces, plus a fourth for lab-level content. The first two live in this repository. Because the others live elsewhere, they are the ones most easily forgotten:
 
 | Surface | Location | Kind |
 |---|---|---|
 | Website | this repo | HTML and JSON |
 | CV | `cv/` in this repo | LaTeX, compiled to a distributed PDF |
 | GitHub profile README | `../yzhao062/README.md`, repo `yzhao062/yzhao062` | Markdown, rendered at <https://github.com/yzhao062> |
+| USC-FORTIS organization page | the organization description, and `profile/README.md` in repo `USC-FORTIS/.github`, cloned at `../USC-FORTIS.github` | Organization metadata and Markdown, rendered at <https://github.com/USC-FORTIS> |
 
-Not every change touches all three. The table below maps the first two; the **GitHub Profile README** section after it says when the third is in scope.
+Not every change touches all of them. The table below maps the first two; the **GitHub Profile README** and **USC-FORTIS Organization Page** sections after it say when the other two are in scope.
 
 ## Content Type → File Mapping
 
@@ -30,6 +31,7 @@ Not every change touches all three. The table below maps the first two; the **Gi
 | **PhD student** | `data/lab-current-phd.json`; alumni in `data/lab-phd-alumni.json` | `cv/cv-full.tex` (PhD Students section; alumni subgroup) | JSON has structured fields; CV uses inline LaTeX. After a defense, move the record to the alumni file, which uses the same card renderer. |
 | **Open-source project** | `data/open-source.json` | `cv/open-source.tex` (**auto-generated**) | Edit JSON only, then run `python scripts/generate_cv_open_source.py`. Do NOT edit `cv/open-source.tex` directly. |
 | **Research direction / keywords** | `index.html` (Research section), `files/bio.txt` | `cv/cv-full.tex` (Research Summary section) | Keep the same four audit questions across these sources and `../yzhao062/README.md`. Translate the wording to fit each surface without changing the count or scope. |
+| **Lab name, expansion, or lab-level description** | `lab.html` | `cv/cv-full.tex` (Professional Experience, FORTIS item) | Also the USC-FORTIS organization page (see that section). The expansion of FORTIS reads the same, word for word, on every surface. |
 | **News item** | `index.html` (News section) | — | Website only. |
 | **Lab member** (non-PhD) | `data/lab-members.json` | — | Website only. When adding a new member, check `data/publications.json` for their published papers and populate the `publications` field. |
 | **Talks** | — | `cv/cv-full.tex` (Talks section) | CV only (not on website currently). |
@@ -183,6 +185,15 @@ Publications, awards, grants, service roles, teaching, PhD students, and news it
 5. **If `../yzhao062` is missing,** clone it with
    `git clone https://github.com/yzhao062/yzhao062.git ../yzhao062` rather than editing
    through the web UI, so the change goes through the same review as everything else.
+
+## USC-FORTIS Organization Page
+
+The lab's GitHub organization, <https://github.com/USC-FORTIS>, shows a visitor two things first: the organization description under its name, and the profile README from `profile/README.md` in the repository `USC-FORTIS/.github`. Both carry lab-level content only: the lab name and its expansion, the research directions, the lab's public repositories, the lab page link, and the contact address. Papers, awards, people, and dated openings stay on the website.
+
+1. **The website is the source of truth.** The expansion of FORTIS matches `lab.html` and `cv/cv-full.tex` word for word, and the research directions use the homepage's wording.
+2. **Edit the description through the API.** Read it with `gh api orgs/USC-FORTIS --jq .description` and change it with `gh api -X PATCH orgs/USC-FORTIS -f description='...'`. The change is public at once, so it needs explicit approval, like a push.
+3. **Treat the profile README like the personal one.** Refresh `../USC-FORTIS.github` before editing (if it is missing, clone it with `git clone https://github.com/USC-FORTIS/.github.git ../USC-FORTIS.github`), and commit and push it separately, with explicit approval.
+4. **Keep the repository table current.** When a public repository is added to the organization or removed from it, update the README's table.
 
 ## Workflow
 
