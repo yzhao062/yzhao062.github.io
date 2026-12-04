@@ -12,6 +12,12 @@ a {
   transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 a:hover { text-decoration-color: currentColor; }
+/* WebKit can displace text underlines under the sidebar's text shadow. */
+#sidebar .info-text a, #sidebar .link-list a {
+  text-decoration: none;
+  border-bottom: 1px solid rgba(43, 85, 151, 0.35);
+}
+#sidebar .info-text a:hover, #sidebar .link-list a:hover { border-bottom-color: currentColor; }
 ::selection { background: rgba(153, 0, 0, 0.14); }
 hr { border-color: rgba(0, 0, 0, 0.12); opacity: 1; }
 

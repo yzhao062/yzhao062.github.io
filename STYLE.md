@@ -33,7 +33,7 @@ The look in one line: a white page with hairlines, one cardinal accent, and circ
 | Link | `#2B5597` | links; 1px underline at `rgba(43, 85, 151, 0.35)`, offset 2px |
 | Venue tag | `#8a5a2a` | bracketed venue tags |
 
-On hover a link's underline takes the link color.
+On hover a link's underline takes the link color. Sidebar contact and profile links use a bottom border so the underline stays attached to the text in Safari.
 
 ### Type
 
