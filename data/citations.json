@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T07:16:28Z",
+  "generated_at": "2026-12-05T18:00:19Z",
   "source": "meta-finder citation-tracker, Semantic Scholar Graph API",
   "paper_count": 142,
-  "total_citations": 9989,
+  "total_citations": 10120,
   "papers": [
     {
       "id": "preprint-interpreting-deepstack",
@@ -10,7 +10,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citations": 0
     },
     {
@@ -19,7 +19,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citations": 0
     },
     {
@@ -28,7 +28,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citations": 0
     },
     {
@@ -37,7 +37,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citations": 0
     },
     {
@@ -55,7 +55,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citations": 0
     },
     {
@@ -64,7 +64,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citations": 0
     },
     {
@@ -73,7 +73,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citations": 0
     },
     {
@@ -91,7 +91,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citations": 0
     },
     {
@@ -109,7 +109,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citations": 0
     },
     {
@@ -145,7 +145,7 @@
       "year": 2026,
       "venue": "WWW, 2026",
       "section": "conference",
-      "citation_count": 31,
+      "citation_count": 33,
       "influential_citations": 5
     },
     {
@@ -154,7 +154,7 @@
       "year": 2026,
       "venue": "ICLR, 2026",
       "section": "conference",
-      "citation_count": 17,
+      "citation_count": 18,
       "influential_citations": 1
     },
     {
@@ -163,7 +163,7 @@
       "year": 2026,
       "venue": "ACL, 2026",
       "section": "conference",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citations": 0
     },
     {
@@ -172,7 +172,7 @@
       "year": 2026,
       "venue": "ICLR, 2026",
       "section": "conference",
-      "citation_count": 64,
+      "citation_count": 65,
       "influential_citations": 4
     },
     {
@@ -199,7 +199,7 @@
       "year": 2026,
       "venue": "AAAI, 2026",
       "section": "conference",
-      "citation_count": 22,
+      "citation_count": 23,
       "influential_citations": 2
     },
     {
@@ -208,7 +208,7 @@
       "year": 2026,
       "venue": "ICML, 2026",
       "section": "conference",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citations": 0
     },
     {
@@ -235,7 +235,7 @@
       "year": 2025,
       "venue": "NeurIPS Workshop on Multi-Turn Interactions in Large Language Models (MTI-LLM), 2025",
       "section": "workshop",
-      "citation_count": 28,
+      "citation_count": 29,
       "influential_citations": 0
     },
     {
@@ -244,7 +244,7 @@
       "year": 2025,
       "venue": "KDD (Lecture-Style Tutorial Track), 2025",
       "section": "workshop",
-      "citation_count": 49,
+      "citation_count": 50,
       "influential_citations": 1
     },
     {
@@ -253,7 +253,7 @@
       "year": 2025,
       "venue": "Findings of IJCNLP-AACL, 2025",
       "section": "conference",
-      "citation_count": 17,
+      "citation_count": 18,
       "influential_citations": 4
     },
     {
@@ -262,7 +262,7 @@
       "year": 2025,
       "venue": "ACL (Findings), 2025",
       "section": "conference",
-      "citation_count": 53,
+      "citation_count": 54,
       "influential_citations": 3
     },
     {
@@ -289,7 +289,7 @@
       "year": 2025,
       "venue": "NeurIPS, 2025",
       "section": "conference",
-      "citation_count": 36,
+      "citation_count": 37,
       "influential_citations": 3
     },
     {
@@ -298,7 +298,7 @@
       "year": 2025,
       "venue": "CVPR, 2025",
       "section": "conference",
-      "citation_count": 37,
+      "citation_count": 38,
       "influential_citations": 4
     },
     {
@@ -307,7 +307,7 @@
       "year": 2025,
       "venue": "ECML PKDD, 2025",
       "section": "conference",
-      "citation_count": 21,
+      "citation_count": 22,
       "influential_citations": 0
     },
     {
@@ -316,7 +316,7 @@
       "year": 2025,
       "venue": "ACL, 2025",
       "section": "conference",
-      "citation_count": 36,
+      "citation_count": 38,
       "influential_citations": 0
     },
     {
@@ -334,7 +334,7 @@
       "year": 2025,
       "venue": "Findings of IJCNLP-AACL, 2025",
       "section": "conference",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 0
     },
     {
@@ -343,7 +343,7 @@
       "year": 2025,
       "venue": "ACM SIGSPATIAL SpatialConnect Workshop, 2025",
       "section": "workshop",
-      "citation_count": 8,
+      "citation_count": 9,
       "influential_citations": 1
     },
     {
@@ -352,7 +352,7 @@
       "year": 2025,
       "venue": "ICLR, 2025",
       "section": "conference",
-      "citation_count": 21,
+      "citation_count": 22,
       "influential_citations": 1
     },
     {
@@ -361,7 +361,7 @@
       "year": 2025,
       "venue": "EMNLP Findings, 2025",
       "section": "conference",
-      "citation_count": 27,
+      "citation_count": 28,
       "influential_citations": 6
     },
     {
@@ -370,7 +370,7 @@
       "year": 2025,
       "venue": "IEEE ICDM BlueSky Track, 2025",
       "section": "conference",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 0
     },
     {
@@ -379,7 +379,7 @@
       "year": 2025,
       "venue": "The Web Conference (Demo Track), 2025",
       "section": "workshop",
-      "citation_count": 41,
+      "citation_count": 42,
       "influential_citations": 0
     },
     {
@@ -388,7 +388,7 @@
       "year": 2025,
       "venue": "ACM BCB, 2025",
       "section": "conference",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citations": 0
     },
     {
@@ -397,7 +397,7 @@
       "year": 2025,
       "venue": "ICCV, 2025",
       "section": "conference",
-      "citation_count": 31,
+      "citation_count": 32,
       "influential_citations": 1
     },
     {
@@ -406,7 +406,7 @@
       "year": 2025,
       "venue": "NAACL (Demo Track), 2025",
       "section": "workshop",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citations": 0
     },
     {
@@ -415,7 +415,7 @@
       "year": 2025,
       "venue": "EMNLP Findings, 2025",
       "section": "conference",
-      "citation_count": 47,
+      "citation_count": 48,
       "influential_citations": 0
     },
     {
@@ -424,7 +424,7 @@
       "year": 2025,
       "venue": "ACM SIGSPATIAL, 2025",
       "section": "conference",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citations": 0
     },
     {
@@ -442,7 +442,7 @@
       "year": 2024,
       "venue": "KDD, 2024",
       "section": "conference",
-      "citation_count": 17,
+      "citation_count": 18,
       "influential_citations": 0
     },
     {
@@ -451,7 +451,7 @@
       "year": 2024,
       "venue": "AutoML, 2024",
       "section": "conference",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citations": 0
     },
     {
@@ -460,7 +460,7 @@
       "year": 2024,
       "venue": "NeurIPS, 2024",
       "section": "conference",
-      "citation_count": 49,
+      "citation_count": 50,
       "influential_citations": 5
     },
     {
@@ -469,7 +469,7 @@
       "year": 2024,
       "venue": "AAAI New Faculty Highlights, 2024",
       "section": "conference",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citations": 0
     },
     {
@@ -478,7 +478,7 @@
       "year": 2024,
       "venue": "ICML, 2024",
       "section": "conference",
-      "citation_count": 397,
+      "citation_count": 398,
       "influential_citations": 35
     },
     {
@@ -487,7 +487,7 @@
       "year": 2023,
       "venue": "NeurIPS, 2023",
       "section": "conference",
-      "citation_count": 35,
+      "citation_count": 36,
       "influential_citations": 0
     },
     {
@@ -496,7 +496,7 @@
       "year": 2023,
       "venue": "AAAI, 2023",
       "section": "conference",
-      "citation_count": 48,
+      "citation_count": 49,
       "influential_citations": 2
     },
     {
@@ -505,7 +505,7 @@
       "year": 2023,
       "venue": "ECML/PKDD, 2023",
       "section": "conference",
-      "citation_count": 13,
+      "citation_count": 14,
       "influential_citations": 0
     },
     {
@@ -514,7 +514,7 @@
       "year": 2023,
       "venue": "ICML, 2023",
       "section": "conference",
-      "citation_count": 21,
+      "citation_count": 22,
       "influential_citations": 0
     },
     {
@@ -523,7 +523,7 @@
       "year": 2023,
       "venue": "VLDB, 2023",
       "section": "conference",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citations": 0
     },
     {
@@ -532,7 +532,7 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 565,
+      "citation_count": 568,
       "influential_citations": 88
     },
     {
@@ -541,7 +541,7 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 178,
+      "citation_count": 179,
       "influential_citations": 20
     },
     {
@@ -550,7 +550,7 @@
       "year": 2022,
       "venue": "PAKDD, 2022",
       "section": "conference",
-      "citation_count": 165,
+      "citation_count": 166,
       "influential_citations": 13
     },
     {
@@ -577,7 +577,7 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 290,
+      "citation_count": 292,
       "influential_citations": 34
     },
     {
@@ -586,7 +586,7 @@
       "year": 2021,
       "venue": "MLSys, 2021",
       "section": "conference",
-      "citation_count": 86,
+      "citation_count": 87,
       "influential_citations": 5
     },
     {
@@ -604,7 +604,7 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 597,
+      "citation_count": 599,
       "influential_citations": 76
     },
     {
@@ -613,7 +613,7 @@
       "year": 2020,
       "venue": "IEEE BIBM, 2020",
       "section": "conference",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citations": 0
     },
     {
@@ -622,7 +622,7 @@
       "year": 2020,
       "venue": "IEEE BigData, 2020",
       "section": "conference",
-      "citation_count": 41,
+      "citation_count": 42,
       "influential_citations": 4
     },
     {
@@ -631,8 +631,8 @@
       "year": 2020,
       "venue": "IEEE ICDM, 2020",
       "section": "conference",
-      "citation_count": 503,
-      "influential_citations": 46
+      "citation_count": 508,
+      "influential_citations": 47
     },
     {
       "id": "workshop-combo",
@@ -649,7 +649,7 @@
       "year": 2020,
       "venue": "IEEE ICME, 2020",
       "section": "conference",
-      "citation_count": 8,
+      "citation_count": 9,
       "influential_citations": 0
     },
     {
@@ -658,7 +658,7 @@
       "year": 2020,
       "venue": "AAAI Workshop, 2020",
       "section": "workshop",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citations": 1
     },
     {
@@ -667,7 +667,7 @@
       "year": 2020,
       "venue": "IEEE ICDMW, 2020",
       "section": "workshop",
-      "citation_count": 43,
+      "citation_count": 44,
       "influential_citations": 3
     },
     {
@@ -676,7 +676,7 @@
       "year": 2020,
       "venue": "AAAI Workshop, 2020",
       "section": "workshop",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citations": 0
     },
     {
@@ -685,7 +685,7 @@
       "year": 2019,
       "venue": "SDM, 2019",
       "section": "conference",
-      "citation_count": 170,
+      "citation_count": 172,
       "influential_citations": 15
     },
     {
@@ -694,7 +694,7 @@
       "year": 2019,
       "venue": "IJCNN, 2019",
       "section": "conference",
-      "citation_count": 57,
+      "citation_count": 58,
       "influential_citations": 7
     },
     {
@@ -703,7 +703,7 @@
       "year": 2018,
       "venue": "KDD Workshop, 2018",
       "section": "workshop",
-      "citation_count": 28,
+      "citation_count": 29,
       "influential_citations": 3
     },
     {
@@ -712,7 +712,7 @@
       "year": 2018,
       "venue": "IntelliSys, 2018",
       "section": "conference",
-      "citation_count": 160,
+      "citation_count": 161,
       "influential_citations": 5
     },
     {
@@ -721,7 +721,7 @@
       "year": 2018,
       "venue": "IJCNN, 2018",
       "section": "conference",
-      "citation_count": 163,
+      "citation_count": 165,
       "influential_citations": 19
     },
     {
@@ -730,7 +730,7 @@
       "year": 2017,
       "venue": "ISWC, 2017",
       "section": "conference",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citations": 1
     },
     {
@@ -739,7 +739,7 @@
       "year": 2026,
       "venue": "IEEE Transactions on Neural Networks and Learning Systems, 2026",
       "section": "journal",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citations": 0
     },
     {
@@ -748,7 +748,7 @@
       "year": 2026,
       "venue": "npj Artificial Intelligence, 2026",
       "section": "journal",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 0
     },
     {
@@ -757,7 +757,7 @@
       "year": 2026,
       "venue": "Transactions on Machine Learning Research (TMLR), 2026",
       "section": "journal",
-      "citation_count": 22,
+      "citation_count": 23,
       "influential_citations": 0
     },
     {
@@ -775,7 +775,7 @@
       "year": 2024,
       "venue": "IEEE Transactions on Neural Networks and Learning Systems, 2024",
       "section": "journal",
-      "citation_count": 38,
+      "citation_count": 39,
       "influential_citations": 1
     },
     {
@@ -784,7 +784,7 @@
       "year": 2023,
       "venue": "ACM Computing Surveys, 2023",
       "section": "journal",
-      "citation_count": 2601,
+      "citation_count": 2606,
       "influential_citations": 80
     },
     {
@@ -793,8 +793,8 @@
       "year": 2023,
       "venue": "ACM SIGKDD Explorations Newsletter, 2023",
       "section": "journal",
-      "citation_count": 59,
-      "influential_citations": 4
+      "citation_count": 62,
+      "influential_citations": 5
     },
     {
       "id": "journal-artificial-intelligence-foundation-for-therapeutic-science",
@@ -802,7 +802,7 @@
       "year": 2022,
       "venue": "Nature Chemical Biology, 2022",
       "section": "journal",
-      "citation_count": 239,
+      "citation_count": 240,
       "influential_citations": 15
     },
     {
@@ -820,7 +820,7 @@
       "year": 2019,
       "venue": "JMLR, 2019.",
       "section": "journal",
-      "citation_count": 1009,
+      "citation_count": 1010,
       "influential_citations": 67
     },
     {
@@ -838,7 +838,7 @@
       "year": 2026,
       "venue": "EMNLP Findings, 2026; earlier versions at SocialSim @ COLM 2025 (Spotlight) and ResponsibleFM @ NeurIPS 2025",
       "section": "conference",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 0
     },
     {
@@ -847,7 +847,7 @@
       "year": 2026,
       "venue": "EMNLP Findings, 2026",
       "section": "conference",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citations": 0
     },
     {
@@ -856,7 +856,7 @@
       "year": 2026,
       "venue": "arXiv preprint; conditionally accepted as a chapter in Safe, Secure and Sovereign Agents (Springer); revisions pending",
       "section": "preprint",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citations": 1
     },
     {
@@ -865,7 +865,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 2,
+      "citation_count": 4,
       "influential_citations": 0
     },
     {
@@ -874,7 +874,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citations": 0
     },
     {
@@ -883,7 +883,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citations": 0
     },
     {
@@ -892,7 +892,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citations": 0
     },
     {
@@ -901,7 +901,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 8,
+      "citation_count": 9,
       "influential_citations": 1
     },
     {
@@ -910,7 +910,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 7,
+      "citation_count": 8,
       "influential_citations": 0
     },
     {
@@ -919,7 +919,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 23,
+      "citation_count": 24,
       "influential_citations": 0
     },
     {
@@ -928,7 +928,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citations": 0
     },
     {
@@ -937,7 +937,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 0
     },
     {
@@ -946,7 +946,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 9,
+      "citation_count": 11,
       "influential_citations": 0
     },
     {
@@ -955,7 +955,7 @@
       "year": 2026,
       "venue": "EMNLP, 2026",
       "section": "conference",
-      "citation_count": 8,
+      "citation_count": 9,
       "influential_citations": 0
     },
     {
@@ -982,7 +982,7 @@
       "year": 2026,
       "venue": "NeurIPS, 2026",
       "section": "conference",
-      "citation_count": 7,
+      "citation_count": 8,
       "influential_citations": 0
     },
     {
@@ -991,7 +991,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citations": 0
     },
     {
@@ -1000,7 +1000,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citations": 0
     },
     {
@@ -1009,7 +1009,7 @@
       "year": 2026,
       "venue": "NeurIPS Evaluations and Datasets Track, 2026",
       "section": "conference",
-      "citation_count": 11,
+      "citation_count": 13,
       "influential_citations": 0
     },
     {
@@ -1018,7 +1018,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 19,
+      "citation_count": 20,
       "influential_citations": 1
     },
     {
@@ -1027,7 +1027,7 @@
       "year": 2026,
       "venue": "NeurIPS, 2026",
       "section": "conference",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citations": 1
     },
     {
@@ -1036,7 +1036,7 @@
       "year": 2026,
       "venue": "NeurIPS, 2026",
       "section": "conference",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 0
     },
     {
@@ -1054,7 +1054,7 @@
       "year": 2026,
       "venue": "ACM AI Leadership Summit, 2026, pp. 1–5; earlier version at ACL 2026 KnowFM Workshop",
       "section": "conference",
-      "citation_count": 24,
+      "citation_count": 25,
       "influential_citations": 1
     },
     {
@@ -1063,7 +1063,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citations": 0
     },
     {
@@ -1081,7 +1081,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 15,
+      "citation_count": 16,
       "influential_citations": 1
     },
     {
@@ -1090,7 +1090,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 34,
+      "citation_count": 35,
       "influential_citations": 0
     },
     {
@@ -1099,7 +1099,7 @@
       "year": 2026,
       "venue": "KDD D&B Track, 2026",
       "section": "conference",
-      "citation_count": 7,
+      "citation_count": 8,
       "influential_citations": 0
     },
     {
@@ -1108,7 +1108,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citations": 0
     },
     {
@@ -1117,7 +1117,7 @@
       "year": 2026,
       "venue": "ACL Workshop on Towards Knowledgeable Foundation Models (KnowFM), 2026",
       "section": "workshop",
-      "citation_count": 10,
+      "citation_count": 11,
       "influential_citations": 0
     },
     {
@@ -1126,7 +1126,7 @@
       "year": 2026,
       "venue": "EMNLP, 2026",
       "section": "conference",
-      "citation_count": 14,
+      "citation_count": 15,
       "influential_citations": 0
     },
     {
@@ -1135,7 +1135,7 @@
       "year": 2026,
       "venue": "NeurIPS, 2026",
       "section": "conference",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citations": 1
     },
     {
@@ -1144,7 +1144,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 0
     },
     {
@@ -1153,7 +1153,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 15,
+      "citation_count": 16,
       "influential_citations": 0
     },
     {
@@ -1162,7 +1162,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 0
     },
     {
@@ -1171,7 +1171,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 0
     },
     {
@@ -1198,7 +1198,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citations": 1
     },
     {
@@ -1207,7 +1207,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citations": 0
     },
     {
@@ -1216,7 +1216,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 23,
+      "citation_count": 24,
       "influential_citations": 4
     },
     {
@@ -1225,7 +1225,7 @@
       "year": 2026,
       "venue": "ICML Workshop on Trustworthy AI for Good (AI4GOOD), 2026",
       "section": "workshop",
-      "citation_count": 28,
+      "citation_count": 29,
       "influential_citations": 3
     },
     {
@@ -1252,7 +1252,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citations": 0
     },
     {
