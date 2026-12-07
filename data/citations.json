@@ -1,9 +1,45 @@
 {
-  "generated_at": "2026-12-05T18:00:19Z",
+  "generated_at": "2026-12-07T22:55:36Z",
   "source": "meta-finder citation-tracker, Semantic Scholar Graph API",
-  "paper_count": 142,
-  "total_citations": 10120,
+  "paper_count": 146,
+  "total_citations": 10145,
   "papers": [
+    {
+      "id": "workshop-frontierpro-gsrvlm",
+      "title": "FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across Digital and Physical Worlds",
+      "year": 2027,
+      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+      "section": "workshop",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
+      "id": "workshop-liveworldbench-gsrvlm",
+      "title": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?",
+      "year": 2027,
+      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+      "section": "workshop",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
+      "id": "workshop-final-state-sufficiency-gsrvlm",
+      "title": "Testing Final-State Sufficiency in Multimodal Graph Reasoning",
+      "year": 2027,
+      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+      "section": "workshop",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
+      "id": "workshop-recursive-self-improvement-agenticse",
+      "title": "Auditing Recursive Self-Improvement from Its Own Records",
+      "year": 2027,
+      "venue": "AAAI 2027 Workshop on Agentic Software Engineering (AgenticSE)",
+      "section": "workshop",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
     {
       "id": "preprint-interpreting-deepstack",
       "title": "Interpreting DeepStack-Style Vision-Language Models: Do Input or Deeper-Layer Visual Tokens Drive Answers?",
@@ -77,12 +113,12 @@
       "influential_citations": 0
     },
     {
-      "id": "preprint-grid-bench",
-      "title": "Grid-Bench: Can LLMs Predict How Discrete Worlds Change?",
-      "year": 2026,
-      "venue": "arXiv preprint",
-      "section": "preprint",
-      "citation_count": 2,
+      "id": "workshop-grid-bench-gsrvlm",
+      "title": "Grid-Bench: Evaluating Spatial State Prediction in LLMs",
+      "year": 2027,
+      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+      "section": "workshop",
+      "citation_count": 0,
       "influential_citations": 0
     },
     {
@@ -106,9 +142,9 @@
     {
       "id": "preprint-ai4fire",
       "title": "AI4Fire: Evaluating Large Language Models on Wildfire Tasks",
-      "year": 2026,
-      "venue": "arXiv preprint",
-      "section": "preprint",
+      "year": 2027,
+      "venue": "AI2ASE Workshop at AAAI 2027 (non-archival)",
+      "section": "workshop",
       "citation_count": 3,
       "influential_citations": 0
     },
@@ -190,7 +226,7 @@
       "year": 2026,
       "venue": "ICLR, 2026",
       "section": "conference",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citations": 5
     },
     {
@@ -204,7 +240,7 @@
     },
     {
       "id": "conference-someone-hid-it-query-agnostic-black-box-attacks-on-llm-based-retrieval",
-      "title": "\"Someone Hid It\": Query-Agnostic Black-Box Attacks on LLM-Based Retrieval",
+      "title": "\"Someone Hid It!\": Query-Agnostic Black-Box Attacks on LLM-Based Retrieval",
       "year": 2026,
       "venue": "ICML, 2026",
       "section": "conference",
@@ -298,7 +334,7 @@
       "year": 2025,
       "venue": "CVPR, 2025",
       "section": "conference",
-      "citation_count": 38,
+      "citation_count": 39,
       "influential_citations": 4
     },
     {
@@ -307,7 +343,7 @@
       "year": 2025,
       "venue": "ECML PKDD, 2025",
       "section": "conference",
-      "citation_count": 22,
+      "citation_count": 23,
       "influential_citations": 0
     },
     {
@@ -316,7 +352,7 @@
       "year": 2025,
       "venue": "ACL, 2025",
       "section": "conference",
-      "citation_count": 38,
+      "citation_count": 39,
       "influential_citations": 0
     },
     {
@@ -424,7 +460,7 @@
       "year": 2025,
       "venue": "ACM SIGSPATIAL, 2025",
       "section": "conference",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citations": 0
     },
     {
@@ -442,7 +478,7 @@
       "year": 2024,
       "venue": "KDD, 2024",
       "section": "conference",
-      "citation_count": 18,
+      "citation_count": 19,
       "influential_citations": 0
     },
     {
@@ -532,7 +568,7 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 568,
+      "citation_count": 569,
       "influential_citations": 88
     },
     {
@@ -568,7 +604,7 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 115,
+      "citation_count": 116,
       "influential_citations": 18
     },
     {
@@ -577,8 +613,8 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 292,
-      "influential_citations": 34
+      "citation_count": 295,
+      "influential_citations": 35
     },
     {
       "id": "conference-suod-accelerating-large-scale-unsupervised-heterogeneous-outlier-detection",
@@ -604,8 +640,8 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 599,
-      "influential_citations": 76
+      "citation_count": 605,
+      "influential_citations": 77
     },
     {
       "id": "conference-data-denoising-scrna",
@@ -631,7 +667,7 @@
       "year": 2020,
       "venue": "IEEE ICDM, 2020",
       "section": "conference",
-      "citation_count": 508,
+      "citation_count": 510,
       "influential_citations": 47
     },
     {
@@ -712,7 +748,7 @@
       "year": 2018,
       "venue": "IntelliSys, 2018",
       "section": "conference",
-      "citation_count": 161,
+      "citation_count": 162,
       "influential_citations": 5
     },
     {
@@ -766,7 +802,7 @@
       "year": 2025,
       "venue": "Transactions on Machine Learning Research (TMLR), 2025",
       "section": "journal",
-      "citation_count": 18,
+      "citation_count": 19,
       "influential_citations": 0
     },
     {
@@ -784,8 +820,8 @@
       "year": 2023,
       "venue": "ACM Computing Surveys, 2023",
       "section": "journal",
-      "citation_count": 2606,
-      "influential_citations": 80
+      "citation_count": 2612,
+      "influential_citations": 82
     },
     {
       "id": "journal-the-need-for-unsupervised-outlier-model-selection-a-review-and-evaluation-of-internal-evaluation-strategies",
@@ -811,7 +847,7 @@
       "year": 2022,
       "venue": "TKDE, 2022",
       "section": "journal",
-      "citation_count": 614,
+      "citation_count": 618,
       "influential_citations": 54
     },
     {
@@ -820,8 +856,8 @@
       "year": 2019,
       "venue": "JMLR, 2019.",
       "section": "journal",
-      "citation_count": 1010,
-      "influential_citations": 67
+      "citation_count": 1013,
+      "influential_citations": 68
     },
     {
       "id": "conference-weclawarena-auditable-sandbox-for-cross-user-agent-security",
@@ -854,8 +890,8 @@
       "id": "preprint-auditable-claims",
       "title": "Auditable Claims about AI Agents",
       "year": 2026,
-      "venue": "arXiv preprint; conditionally accepted as a chapter in Safe, Secure and Sovereign Agents (Springer); revisions pending",
-      "section": "preprint",
+      "venue": "Book chapter in Safe, Secure and Sovereign Agents (Springer), conditionally accepted pending revisions",
+      "section": "book-chapter",
       "citation_count": 4,
       "influential_citations": 1
     },
@@ -878,11 +914,11 @@
       "influential_citations": 0
     },
     {
-      "id": "preprint-cua-swe",
+      "id": "workshop-cua-swe-gsrvlm",
       "title": "CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering",
-      "year": 2026,
-      "venue": "arXiv preprint",
-      "section": "preprint",
+      "year": 2027,
+      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+      "section": "workshop",
       "citation_count": 3,
       "influential_citations": 0
     },
@@ -937,7 +973,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citations": 0
     },
     {
@@ -1135,7 +1171,7 @@
       "year": 2026,
       "venue": "NeurIPS, 2026",
       "section": "conference",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citations": 1
     },
     {
@@ -1175,13 +1211,13 @@
       "influential_citations": 0
     },
     {
-      "id": "preprint-climatellm",
-      "title": "ClimateLLM: Efficient Weather Forecasting via Frequency-Aware Large Language Models",
-      "year": 2025,
-      "venue": "arXiv preprint",
-      "section": "preprint",
-      "citation_count": 12,
-      "influential_citations": 1
+      "id": "workshop-saed-net-gsrvlm",
+      "title": "SAED-Net: Learning Spatial Dynamics through Amplitude–Phase Factorization for Weather Forecasting",
+      "year": 2027,
+      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+      "section": "workshop",
+      "citation_count": 0,
+      "influential_citations": 0
     },
     {
       "id": "preprint-glip-ood",
@@ -1189,7 +1225,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 0
     },
     {
@@ -1198,7 +1234,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citations": 1
     },
     {
@@ -1216,7 +1252,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 24,
+      "citation_count": 25,
       "influential_citations": 4
     },
     {
