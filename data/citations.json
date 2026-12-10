@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T22:55:36Z",
+  "generated_at": "2026-12-10T00:22:35Z",
   "source": "meta-finder citation-tracker, Semantic Scholar Graph API",
   "paper_count": 146,
-  "total_citations": 10145,
+  "total_citations": 10180,
   "papers": [
     {
       "id": "workshop-frontierpro-gsrvlm",
@@ -19,7 +19,7 @@
       "year": 2027,
       "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
       "section": "workshop",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citations": 0
     },
     {
@@ -82,7 +82,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 1,
+      "citation_count": 4,
       "influential_citations": 0
     },
     {
@@ -109,7 +109,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citations": 0
     },
     {
@@ -136,7 +136,7 @@
       "year": 2026,
       "venue": "NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL), Poster",
       "section": "workshop",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citations": 0
     },
     {
@@ -209,7 +209,7 @@
       "venue": "ICLR, 2026",
       "section": "conference",
       "citation_count": 65,
-      "influential_citations": 4
+      "influential_citations": 3
     },
     {
       "id": "conference-defenses-against-prompt-attacks-learn-surface-heuristics",
@@ -281,7 +281,7 @@
       "venue": "KDD (Lecture-Style Tutorial Track), 2025",
       "section": "workshop",
       "citation_count": 50,
-      "influential_citations": 1
+      "influential_citations": 2
     },
     {
       "id": "conference-ad-agent-a-multi-agent-framework-for-end-to-end-anomaly-detection",
@@ -316,7 +316,7 @@
       "year": 2025,
       "venue": "AAAI Workshop on Foundation Models for Biological Discoveries (FMs4Bio), 2025",
       "section": "workshop",
-      "citation_count": 58,
+      "citation_count": 59,
       "influential_citations": 4
     },
     {
@@ -325,7 +325,7 @@
       "year": 2025,
       "venue": "NeurIPS, 2025",
       "section": "conference",
-      "citation_count": 37,
+      "citation_count": 38,
       "influential_citations": 3
     },
     {
@@ -568,7 +568,7 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 569,
+      "citation_count": 571,
       "influential_citations": 88
     },
     {
@@ -640,7 +640,7 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 605,
+      "citation_count": 609,
       "influential_citations": 77
     },
     {
@@ -658,8 +658,8 @@
       "year": 2020,
       "venue": "IEEE BigData, 2020",
       "section": "conference",
-      "citation_count": 42,
-      "influential_citations": 4
+      "citation_count": 43,
+      "influential_citations": 5
     },
     {
       "id": "conference-copod",
@@ -667,7 +667,7 @@
       "year": 2020,
       "venue": "IEEE ICDM, 2020",
       "section": "conference",
-      "citation_count": 510,
+      "citation_count": 513,
       "influential_citations": 47
     },
     {
@@ -820,7 +820,7 @@
       "year": 2023,
       "venue": "ACM Computing Surveys, 2023",
       "section": "journal",
-      "citation_count": 2612,
+      "citation_count": 2617,
       "influential_citations": 82
     },
     {
@@ -838,7 +838,7 @@
       "year": 2022,
       "venue": "Nature Chemical Biology, 2022",
       "section": "journal",
-      "citation_count": 240,
+      "citation_count": 241,
       "influential_citations": 15
     },
     {
@@ -847,7 +847,7 @@
       "year": 2022,
       "venue": "TKDE, 2022",
       "section": "journal",
-      "citation_count": 618,
+      "citation_count": 622,
       "influential_citations": 54
     },
     {
@@ -937,8 +937,8 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 9,
-      "influential_citations": 1
+      "citation_count": 10,
+      "influential_citations": 2
     },
     {
       "id": "preprint-jigshape",
@@ -982,7 +982,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citations": 0
     },
     {
@@ -1018,7 +1018,7 @@
       "year": 2026,
       "venue": "NeurIPS, 2026",
       "section": "conference",
-      "citation_count": 8,
+      "citation_count": 9,
       "influential_citations": 0
     },
     {
@@ -1045,7 +1045,7 @@
       "year": 2026,
       "venue": "NeurIPS Evaluations and Datasets Track, 2026",
       "section": "conference",
-      "citation_count": 13,
+      "citation_count": 14,
       "influential_citations": 0
     },
     {
@@ -1054,8 +1054,8 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 20,
-      "influential_citations": 1
+      "citation_count": 21,
+      "influential_citations": 2
     },
     {
       "id": "conference-medexagent",
@@ -1126,7 +1126,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 35,
+      "citation_count": 36,
       "influential_citations": 0
     },
     {
@@ -1306,7 +1306,7 @@
       "year": 2024,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 23,
+      "citation_count": 24,
       "influential_citations": 0
     },
     {
