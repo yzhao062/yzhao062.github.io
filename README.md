@@ -235,4 +235,3 @@ latexmk -pdf -interaction=nonstopmode cv-1page.tex
 | `build-cv.yml` | Daily + push to `cv/` or `data/open-source.json` | Syncs GitHub metadata, regenerates tex, compiles CV PDF, commits |
 | `site-checks.yml` | Push / PR | Runs `scripts/ci_check_site.py` |
 | `lighthouse.yml` | Push / PR | Lighthouse performance audit |
-| `sync-profile-assets-to-template.yml` | Push to `files/yue-zhao.bib` or `files/ZHAO_YUE_CV.pdf` | Syncs bib and CV PDF to USC proposal template repo |
