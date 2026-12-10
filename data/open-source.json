@@ -27,7 +27,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10117,
+    "stars": 10121,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -84,7 +84,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 167,
+    "stars": 168,
     "tags": [
       "Agent Auditability",
       "Agent Reliability",
@@ -121,7 +121,7 @@
     "docs_url": "https://trustllmbenchmark.github.io/TrustLLM-Website/",
     "paper_url": "https://openreview.net/forum?id=bWUU0LwwMp",
     "demo_url": "",
-    "stars": 637,
+    "stars": 638,
     "tags": [
       "Trustworthy AI",
       "LLM Evaluation",
@@ -195,7 +195,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 9470,
+    "stars": 9469,
     "tags": [
       "Awesome List",
       "Anomaly Detection",
@@ -214,7 +214,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 1632,
+    "stars": 1633,
     "tags": [
       "Writing",
       "Research Workflow",
@@ -250,7 +250,7 @@
     "docs_url": "https://docs.pygod.org",
     "paper_url": "http://jmlr.org/papers/v25/23-0963.html",
     "demo_url": "",
-    "stars": 1501,
+    "stars": 1502,
     "tags": [
       "Graph Anomaly Detection",
       "PyTorch Geometric",
@@ -268,7 +268,7 @@
     "docs_url": "http://tods-doc.github.io",
     "paper_url": "https://arxiv.org/abs/2009.09822",
     "demo_url": "",
-    "stars": 1665,
+    "stars": 1664,
     "tags": [
       "Time Series",
       "Anomaly Detection",
@@ -286,7 +286,7 @@
     "docs_url": "https://tdcommons.ai",
     "paper_url": "https://openreview.net/forum?id=8nvgnORnoWr",
     "demo_url": "",
-    "stars": 1307,
+    "stars": 1308,
     "tags": [
       "Therapeutics",
       "Benchmark",
@@ -397,7 +397,7 @@
     "docs_url": "https://anywhere-agents.readthedocs.io",
     "paper_url": "",
     "demo_url": "",
-    "stars": 264,
+    "stars": 265,
     "tags": [
       "Claude Code",
       "Codex",
@@ -417,7 +417,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html",
     "paper_url": "",
     "demo_url": "https://pypi.org/project/agent-style/",
-    "stars": 754,
+    "stars": 758,
     "tags": [
       "AI Agents",
       "Agent Configuration",
