@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:22:35Z",
+  "generated_at": "2026-12-12T02:33:34Z",
   "source": "meta-finder citation-tracker, Semantic Scholar Graph API",
   "paper_count": 146,
-  "total_citations": 10180,
+  "total_citations": 10204,
   "papers": [
     {
       "id": "workshop-frontierpro-gsrvlm",
@@ -82,7 +82,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citations": 0
     },
     {
@@ -217,7 +217,7 @@
       "year": 2026,
       "venue": "ACL, 2026",
       "section": "conference",
-      "citation_count": 16,
+      "citation_count": 18,
       "influential_citations": 0
     },
     {
@@ -253,7 +253,7 @@
       "year": 2026,
       "venue": "ACL (Findings), 2026",
       "section": "conference",
-      "citation_count": 16,
+      "citation_count": 17,
       "influential_citations": 3
     },
     {
@@ -307,7 +307,7 @@
       "year": 2025,
       "venue": "CVPR, 2025",
       "section": "conference",
-      "citation_count": 42,
+      "citation_count": 43,
       "influential_citations": 4
     },
     {
@@ -316,7 +316,7 @@
       "year": 2025,
       "venue": "AAAI Workshop on Foundation Models for Biological Discoveries (FMs4Bio), 2025",
       "section": "workshop",
-      "citation_count": 59,
+      "citation_count": 60,
       "influential_citations": 4
     },
     {
@@ -334,7 +334,7 @@
       "year": 2025,
       "venue": "CVPR, 2025",
       "section": "conference",
-      "citation_count": 39,
+      "citation_count": 40,
       "influential_citations": 4
     },
     {
@@ -568,7 +568,7 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 571,
+      "citation_count": 572,
       "influential_citations": 88
     },
     {
@@ -586,7 +586,7 @@
       "year": 2022,
       "venue": "PAKDD, 2022",
       "section": "conference",
-      "citation_count": 166,
+      "citation_count": 167,
       "influential_citations": 13
     },
     {
@@ -613,7 +613,7 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 295,
+      "citation_count": 297,
       "influential_citations": 35
     },
     {
@@ -640,8 +640,8 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 609,
-      "influential_citations": 77
+      "citation_count": 614,
+      "influential_citations": 78
     },
     {
       "id": "conference-data-denoising-scrna",
@@ -820,7 +820,7 @@
       "year": 2023,
       "venue": "ACM Computing Surveys, 2023",
       "section": "journal",
-      "citation_count": 2617,
+      "citation_count": 2619,
       "influential_citations": 82
     },
     {
@@ -838,7 +838,7 @@
       "year": 2022,
       "venue": "Nature Chemical Biology, 2022",
       "section": "journal",
-      "citation_count": 241,
+      "citation_count": 242,
       "influential_citations": 15
     },
     {
@@ -847,7 +847,7 @@
       "year": 2022,
       "venue": "TKDE, 2022",
       "section": "journal",
-      "citation_count": 622,
+      "citation_count": 623,
       "influential_citations": 54
     },
     {
@@ -937,7 +937,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 10,
+      "citation_count": 11,
       "influential_citations": 2
     },
     {
@@ -1045,7 +1045,7 @@
       "year": 2026,
       "venue": "NeurIPS Evaluations and Datasets Track, 2026",
       "section": "conference",
-      "citation_count": 14,
+      "citation_count": 15,
       "influential_citations": 0
     },
     {
@@ -1126,7 +1126,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 36,
+      "citation_count": 37,
       "influential_citations": 0
     },
     {
@@ -1153,7 +1153,7 @@
       "year": 2026,
       "venue": "ACL Workshop on Towards Knowledgeable Foundation Models (KnowFM), 2026",
       "section": "workshop",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citations": 0
     },
     {
