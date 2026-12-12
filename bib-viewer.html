@@ -236,9 +236,10 @@
 
           var resolvedTitle = fallbackTitle;
           var matchedPublication = null;
-          // ids the three AAAI 2027 GSR-VLM papers had while they were preprints
+          // ids AAAI 2027 workshop papers had while they were preprints
           var MOVED = { 'preprint-grid-bench': 'workshop-grid-bench-gsrvlm', 'preprint-cua-swe': 'workshop-cua-swe-gsrvlm',
-                        'preprint-climatellm': 'workshop-saed-net-gsrvlm' };
+                        'preprint-climatellm': 'workshop-saed-net-gsrvlm',
+                        'preprint-what-llm-agents-see': 'workshop-what-llm-agents-see', 'preprint-catchbench': 'workshop-catchbench' };
           if (id && MOVED[id]) id = MOVED[id];
           if (id) {
             matchedPublication = publications.find(function(item) {

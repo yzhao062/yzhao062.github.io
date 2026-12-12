@@ -18,7 +18,12 @@
     "authors": "Prince Zizhuang Wang, Yuding Wang, Yingtao Luo, Zelong Xu, Aojie Yuan, Xiaolin Zhou, Xueying Ding, Chenhao Liang, Haiyue Zhang, Chaorui Yao, Defu Cao, Yifu Lu, Yuhang Yao, Yiyue Qian, Yue Zhao, Xiyang Hu, Shuli Jiang.",
     "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
     "year": 2027,
-    "links": [],
+    "links": [
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2612.08593"
+      }
+    ],
     "abstract": "LiveWorldBench tests computer-use agents on tasks where the environment keeps changing while the agent observes, plans, and acts."
   },
   {
@@ -38,10 +43,66 @@
     "title": "Auditing Recursive Self-Improvement from Its Own Records",
     "paper_url": "https://openreview.net/forum?id=rPgWlvf9X7",
     "authors": "Yue Zhao, Defu Cao, Mengyuan Li, Xiongye Xiao, Hua Wei, Xiyang Hu.",
-    "venue": "AAAI 2027 Workshop on Agentic Software Engineering (AgenticSE)",
+    "venue": "AgenticSE and Trust4RSI-Agent Workshops at AAAI 2027",
     "year": 2027,
+    "sort_date": "2027-02-16",
     "links": [],
     "abstract": "This study traces how a self-modifying coding agent uses SWE-bench outcomes to promote agents, select parents, and choose tasks for the next round."
+  },
+  {
+    "id": "preprint-payment-intelligence",
+    "section": "preprint",
+    "title": "Foundation Modeling for Payment Intelligence",
+    "paper_url": "https://arxiv.org/abs/2612.06555",
+    "authors": "Yuehan Qin, Yingtong Dou, Chenxiao Yu, Jiate Li, Wei Yang, Zixiang Xu, Yue Zhao, Yuzhong Chen, Yiwei Cai.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-12-03",
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/Visa-Payment-Foundation-Modeling/visa-payment-fm"
+      }
+    ],
+    "abstract": "Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, and forecast within transaction-centric environments has become a central challenge in payment AI. Recently, Payment Transaction Foundation Models (PTFMs), driven by large-scale pretraining and diverse model architectures, have shown strong potential across payment and banking tasks such as fraud detection, user modeling, and transaction representation learning. Their emergence marks a shift from task-specific machine learning models toward more unified foundation models for payment intelligence. This paper provides a comprehensive review of PTFMs from a data-centric perspective. We first discuss major payment transaction data modalities, including textual, graph, tabular, and temporal sequence data. We then examine how different foundation model architectures and learning paradigms address the characteristics and challenges of these data-task settings. Finally, we discuss key challenges and future directions toward building unified, robust, and trustworthy PTFMs."
+  },
+  {
+    "id": "preprint-which-failure",
+    "section": "preprint",
+    "title": "Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall",
+    "paper_url": "https://arxiv.org/abs/2611.29290",
+    "authors": "Zihan Jin, Gaoyuan Du, Jiate Li, Dongze Ye, Shawn Li, Yue Zhao, Defu Cao.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-11-22",
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/Zihan-Zoe/same-skill-different-harness"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/Zihan-Zoe/same-skill-different-harness"
+      }
+    ],
+    "abstract": "An intervention that improves one agent can break another, and adding a stronger harness on top need not repair the damage. Agent interventions such as skills, harnesses, and extra inference budget are nonetheless usually credited with one average gain, measured under one setup. We ask instead when each intervention helps and which failure it repairs. A matched factorial study over nine benchmarks, four models, four skill conditions, four harness levels, and three budgets, with about 0.72 million trajectories, changes one axis at a time. No configuration is best everywhere, interventions interact rather than add, and a harness can absorb a skill's gain, rescue a failure the skill causes, or leave the gain intact. The failure left by the current system points to the fix: missing knowledge to a stronger model, execution errors to a richer harness. Yet feedback is not recovery: a matched recovery repairs mainly failures that leave a visible error signal. Skills that evolve from the agent's own experience hit a bottleneck: they rarely beat a short human-written skill, can learn dataset shortcuts, break when moved to another model, and cannot supply missing facts, which outside information does. A benchmark-level switch to the model favored by a 20-task labeled pilot achieves both higher performance and lower cost than always using the stronger model. Agent interventions should be judged by which failure they repair and under which configuration."
+  },
+  {
+    "id": "preprint-probeagent",
+    "section": "preprint",
+    "title": "ProbeAgent: Principled Diagnosis of Agent Failures in Verifiable Environments",
+    "paper_url": "https://arxiv.org/abs/2611.26897",
+    "authors": "Yue Huang, Yuchen Ma, Shuhang Lin, Yuyang Wu, Zixuan Weng, Zixiang Xu, Xiangqi Wang, Yuexing Hao, Yujun Zhou, Yue Zhao, Olexandr Isayev, Stefan Feuerriegel, Xiangliang Zhang.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-11-19",
+    "links": [
+      {
+        "type": "project",
+        "url": "https://howiehwong.github.io/probeagent/index.html"
+      }
+    ],
+    "abstract": "Improving agents requires discovering where they fail and understanding why. An agent acts over multiple steps in a changing environment, so diagnosing its failures requires more than inspecting the final response of a large language model (LLM). The same unsuccessful outcome can arise from task difficulty or from an error the agent repeats across tasks. We introduce ProbeAgent, an automated framework that discovers agent failures, tests their proposed causes, and identifies shared failure modes. Starting from benchmark tasks, ProbeAgent builds executable tests and validates them using reference solutions, automated checks, and review of the task requirements. For each failed trajectory, it explains the error and constructs new tasks that preserve the suspected cause while changing the surrounding context. Running the agent on these tasks tests whether the same error recurs. ProbeAgent then groups failures with similar causes and generates descriptions that distinguish their errors. This process connects explanations of individual failures to executable tests and descriptions of shared failure modes. We evaluate ProbeAgent across 22 agent configurations using tasks from 10 benchmarks, collecting 1,244 failures and producing 536 failure-mode descriptions. These descriptions distinguish specific errors within broad outcomes such as incomplete work, including planning without acting and stopping before delivering a file. In human evaluation, annotators accept 90.0% of assigned descriptions and correctly reject 83.3% of similar alternatives, supporting the accuracy and specificity of the discovered failure modes."
   },
   {
     "id": "preprint-interpreting-deepstack",
@@ -85,14 +146,14 @@
     "abstract": "Reward models for instruction-guided video editing can favor temporal consistency at the expense of motion. We study this failure, termed \\emph{motion collapse}, using controlled motion-suppression variants of real edits. On VE-Bench, the evaluated composite reward prefers a motion-suppressed candidate in $97\\%$ of cases. Learned video rewards and a VLM judge also struggle with mild suppression, while latent optimization and reward-guided fine-tuning exploit this weakness to increase reward as motion declines. A linear probe of our base reward backbone performs near chance on mild suppression, motivating an explicit inter-frame dynamics input. We propose a motion-aware reward model that combines an RGB frame-difference stream with preference training against motion-suppressed and fabricated-motion negatives. A distillation anchor preserves alignment with human quality judgments. On the VE-Bench motion ladder, our model reduces the rate of selecting motion-suppressed candidates to $0\\%$ while achieving a Spearman correlation of $0.57$ with human quality ratings. It also detects unseen suppression variants and preserves motion during reward-guided fine-tuning on two editing pipelines. These results support explicitly modeling motion in rewards for video editing."
   },
   {
-    "id": "preprint-what-llm-agents-see",
-    "section": "preprint",
+    "id": "workshop-what-llm-agents-see",
+    "section": "workshop",
     "title": "What LLM Agents See and What Users Say",
     "paper_url": "https://arxiv.org/abs/2611.17639",
     "authors": "Yue Zhao, Angela Huyue Zhang, S. Alex Yang, Hua Wei, Xiyang Hu",
-    "venue": "arXiv preprint",
-    "year": 2026,
-    "sort_date": "2026-11-12",
+    "venue": "LoyalAgents Workshop at AAAI 2027",
+    "year": 2027,
+    "sort_date": "2027-02-16",
     "links": [
       {
         "type": "github",
@@ -243,12 +304,13 @@
   },
   {
     "id": "preprint-ai4fire",
-    "section": "workshop",
+    "section": "preprint",
     "title": "AI4Fire: Evaluating Large Language Models on Wildfire Tasks",
     "paper_url": "https://arxiv.org/abs/2610.10946",
     "authors": "Yue Zhao, Zuobin Xiong, Xiyang Hu, Zhangyu Wang, Xiongye Xiao, Ruolin Li.",
-    "venue": "AI2ASE Workshop at AAAI 2027 (non-archival)",
-    "year": 2027,
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-10-07",
     "links": [
       {
         "type": "github",
@@ -1802,14 +1864,14 @@
     "abstract": "How much does the noisy measurement add to learned quantum error mitigation? An accuracy table cannot say, because a model handed circuit structure can score well without reading the measurement at all. QEMScore adds the comparison that can. Each simulated circuit carries an exact ideal answer. The learned mitigator is scored beside a capacity-matched control, a model just as flexible that reads the same circuit description but never the measurement. Each method's measurement spend is accounted and not equalized. We run a controlled campaign on simulated circuits and reanalyze two published learned mitigators, Q-LEAR and QRAFT, from their released hardware data. Three findings stand out. First, under familiar within-family conditions (S0) evaluated across two spin-chain families and three seeds, continuous couplings identify the target, and the control that never reads the measurement matches 87.7 to 100.5 percent of the mitigator's gain over an affine fit to the circuit description. A plain polynomial in the coupling parameters, fitted after the campaign, beats the mitigator on all six evaluations, reflecting the selected learners' capacity. Second, for these selected learners, matching most of the gain is not matching the accuracy: on five of six evaluations the mitigator removes 19.5 to 74.5 percent of the error the capacity-matched control leaves, a learner-specific gap rather than a measurement requirement. Third, on released hardware data where descriptors only partially identify queries, the findings differ: flexible models of the descriptors show negligible mean gain over affine fits in Q-LEAR, and measurement inputs carry predictive gains in both Q-LEAR and QRAFT. These comparisons reflect representation- and protocol-specific behavior rather than an isolated cross-regime difference. A learned mitigator's accuracy should therefore be reported beside such controls."
   },
   {
-    "id": "preprint-catchbench",
-    "section": "preprint",
+    "id": "workshop-catchbench",
+    "section": "workshop",
     "title": "CatchBench: When Can an Agent Failure Be Caught?",
     "paper_url": "https://arxiv.org/abs/2608.22808",
     "authors": "Yue Zhao, Mengyuan Li, Ruolin Li, Prince Zizhuang Wang, Shuli Jiang, Linsey Pang, Xiongye Xiao, Xiyang Hu",
-    "venue": "arXiv preprint",
-    "year": 2026,
-    "sort_date": "2026-08-24",
+    "venue": "Trust4RSI-Agent Workshop at AAAI 2027",
+    "year": 2027,
+    "sort_date": "2027-02-16",
     "links": [
       {
         "type": "github",

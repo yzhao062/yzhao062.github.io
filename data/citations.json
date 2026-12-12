@@ -35,7 +35,7 @@
       "id": "workshop-recursive-self-improvement-agenticse",
       "title": "Auditing Recursive Self-Improvement from Its Own Records",
       "year": 2027,
-      "venue": "AAAI 2027 Workshop on Agentic Software Engineering (AgenticSE)",
+      "venue": "AgenticSE and Trust4RSI-Agent Workshops at AAAI 2027",
       "section": "workshop",
       "citation_count": 0,
       "influential_citations": 0
@@ -68,11 +68,11 @@
       "influential_citations": 0
     },
     {
-      "id": "preprint-what-llm-agents-see",
+      "id": "workshop-what-llm-agents-see",
       "title": "What LLM Agents See and What Users Say",
-      "year": 2026,
-      "venue": "arXiv preprint",
-      "section": "preprint",
+      "year": 2027,
+      "venue": "LoyalAgents Workshop at AAAI 2027",
+      "section": "workshop",
       "citation_count": 2,
       "influential_citations": 0
     },
@@ -142,9 +142,9 @@
     {
       "id": "preprint-ai4fire",
       "title": "AI4Fire: Evaluating Large Language Models on Wildfire Tasks",
-      "year": 2027,
-      "venue": "AI2ASE Workshop at AAAI 2027 (non-archival)",
-      "section": "workshop",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "section": "preprint",
       "citation_count": 3,
       "influential_citations": 0
     },
@@ -932,11 +932,11 @@
       "influential_citations": 0
     },
     {
-      "id": "preprint-catchbench",
+      "id": "workshop-catchbench",
       "title": "CatchBench: When Can an Agent Failure Be Caught?",
-      "year": 2026,
-      "venue": "arXiv preprint",
-      "section": "preprint",
+      "year": 2027,
+      "venue": "Trust4RSI-Agent Workshop at AAAI 2027",
+      "section": "workshop",
       "citation_count": 11,
       "influential_citations": 2
     },
