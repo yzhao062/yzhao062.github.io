@@ -230,25 +230,22 @@
     "abstract": "Long-term memory enables LLM agents to reuse past experiences, yet retrieving relevant memories does not necessarily provide sufficient evidence for answering a query. Essential information may remain fragmented across memory records, obscured by abstraction, or disconnected from the relations required for reasoning. We identify this relevance-sufficiency gap and propose QEMem, a framework that reformulates memory utilization as the construction of query-specific evidence sets, shifting the focus from individual retrieval relevance to collective evidential support. QEMem integrates three complementary mechanisms: query-guided discovery retrieves evidence across multiple memory granularities; source-grounded reification organizes it into structured ViewCards with explicit evidential roles and source references; and sufficiency-guided refinement selectively recovers missing information. Operating on existing memory stores without modifying memory formation, QEMem achieves 91.43% LLM-judge accuracy on LoCoMo with Claude Opus 4.5, outperforming the strongest evaluated baseline, MemR$^3$, by 7.6 percentage points and NEMORI by 10.7 points under a shared memory store. Further analyses demonstrate improved evidence coverage and strong performance on questions requiring cross-session evidence integration."
   },
   {
-    "id": "workshop-grid-bench-gsrvlm",
-    "section": "workshop",
-    "title": "Grid-Bench: Evaluating Spatial State Prediction in LLMs",
-    "paper_url": "https://openreview.net/forum?id=rPR9mcfI5Q",
+    "id": "preprint-grid-bench",
+    "section": "preprint",
+    "title": "Grid-Bench: Can LLMs Predict How Discrete Worlds Change?",
+    "paper_url": "https://arxiv.org/abs/2610.22312",
     "authors": "Zixiang Xu, Zirui Song, Wanrong Zheng, Chiyu Zhang, Yue Huang, Yuyang Peng, Kexin Zhang, Jinkun Chen, Xiuying Chen, Xiangliang Zhang, Yan Liu, Laurent Itti, Frank Shyu, Xiaoqiang Luo, Sandeep Pandey, Xi Liu, Luke Simon, Xiyang Hu, Yue Zhao.",
-    "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
-    "year": 2027,
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-10-15",
     "links": [
       {
-        "type": "arxiv",
-        "url": "https://arxiv.org/abs/2610.22312"
+        "type": "project",
+        "url": "https://grid-bench.github.io/"
       },
       {
         "type": "github",
         "url": "https://github.com/grid-bench/Grid-Bench"
-      },
-      {
-        "type": "project",
-        "url": "https://grid-bench.github.io/"
       },
       {
         "type": "huggingface",

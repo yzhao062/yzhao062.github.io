@@ -113,11 +113,11 @@
       "influential_citations": 0
     },
     {
-      "id": "workshop-grid-bench-gsrvlm",
-      "title": "Grid-Bench: Evaluating Spatial State Prediction in LLMs",
-      "year": 2027,
-      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
-      "section": "workshop",
+      "id": "preprint-grid-bench",
+      "title": "Grid-Bench: Can LLMs Predict How Discrete Worlds Change?",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "section": "preprint",
       "citation_count": 0,
       "influential_citations": 0
     },

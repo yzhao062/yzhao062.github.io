@@ -237,7 +237,7 @@
           var resolvedTitle = fallbackTitle;
           var matchedPublication = null;
           // ids AAAI 2027 workshop papers had while they were preprints
-          var MOVED = { 'preprint-grid-bench': 'workshop-grid-bench-gsrvlm', 'preprint-cua-swe': 'workshop-cua-swe-gsrvlm',
+          var MOVED = { 'workshop-grid-bench-gsrvlm': 'preprint-grid-bench', 'preprint-cua-swe': 'workshop-cua-swe-gsrvlm',
                         'preprint-climatellm': 'workshop-saed-net-gsrvlm',
                         'preprint-what-llm-agents-see': 'workshop-what-llm-agents-see', 'preprint-catchbench': 'workshop-catchbench' };
           if (id && MOVED[id]) id = MOVED[id];
