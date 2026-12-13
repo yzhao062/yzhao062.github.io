@@ -89,6 +89,7 @@ details.smart-details > summary::before { border-color: rgba(153, 0, 0, 0.55) !i
 .pg-cap { font-size: 0.88rem; line-height: 1.45; color: #6a6a6a; }
 /* venue tag after a paper's name, such as [EMNLP'26]: venue color, never wrapped */
 .pg-venue { font-size: 0.72rem; color: #8a5a2a; white-space: nowrap; }
+.pg-venue.pg-impact { font-weight: 400; white-space: normal; }
 /* heading inside a section: item-name size, ink */
 .pg-h3 { margin: 22px 0 4px; font-size: 1.12rem; font-weight: 700; line-height: 1.3; color: #1f1f1f; }
 /* quiet section heading for pages of many short lists (Services, Teaching, Collaboration):
