@@ -6,19 +6,19 @@
   <meta name="author" content="Yue Zhao">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="description" content="Yue Zhao at USC studies how to audit AI agents to assess their risks and improve their safety, building on anomaly detection and trustworthy AI.">
-  <meta name="keywords" content="Yue Zhao, USC, AI Assurance, Auditable AI Systems, Agent Auditability, LLM Evaluation, LLM Hallucination, LLM Jailbreak Detection, LLM Guardrails, AI Agent Security, Tool-Call Security, MCP Security, Least Privilege, Over-Privilege, Audit Trails, Agent Systems, AI Agent Auditing, auditable, Agent Decision Auditing, AI Behavior Verification, Agentic AI, AI Risk Audit and Control, AI Risk, AI Risk Audit, AI Risk Control, AI Risk Management, AI Auditing, AI Defense, Adversarial Robustness, Anomaly Detection, Out-of-Distribution Detection, Trustworthiness Benchmarks, Runtime Guardrails, Foundation Models, AI Safety, AI Security, Outlier Detection, AI for Science and Society, Climate AI, Healthcare AI, Computational Social Systems, Agent Efficiency, LLM Routing, Inference Cost, open-source ecosystem, NSF POSE, open-source sustainability, research software">
+  <meta name="keywords" content="Yue Zhao, USC, AI Assurance, Auditable AI Systems, Auditable AI Ecosystem, Trustworthy AI, Agent Risk Modeling, Agent Auditability, LLM Evaluation, LLM Hallucination, LLM Jailbreak Detection, LLM Guardrails, AI Agent Security, Tool-Call Security, MCP Security, Least Privilege, Over-Privilege, Audit Trails, Agent Systems, AI Agent Auditing, auditable, Agent Decision Auditing, AI Behavior Verification, Agentic AI, AI Risk Audit and Control, AI Risk, AI Risk Audit, AI Risk Control, AI Risk Management, AI Auditing, AI Defense, Adversarial Robustness, Anomaly Detection, Out-of-Distribution Detection, Trustworthiness Benchmarks, Runtime Guardrails, Foundation Models, AI Safety, AI Security, Outlier Detection, AI for Science and Society, Climate AI, Healthcare AI, Computational Social Systems, Agent Efficiency, LLM Routing, Inference Cost, open-source ecosystem, NSF POSE, open-source sustainability, research software">
 
-  <title>Yue Zhao, USC | Auditable AI Systems: Anomaly Detection, LLMs, Agent Security</title>
+  <title>Yue Zhao, USC | Auditable AI Systems: Agent Risk and Safety</title>
   <link rel="canonical" href="https://viterbi-web.usc.edu/~yzhao010/">
   <link rel="icon" type="image/x-icon" href="images/logo2.ico">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Yue Zhao, USC | Auditable AI Systems: Anomaly Detection, LLMs, Agent Security">
+  <meta property="og:title" content="Yue Zhao, USC | Auditable AI Systems: Agent Risk and Safety">
   <meta property="og:description" content="Yue Zhao at USC studies how to audit AI agents to assess their risks and improve their safety, building on anomaly detection and trustworthy AI.">
   <meta property="og:url" content="https://viterbi-web.usc.edu/~yzhao010/">
   <meta property="og:image" content="https://viterbi-web.usc.edu/~yzhao010/images/rsz_300.jpg">
   <meta property="og:image:alt" content="Yue Zhao, USC computer science faculty">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Yue Zhao, USC | Auditable AI Systems: Anomaly Detection, LLMs, Agent Security">
+  <meta name="twitter:title" content="Yue Zhao, USC | Auditable AI Systems: Agent Risk and Safety">
   <meta name="twitter:description" content="Yue Zhao at USC studies how to audit AI agents to assess their risks and improve their safety, building on anomaly detection and trustworthy AI.">
   <meta name="twitter:image" content="https://viterbi-web.usc.edu/~yzhao010/images/rsz_300.jpg">
   <meta name="twitter:image:alt" content="Yue Zhao, USC computer science faculty">
@@ -105,7 +105,7 @@
     "url": "https://viterbi-web.usc.edu/~yzhao010/",
     "inLanguage": "en",
     "publisher": {"@id": "https://viterbi-web.usc.edu/~yzhao010/#person"},
-    "about": "Auditable AI Systems: detection in data, verification of output, auditing of action, and modeling of risk. The lab draws on anomaly detection and trustworthy AI to audit agents, assess risks, and improve safety. Risk modeling is a developing research direction connecting behavioral evidence to deployment conditions and potential losses."
+    "about": "Auditable AI Systems: detection in data, verification of output, auditing of action, and modeling of risk. The lab draws on anomaly detection and trustworthy AI to audit agents, assess risks, and improve safety. Risk modeling is a developing research direction connecting behavioral evidence to deployment conditions and potential losses. The Auditable AI Ecosystem brings together theory, benchmarks, and open-source tools for auditing AI agents before, during, and after a run."
   }
   </script>
   <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
@@ -180,7 +180,8 @@
     }
     details.rq > summary::before { position: absolute; left: 0.05rem; top: 0.66em; }
     details.rq > summary:hover { background-color: transparent; }
-    .rq-label { position: absolute; left: 1.15rem; top: 0; color: #990000; font-weight: 700; }
+    .rq-label { position: absolute; left: 1.15rem; top: 0; }
+    .rq-label, .rq-reference { color: #990000; font-size: 0.95rem; font-weight: 700; }
     .rq-works { display: inline-block; }
     .rq-work {
       display: inline-block; white-space: nowrap; margin-left: 2px;
@@ -188,7 +189,14 @@
       padding: 0 6px; font-size: 0.8rem; line-height: 1.5; vertical-align: 1px;
     }
     .rq-work a { font-weight: 700; text-decoration: none; }
-    .rq-frame { border-left: 2px solid rgba(153, 0, 0, 0.30); padding: 12px 16px; margin: 8px 0 12px 0; }
+    .rq-frame {
+      margin-top: 18px;
+      padding-left: 16px;
+      background: linear-gradient(#990000, rgba(153, 0, 0, 0.30)) left top / 2px 100% no-repeat;
+    }
+    .rq-frame .eco-head:first-child { margin-bottom: 14px; }
+    .rq-frame .eco-head:last-child { margin: 30px 0 0; }
+    .rq-frame > p { margin-bottom: 0; }
     .rq-work a:hover { text-decoration: underline; }
     .rq-work .eco-venue { font-size: 0.76rem; margin-left: 2px; color: #6b6b6b; }
     .rq-detail { padding: 4px 0 6px 5.3rem; color: #444; font-size: 0.92rem; line-height: 1.55; }
@@ -207,8 +215,7 @@
             Above 880px of content width the text sits around the circle (two kinds on each side,
             Software and Media below) and assets/js/eco-map.js draws the joins; narrower, the circle
             sits on top and the text stacks in two columns, then one. ---- */
-    .eco { margin: 30px 0 14px; }
-    .eco-head { margin: 0 0 22px; }
+    .eco { margin: 22px 0 14px; }
     .eco-head h3 {
       font-family: 'Poppins', 'Roboto', sans-serif; font-weight: 700; font-size: 1.55rem;
       color: #1f1f1f; letter-spacing: -0.005em; line-height: 1.2; margin: 0;
@@ -436,7 +443,10 @@
                     <h1 class="visually-hidden">Yue Zhao, USC - Auditable AI Systems</h1>
                         <h2 id="research">Research</h2>
                         <div class="rq-frame">
-                          <p style="margin:0 0 9px 0;"><strong>Auditable AI Systems.</strong> We study how to audit AI systems, especially AI agents, to assess their risks and improve their safety. Our work on anomaly detection and trustworthy AI informs how we check an agent’s inputs, answers, and actions. Four questions guide our research. The fourth, on risk, is a developing direction.</p>
+                          <header class="eco-head">
+                            <h3>Auditable AI Systems</h3>
+                            <p>We study how to audit AI systems, especially AI agents, to assess their risks and improve their safety. Our work on anomaly detection and trustworthy AI informs how we check an agent’s inputs, answers, and actions. Risk modeling is a developing direction.</p>
+                          </header>
                           <div class="rq-list">
                             <details class="rq smart-details">
                               <summary>
@@ -494,16 +504,15 @@
                             <span class="rq-work"><a href="https://arxiv.org/abs/2610.22990" rel="noopener" target="_blank">PersonaCUABench</a> <span class="eco-venue">arXiv</span></span>
                             <span class="rq-work"><a href="https://arxiv.org/abs/2609.38392" rel="noopener" target="_blank">MetaPersona</a> <span class="eco-venue">arXiv</span></span>
                           </span></p>
-                          <p style="margin:0;">The projects below show how we put these ideas to work for AI agents. Auditable Agents explains what an audit should check. CatchBench tests when problems can be spotted. Our open-source library, <a href="auditable.html">auditable</a>, gives developers tools to run those checks themselves.</p>
+                          <header class="eco-head">
+                            <h3 id="ecosystem"><a href="ecosystem.html">The Auditable AI Ecosystem</a></h3>
+                            <p>These <strong class="rq-reference">four questions</strong> guide the theories, benchmarks, and tools we develop to audit AI agents.</p>
+                          </header>
                         </div>
 
                         <!-- The Auditable AI Ecosystem: a circle packing of the six kinds of work, each joined to its text.
                              The connectors are drawn by assets/js/eco-map.js; without it the text keeps plain top rules. -->
                         <div class="eco">
-                          <header class="eco-head">
-                            <h3 id="ecosystem"><a href="ecosystem.html">The Auditable AI Ecosystem</a></h3>
-                            <p>From anomaly detection and trustworthy LLMs to auditing AI agents.</p>
-                          </header>
                           <div class="eco-cq">
                             <div class="eco-frame">
                               <svg class="eco-links" aria-hidden="true"></svg>
@@ -606,14 +615,10 @@
                         <div class="pg-callout about-callout">
                             <i class="fas fa-user-graduate" aria-hidden="true"></i>
                             <div>
-                                <strong>Fall 2027: Joint PhD Recruitment, Up to 6 Openings.</strong><br>
-                                <a href="https://ruolinli.me/">Ruolin Li</a>,
-                                <a href="https://mengyuan-l.github.io/">Mengyuan Li</a>, and I are recruiting within a collaborative research cluster,
-                                with two openings in my lab. Students can exchange ideas, explore different research directions,
-                                and learn from multiple faculty. Co-advising is an option, not a requirement.
+                                <strong>I am recruiting two Ph.D. students for Fall 2028.</strong>
                                 <p style="margin:6px 0 0;">My criteria are research experience comparable to that of my current first-year PhD students
                                 and an interest in blue-sky ideas. Your research interests can differ from mine.
-                                <a href="lab.html#phd-applicants">How to contact us and apply</a>.</p>
+                                <a href="lab.html#phd-applicants">How to apply</a>.</p>
                             </div>
                         </div>
 
