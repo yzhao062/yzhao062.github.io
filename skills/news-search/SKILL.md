@@ -225,6 +225,8 @@ This lane runs in **every** run mode, including Quick check and Targeted, and it
 | FORTIS (over-privilege benchmark for agent skills) | arXiv:2605.09163 |
 | WeClawArena (auditable sandbox and benchmark for cross-user agent collaboration and security) | arXiv:2608.03499 |
 | CatchBench (benchmark for when an agent failure can be caught: declared config, trace prefix, finished trace) | arXiv:2608.22808, `github.com/yzhao062/catchbench`, `pypi.org/project/catchbench` |
+| Which Failure Does an Intervention Repair? (when agent interventions help, and where self-evolving skills stall) | arXiv:2611.29290 |
+| Auditing Recursive Self-Improvement from Its Own Records (AgenticSE and Trust4RSI-Agent workshops at AAAI 2027) | `openreview.net/forum?id=rPgWlvf9X7` |
 | `auditable` (open-source system of record for agent decisions; its `auditable.bench` module reruns CatchBench board tables) | `github.com/yzhao062/auditable`, `pypi.org/project/auditable`, `auditable-ai.readthedocs.io` |
 | agentpile (reads public agent trajectory datasets and live runs into ATIF records) | `github.com/yzhao062/agentpile`, `pypi.org/project/agentpile` |
 | agent-defs (public rule sets and risk corpora for agent security tools) | `github.com/yzhao062/agent-defs` |
@@ -238,7 +240,9 @@ These works sit next to the auditing line, and Ledger 6 already counts external 
 
 | Work | Identifier |
 |---|---|
-| What LLM Agents See and What Users Say (when an agent may act on a presupposed claim) | arXiv:2611.17639 |
+| What LLM Agents See and What Users Say (when an agent may act on a presupposed claim) | arXiv:2611.17639, `github.com/yzhao062/agents-see-users-say` |
+| ProbeAgent (principled diagnosis of agent failures in verifiable environments) | arXiv:2611.26897 |
+| From Relevant Memories to Sufficient Evidence (memory utilization in LLM agents) | arXiv:2610.22668 |
 | No Attacker Needed (unintentional cross-user contamination in shared-state agents) | arXiv:2604.01350 |
 | The Autonomy Tax (defense training breaks LLM agents) | arXiv:2603.19423 |
 | Agent Safety Is Action Alignment | arXiv:2606.28739 |

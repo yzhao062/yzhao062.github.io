@@ -1,0 +1,310 @@
+{
+ "run_date": "2026-12-13",
+ "scope": "full_search_auditing_weighted_high_value_only",
+ "summary": {
+  "units": {
+   "v1-01": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-02": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-03": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-04": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-05": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-06": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-07": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-08": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-09": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-10": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-11": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-12": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v1-13": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-01": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-02": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-03": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-04": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-05": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-06": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-07": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-08": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-09": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-10": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-11": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-12": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-13": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-14": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v2-15": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v3-01": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v3-02": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v3-03": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v3-04": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v3-05": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-01": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-02": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-03": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-04": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-05": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-06": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-07": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-08": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-09": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-10": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-11": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-12": {
+    "exit": "0",
+    "fallback": false
+   },
+   "v4-13": {
+    "exit": "0",
+    "fallback": false
+   }
+  },
+  "verdicts": 664,
+  "refute_results": 83,
+  "duplicates_identity": 2,
+  "duplicates_title": 9,
+  "status": {
+   "verified": 266,
+   "long_tail": 74,
+   "citation-handoff": 157,
+   "already_recorded": 70,
+   "paywall_or_blocked": 15,
+   "mirror": 20,
+   "first_party": 26,
+   "duplicate": 29,
+   "dropped": 7
+  },
+  "new_rows": {
+   "L1": 6,
+   "L2": 3,
+   "L3": 174,
+   "L6": 16,
+   "L7": 65
+  },
+  "l4_candidates_held_for_hand_rows": [],
+  "new_rows_auditing_line": {
+   "L6": 17,
+   "L3": 21
+  },
+  "patents_new_rows": 15,
+  "patents_ad_count_add": 12,
+  "patents_ad_by_country": {
+   "US": 9,
+   "KR": 1,
+   "CN": 2
+  },
+  "patents_held_family_unchecked": [],
+  "carryover_patents_family_clear": {
+   "N1026": [
+    "US12683992",
+    "US20250247409"
+   ],
+   "N1031": [
+    "WO2025181798"
+   ],
+   "N1027": [
+    "JP2024167998",
+    "JP7913008",
+    "US20240394596"
+   ],
+   "N1028": [
+    "JP2025036956",
+    "JP7844406",
+    "US20250077217"
+   ],
+   "N1029": [
+    "CA3258758",
+    "US20250191774"
+   ],
+   "N1030": [
+    "CN118734208",
+    "WO2024205504"
+   ]
+  },
+  "carryover_patents_by_country": {
+   "US": 4,
+   "WO": 2
+  },
+  "refute_outcomes": {
+   "reclassified": 44,
+   "upheld": 35,
+   "refuted": 3,
+   "unverifiable": 1
+  },
+  "unverified_queue_docs": 18,
+  "new_rows_after_coordinator_review": {
+   "L1": 6,
+   "L2": 3,
+   "L3": 154,
+   "L6": 17,
+   "L7": 48
+  },
+  "kept_records_final": 228,
+  "net_change": {
+   "L1": 6,
+   "L2": 3,
+   "L3": 153,
+   "L6": 17,
+   "L7": 47
+  }
+ },
+ "coordinator_adjustments": [
+  "Ledger 1: the FLI Winter 2026 row was renumbered 7c and placed after the earlier FLI editions",
+  "Ledger 7 to Ledger 6: InclusionMed (arXiv:2611.21218), an arXiv preprint that runs CHI-Bench",
+  "Ledger 7 to Ledger 3: three arXiv preprints that use TDC (2612.07781, 2612.07874, 2612.16789)",
+  "Ledger 7 row S288 (2026-10 round): venue corrected to ECML PKDD 2025",
+  "Patent count: DCSO and outlier-model-selection works are inside the detection basis; 12 new inventions plus 6 November 17 holds cleared the family check (233 to 251)",
+  "/vet round 1: removed 13 new Ledger 7 rows and 4 new Ledger 3 rows that repeat works on file, plus old row S311 (duplicate of S95); S330 folded into Ledger 3 row 443",
+  "/vet round 1: S358 credits COPOD; rows 1164 and 1298 relabelled from Book; N0931 and N0932 corroborate Ledger 5 rows 72 and 84",
+  "D10 external deep research pending: prompt in external-research/PROMPT-2026-12-13.md",
+  "/vet round 1 (Agy): removed S362, 1210 and 1234 as self-citation or co-author records; folded 1147, 1158, 1211, 1300 and 1190 into the rows that hold their repository, project or course; moved Ledger 3 row 1028 to Ledger 7 row S353; N0001 is the same EDGAR paper as A122",
+  "/vet round 2: folded 1245, 1263, 1267, 1257 and 1241 into rows 1220, 48, 39, 563 and 1032; moved S346 (JSAI 2023 domestic session) to Ledger 3 row 1312",
+  "/vet round 2 (Agy): folded 1230, 1231, 1232, 1282 and 1308 into rows 289, 292, 293, 832 and 1124; moved 1192 and 1193 to Ledger 7 rows S374 and S375",
+  "/vet round 3: folded 1228 (mTSBench README) into row 907"
+ ],
+ "patent_count": {
+  "before": 233,
+  "after": 251,
+  "by_country": {
+   "China": 187,
+   "US": 46,
+   "Korea": 5,
+   "WIPO": 5,
+   "EPO": 4,
+   "Germany": 1,
+   "Japan": 1,
+   "Slovakia": 1,
+   "Turkiye": 1
+  }
+ },
+ "citation_audit": "see README; OpenAlex carried over from 2026-10-21, Dimensions fresh, Semantic Scholar for works dated from 2025-12"
+}

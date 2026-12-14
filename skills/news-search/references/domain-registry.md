@@ -386,3 +386,48 @@ Classification follows the source text and authorship. A domain entry does not e
 | opentrain.ai | ai-aggregator | [Auditable Claims about AI Agents](https://www.opentrain.ai/papers/auditable-claims-about-ai-agents--arxiv-2610.07459/); T3. |
 | roboaidigest.com | ai-aggregator | [FrontierPhysics](https://roboaidigest.com/posts/2026-11-05-frontierphysics-end-to-end-research-benchmark/); T3. |
 | benchmark-radar.org | ai-aggregator | [Benchmark Radar, 2026-11-03](https://benchmark-radar.org/blog/2026-11-03/); T3. |
+
+## Verified Sources Added 2026-12-13
+
+| Domain | Class | Verified Example |
+|---|---|---|
+| 163.com | china-tech-media | [云知声登顶全球首个医疗长程工作流评测CHI-Bench，U2-Flash基模实力获验证](https://www.163.com/dy/article/LDI8GVEA0518C51R.html); Ledger 3 row 1168. |
+| aeon-toolkit.org | framework-integration | [PyODAdapter — aeon 1.7.0 documentation](https://www.aeon-toolkit.org/en/stable/api_reference/auto_generated/aeon.anomaly_detection.series.PyODAdapter.html); Ledger 3 row 563 (folded into that row). |
+| agentiqa.com | vendor-blog | [AI Agent Guardrails vs Testing: What Each One Catches](https://agentiqa.com/en/blog/ai-agent-guardrails-vs-testing); Ledger 3 row 1150. |
+| analyticsindiamag.com | tier2-tech-press | [What Challenges Are Stopping LLM Development?](https://analyticsindiamag.com/deep-tech/what-is-stopping-devs-from-building-an-llm); Ledger 2 row 105. |
+| aniti.univ-toulouse.fr | education | [Presentation of OODEEL (Focus technique OODEEL)](https://aniti.univ-toulouse.fr/wp-content/uploads/2024/03/Focus-technique-oodeel.pdf); Ledger 3 row 1218. |
+| api.oecd.ai | intl-gov | [LatamGPT 70B Technical Report](https://api.oecd.ai/storage/policy-initiatives/Sep2026/117ojp1hydrmu471lqe-latamgpt-report.pdf); Ledger 3 row 1302. |
+| artificialanalysis.ai | enterprise | [FrontierPhysics Benchmark  Artificial Analysis](https://artificialanalysis.ai/evaluations/frontierphysics); Ledger 3 row 1199. |
+| biosolcentre.org | education | [Curriculum — 21 Modules Across Three Tiers  BioSol Centre](https://biosolcentre.org/curriculum); Ledger 3 row 1294. |
+| catalog.ngc.nvidia.com | enterprise | [Contrastive KERMT  NVIDIA NGC](https://catalog.ngc.nvidia.com/orgs/nvidia/clara/models/kermt-contrastive/-); Ledger 3 row 1283. |
+| cl.cam.ac.uk | education | [Computer Laboratory: MPhil ACS R244 2026_2027 - Large-Scale Data Processing and…](https://www.cl.cam.ac.uk/~ey204/teaching/ACS/R244_2026_2027/); Ledger 3 row 1297. |
+| conservancy.umn.edu | thesis-repository | [Temporal Data Analysis: Forecasting, Clustering, Anomaly Detection, and Measurement](https://conservancy.umn.edu/server/api/core/bitstreams/a1be963d-d803-49ba-a58a-479aa9349434/content); Ledger 3 row 1271. |
+| coursys.sfu.ca | education | [CMPT 479/982 (Summer 2026): AI in Security - Simon Fraser University](https://coursys.sfu.ca/2026su-cmpt-982-x1/pages/); Ledger 3 row 1138. |
+| cryptobriefing.com | tier2-tech-press | [Claude Fable 5.2 tops new FrontierPhysics benchmark for AI research agents](https://cryptobriefing.com/frontierphysics-benchmark-claude-fable-leads/); Ledger 2 row 103. |
+| datasetcatalog.nlm.nih.gov | dataset | [ADReal: construction code, detector scores and model-selection results for the No Easy…](https://datasetcatalog.nlm.nih.gov/dataset?q=0003538809); Ledger 3 row 1139. |
+| datatracker.ietf.org | standards | [Evidence for Evaluating Changing Authorization: A Payments Case…](https://datatracker.ietf.org/doc/html/draft-garg-audit-authorization-in-force-00); Ledger 3 row 1165. |
+| docs.cloud.google.com | enterprise | [Anomaly Detection with Ensemble Models using Apache Beam (Isolation Forest and LOF)…](https://docs.cloud.google.com/dataflow/docs/notebooks/anomaly_detection_iforest); Ledger 3 row 1261. |
+| docs.tdengine.com | enterprise | [Data Density  TDengine Documentation](https://docs.tdengine.com/ai-and-advanced-analytics/advanced-analytics/anomaly-detection/data-density/); Ledger 3 row 1220. |
+| dr.ntu.edu.sg | thesis-repository | [Event Recognition and Anomaly Detection using Machine Learning](https://dr.ntu.edu.sg/server/api/core/bitstreams/1f5abb21-05da-4670-9ec4-09c2dde2db61/content); Ledger 3 row 1270. |
+| ey.com | analyst | [Cybersécurité de l’IA : risques, menaces et mesures de protection 2026](https://www.ey.com/content/dam/ey-unified-site/ey-com/fr-fr/insights/cybersecurity/documents/ey-etude-cybersecurity-for-ai.pdf); Ledger 1 row 40. |
+| futureoflife.org | gov-pdf | [AI Safety Index Winter 2026 Full Report](https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf); Ledger 1 row 7c. |
+| goodancestors.org.au | gov-pdf | [Australia AI Policy, 2025-2028 (White Paper)](https://www.goodancestors.org.au/our-work/ai-safety/whitepaper/whitepaper-1.pdf); Ledger 1 row 42. |
+| gt-koala.github.io | education | [CSE 6740: Computational Data Analysis (Fall 2026) Lecture 16: Diffusion Models - Georgia…](https://gt-koala.github.io/Gatech-CSE6740/fall-2026/lectures/16-diffusion-models/); Ledger 3 row 1185. |
+| helda.helsinki.fi | thesis-repository | [Two-stage sparse representation based abnormal crowd event detection in videos](https://helda.helsinki.fi/server/api/core/bitstreams/f98ab3cf-3f38-4e0a-94b6-e2faf5403f2a/content); Ledger 3 row 1248. |
+| hub.baai.ac.cn | china-tech-media | [阿里妈妈“广告主套利”风控技术分享](https://hub.baai.ac.cn/view/13363); Ledger 3 row 1173. |
+| ieee-dataport.org | dataset | ["Cora, Amazon, books, reddit, disney, enron from PyGOD"](https://ieee-dataport.org/documents/cora-amazon-books-reddit-disney-enron-pygod); Ledger 3 row 1214. |
+| lup.lub.lu.se | thesis-repository | [Enhanced Techniques for Detecting Performance Abnormalities in Software Quality Assurance…](https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9168293&fileOId=9168294); Ledger 3 row 1277. |
+| matt-ebrahim.com | education | [CSYE 7374: Applied Deep Learning and Generative Models in Healthcare](https://matt-ebrahim.com/CSYE7374-spring26/); Ledger 3 row 1295. |
+| mdsoar.org | thesis-repository | [At the Intersection of Graph and Machine Learning: Neighborhood Methods on the GPU](https://mdsoar.org/bitstreams/245831c0-6e55-4d6d-8e59-13d1a910b1ef/download); Ledger 3 row 1169. |
+| minds.wisconsin.edu | thesis-repository | [Advanced Analytics in Smart Manufacturing: Anomaly Detection Using Machine Learning…](https://minds.wisconsin.edu/server/api/core/bitstreams/234cf719-4a4d-4693-a97c-aa62462729e2/content); Ledger 3 row 1203. |
+| numeric.cs.unibuc.ro | education | [Anomaly Detection Lab 2 - Basic anomaly detection algorithms](https://numeric.cs.unibuc.ro/ad/ad-lab-02.pdf); Ledger 3 row 1262. |
+| press.um.si | book | [Uporaba umetne inteligence pri procesu planiranja kadrov](https://press.um.si/index.php/ump/sl/catalog/download/1096/1694/6157); Ledger 3 row 1197. |
+| repositorio-aberto.up.pt | thesis-repository | [Contextual Bandits for Customer Interaction Personalization](https://repositorio-aberto.up.pt/server/api/core/bitstreams/f272c9fe-579d-4ff7-a00f-81db009e0cc8/content); Ledger 3 row 1136. |
+| ricerca.uniba.it | thesis-repository | [Adaptive Deep Learning Methods for Multiple Time Series Analysis](https://ricerca.uniba.it/bitstream/11586/539824/2/A%20SignedMRMF%20-%20Tesi.pdf); Ledger 3 row 1278. |
+| riunet.upv.es | thesis-repository | [Análisis y comparación de algoritmos de detección de anomalías](https://riunet.upv.es/rest/bitstreams/16837b91-9434-4743-adf2-6e85d7bbee23/retrieve); Ledger 3 row 1252. |
+| runelab.ai | enterprise | [Anomaly Detection with Machine Learning for Security and Operations](https://runelab.ai/en/course/anomaly-detection-with-machine-learning-for-security-and-operations); Ledger 3 row 1253. |
+| samsungsds.com | enterprise | [진화하는 AI 서비스, 변화하는 AI 거버넌스 - 안전한 AI 서비스를 위한 기술적 접근 방안](https://www.samsungsds.com/kr/insights/evolving-ai-services-changing-ai-governance.html); Ledger 3 row 1306. |
+| schrodinger.com | enterprise | [DeepAutoQSAR Hardware Benchmark](https://www.schrodinger.com/materials-science/learn/white-papers/deepautoqsar-hardware-benchmark/); Ledger 3 row 1290. |
+| spectrum.library.concordia.ca | thesis-repository | [Trustworthiness of Large Language Models in Biomedical Question Answering](https://spectrum.library.concordia.ca/id/eprint/997727/1/Guven_MCompSc_F2026.pdf); Ledger 3 row 1307. |
+| stacks.stanford.edu | gov-pdf | [Generative ML and CSAM: Implications and Mitigations](https://stacks.stanford.edu/file/druid:jv206yg3793/20230624-sio-cg-csam-report.pdf); Ledger 1 row 39. |
+| web.cs.hacettepe.edu.tr | education | [CMP784 Deep Learning (Fall 2026) Lectures - Hacettepe University](https://web.cs.hacettepe.edu.tr/~erkut/cmp784.f26/lectures.html); Ledger 3 row 961 (folded into that row). |

@@ -24,6 +24,43 @@ Moved verbatim from `news-coverage-audit.md` on 2026-10-17, with relative links 
 
 ---
 
+## 2026-12-13 Full Search, Auditing-Weighted, High-Value Evidence Only
+
+Method and counts are in the [run archive](news-search-2026-12-13/README.md), and the plan with its in-round changes is in its [PLAN.md](news-search-2026-12-13/PLAN.md). This entry records the decisions, the process notes and what reached the site.
+
+### Decisions
+
+- Verified Ledger 1 claims that the identity index did not match were checked by hand: the International AI Safety Report 2025 (row 19), the ATLA guideline (row 2c), the RAND report (row 31) and the NIST ADMET page (Ledger 3 row 329) were already on file. A Russian CyberLeninka chronicle was Ledger 6 row A75; the title check strips Cyrillic, so it did not catch it.
+- NVIDIA is not on the foundation-model company list, so its KERMT model card is Ledger 3. An IETF individual draft is a Ledger 3 specification, not a standard; its two companion repositories are folded into it.
+- First-party and co-author-institution pages found this round are not added to Ledger 4 under the high-value rule; they stay in the archive with status `first_party`.
+- Ledger 7 holds peer-reviewed articles only. Four arXiv preprints filed there went to Ledger 6 (InclusionMed, which runs CHI-Bench) and Ledger 3 (three TDC preprints), and row S288 from an earlier round now names ECML PKDD 2025 as its venue.
+- The patent count covers DCSO and outlier-model-selection works, which are anomaly-detection work; the round's filter first left them out. The four US and two WIPO patents held on November 17 entered the count after their Also Published As lists showed no family member on file. The count moves from 233 to 251.
+- The review before commit found 13 new Ledger 7 rows and four new Ledger 3 rows that repeat works already on file, and row S311, a November 17 duplicate of S95; all were removed, as were three self-citation or co-author rows that the integration step did not screen because their work labels (TDC, PyGOD) did not match a publication title. Five second files of one repository, project or course were folded into the row that holds them, and the next two review rounds folded eleven more copies, companion files and second versions (TDengine, DataCamp, Apress, aeon, MLflavors, three Packt book repositories, an AWS Marketplace dataset listing, a McMaster thesis that repeats an arXiv preprint on file, and the mTSBench README). Two peer-reviewed MDPI articles that run ECOD moved from Ledger 3 to Ledger 7. A JSAI 2023 domestic organized-session paper moved from Ledger 7 to Ledger 3, following the JSAI 2025 precedent in row 1055. Row S358 now credits COPOD, which the article runs, instead of SUOD, which it cites only in related work.
+- A coordinator check of the new Ledger 3 rows against rows from the same organizations folded 18 candidates into existing rows (later versions of Oracle, Splunk and SEDIMARK pages, the Apache Beam and PostHog integrations, AllenAI, Ersilia, Lantern Pharma, Beeks, Manning, OPAAS and joinwell52 documents).
+- The FLI Winter 2026 index is Ledger 1 row 7c, next to the earlier editions.
+- Good Papers (arXiv:2612.04552) is a lab paper missing from `data/publications.json`; the lanes treated it as first-party. Whether to add it is open.
+
+### Process Notes
+
+- All 46 Agy discovery lanes and all 46 verification units completed. The Claude refute pass (8 agents) reviewed 83 records.
+- A Claude discovery agent spent the day's OpenAlex credit before the citation-audit script ran, because only the Agy prompts forbade OpenAlex. The OpenAlex leg is carried over from 2026-10-21. Next round, run the audit script before discovery or forbid OpenAlex in every prompt.
+- Six concurrent Semantic Scholar units hit HTTP 429 and the site firewall; two finished, two stopped part-way and two returned nothing. The unfinished works are being rerun one unit at a time, and their results go into the separate citation-audit commit.
+- The identity index matches addresses, so a document filed under another address (download and view pages, Wayback copies, LaTeX sources of arXiv papers) passed as new; it also matched one Chinese patent to an unrelated archive record. Refute agents and coordinator checks caught these.
+- A direct Google Patents probe was blocked by the permission system, so patent families came from the Agy verifiers. One refute command that bundled a ScienceDirect download with a Wayback fetch was also blocked, so the ICT Express survey that cites AEGIS stays unread.
+- Eighteen topic-only documents were logged and not verified.
+- The title check reads the new-style row format only, so older rows that print a title in italics or before a comma were invisible to it. A check that normalizes every title-like span in a row would have caught the Ledger 7 duplicates.
+- The D10 prompt (`external-research/PROMPT-2026-12-13.md`) has not been run in external tools yet; D10 is pending.
+- Award-link check of the 20 links in the CV awards section: seven pages name the PI (Amazon, Google Cloud, Capital One, Foresight, NortonLifeLock via Wayback, Meta AI4AI and SIGSPATIAL). The CCC blog post on the ICDM 2025 Blue Sky winners returned 404 on two fetches; a Wayback copy from 2025-12-19 exists, so the CV link could point there. AAAI returned 403 and the four NSF award pages render by script, so automated fetches could not confirm them. For seven links (for example the AMD donation program, the INFORMS Design Science Award page and Meta Research's front page) the fetched HTML did not contain the name; they look like program pages rather than recipient lists. These links predate this round; fixing them is a separate edit.
+- `scripts/ci_check_site.py` still checks only the patent figure. The FLI edition count already appeared on three surfaces before this round, so the round did not add it to `CLAIMS`; adding it is a separate change.
+- Registry harvest: 40 domains from this round's Ledger 1, 2 and 3 hits were appended to `skills/news-search/references/domain-registry.md`.
+
+### Propagated to the Site
+
+- Patent figure 233 to 251, with the new country split and DCSO in the tool list: `opensource.html`, `files/bio.txt`, `index.html` (prerendered) and `llms.txt`. The assignee lists add Microsoft, Amazon, Oracle and Hartford Steam Boiler.
+- FLI Winter 2026: the TrustLLM card in `opensource.html` (five editions, with a Winter 2026 link), `llms.txt` and `cv/cv-full.tex`.
+- The MedGemma 2 model card joins the TDC foundation-model row of `opensource.html` and the foundation-model line of `llms.txt`.
+- Held back for a later edit: the EY France study naming PyOD and the IETF draft that builds on Auditable Claims. No card headline depends on them.
+
 ## 2026-11-27 Government-First Incremental Refresh
 
 Six Agy lanes and the in-app browser checked government and institutional uses against the November 17 baseline. A narrower retry replaced the timed-out European lane. The round adds a Wuhan audit bureau staff account of PyOD ECOD screening in one public-investment audit, four preprints with methods use, and four external agent-auditing papers. The USA sweep found no newly verified government deployment. The NASA-hosted Global Mangrove Watch reprint cites PyOD as an example and uses the thresholding method by Thomas et al.
