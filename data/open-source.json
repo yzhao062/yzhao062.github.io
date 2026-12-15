@@ -27,7 +27,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10124,
+    "stars": 10125,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -73,7 +73,7 @@
       "OpenTelemetry",
       "Python SDK"
     ],
-    "last_updated_at": "2026-12-07T20:53:02Z"
+    "last_updated_at": "2026-12-15T03:47:53Z"
   },
   {
     "name": "awesome-auditable-ai",
@@ -323,7 +323,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 118,
+    "stars": 116,
     "tags": [
       "Agent Tools",
       "Skill Library",
@@ -360,7 +360,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/aegis.html",
     "paper_url": "https://arxiv.org/abs/2603.12621",
     "demo_url": "https://github.com/Justin0504/Aegis/blob/main/docs/images/readme_demo1.gif",
-    "stars": 523,
+    "stars": 512,
     "tags": [
       "AI Agent Security",
       "Policy Enforcement",
@@ -379,7 +379,7 @@
     "docs_url": "https://pycombo.readthedocs.io",
     "paper_url": "https://aaai.org/papers/13648-combining-machine-learning-models-using-combo-library/",
     "demo_url": "",
-    "stars": 660,
+    "stars": 659,
     "tags": [
       "Ensemble Learning",
       "Model Combination",
@@ -417,7 +417,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html",
     "paper_url": "",
     "demo_url": "https://pypi.org/project/agent-style/",
-    "stars": 762,
+    "stars": 763,
     "tags": [
       "AI Agents",
       "Agent Configuration",
