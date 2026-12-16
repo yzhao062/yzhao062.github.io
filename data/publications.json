@@ -1,5 +1,26 @@
 [
   {
+    "id": "workshop-good-papers",
+    "section": "workshop",
+    "title": "Good Papers: Telling Which Research Papers Are Worth Reading",
+    "paper_url": "https://arxiv.org/abs/2612.04552",
+    "authors": "Zhenyu Lei, Shangbin Feng, Zhaoxuan Tan, Binchi Zhang, Zihan Chen, Ruocheng Guo, Heng Wang, Chenyang Qiu, Song Wang, Yushun Dong, Yue Zhao, Jundong Li.",
+    "venue": "WSDM (Demo Track), 2027",
+    "year": 2027,
+    "sort_date": "2027-02-15",
+    "links": [
+      {
+        "type": "project",
+        "url": "https://www.goodpapers.org"
+      },
+      {
+        "type": "github",
+        "url": "https://github.com/LzyFischer/good-papers"
+      }
+    ],
+    "abstract": "Machine learning now produces thousands of papers a month, yet the signals researchers use to choose what to read are slow (citations), coarse (accept-or-reject decisions) or driven by promotion (upvotes and social media). We present Good Papers, an open-source website that answers one question for each new paper: is it worth reading? Each paper receives a 0-100% score and a plain label from two complementary sources. An AI panel of 20 reviewer personas, each answering one narrow question with a calibrated threshold, rates every paper the moment it appears and serves as a prior. Readers then take over by voting \"Worth reading\" or \"Not for me\", with safeguards against self-promotion, bloc voting and herding: conflict-of-interest filtering, reputation weights, bridging-based aggregation and voting before the score is revealed. A multi-agent discussion, in which personas with opposing verdicts debate each paper, explains every score. The live system rates trending preprints daily and covers all accepted papers at NeurIPS 2026; an early analysis shows that the panel's judgments are nearly independent of popularity."
+  },
+  {
     "id": "workshop-frontierpro-gsrvlm",
     "section": "workshop",
     "title": "FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across Digital and Physical Worlds",
@@ -50,6 +71,27 @@
     "abstract": "This study traces how a self-modifying coding agent uses SWE-bench outcomes to promote agents, select parents, and choose tasks for the next round."
   },
   {
+    "id": "preprint-preplay",
+    "section": "preprint",
+    "title": "Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models",
+    "paper_url": "https://arxiv.org/abs/2612.21260",
+    "authors": "Zihan Jin, Shawn Li, Yuehan Qin, Defu Cao, Yue Zhao.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-12-14",
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/Zihan-Zoe/PreplayWM"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/Zihan-Zoe/PreplayWM-OOD"
+      }
+    ],
+    "abstract": "Pretrained JEPA world models predict latent dynamics accurately, yet planning with them fails on long-horizon tasks that require a detour. The cause lies in how planning is posed: existing planners fix only the current state and push the predicted future toward the goal, but latent distance does not measure reachability, so paths that must first move away from the goal lose to staying stuck at the obstacle. Fixing both the current state and the goal removes this bias but raises a harder question: in a frozen, unlabeled latent space, which transitions can actually be executed? We introduce Preplay, a planner built around a world-model-consistent feasibility test: a lightweight inverse dynamics model proposes the action for a latent step, and the frozen world model verifies whether it reaches its target. This one test lets Preplay stitch training trajectories into a graph of executable transitions, plan without backpropagating through the world model, and detect and replan around obstacles that are invisible in the image, using a single planner configuration shared across all environments and world models. Across four benchmarks and two families of world models, Preplay raises long-detour success from 8.0% to 85.0% with about 1,400x fewer world-model calls than sampling-based planning, outperforms a planner trained jointly with its world model, and lifts success under invisible obstacles from near zero to up to 66%."
+  },
+  {
     "id": "preprint-payment-intelligence",
     "section": "preprint",
     "title": "Foundation Modeling for Payment Intelligence",
@@ -65,6 +107,27 @@
       }
     ],
     "abstract": "Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, and forecast within transaction-centric environments has become a central challenge in payment AI. Recently, Payment Transaction Foundation Models (PTFMs), driven by large-scale pretraining and diverse model architectures, have shown strong potential across payment and banking tasks such as fraud detection, user modeling, and transaction representation learning. Their emergence marks a shift from task-specific machine learning models toward more unified foundation models for payment intelligence. This paper provides a comprehensive review of PTFMs from a data-centric perspective. We first discuss major payment transaction data modalities, including textual, graph, tabular, and temporal sequence data. We then examine how different foundation model architectures and learning paradigms address the characteristics and challenges of these data-task settings. Finally, we discuss key challenges and future directions toward building unified, robust, and trustworthy PTFMs."
+  },
+  {
+    "id": "preprint-puzzling-bench",
+    "section": "preprint",
+    "title": "Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers",
+    "paper_url": "https://arxiv.org/abs/2611.34331",
+    "authors": "Abhinav Sharma, Li Li, Chien Van Nguyen, Sai Karthik Navuluru, Bo Ni, Xiangbo Gao, Xiaolei Huang, Yue Zhao, Nesreen K. Ahmed, Tyler Derr, Yu Wang, Hongjie Chen, Zhengzhong Tu, Thien Huu Nguyen, Ryan A. Rossi, Franck Dernoncourt.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-11-25",
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/a1bhinav/puzzling-bench"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/puzzling-bench/puzzling-bench"
+      }
+    ],
+    "abstract": "We introduce Puzzling-Bench, a benchmark of 23,777 puzzles with community-verified answers drawn from the Puzzling Stack Exchange archive (2014-2026): riddles, ciphers, logic grids, lateral-thinking problems, wordplay and recreational mathematics, a third of them with images. Every puzzle carries the answer accepted by its author, a short reference answer taken from it (LLM-extracted for the evaluation sets and checked on a 50-puzzle human review), the author's own hints, community tags and a creation date, so that the benchmark supports hint ablations, category analysis and a rolling post-cutoff slice (254 puzzles posted after the training cutoff of six of the nine models we evaluate, including the best one) as a contamination check. We evaluate nine frontier and open models with a two-tier scorer (normalized exact match, then an LLM judge) and validate the judge with three judges from two model families: they agree on 95-97% of verdicts (kappa 0.82-0.96), move no model by more than 1.6 points, and show no own-family preference. The best model, GPT-6.1, reaches 74.8% on a shared 255-puzzle set; a hard core of 17 puzzles defeats all nine models; model failures are strongly correlated, and the second-best model contributes a single puzzle to a greedy ensemble, yet an oracle over all nine reaches 91%. On a 100-puzzle multimodal pilot, withholding the question's image costs the two best models 24 and 35 points. We release the dataset, the scoring pipeline and all per-row provenance."
   },
   {
     "id": "preprint-which-failure",
@@ -86,6 +149,18 @@
       }
     ],
     "abstract": "An intervention that improves one agent can break another, and adding a stronger harness on top need not repair the damage. Agent interventions such as skills, harnesses, and extra inference budget are nonetheless usually credited with one average gain, measured under one setup. We ask instead when each intervention helps and which failure it repairs. A matched factorial study over nine benchmarks, four models, four skill conditions, four harness levels, and three budgets, with about 0.72 million trajectories, changes one axis at a time. No configuration is best everywhere, interventions interact rather than add, and a harness can absorb a skill's gain, rescue a failure the skill causes, or leave the gain intact. The failure left by the current system points to the fix: missing knowledge to a stronger model, execution errors to a richer harness. Yet feedback is not recovery: a matched recovery repairs mainly failures that leave a visible error signal. Skills that evolve from the agent's own experience hit a bottleneck: they rarely beat a short human-written skill, can learn dataset shortcuts, break when moved to another model, and cannot supply missing facts, which outside information does. A benchmark-level switch to the model favored by a 20-task labeled pilot achieves both higher performance and lower cost than always using the stronger model. Agent interventions should be judged by which failure they repair and under which configuration."
+  },
+  {
+    "id": "preprint-explicit-style",
+    "section": "preprint",
+    "title": "Explicit Style Extraction for Personalized Long-Form Text Generation",
+    "paper_url": "https://arxiv.org/abs/2611.27211",
+    "authors": "Jenitha Reddy Patel, Sameeksha Kini, Amulya Rayasam, Anisa Dye, Abhinav Sharma, Sai Karthik Navuluru, Bo Ni, Li Li, Junda Wu, Tong Yu, Nedim Lipka, Xiaolei Huang, Tyler Derr, Yue Zhao, Zhengzhong Tu, Yu Wang, Hongjie Chen, Thien Huu Nguyen, Nesreen K. Ahmed, Franck Dernoncourt, Ryan A. Rossi.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-11-20",
+    "links": [],
+    "abstract": "Personalized long-form generation asks a language model to write new text the way a specific user would. The standard recipe, retrieval-augmented generation, places a few of the user's past texts in the prompt but leaves the model to decide what to take from them. We introduce StylePrism, a taxonomy of 28 stylistic aspects in seven categories, and SP-Refine, an inference-time method that makes style extraction an explicit step: the model first fills StylePrism with the user's patterns, quoted evidence, and habits to avoid, then drafts from the user's samples and revises the draft twice against this profile, guided by its own style scores. On the three long-form tasks of LongLaMP with three LLMs, SP-Refine outperforms LongLaMP's retrieval-augmented baseline in 25 of 27 ROUGE and METEOR comparisons, by 10.2% on average and by up to 35.8%. Annotating users' own texts with the extracted profiles shows that StylePrism captures concrete, checkable habits, from the order of rhetorical moves to a reviewer's sign-off. Ablations show that the profile helps as revision guidance, not as a replacement for the samples: writing from the profile alone is worse in all 27 comparisons, while a single implicit-inference call is a cheaper alternative that comes close. Oracle variants that let the reviser see the reference, together with reference-free controls, show that larger refinement gains require information unavailable at inference time."
   },
   {
     "id": "preprint-probeagent",
