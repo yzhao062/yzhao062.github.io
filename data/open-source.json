@@ -16,7 +16,7 @@
       "LLM Agents",
       "Reproducible Research"
     ],
-    "last_updated_at": "2026-12-05T18:36:21Z"
+    "last_updated_at": "2026-12-16T07:30:21Z"
   },
   {
     "name": "PyOD",
@@ -27,7 +27,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10126,
+    "stars": 10127,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -35,7 +35,7 @@
       "Machine Learning",
       "PyTorch"
     ],
-    "last_updated_at": "2026-11-22T02:33:05Z"
+    "last_updated_at": "2026-12-16T07:34:11Z"
   },
   {
     "name": "auditable",
@@ -54,7 +54,7 @@
       "Recovery",
       "Python SDK"
     ],
-    "last_updated_at": "2026-11-16T01:27:08Z"
+    "last_updated_at": "2026-12-16T07:38:07Z"
   },
   {
     "name": "agentpile",
@@ -73,7 +73,7 @@
       "OpenTelemetry",
       "Python SDK"
     ],
-    "last_updated_at": "2026-12-15T03:47:53Z"
+    "last_updated_at": "2026-12-16T07:40:38Z"
   },
   {
     "name": "awesome-auditable-ai",
@@ -417,7 +417,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html",
     "paper_url": "",
     "demo_url": "https://pypi.org/project/agent-style/",
-    "stars": 764,
+    "stars": 766,
     "tags": [
       "AI Agents",
       "Agent Configuration",
