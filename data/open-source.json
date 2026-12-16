@@ -27,7 +27,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10125,
+    "stars": 10126,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -195,7 +195,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 9473,
+    "stars": 9472,
     "tags": [
       "Awesome List",
       "Anomaly Detection",
@@ -214,7 +214,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 1634,
+    "stars": 1636,
     "tags": [
       "Writing",
       "Research Workflow",
@@ -232,7 +232,7 @@
     "docs_url": "https://suod.readthedocs.io",
     "paper_url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html",
     "demo_url": "",
-    "stars": 395,
+    "stars": 396,
     "tags": [
       "Anomaly Detection",
       "Acceleration",
@@ -286,7 +286,7 @@
     "docs_url": "https://tdcommons.ai",
     "paper_url": "https://openreview.net/forum?id=8nvgnORnoWr",
     "demo_url": "",
-    "stars": 1309,
+    "stars": 1310,
     "tags": [
       "Therapeutics",
       "Benchmark",
@@ -360,7 +360,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/aegis.html",
     "paper_url": "https://arxiv.org/abs/2603.12621",
     "demo_url": "https://github.com/Justin0504/Aegis/blob/main/docs/images/readme_demo1.gif",
-    "stars": 512,
+    "stars": 509,
     "tags": [
       "AI Agent Security",
       "Policy Enforcement",
@@ -417,7 +417,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html",
     "paper_url": "",
     "demo_url": "https://pypi.org/project/agent-style/",
-    "stars": 763,
+    "stars": 764,
     "tags": [
       "AI Agents",
       "Agent Configuration",
