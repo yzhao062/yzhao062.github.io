@@ -327,7 +327,7 @@ def render_member_publications(member: Mapping[str, Any]) -> str:
     ]
     return (
         '<div style="margin-top:10px;"><em style="color:#444;">'
-        "Publications with us:</em><br>"
+        f'{escaped(member.get("publication_label") or "Publications with us")}:</em><br>'
         + "<br>".join(lines)
         + "</div>"
     )

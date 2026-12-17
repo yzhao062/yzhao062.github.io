@@ -37,7 +37,11 @@
     "alt": "Xiaoqin Feng",
     "research": "Human-Centered AI / LLM - Agentic AI",
     "status_text": "Master Student",
-    "email": "xiaoqinf@usc.edu"
+    "email": "xiaoqinf@usc.edu",
+    "publication_label": "Research project with us",
+    "publications": [
+      "Old Wine in a New Bottle? A Replication-Extension Study of LLMs in Educational Research, AERA 2027 Annual Meeting (Poster)"
+    ]
   },
   {
     "group": "past",
@@ -88,11 +92,13 @@
     "status_text": "Undergraduate RA",
     "email": "nimase@usc.edu",
     "awards": [
+      "CRA Outstanding Undergraduate Researcher Award: Runner-Up (2026-27), Honorable Mention (2025-26)",
+      "CCC Second Prize, IEEE ICDM 2025 Blue Sky Track",
       "USC Provost Research Fellowship"
     ],
     "publications": [
       "FinanceLLM: A Survey of Large Language Models in Finance, EMNLP Findings 2026",
-      "Navigating Between Explainability and Extractability in Machine Learning as a Service, IEEE ICDM BlueSky Track, 2025, Second Prize CCC Award."
+      "Navigating Between Explainability and Extractability in Machine Learning as a Service, IEEE ICDM Blue Sky Track 2025"
     ]
   },
   {
@@ -158,7 +164,7 @@
       "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?, AAAI 2027 GSR-VLM Workshop",
       "FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across Digital and Physical Worlds, AAAI 2027 GSR-VLM Workshop",
       "CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering, AAAI 2027 GSR-VLM Workshop",
-      "WeClawArena: An Auditable Sandbox and Benchmark for Cross-User Agents Collaboration and Security, EMNLP Findings 2026",
+      "WeClawArena: An Auditable Sandbox and Benchmark for Cross-User Agents Collaboration and Security in Human-Centered Agent Networks, EMNLP Findings 2026",
       "Auditable Agents, ACM AI Leadership Summit 2026",
       "SEVA: Self-Evolving Verification Agent with Process Reward for Fact Attribution, ICML AI4GOOD/FAGEN Workshops 2026"
     ]
@@ -199,6 +205,7 @@
     "research": "LLM/Rule-Based General-Purpose AI",
     "status_text": "Master Student",
     "email": "luozheng@usc.edu",
+    "publication_label": "Selected publication",
     "publications": [
       "Lost in Execution: On the Multilingual Robustness of Tool Calling in Large Language Models, ACL 2026"
     ]
@@ -243,7 +250,7 @@
   {
     "group": "past",
     "name": "Yuangang Li",
-    "profile_url": "https://yuangang-cs.vercel.app/",
+    "profile_url": "https://yuangang.me/",
     "status_text": "Master Student → Now Ph.D. Student at UCI",
     "email": "yuangangli.cs@gmail.com",
     "publications": [
@@ -331,7 +338,7 @@
   {
     "group": "past",
     "name": "Huixian Gong",
-    "profile_url": "https://www.linkedin.com/in/huixian-gong-072900235/",
+    "profile_url": "https://www.linkedin.com/in/huixiangong/",
     "status_text": "Master Student → Software Developer Engineer at Amazon",
     "email": "huixian@usc.edu",
     "publications": [
@@ -361,7 +368,7 @@
       "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?, AAAI 2027 GSR-VLM Workshop",
       "FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across Digital and Physical Worlds, AAAI 2027 GSR-VLM Workshop",
       "CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering, AAAI 2027 GSR-VLM Workshop",
-      "WeClawArena: An Auditable Sandbox and Benchmark for Cross-User Agents Collaboration and Security, EMNLP Findings 2026",
+      "WeClawArena: An Auditable Sandbox and Benchmark for Cross-User Agents Collaboration and Security in Human-Centered Agent Networks, EMNLP Findings 2026",
       "Auditable Agents, ACM AI Leadership Summit 2026",
       "SEVA: Self-Evolving Verification Agent with Process Reward for Fact Attribution, ICML AI4GOOD/FAGEN Workshops 2026"
     ]
