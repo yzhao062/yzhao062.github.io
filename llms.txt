@@ -7,7 +7,7 @@
 How this site uses its recurring terms:
 
 - **Auditable AI Systems**: the research umbrella for four current directions: detection in data, verification of output, auditing of action, and modeling of risk. These connect evidence about AI behavior to checks and deployment decisions. Each direction also asks whether the work a system did was necessary. Risk modeling is a developing direction; this four-part organization describes the current program rather than a claim about the scope of an existing publication.
-- **Auditable AI Ecosystem**: the theories, benchmarks, and tools the lab develops to answer four questions about an AI system's inputs, outputs, actions, and risks. The [homepage](https://viterbi-web.usc.edu/~yzhao010/#ecosystem) groups the work by type. The [ecosystem page](https://viterbi-web.usc.edu/~yzhao010/ecosystem.html) organizes it by when an audit takes place.
+- **Auditable AI Ecosystem**: the theories, benchmarks, and tools the lab develops to answer four questions about an AI system's inputs, outputs, actions, and risks.
 - **AI Assurance**: the broader field the lab contributes to, covering the assurance of AI systems in general. It draws on NIST's lifecycle testing and evaluation work and on DARPA's continual-assurance work on safety and functional correctness. Other uses also cover governance, risk, and compliance. Both names are current, at different levels. A description, not a claim of term ownership.
 - **Agent auditability**: the research property the lab currently studies and measures: whether an agent's actions can be reconstructed, checked against policy, and attributed after the fact.
 - **Auditable Agents**: the position paper proposing the framework (five auditability dimensions; three mechanism classes: detect, enforce, recover).
@@ -36,9 +36,9 @@ The lab applies these methods to specific application domains: retrieval-augment
 - [Ph.D. applications](https://viterbi-web.usc.edu/~yzhao010/lab.html#phd-applicants): Yue Zhao is recruiting two Ph.D. students for Fall 2028.
 - [Publications](https://viterbi-web.usc.edu/~yzhao010/publications.html): full publication list with abstracts and links
 - [Open Source](https://viterbi-web.usc.edu/~yzhao010/opensource.html): open-source projects with GitHub stars, docs, and paper links
-- [Auditable AI Ecosystem](https://viterbi-web.usc.edu/~yzhao010/ecosystem.html): open artifacts organized across pre-deployment, runtime, post-run, and lifecycle-wide auditing
+- [Auditable AI Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#ecosystem): the homepage overview of position papers, theory, benchmarks, methods, software, and media
 - [Auditable Claims about AI Agents](https://arxiv.org/abs/2610.07459): a method for checking agent claims against obtainable records, extending Auditable Agents' Policy Checkability
-- [auditable](https://viterbi-web.usc.edu/~yzhao010/auditable.html): open-source system of record for AI-agent decisions; the lab's flagship agent-auditing tool
+- [auditable](https://viterbi-web.usc.edu/~yzhao010/auditable.html): open-source system of record for AI-agent decisions; the lab's flagship agent-auditing tool. [GitHub](https://github.com/yzhao062/auditable) and [CatchBench notebook](https://colab.research.google.com/github/yzhao062/auditable/blob/main/examples/leaderboard.ipynb)
 - [anywhere-agents](https://viterbi-web.usc.edu/~yzhao010/anywhere-agents.html): one config to rule all your AI agents; portable, effective, safer; maintained configuration for Claude Code and Codex
 - [agent-audit](https://viterbi-web.usc.edu/~yzhao010/agent-audit.html): security auditing tool for AI agent code
 - [Aegis](https://viterbi-web.usc.edu/~yzhao010/aegis.html): open-source firewall for AI agents
