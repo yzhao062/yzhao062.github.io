@@ -1,5 +1,29 @@
 [
   {
+    "id": "workshop-final-state-sufficiency-gsrvlm",
+    "section": "conference",
+    "title": "Testing Final-State Sufficiency in Multimodal Graph Reasoning",
+    "paper_url": "https://openreview.net/forum?id=Dz5eZ0Kjjg",
+    "authors": "Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao.",
+    "venue": "ICLR, 2027; AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+    "year": 2027,
+    "sort_date": "2027-04-26",
+    "links": [],
+    "abstract": "This work tests whether multimodal models give the same answer distribution when different sequences of graph updates lead to the same final state."
+  },
+  {
+    "id": "preprint-watermarking-reissuance",
+    "section": "conference",
+    "title": "Image Watermarking with Memory across Reissuance",
+    "paper_url": "https://arxiv.org/abs/2611.23363",
+    "authors": "Xinyuan Li†, Yi Nian†, Xiaoqin Feng, Tiankai Yang, Yue Zhao.",
+    "venue": "ICLR, 2027",
+    "year": 2027,
+    "sort_date": "2027-04-26",
+    "links": [],
+    "abstract": "Publishers often revise and reissue images, yet valid watermarks may persist on superseded releases or unapproved edits. Even a current release can contain regions last authorized at different revisions. We introduce and formalize reissuable provenance: determining an image's current, superseded, or unissued status and recovering each region's last authorized revision (its generation), with abstention when evidence is insufficient. Generational Stratigraphy Fields (GSF) combine watermark evidence with an authenticated live reference to the current release, enabling replacement or retirement without rewriting circulated copies. Each reissue freshly embeds new generation labels in approved regions and inherited labels elsewhere, preserving history without requiring old watermarks to survive successive edits. Our complete-output reissuance evaluation follows 480 histories through four releases, retaining each AI editor's entire output. GSF achieves 99.67% accuracy in classifying issued images as current or superseded and 94.09% recall of unissued edits. After three reissues, one generation map provides time and location: it recovers regional labels with 93.13% median accuracy and localizes the latest approved revision with 92.86% IoU. Regional labels remain readable under tested delivery transformations that impair issued-state recognition. Watermarks can thus express who issued an image, which release is authoritative now, and when each region was last authorized."
+  },
+  {
     "id": "workshop-good-papers",
     "section": "workshop",
     "title": "Good Papers: Telling Which Research Papers Are Worth Reading",
@@ -46,17 +70,6 @@
       }
     ],
     "abstract": "LiveWorldBench tests computer-use agents on tasks where the environment keeps changing while the agent observes, plans, and acts."
-  },
-  {
-    "id": "workshop-final-state-sufficiency-gsrvlm",
-    "section": "workshop",
-    "title": "Testing Final-State Sufficiency in Multimodal Graph Reasoning",
-    "paper_url": "https://openreview.net/forum?id=JPX8O8I3af",
-    "authors": "Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao.",
-    "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
-    "year": 2027,
-    "links": [],
-    "abstract": "This work tests whether multimodal models give the same answer distribution when different sequences of graph updates lead to the same final state."
   },
   {
     "id": "workshop-recursive-self-improvement-agenticse",
@@ -195,18 +208,6 @@
       }
     ],
     "abstract": "DeepStack-style vision-language models feed visual tokens to the language model at its input, and again at deeper layers. We call these the main entry and the later entries. What do the later entries add when the model already has the image? We give the entries versions that differ in one object's color and see which one the answer follows. On photographs, the original DeepStack follows the later entries, while Qwen3-VL-8B/32B follow the main entry. Does weakening the main entry give the later features more influence? On synthetic images, we keep this conflict and reduce color saturation at the main entry only. The unchanged later features gain a stronger effect on the relative scores of the two colors, in all four models, including Granite Vision. This holds even under mild desaturation, when accuracy without the conflict stays at 100%. To test whether later features can also correct errors, we degrade both entries and restore only the later ones. The same blur costs both Qwen models 50 percentage points of accuracy on stripe orientation. The 32B model recovers 48 points and the 8B model only 8. Accuracy with one clean entry predicted which entry each model can lose, and five of six tested predictions held on new GQA attribute questions. With the other entry zeroed, Qwen3-VL-8B loses only 0.3 points on its main entry alone, and DeepStack at most 3.45 points on either entry alone. In split inference on these questions, DeepStack can then send only its main-entry features at higher precision. This takes 49% fewer bytes than all entries at a shared precision, at similar accuracy."
-  },
-  {
-    "id": "preprint-watermarking-reissuance",
-    "section": "preprint",
-    "title": "Image Watermarking With Memory Across Reissuance",
-    "paper_url": "https://arxiv.org/abs/2611.23363",
-    "authors": "Xinyuan Li†, Yi Nian†, Xiaoqin Feng, Tiankai Yang, Yue Zhao.",
-    "venue": "arXiv preprint",
-    "year": 2026,
-    "sort_date": "2026-11-17",
-    "links": [],
-    "abstract": "Publishers often revise and reissue images, yet valid watermarks may persist on superseded releases or unapproved edits. Even a current release can contain regions last authorized at different revisions. We introduce and formalize reissuable provenance: determining an image's current, superseded, or unissued status and recovering each region's last authorized revision (its generation), with abstention when evidence is insufficient. Generational Stratigraphy Fields (GSF) combine watermark evidence with an authenticated live reference to the current release, enabling replacement or retirement without rewriting circulated copies. Each reissue freshly embeds new generation labels in approved regions and inherited labels elsewhere, preserving history without requiring old watermarks to survive successive edits. Our complete-output reissuance evaluation follows 480 histories through four releases, retaining each AI editor's entire output. GSF achieves 99.67% accuracy in classifying issued images as current or superseded and 94.09% recall of unissued edits. After three reissues, one generation map provides time and location: it recovers regional labels with 93.13% median accuracy and localizes the latest approved revision with 92.86% IoU. Regional labels remain readable under tested delivery transformations that impair issued-state recognition. Watermarks can thus express who issued an image, which release is authoritative now, and when each region was last authorized."
   },
   {
     "id": "preprint-motion-aware-reward",

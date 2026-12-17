@@ -38,8 +38,9 @@
     "research": "Human-Centered AI / LLM - Agentic AI",
     "status_text": "Master Student",
     "email": "xiaoqinf@usc.edu",
-    "publication_label": "Research project with us",
+    "publication_label": "Research with us",
     "publications": [
+      "Image Watermarking with Memory across Reissuance, ICLR 2027",
       "Old Wine in a New Bottle? A Replication-Extension Study of LLMs in Educational Research, AERA 2027 Annual Meeting (Poster)"
     ]
   },
