@@ -247,7 +247,7 @@ Use `"section": "conference"` for conference papers, including Findings, Dataset
   "abstract": "..."
 }
 ```
-Preprints render on `publications.html` under "Preprints & Working Papers", sorted by arXiv ID (newest first).
+Preprints render under "Preprints & Working Papers" on `publications.html`, newest first by `sort_date`. Without a date, use the arXiv month or the record year. The arXiv ID breaks ties. For SSRN, use the abstract URL, `SSRN preprint` as the venue, and an `@article` with the SSRN number in the journal field. Only arXiv entries get an automatic PDF link.
 
 ### Publications (CV LaTeX)
 Papers in the CV use `benumerate` with reverse numbering. Match the existing style:

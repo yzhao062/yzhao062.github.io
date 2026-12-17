@@ -254,6 +254,13 @@
                         <!-- PRERENDER:publications-preprint-recent START -->
                         <h3 style="font-size:1.25rem;">2026</h3>
                         <ul class="vert">
+                            <li class="prerendered-publication" data-publication-id="preprint-insurable-agents" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                <strong><a itemprop="url" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797978"><span itemprop="name">Insurable Agents</span></a></strong>.<br>
+                                <span itemprop="author"><span class="author-self">Yue Zhao</span>.</span><br>
+                                <span itemprop="isPartOf">SSRN preprint (<time itemprop="datePublished" datetime="2026">2026</time>)</span>
+                                <a href="bib-viewer.html?id=preprint-insurable-agents" aria-label="BibTeX" title="BibTeX"><i class="fas fa-quote-left" aria-hidden="true"></i></a>
+                                <a href="https://github.com/yzhao062/insurable-agents" aria-label="Code" title="Code"><i class="fab fa-github" style="font-size:18px" aria-hidden="true"></i></a>
+                            </li>
                             <li class="prerendered-publication" data-publication-id="preprint-preplay" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                 <strong><a itemprop="url" href="https://arxiv.org/abs/2612.21260"><span itemprop="name">Don&#x27;t Shoot from One End: A Preplay Planner for Frozen JEPA World Models</span></a></strong>.<br>
                                 <span itemprop="author">Zihan Jin, Shawn Li, Yuehan Qin, Defu Cao, <span class="author-self">Yue Zhao</span>.</span><br>
@@ -317,13 +324,6 @@
                                 <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2026">2026</time>)</span>
                                 <a href="bib-viewer.html?id=preprint-frontierphysics" aria-label="BibTeX" title="BibTeX"><i class="fas fa-quote-left" aria-hidden="true"></i></a>
                             </li>
-                            <li class="prerendered-publication" data-publication-id="preprint-depth-terminal-tasks" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                                <strong><a itemprop="url" href="https://arxiv.org/abs/2611.01927"><span itemprop="name">Is Your Long-Horizon Benchmark Really Deep? Measuring and Synthesizing Depth in Terminal Tasks</span></a></strong>.<br>
-                                <span itemprop="author">Yu Jiang<sup>&dagger;</sup>, Yue Huang<sup>&dagger;</sup>, Hang Hua, Yuyang Wu, Zixuan Weng, Olexandr Isayev, <span class="author-self">Yue Zhao</span>, Zinan Lin, Xiangliang Zhang.</span><br>
-                                <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2026">2026</time>)</span>
-                                <a href="bib-viewer.html?id=preprint-depth-terminal-tasks" aria-label="BibTeX" title="BibTeX"><i class="fas fa-quote-left" aria-hidden="true"></i></a>
-                                <a href="https://github.com/AlanRosston/Depth" aria-label="Code" title="Code"><i class="fab fa-github" style="font-size:18px" aria-hidden="true"></i></a>
-                            </li>
                         </ul>
                         <!-- PRERENDER:publications-preprint-recent END -->
                     </div>
@@ -333,6 +333,13 @@
                             <!-- PRERENDER:publications-preprint-older START -->
                             <h3 style="font-size:1.25rem;">2026</h3>
                             <ul class="vert">
+                                <li class="prerendered-publication" data-publication-id="preprint-depth-terminal-tasks" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                                    <strong><a itemprop="url" href="https://arxiv.org/abs/2611.01927"><span itemprop="name">Is Your Long-Horizon Benchmark Really Deep? Measuring and Synthesizing Depth in Terminal Tasks</span></a></strong>.<br>
+                                    <span itemprop="author">Yu Jiang<sup>&dagger;</sup>, Yue Huang<sup>&dagger;</sup>, Hang Hua, Yuyang Wu, Zixuan Weng, Olexandr Isayev, <span class="author-self">Yue Zhao</span>, Zinan Lin, Xiangliang Zhang.</span><br>
+                                    <span itemprop="isPartOf">arXiv preprint (<time itemprop="datePublished" datetime="2026">2026</time>)</span>
+                                    <a href="bib-viewer.html?id=preprint-depth-terminal-tasks" aria-label="BibTeX" title="BibTeX"><i class="fas fa-quote-left" aria-hidden="true"></i></a>
+                                    <a href="https://github.com/AlanRosston/Depth" aria-label="Code" title="Code"><i class="fab fa-github" style="font-size:18px" aria-hidden="true"></i></a>
+                                </li>
                                 <li class="prerendered-publication" data-publication-id="preprint-personacuabench" itemscope itemtype="https://schema.org/ScholarlyArticle">
                                     <strong><a itemprop="url" href="https://arxiv.org/abs/2610.22990"><span itemprop="name">PersonaCUABench: Benchmarking Computer-Use Agents Serving Diverse Personas</span></a></strong>.<br>
                                     <span itemprop="author">Haoming Li<sup>&dagger;</sup>, Defu Cao<sup>&dagger;</sup>, Xu Hu<sup>&dagger;</sup>, Yingtao Luo, Yiyang Wang, Xianghe Xu, Jiashu He, Wanting Jiang, Yifan Zhang, Yunhan Zhao, Siyang Wu, Chen Yang, Haixin Wang, Zheyuan Deng, Taoran Li, Jingwen Zhang, Zhejian Peng, Shushu Liang, <span class="author-self">Yue Zhao</span>, Bingzhe Li, Feng Chen, Yifan Wang, Jintao Huang, Yijun Wang, Yuexing Hao, Xiaomin Li.</span><br>
@@ -1647,9 +1654,11 @@
                                 }
                             });
 
-                            function arxivSortKey(item) {
+                            function preprintSortKey(item) {
                                 var m = String(item.paper_url || '').match(/arxiv\.org\/abs\/(\d{4}\.\d+)/);
-                                return m ? m[1] : '0000.00000';
+                                var date = String(item.sort_date || '').replace(/-/g, '');
+                                if (!date) date = m ? '20' + m[1].slice(0, 4) + '00' : item.year + '0000';
+                                return date + (m ? m[1] : '');
                             }
 
                             function renderPreprintItem(item) {
@@ -1665,8 +1674,11 @@
                                             '<span style="color:' + color + '"><b>' + text + '</b></span>';
                                     }).join(' ');
                                 }
-                                var pdfUrl = paperUrl.replace('/abs/', '/pdf/');
-                                // a preprint's materials follow [abs] [pdf] in the same bracket style; arxiv and paper links repeat [abs]
+                                var isArxiv = /^https?:\/\/arxiv\.org\/abs\//.test(paperUrl);
+                                var paperLinks = isArxiv
+                                    ? ' <a href="' + paperUrl + '">[abs]</a> <a href="' + paperUrl.replace('/abs/', '/pdf/') + '">[pdf]</a>'
+                                    : ' <a href="' + paperUrl + '">[' + escapeHtml(item.venue.replace(/ preprint$/, '')) + ']</a>';
+                                // Keep material links separate from the preprint server's links.
                                 var PREPRINT_LABELS = { github: 'code', project: 'website', huggingface: 'Hugging Face', impact: 'impact' };
                                 var materials = (Array.isArray(item.links) ? item.links : []).filter(function(link) {
                                     return PREPRINT_LABELS[link.type] && link.url;
@@ -1676,8 +1688,7 @@
                                 return (
                                     '<li>' +
                                         emoji + title + badgeHtml +
-                                        ' <a href="' + paperUrl + '">[abs]</a>' +
-                                        ' <a href="' + pdfUrl + '">[pdf]</a>' +
+                                        paperLinks +
                                         ' <a href="bib-viewer.html?' + (item.id ? 'id=' + encodeURIComponent(item.id) : 'title=' + encodeURIComponent(item.title || '')) + '">[bib]</a>' +
                                         materials +
                                     '</li>'
@@ -1713,8 +1724,8 @@
                                 });
 
                                 filtered.sort(function(a, b) {
-                                    var ka = arxivSortKey(a);
-                                    var kb = arxivSortKey(b);
+                                    var ka = preprintSortKey(a);
+                                    var kb = preprintSortKey(b);
                                     return ka > kb ? -1 : ka < kb ? 1 : 0;
                                 });
 

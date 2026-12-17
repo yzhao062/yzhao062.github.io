@@ -137,9 +137,14 @@ def sort_publications(items: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
     )
 
 
-def arxiv_sort_key(item: Mapping[str, Any]) -> str:
+def preprint_sort_key(item: Mapping[str, Any]) -> str:
+    # Match preprintSortKey in publications.html, including undated arXiv records.
     match = re.search(r"arxiv\.org/abs/(\d{4}\.\d+)", str(item.get("paper_url") or ""))
-    return match.group(1) if match else "0000.00000"
+    identifier = match.group(1) if match else ""
+    date = str(item.get("sort_date") or "").replace("-", "")
+    if not date:
+        date = "20" + identifier[:4] + "00" if identifier else str(item["year"]) + "0000"
+    return date + identifier
 
 
 def format_authors(authors: str) -> str:
@@ -252,7 +257,7 @@ def publication_regions(items: list[dict[str, Any]]) -> dict[str, str]:
     visible = [item for item in items if item.get("show_on_website") is not False]
     preprints = sorted(
         (item for item in visible if item.get("section") == "preprint"),
-        key=arxiv_sort_key,
+        key=preprint_sort_key,
         reverse=True,
     )
     conferences = sort_publications(item for item in visible if item.get("section") == "conference")
