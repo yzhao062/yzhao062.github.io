@@ -27,7 +27,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10127,
+    "stars": 10130,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -35,7 +35,7 @@
       "Machine Learning",
       "PyTorch"
     ],
-    "last_updated_at": "2026-12-16T07:34:11Z"
+    "last_updated_at": "2026-12-17T08:18:04Z"
   },
   {
     "name": "auditable",
@@ -92,7 +92,7 @@
       "Resources",
       "Benchmarks"
     ],
-    "last_updated_at": "2026-12-14T04:46:01Z"
+    "last_updated_at": "2026-12-17T00:51:11Z"
   },
   {
     "name": "AD-AGENT",
@@ -341,7 +341,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-audit.html",
     "paper_url": "https://arxiv.org/abs/2603.22853",
     "demo_url": "https://pypi.org/project/agent-audit/",
-    "stars": 254,
+    "stars": 255,
     "tags": [
       "AI Agent Security",
       "Security Audit",
@@ -417,7 +417,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html",
     "paper_url": "",
     "demo_url": "https://pypi.org/project/agent-style/",
-    "stars": 766,
+    "stars": 765,
     "tags": [
       "AI Agents",
       "Agent Configuration",
