@@ -70,7 +70,7 @@ The page look lives in `css/page-style.css`, linked after `css/common.css`. It s
 
 ## Components
 
-- **Homepage research.** Auditable AI Systems and The Auditable AI Ecosystem use matching block headings and gray descriptions. A single 2px cardinal rule fades from full strength at the first title to 30% opacity below the second description, stopping before the diagram. The homepage section at `#ecosystem` is the sole overview. The Software entry links to the project page and directly to GitHub. The words "four questions" in the second description share the size, weight, and color of the Input, Output, Action, and Risk labels above.
+- **Homepage research.** Auditable AI Systems and The Auditable AI Ecosystem use matching block headings and gray descriptions. A single 2px cardinal rule fades from full strength at the first title to 30% opacity below the second description, stopping before the diagram. The homepage section at `#ecosystem` is the sole overview. The Software entry links to the project page and directly to GitHub. In the first description, "science of auditing" is bold ink (`.eco-emph`) at the description size. In the second, "four questions" shares the size, weight, and color of the Input, Output, Action, and Risk labels above.
 
 A component used on more than one page is a shared `pg-*` class in `css/page-style.css`; a page defines its own class, under a page prefix (`eco-`, `rq-`, `about-`, `aa-`), only for what no shared class covers. Bootstrap already defines `.row`, `.media`, `.mark`, `.card`, and more, and reusing one of those names changes layout without warning: a `.media` block turns into a flex row, and `.mark` gets a yellow background.
 

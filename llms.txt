@@ -1,6 +1,6 @@
 # Yue Zhao: Auditable AI Systems
 
-> Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California (USC), where he leads the FORTIS Lab. His research focuses on auditing AI agents to assess their risks and improve their safety. His lab's work on anomaly detection and trustworthy AI informs how it audits agents before, during, and after a run. Four directions organize the research: Detection in Data, Verification of Output, Auditing of Action, and Modeling of Risk. Risk modeling is a developing direction.
+> Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California (USC), where he leads the FORTIS Lab. His research develops the science of auditing AI agents to assess their risks and improve their safety. His lab's work on anomaly detection and trustworthy AI informs how it audits agents before, during, and after a run. Four directions organize the research: Detection in Data, Verification of Output, Auditing of Action, and Modeling of Risk. Risk modeling is a developing direction.
 
 ## Terminology
 
@@ -9,6 +9,7 @@ How this site uses its recurring terms:
 - **Auditable AI Systems**: the research umbrella for four current directions: detection in data, verification of output, auditing of action, and modeling of risk. These connect evidence about AI behavior to checks and deployment decisions. Each direction also asks whether the work a system did was necessary. Risk modeling is a developing direction; this four-part organization describes the current program rather than a claim about the scope of an existing publication.
 - **Auditable AI Ecosystem**: the theories, benchmarks, and tools the lab develops to answer four questions about an AI system's inputs, outputs, actions, and risks.
 - **AI Assurance**: the broader field the lab contributes to, covering the assurance of AI systems in general. It draws on NIST's lifecycle testing and evaluation work and on DARPA's continual-assurance work on safety and functional correctness. Other uses also cover governance, risk, and compliance. Both names are current, at different levels. A description, not a claim of term ownership.
+- **Science of auditing**: how the lab describes its research on Auditable AI Systems as a science, spanning detection in data, verification of output, auditing of action, and modeling of risk. It sits within the broader field of AI Assurance and informs the practice of AI auditing described below.
 - **Agent auditability**: the research property the lab currently studies and measures: whether an agent's actions can be reconstructed, checked against policy, and attributed after the fact.
 - **Auditable Agents**: the position paper proposing the framework (five auditability dimensions; three mechanism classes: detect, enforce, recover).
 - **Insurable Agents**: the companion position paper on insuring an LLM agent when the insured supplies the evidence (four conditions: pricing a deployment, keeping the price valid after changes, settling claims, and assigning each loss to a cause).
