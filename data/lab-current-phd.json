@@ -97,6 +97,9 @@
     "image": "images/others/YiNian.webp",
     "alt": "Yi Nian",
     "year_info": "1st year, with Fortis since Spring 2026",
-    "research": "Multi-Agent Systems / Safety Alignment / Agent Auditability"
+    "research": "Multi-Agent Systems / Safety Alignment / Agent Auditability",
+    "awards": [
+      "USC Viterbi Fellowship"
+    ]
   }
 ]
