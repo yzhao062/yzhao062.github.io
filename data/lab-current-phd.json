@@ -90,5 +90,13 @@
         "url": "https://xuezhemax.github.io/"
       }
     ]
+  },
+  {
+    "name": "Yi Nian",
+    "profile_url": "https://scholar.google.com/citations?user=RBTCmEkAAAAJ",
+    "image": "images/others/YiNian.webp",
+    "alt": "Yi Nian",
+    "year_info": "1st year, with Fortis since Spring 2026",
+    "research": "Multi-Agent Systems / Safety Alignment / Agent Auditability"
   }
 ]
