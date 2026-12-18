@@ -59,16 +59,11 @@
     "id": "workshop-liveworldbench-gsrvlm",
     "section": "workshop",
     "title": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?",
-    "paper_url": "https://openreview.net/forum?id=0Sfux07F6y",
+    "paper_url": "https://arxiv.org/abs/2612.08593",
     "authors": "Prince Zizhuang Wang, Yuding Wang, Yingtao Luo, Zelong Xu, Aojie Yuan, Xiaolin Zhou, Xueying Ding, Chenhao Liang, Haiyue Zhang, Chaorui Yao, Defu Cao, Yifu Lu, Yuhang Yao, Yiyue Qian, Yue Zhao, Xiyang Hu, Shuli Jiang.",
     "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
     "year": 2027,
-    "links": [
-      {
-        "type": "arxiv",
-        "url": "https://arxiv.org/abs/2612.08593"
-      }
-    ],
+    "links": [],
     "abstract": "LiveWorldBench tests computer-use agents on tasks where the environment keeps changing while the agent observes, plans, and acts."
   },
   {
@@ -778,7 +773,7 @@
     "id": "conference-dyflow-dynamic-workflow-framework-for-agentic-reasoning",
     "section": "conference",
     "title": "DyFlow: Dynamic Workflow Framework for Agentic Reasoning",
-    "paper_url": "https://openreview.net/forum?id=0pbUfmwNTy",
+    "paper_url": "https://arxiv.org/abs/2509.26062",
     "authors": "Yanbo Wang, Zixiang Xu, Yue Huang, Xiangqi Wang, Zirui Song, Lang Gao, Chenxi Wang, Xiangru Tang, Yue Zhao, Arman Cohan, Xiangliang Zhang, Xiuying Chen.",
     "venue": "NeurIPS, 2025",
     "year": 2025,
@@ -836,7 +831,7 @@
     "id": "conference-jaildam-jailbreak-detection-with-adaptive-memory-for-vision-language-model",
     "section": "conference",
     "title": "JailDAM: Jailbreak Detection with Adaptive Memory for Vision-Language Model",
-    "paper_url": "https://openreview.net/forum?id=8Pxdzsqvx9",
+    "paper_url": "https://arxiv.org/abs/2504.03770",
     "authors": "Yi Nian†, Shenzhe Zhu†, Yuehan Qin, Shawn Li, Ziyi Wang, Chaowei Xiao, Yue Zhao.",
     "venue": "COLM, 2025",
     "year": 2025,
@@ -879,7 +874,7 @@
     "id": "conference-metaood-automatic-selection-of-ood-detection-models",
     "section": "conference",
     "title": "MetaOOD: Automatic Selection of OOD Detection Models",
-    "paper_url": "https://openreview.net/forum?id=9qpdDiDQ2H",
+    "paper_url": "https://arxiv.org/abs/2410.03074",
     "authors": "Yuehan Qin†, Yichi Zhang†, Yi Nian†, Xueying Ding, Yue Zhao.",
     "venue": "ICLR, 2025",
     "year": 2025,
@@ -1067,7 +1062,7 @@
     "id": "conference-hyperparameter-optimization-for-unsupervised-outlier-detection",
     "section": "conference",
     "title": "HPOD: Hyperparameter Optimization for Unsupervised Outlier Detection",
-    "paper_url": "https://openreview.net/forum?id=pypP5uaHxg",
+    "paper_url": "https://arxiv.org/abs/2208.11727",
     "authors": "Yue Zhao, Leman Akoglu.",
     "venue": "AutoML, 2024",
     "year": 2024,
@@ -1125,7 +1120,7 @@
     "id": "conference-trustllm-trustworthiness-in-large-language-models",
     "section": "conference",
     "title": "TrustLLM: Trustworthiness in Large Language Models",
-    "paper_url": "https://openreview.net/forum?id=bWUU0LwwMp",
+    "paper_url": "https://arxiv.org/abs/2401.05561",
     "authors": "Lichao Sun, Yue Huang, Haoran Wang, Siyuan Wu, Qihui Zhang, Chujie Gao, Yixin Huang, Wenhan Lyu, Yixuan Zhang, Xiner Li, Zhengliang Liu, Yixin Liu, Yijue Wang, Zhikun Zhang, 50+ collaborative authors, Yue Zhao.",
     "venue": "ICML, 2024",
     "year": 2024,
@@ -1159,7 +1154,7 @@
     "id": "conference-adgym-design-choices-for-deep-anomaly-detection",
     "section": "conference",
     "title": "ADGym: Design Choices for Deep Anomaly Detection",
-    "paper_url": "https://openreview.net/forum?id=9CKx9SsSSc",
+    "paper_url": "https://arxiv.org/abs/2309.15376",
     "authors": "Minqi Jiang†, Chaochuan Hou†, Ao Zheng†, Songqiao Han, Hailiang Huang, Qingsong Wen, Xiyang Hu, Yue Zhao.",
     "venue": "NeurIPS, 2023",
     "year": 2023,
@@ -1234,7 +1229,7 @@
     "id": "conference-adbench-anomaly-detection-benchmark",
     "section": "conference",
     "title": "ADBench: Anomaly Detection Benchmark",
-    "paper_url": "https://openreview.net/forum?id=foA_SFQ9zo0",
+    "paper_url": "https://arxiv.org/abs/2206.09426",
     "authors": "Songqiao Han†, Xiyang Hu†, Hailiang Huang†, Minqi Jiang†, Yue Zhao†.",
     "venue": "NeurIPS, 2022",
     "year": 2022,
@@ -1254,7 +1249,7 @@
     "id": "conference-bond-benchmarking-unsupervised-outlier-node-detection-on-static-attributed-graphs",
     "section": "conference",
     "title": "BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs",
-    "paper_url": "https://openreview.net/forum?id=YXvGXEmtZ5N",
+    "paper_url": "https://arxiv.org/abs/2206.10071",
     "authors": "Kay Liu†, Yingtong Dou†, Yue Zhao†, Xueying Ding, Xiyang Hu, Ruitong Zhang, Kaize Ding, Canyu Chen, Hao Peng, Kai Shu, Lichao Sun, Jundong Li, George H. Chen, Zhihao Jia, Philip S. Yu.",
     "venue": "NeurIPS, 2022",
     "year": 2022,
@@ -1316,6 +1311,10 @@
         "url": "https://github.com/yzhao062/metaod"
       },
       {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2009.10606"
+      },
+      {
         "type": "impact",
         "url": "opensource.html#pyod-impact"
       }
@@ -1362,7 +1361,7 @@
     "id": "workshop-tods",
     "section": "workshop",
     "title": "TODS: An Automated Time Series Outlier Detection System",
-    "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/18012",
+    "paper_url": "https://arxiv.org/abs/2009.09822",
     "authors": "Kwei-Herng Lai†, Daochen Zha†, Guanchu Wang, Junjie Xu, Yue Zhao, Devesh Kumar, Yile Chen, Purav Zumkhawaka, Minyang Wan, Diego Martinez, Xia Hu",
     "venue": "AAAI (Demo), 2021",
     "year": 2021,
@@ -1382,7 +1381,7 @@
     "id": "conference-therapeutics-data-commons-machine-learning-datasets-and-tasks-for-drug-discovery-and-development",
     "section": "conference",
     "title": "Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development",
-    "paper_url": "https://openreview.net/forum?id=8nvgnORnoWr",
+    "paper_url": "https://arxiv.org/abs/2102.09548",
     "authors": "Kexin Huang†, Tianfan Fu†, Wenhao Gao†, Yue Zhao, Yusuf Roohani, Jure Leskovec, Connor W. Coley, Cao Xiao, Jimeng Sun, Marinka Zitnik.",
     "venue": "NeurIPS, 2021",
     "year": 2021,
@@ -1675,7 +1674,7 @@
     "id": "journal-lego-learn-label-efficient-graph-open-set-learning",
     "section": "journal",
     "title": "LEGO-Learn: Label-Efficient Graph Open-Set Learning",
-    "paper_url": "https://openreview.net/forum?id=J6oxTJPOyN",
+    "paper_url": "https://arxiv.org/abs/2410.16386",
     "authors": "Haoyan Xu, Kay Liu, Zhengtao Yao, Philip S. Yu, Mengyuan Li, Kaize Ding, Yue Zhao",
     "venue": "Transactions on Machine Learning Research (TMLR), 2025",
     "year": 2025,
@@ -1912,15 +1911,11 @@
     "id": "workshop-cua-swe-gsrvlm",
     "section": "workshop",
     "title": "CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering",
-    "paper_url": "https://openreview.net/forum?id=Sg2zOYL6WR",
+    "paper_url": "https://arxiv.org/abs/2609.32600",
     "authors": "Prince Zizhuang Wang†, Chenhao Liang†, Zelong Xu†, Aojie Yuan†, Xiaolin Zhou†, Haiyue Zhang, Yue Zhao, Xiyang Hu, Shuli Jiang.",
     "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
     "year": 2027,
     "links": [
-      {
-        "type": "arxiv",
-        "url": "https://arxiv.org/abs/2609.32600"
-      },
       {
         "type": "github",
         "url": "https://github.com/kingofspace0wzz/cua-swe"

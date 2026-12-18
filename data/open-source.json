@@ -119,7 +119,7 @@
     "description": "A trustworthiness benchmark and toolkit for LLMs; collaboration included follow-on NSF-supported development with the core team.",
     "repo_url": "https://github.com/HowieHwong/TrustLLM",
     "docs_url": "https://trustllmbenchmark.github.io/TrustLLM-Website/",
-    "paper_url": "https://openreview.net/forum?id=bWUU0LwwMp",
+    "paper_url": "https://arxiv.org/abs/2401.05561",
     "demo_url": "",
     "stars": 638,
     "tags": [
@@ -175,7 +175,7 @@
     "description": "Official benchmark for anomaly detection with large-scale evaluations across unsupervised, semi-supervised, and supervised settings.",
     "repo_url": "https://github.com/Minqi824/ADBench",
     "docs_url": "",
-    "paper_url": "https://openreview.net/forum?id=foA_SFQ9zo0",
+    "paper_url": "https://arxiv.org/abs/2206.09426",
     "demo_url": "",
     "stars": 1033,
     "tags": [
@@ -284,7 +284,7 @@
     "description": "Therapeutics Data Commons, a platform for AI-ready therapeutic datasets, benchmarks, and evaluation workflows across drug discovery tasks.",
     "repo_url": "https://github.com/mims-harvard/TDC",
     "docs_url": "https://tdcommons.ai",
-    "paper_url": "https://openreview.net/forum?id=8nvgnORnoWr",
+    "paper_url": "https://arxiv.org/abs/2102.09548",
     "demo_url": "",
     "stars": 1310,
     "tags": [
@@ -377,7 +377,7 @@
     "description": "A Python toolbox for machine learning model and score combination across classification, clustering, and anomaly detection tasks.",
     "repo_url": "https://github.com/yzhao062/combo",
     "docs_url": "https://pycombo.readthedocs.io",
-    "paper_url": "https://aaai.org/papers/13648-combining-machine-learning-models-using-combo-library/",
+    "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/7111",
     "demo_url": "",
     "stars": 659,
     "tags": [

@@ -100,9 +100,9 @@ that read fluently while being wrong.
 |---|---|---|
 | Subtitle under the name | `index.html` Research box | Must name the same pillars the site names, in the same count. |
 | `> [!NOTE]` summary block | `files/bio.txt` | The single densest cluster of stale numbers. Check every figure in it against the bio, one at a time. |
-| Aggregate stars and downloads | `files/bio.txt`, the sentence beginning "His open-source projects, including" | It gives the figure, the scope, and the example project list. Copy all three; a different example list makes the same total look like a different claim. |
-| PyOD's own download figure | `data/open-source.json` | **Not the same number as the aggregate.** The site says PyOD alone has 59M+ downloads and all projects together exceed 65 million. Mixing them misstates both. Both figures were re-derived on 2026-09-12: PyOD alone is 59,377,536 lifetime on pepy.tech, and the aggregate is 65,936,276 across pyod, combo, suod, pygod and pytod. Download counts are additive across distinct packages; dependent-repository counts are not, because one repository appears under several siblings. |
-| PyOD adopters | `files/bio.txt` | The bio distinguishes **named by** OpenAI from **used by** the others. Preserve that split. Collapsing it into one verb claims endorsements nobody gave. |
+| Aggregate stars and downloads | `files/bio.txt`, the sentence beginning "The open-source projects he leads or co-develops" | It gives the figures and their scope. Copy both; the same total under a different scope is a different claim. |
+| PyOD's own download figure | `data/open-source.json` | **Not the same number as the aggregate.** The site says PyOD alone has 60M+ downloads and all projects together reach 70 million. Mixing them misstates both. Both figures were last re-derived on 2026-12-17: PyOD alone is 69,155,987 lifetime on pepy.tech, and the aggregate is 75,896,883 across pyod, combo, suod, pygod and pytod (on 2026-09-12 they were 59,377,536 and 65,936,276). Download counts are additive across distinct packages; dependent-repository counts are not, because one repository appears under several siblings. |
+| PyOD adopters | `files/bio.txt` for the `> [!NOTE]` block; the "Who builds on it" callout in `opensource.html` for the `> [!TIP]` block | The bio says OpenAI **lists** PyOD among job qualifications and Genentech **integrated** ADBench; the callout separates **named by** OpenAI from **used by** the others. Keep each verb. Collapsing them into one verb claims endorsements nobody gave. |
 | Per-project star counts | `data/open-source.json` | Prefer a shields.io badge, which stays current on its own. |
 | Research taxonomy and its count | the four collapsible headings in `index.html` | Use the site's names verbatim. Presentation order may differ, and here it is deliberately inverted so the agent work leads. |
 | Venture and advisory roles | `index.html` About, the Advisory Role card | Copy the site's description of each role, and give it the same weight the site gives it. |
@@ -171,7 +171,7 @@ Publications, awards, grants, service roles, teaching, PhD students, and news it
    ```bash
    grep -ohE "[0-9][0-9,.]*[KkMm]?\+? (million )?(GitHub stars|downloads|peer-reviewed papers)" \
      files/bio.txt ../yzhao062/README.md | sort -u
-   grep -ohE "named by[^.]*\.|used by[^.]*\." files/bio.txt ../yzhao062/README.md | sort -u
+   grep -iohE "named by[^.]*\.|used by[^.]*\.|listed PyOD[^.]*\." files/bio.txt opensource.html ../yzhao062/README.md | sort -u
    ```
 
    Each command should print one line per distinct claim. Two lines that say the same
@@ -209,7 +209,7 @@ The lab's GitHub organization, <https://github.com/USC-FORTIS>, shows a visitor 
 When adding or moving a peer-reviewed paper, run these searches before writing:
 
 - `<VENUE> <YEAR> conference dates location` — get real start/end dates for `sort_date` (the website sorts by descending `sort_date`, so accuracy here decides display order). Set `sort_date` to the conference start date in `YYYY-MM-DD` form. If two same-year venues collide on the regex-inferred default (the script in `publications.html` hardcodes month-by-venue, e.g., ACL→Aug, ICML→Jul, which can be wrong year-to-year), an explicit `sort_date` overrides it.
-- `<paper title> arxiv` — confirm the arXiv ID is correct.
+- `<paper title> arxiv` — find out whether an arXiv version exists. If one does, confirm its ID on the abstract page (see **Paper link** below).
 - `<paper title> github` or check what the user pasted — only link a GitHub URL that the user provides or that you have confirmed exists.
 - For news items mentioning a co-author, do **not** auto-link a homepage you have not verified. Use plain text instead.
 
@@ -231,7 +231,9 @@ When adding or moving a peer-reviewed paper, run these searches before writing:
   "abstract": "..."
 }
 ```
-Use `"section": "conference"` for conference papers, including Findings, Datasets and Benchmarks, and similar conference tracks; `"section": "workshop"` for workshop papers and for demo and tutorial tracks; and `"section": "journal"` for journal papers. The website and the CV list the two in separate sections, "Conference Papers" and "Workshop, Demo, and Tutorial Papers"; a conference paper that also appeared at a workshop stays a conference record and names the workshop as a second venue. The `links` array can include entries with `type` set to `"github"` (code), `"project"` (project page or website), `"huggingface"` (the paper's own dataset, model, or space), or `"impact"` (an anchor on `opensource.html` whose rows describe this work), at most one per type. Add a link only when the paper prints it as its own release, or the paper's own repository links it, or that repository states it is the official code for this paper; a repository that only cites the paper, or an author homepage, does not count. Mark equal contribution with `†` in the `authors` string.
+Use `"section": "conference"` for conference papers, including Findings, Datasets and Benchmarks, and similar conference tracks; `"section": "workshop"` for workshop papers and for demo and tutorial tracks; and `"section": "journal"` for journal papers. The website and the CV list the two in separate sections, "Conference Papers" and "Workshop, Demo, and Tutorial Papers"; a conference paper that also appeared at a workshop stays a conference record and names the workshop as a second venue. The `links` array can include entries with `type` set to `"github"` (code), `"project"` (project page or website), `"huggingface"` (the paper's own dataset, model, or space), `"arxiv"` (the arXiv preprint, only while `paper_url` points elsewhere), or `"impact"` (an anchor on `opensource.html` whose rows describe this work), at most one per type. Add a link only when the paper prints it as its own release, or the paper's own repository links it, or that repository states it is the official code for this paper; a repository that only cites the paper, or an author homepage, does not count. Mark equal contribution with `†` in the `authors` string.
+
+**Paper link: arXiv before OpenReview.** Wherever a surface links a paper (`paper_url` in the JSON, a CV link, the BibTeX `url`, a news or homepage link) and the choice is between its OpenReview forum and an arXiv version under the same title, use the arXiv abstract page. arXiv is open to every reader and serves the PDF directly. Acceptance does not change the link: the venue goes in `venue`, `booktitle`, and the CV venue line. Keep the OpenReview link until a same-title arXiv version appears, then switch every surface that links the paper. Do not add links to entries that have none. When `paper_url` becomes the arXiv page, drop the separate `"arxiv"` entry from `links`. If one surface already uses the same-title arXiv page, use that page to resolve a disagreement between existing links. When the arXiv preprint has a different title, keep the venue link as `paper_url` and list the preprint as an `"arxiv"` entry in `links`, as MetaOD does for "Automating Outlier Detection via Meta-Learning". (Yue, 2026-12-17. Testing Final-State Sufficiency in Multimodal Graph Reasoning, ICLR 2027, stays on OpenReview until it has an arXiv version.)
 
 ### Preprints (website JSON)
 ```json

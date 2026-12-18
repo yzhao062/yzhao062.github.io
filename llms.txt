@@ -11,6 +11,7 @@ How this site uses its recurring terms:
 - **AI Assurance**: the broader field the lab contributes to, covering the assurance of AI systems in general. It draws on NIST's lifecycle testing and evaluation work and on DARPA's continual-assurance work on safety and functional correctness. Other uses also cover governance, risk, and compliance. Both names are current, at different levels. A description, not a claim of term ownership.
 - **Agent auditability**: the research property the lab currently studies and measures: whether an agent's actions can be reconstructed, checked against policy, and attributed after the fact.
 - **Auditable Agents**: the position paper proposing the framework (five auditability dimensions; three mechanism classes: detect, enforce, recover).
+- **Insurable Agents**: the companion position paper on insuring an LLM agent when the insured supplies the evidence (four conditions: pricing a deployment, keeping the price valid after changes, settling claims, and assigning each loss to a cause).
 - **auditable** (lowercase): the lab's open-source SDK, a system of record for agent decisions (capture, replay, roll back).
 - **AI auditing**: the established adjacent activity and field (assurance, compliance, algorithm audits); used descriptively when referring to that work.
 
