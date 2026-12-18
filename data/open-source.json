@@ -27,7 +27,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10130,
+    "stars": 10131,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -195,7 +195,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 9472,
+    "stars": 9473,
     "tags": [
       "Awesome List",
       "Anomaly Detection",
