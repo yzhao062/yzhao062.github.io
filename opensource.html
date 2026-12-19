@@ -415,6 +415,11 @@
                             <td class="impact-source"><a href="https://arxiv.org/abs/2512.05559">arXiv:2512.05559</a></td>
                           </tr>
                           <tr>
+                            <td><span class="impact-type type-consulting">Consulting</span></td>
+                            <td>EY France&#39;s 2026 study on AI cybersecurity lists PyOD among the open-source tools for detecting adversarial inputs and behavioral anomalies at deployment, in its section on defense approaches and again in its summary table of market tools.</td>
+                            <td class="impact-source"><a href="https://www.ey.com/content/dam/ey-unified-site/ey-com/fr-fr/insights/cybersecurity/documents/ey-etude-cybersecurity-for-ai.pdf">EY France PDF</a></td>
+                          </tr>
+                          <tr>
                             <td><span class="impact-type type-patent">Patents</span></td>
                             <td>251 patents cite or name PyOD/COPOD/ECOD/LSCP/SUOD/TODS/XGBOD/PyGOD/CONAD/LUNAR/MetaOD/DCSO/ADBench (China x187, US x46, Korea x5, WIPO x5, EPO x4, Germany x1, Japan x1, Slovakia x1, Türkiye x1), counted as distinct inventions rather than publication numbers. The 89 Chinese patents added in November 2026 were not all checked for family members filed in other countries, so the figure may overcount slightly. Many go beyond citation to implementation: China Mobile adopts the PyOD toolkit and selects twelve of its algorithms, Baidu trains COPOD models on five feature classes for anomalous-access detection, and Atlas Space Operations implements COPOD's empirical-copula scoring. Twenty-seven name a tool inside a numbered claim. Other assignees include Visa International, Tencent, Microsoft, Amazon, Oracle, Genentech, IBM, Rapid7, CrowdStrike, Hartford Steam Boiler, Booz Allen Hamilton, State Grid, Harbin Institute of Technology, and Ericsson</td>
                             <td class="impact-source"><a href="https://patents.google.com/patent/US12242939B2/en">Visa</a> &middot; <a href="https://patents.google.com/patent/CN115209452B/en">China Mobile</a> &middot; <a href="https://patents.google.com/patent/CN115603955B/en">Baidu</a> &middot; <a href="https://patents.google.com/patent/US12184394B2/en">Atlas Space</a></td>
@@ -465,7 +470,7 @@
 
                     <!-- Agent Auditing line -->
                     <div id="agent-auditing-impact" class="impact-card">
-                      <h3>Agent Auditability Line <span>&mdash; auditable, Aegis, agent-audit, Auditable Agents, GRADE, Implicit Execution Tracing</span></h3>
+                      <h3>Agent Auditability Line <span>&mdash; auditable, Aegis, agent-audit, Auditable Agents, Auditable Claims, GRADE, Implicit Execution Tracing</span></h3>
                       <div class="impact-subtitle">External coverage, teaching, comparisons, and research use (2026 releases)</div>
                       <table class="impact-table">
                         <colgroup><col class="col-type"><col class="col-evidence"><col class="col-source"></colgroup><thead><tr><th>Type</th><th>Evidence</th><th>Source</th></tr></thead>
@@ -504,6 +509,11 @@
                             <td><span class="impact-type type-journal">Framework Extension</span></td>
                             <td>An independent technical report tests the policy checkability of <a href="auditable-agents.html">Auditable Agents</a> on redacted agent logs with a three-valued reviewer. After redaction, a reviewer can confirm an authorized action only when the log establishes every condition of the rule; one condition visibly failing still establishes a violation.</td>
                             <td class="impact-source"><a href="https://doi.org/10.5281/zenodo.24163832">Prashun</a></td>
+                          </tr>
+                          <tr>
+                            <td><span class="impact-type type-policy">IETF Draft</span></td>
+                            <td>An individual IETF Internet-Draft on evidence for agent-initiated payments under changing authorization takes its method from <a href="https://arxiv.org/abs/2610.07459">Auditable Claims</a>. It quotes Lemma 1 as the basis of its argument, cites Corollary 2 for its baseline dependencies, and states "The method is that of [ZHAO]." No working group has adopted the draft.</td>
+                            <td class="impact-source"><a href="https://datatracker.ietf.org/doc/draft-garg-audit-authorization-in-force/">IETF Datatracker</a></td>
                           </tr>
                           <tr>
                             <td><span class="impact-type type-journal">Vendor Comparison</span></td>
