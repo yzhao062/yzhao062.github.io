@@ -47,7 +47,7 @@
   {
     "group": "past",
     "name": "Deyang Hsu",
-    "profile_url": "https://www.linkedin.com/in/deyang-hsu",
+    "profile_url": "https://www.linkedin.com/in/deyang-hsu/",
     "image": "images/others/Deyang.webp",
     "alt": "Deyang Hsu",
     "research": "Software Engineer, ML/AI",
@@ -72,7 +72,7 @@
   {
     "group": "past",
     "name": "Jinbo Liu",
-    "profile_url": "https://www.linkedin.com/in/jinbo-liu-4717a3302/?locale=en_US/",
+    "profile_url": "https://llll121.github.io/",
     "image": "images/others/jinbo.webp",
     "alt": "Jinbo Liu",
     "research": "Multi-Agent, Time Series",
@@ -172,16 +172,6 @@
   },
   {
     "group": "past",
-    "name": "Zheng Yu",
-    "profile_url": "https://yuzhengyyds.github.io/",
-    "image": "images/others/Zheng_Yu.webp",
-    "alt": "Zheng Yu",
-    "research": "Robust and Trustworthy AI, AI4Science",
-    "status_text": "Master Student",
-    "email": "zheng.yu.24@ucl.ac.uk"
-  },
-  {
-    "group": "past",
     "name": "Xiaolin Zhou",
     "profile_url": "https://scholar.google.com/citations?view_op=list_works&hl=en&user=_fZmUEQAAAAJ",
     "image": "images/others/Xiaolin.webp",
@@ -269,16 +259,6 @@
     "email": "fanyi@usc.edu",
     "publications": [
       "StealthRank: LLM Ranking Manipulation via Stealthy Prompt Optimization, ICML Workshop on Trustworthy AI for Good (AI4GOOD), 2026"
-    ]
-  },
-  {
-    "group": "past",
-    "name": "Xingcan Hu",
-    "profile_url": "https://www.linkedin.com/in/xing-can-hu/",
-    "status_text": "Undergraduate RA",
-    "email": "xh_186@usc.edu",
-    "publications": [
-      "PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection, The Web Conference (Demo Track), 2025"
     ]
   },
   {
