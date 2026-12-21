@@ -183,6 +183,8 @@ Patents are a separate source class from government documents. Phase A should ta
 
 | Outlet | Domain | Focus |
 |--------|--------|-------|
+| ServiceNow Workflow | servicenow.com | Enterprise agent delegation and controls, restrict searches to /workflow/ |
+| CFO Dive | cfodive.com | Finance operations, approval and agent risk |
 | KDnuggets | kdnuggets.com | Data science |
 | Analytics Vidhya | analyticsvidhya.com | Data science education |
 | Towards Data Science (Medium) | towardsdatascience.com | Data science blog |

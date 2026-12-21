@@ -24,6 +24,12 @@ Moved verbatim from `news-coverage-audit.md` on 2026-10-17, with relative links 
 
 ---
 
+## 2026-12-21 Targeted Media Check
+
+The PI supplied [ServiceNow Workflow, November 19](https://www.servicenow.com/workflow/ai/5-rules-ai-agent-delegation.html). Rules 2, 3 and 5 quote Zhao. Count the article once as expert commentary (Ledger 2, row 106). It does not document a deployment or cite a specific paper.
+
+The [December 13 search window](news-search-2026-12-13/PLAN.md) covered November 19. The archived candidates omit this URL. None of the 6,111 logged queries paired Yue Zhao with delegation or targeted ServiceNow. The archive does not establish historical indexing or ranking. On December 21, both `"Yue Zhao" "AI agents" "delegation"` and `site:servicenow.com/workflow "Yue Zhao"` returned the article. These checks used a known example.
+
 ## 2026-12-13 Full Search, Auditing-Weighted, High-Value Evidence Only
 
 Method and counts are in the [run archive](news-search-2026-12-13/README.md), and the plan with its in-round changes is in its [PLAN.md](news-search-2026-12-13/PLAN.md). This entry records the decisions, the process notes and what reached the site.

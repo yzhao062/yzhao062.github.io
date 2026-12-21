@@ -12,7 +12,10 @@ import fitz
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
+
+from focus_queries import artifacts
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 
@@ -23,6 +26,8 @@ SEED_TERMS = {
     "anywhere-agents", "agent-style", "TrustEval", "TyphoFormer", "ClimateLLM",
     "FigEdit", "Auditable Agents", "Sovereign-OS", "MAMA", "CDCR-SFT",
     "StealthRank", "Multimodal GEO", "Charts Are Not Images",
+    "ai-agent-risk", "agent-risk-logs", "auditable.bench", "Auditability Card",
+    "import auditable", "from auditable import", "pip install auditable",
     "Yue Zhao", "Zhao Y.", "yzhao062", "Zhao et al",
 }
 
@@ -36,6 +41,9 @@ def _arxiv_id(url):
 
 def load_terms(repo_root=REPO_ROOT):
     terms = set(SEED_TERMS)
+    for name, keys in artifacts():
+        terms.add(name)
+        terms.update(keys)
     for rel_path, field in (
         ("data/publications.json", "title"),
         ("data/open-source.json", "name"),
@@ -52,6 +60,7 @@ def load_terms(repo_root=REPO_ROOT):
                 arxiv = _arxiv_id(url)
                 if arxiv:
                     terms.add(arxiv)
+    terms.difference_update({"auditable", "GRADE", "Topology Matters", "No Attacker Needed"})
     # Sort by length desc so multi-word titles match before substrings; tie-break by name.
     return sorted(terms, key=lambda t: (-len(t), t.lower()))
 
@@ -72,15 +81,22 @@ def scan(pdf_path):
     hits = []
     for pno in range(len(doc)):
         page = doc[pno]
-        text = page.get_text("text")
+        text = unicodedata.normalize("NFKC", page.get_text("text"))
+        text = text.replace("‐", "-").replace("‑", "-").replace("\u00ad", "")
+        text = re.sub(r"(?:(?<=[-/])|(?<=\.)(?=\s*\d))\s*\n\s*", "", text)
+        text = " ".join(text.split())
         for term in TERMS:
             # Word-boundary regex for short tool names to avoid false positives
-            if len(term) <= 4 and term.isupper():
+            if (len(term) <= 4 and term.isupper()) or term == "FORTIS":
                 pattern = r"\b" + re.escape(term) + r"\b"
                 flags = 0
             else:
                 pattern = re.escape(term)
                 flags = re.IGNORECASE
+            if re.fullmatch(r"\d{4}\.\d{5}", term):
+                pattern = rf"(?<!\d){pattern}(?!\d)"
+            elif term in {"agent-risk", "agent-audit", "agent-defs"}:
+                pattern = rf"(?<![\w-]){pattern}(?![\w-])"
             for m in re.finditer(pattern, text, flags=flags):
                 start = max(0, m.start() - 120)
                 end = min(len(text), m.end() + 120)

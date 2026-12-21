@@ -41,8 +41,9 @@ Read these reference files before starting:
 6. `references/domain-registry.md`: seed domains by source class and `outlet_class` values for Phase A
 7. `references/disambiguation-registry.md`: cumulative tool-name and person-name collision rules + verified-negative leads from prior rounds (consult before counting any borderline match)
 8. `scripts/pdf_term_scan.py`: PyMuPDF-based FORTIS-term scanner with built-in false-positive filters; canonical Phase B PDF-deep-search tool. Run as `python skills/news-search/scripts/pdf_term_scan.py <pdf_path>`.
-9. `references/fan-out-reliability.md`: the four ways a lane fan-out has silently lost work, and the checklist that prevents each. Required reading before building a launcher.
-10. `scripts/dispatch_lanes.sh`: hardened lane dispatcher implementing that checklist. It strips CR from unit ids, verifies each launch by polling for `STATE-DIR`, uses `nohup` rather than the absent `setsid`, and exits non-zero when any dispatched unit has no complete result. Run as `bash skills/news-search/scripts/dispatch_lanes.sh --prompts <dir> --results <dir> --cap 4 <unit> ...`, and re-check a detached wave later with `--reconcile-only`.
+9. `scripts/focus_queries.py`: generate and check the Standing Lane queries as described below.
+10. `references/fan-out-reliability.md`: the four ways a lane fan-out has silently lost work, and the checklist that prevents each. Required reading before building a launcher.
+11. `scripts/dispatch_lanes.sh`: hardened lane dispatcher implementing that checklist. It strips CR from unit ids, verifies each launch by polling for `STATE-DIR`, uses `nohup` rather than the absent `setsid`, and exits non-zero when any dispatched unit has no complete result. Run as `bash skills/news-search/scripts/dispatch_lanes.sh --prompts <dir> --results <dir> --cap 4 <unit> ...`, and re-check a detached wave later with `--reconcile-only`.
 
     **Lanes go to Agy (Gemini through the Antigravity CLI) by default.** Codex stays reachable behind `--backend codex` or `NEWS_SEARCH_LANE_BACKEND=codex`, and Grok stays reachable behind `--backend grok` or `NEWS_SEARCH_LANE_BACKEND=grok` through `dispatch-task-grok.py`. Both are for a round the user names them for, which is the `prun` skill's own rule. The script names no model or effort: they come from the `prun-worker` row of the model registry (`user/agent-models.json`), the Agy lane stays pinned to that model so the dispatcher does not move a web-heavy lane to its second quota group, and the Codex and Grok dispatchers resolve their rows themselves. Two things depend on which backend is chosen, both paid for by the 2026-08-30 round, and two more hold for every backend:
 
@@ -81,6 +82,8 @@ For items not in the query bank, generate queries at runtime:
 Each audit runs in two phases. Phase A discovers candidates without classifying them. Phase B reads each candidate, runs verification checks, and assigns a tier. Splitting the two lets the candidate list be reviewed before any classification work commits to a row in the audit ledger.
 
 ### Phase A: Candidate Gathering
+
+Build the [Standing Lane plan](#standing-lane-query-plan) before dispatch and check its log before closing Phase A.
 
 Run news-search dimensions D1-D8 plus D10 and emit candidates as JSON-Lines records to `news-search-candidates.jsonl` at the project root. Handle citation-affiliation evidence through the freshness-gated [[citation-audit]] hook (see "Cross-skill: citation-audit integration" below), not as a Phase A candidate dimension. Do not assign tiers yet. Do not write to `news-coverage-audit.md` yet.
 
@@ -211,13 +214,31 @@ This lane runs in **every** run mode, including Quick check and Targeted, and it
 
 **Why it is mandatory.** The agent-auditability line is the lab's current research frontier and the axis the public positioning rests on, so coverage there moves fastest and matters most to catch early. It is also the material the dimension sweep is worst at finding. The artifacts are new, several live under co-author GitHub accounts rather than `yzhao062`, and much of the relevant writing names a concept such as "agent auditability" rather than a tool name that a keyword sweep would match.
 
+### Standing Lane Query Plan
+
+Before Phase A, compare both tables below with the [homepage ecosystem](../../index.html#ecosystem), the public inventories and public releases in the hub's weekly records since the last round. Resolve omissions before generating the plan. Keep private correspondence, unreleased work and hub paths out of queries, worker prompts and public archives.
+
+From the site root, set `ROUND` to the current run directory. Save the plan alongside the query log. The planner prints queries and makes no network calls.
+
+```bash
+python skills/news-search/scripts/focus_queries.py > "$ROUND/focus.tsv"
+python skills/news-search/scripts/focus_queries.py --check "$ROUND/queries.jsonl" --plan "$ROUND/focus.tsv"
+```
+
+Run the first command before discovery and the second after merging logs. Assign each TSV row once, copying the actual query into the worker prompt. Workers may have no checkout. Share results across dimensions. Keep the other query-bank searches, citation graphs, PDF searches and the full inventory sweep. Start with the five research questions and the homepage's lead works. In a bounded run, report any unfinished rows.
+
+Pair public identifiers with practitioner language and searches for downstream evidence. Follow a promising topic match through its references and linked implementations. Verify each destination separately. Track expert commentary, citations, baseline comparisons and independent use separately in the round notes. A topic match alone earns no credit. A coauthored survey or a PI submission hosted by a government agency is a lead, not independent uptake. Check later reports, responses to comments and third-party implementations for direct attribution.
+
+Log the exact query, engine and integer `n_results` for each attempt, including zero. Use `status: blocked` or `status: error` for failed searches. The checker reports exact logged searches only. Retry missing, incomplete or blocked rows where possible and report unresolved gaps. Track blocked document fetches separately in Phase B. A result count measures retrieval only. Record verified new documents per research question, with duplicates removed across queries.
+
 ### Artifacts to Search Every Round
 
 | Work | Identifier |
 |---|---|
 | Auditable Agents (position paper: five auditability dimensions, three mechanism classes; ACM AI Leadership Summit 2026 proceedings) | arXiv:2604.05485, DOI 10.1145/3806096.3844816, companion site `auditable-agents.github.io` |
 | Auditable Claims about AI Agents | arXiv:2610.07459, `github.com/yzhao062/auditable-claims` |
-| agent-risk (risk assessment for changes to AI agents) | arXiv:2610.16280, `github.com/yzhao062/agent-risk`, `pypi.org/project/ai-agent-risk` |
+| Insurable Agents (deployment pricing, evidence and loss attribution) | SSRN:7797978, DOI 10.2139/ssrn.7797978, `github.com/yzhao062/insurable-agents` |
+| agent-risk (risk assessment for changes to AI agents) | arXiv:2610.16280, `github.com/yzhao062/agent-risk`, `pypi.org/project/ai-agent-risk`, `huggingface.co/datasets/yzhao062/agent-risk-logs` |
 | Aegis (pre-execution firewall for tool calls) | arXiv:2603.12621, `github.com/Justin0504/Aegis` |
 | agent-audit (static security and over-privilege scanner) | arXiv:2603.22853, `github.com/HeadyZhang/agent-audit`, `pypi.org/project/agent-audit` |
 | Implicit Execution Tracing (post-hoc attribution after logs are stripped) | arXiv:2603.17445 |
@@ -240,6 +261,7 @@ These works sit next to the auditing line, and Ledger 6 already counts external 
 
 | Work | Identifier |
 |---|---|
+| From Assistants to Coworkers: AI Agents in the Enterprise (coauthored survey, section 10.3) | arXiv:2612.27320 |
 | What LLM Agents See and What Users Say (when an agent may act on a presupposed claim) | arXiv:2611.17639, `github.com/yzhao062/agents-see-users-say` |
 | ProbeAgent (principled diagnosis of agent failures in verifiable environments) | arXiv:2611.26897 |
 | From Relevant Memories to Sufficient Evidence (memory utilization in LLM agents) | arXiv:2610.22668 |
@@ -266,7 +288,7 @@ Apply the citation verification rule without softening it. Most vocabulary match
 - **Standards and regulation.** The Agent Auditability Standard (`aas-1.org`), EU AI Act Article 12 logging and traceability, NIST work on agent security, OWASP agentic releases, and any ISO/IEC JTC1 SC42 agent-audit item. These are the surfaces where a term turns into a requirement.
 - **Name collisions specific to this line.** `Auditable AI` is already in descriptive use by FICO, Fraunhofer HHI, IBM, Rezolve AI, Numbers Protocol, and an unrelated company at `auditableai.com`. `AuditBench` is Anthropic's alignment-auditing benchmark and is a separate project. `FORTIS` is the lab name, the benchmark name, and also a bank, a utility, and a hospital chain. Check these before counting any match and record new collisions in `references/disambiguation-registry.md`.
 - **Company surface.** `auditable.run` is the PI's own company site, so it is first-party and never counts as coverage. External writing *about* the company does count.
-- **Lab-run surfaces.** The following are first-party: Audit Commons, the companion site, the lab's GitHub and PyPI pages, and the ACM Digital Library page of the lab's own paper. An external project merged into awesome-auditable-ai is list participation, not adoption, and it is not coverage of the lab's work. A merged project's own repository or paper that names a lab work is judged on its own as a candidate.
+- **Lab-run surfaces.** The following are first-party: both homepage mirrors (`yzhao062.github.io` and `viterbi-web.usc.edu/~yzhao010`), Audit Commons, the companion site, the lab's GitHub and PyPI pages, and the ACM Digital Library page of the lab's own paper. An external project merged into awesome-auditable-ai is list participation, not adoption, and it is not coverage of the lab's work. A merged project's own repository or paper that names a lab work is judged on its own as a candidate.
 
 ---
 
@@ -276,7 +298,7 @@ Find coverage that names the PI or lab, regardless of which paper or tool.
 
 Search for: name + university + research area + various contexts (news, interview, podcast, keynote, expert quote, award, fellowship, grant). Also search for lab name and industry partner names (Amazon, NVIDIA, Google, Meta, Anthropic, NSF).
 
-See `references/search-queries.md` § Dimension 1 for the full query list.
+Include the named expert queries in `references/search-queries.md` § Dimension 1 in every D1 assignment, even when the search focuses on a paper. Search enterprise editorial publications for quotes attributed to Yue Zhao by name. Pair the name with plain-language topics without requiring paper titles, project names, or words like "interview". Run both open-web and outlet-specific searches. Log each query, engine and result count in `queries.jsonl`, including zero hits. Check the known article before filtering out previous coverage and record the result in the round notes.
 
 ## Dimension 2: Tools in Non-Academic Contexts
 
@@ -411,7 +433,7 @@ Write all results to `news-coverage-audit.md` at the project root.
 5. An institutional attribution ("researchers from USC", "a USC team") in the context of the specific paper/tool
 6. A direct link to the project URL, repo, or arXiv paper
 
-**Read the article or its snippet to verify before including it.** Items attributed to co-authors or institutions should note this in the entry (e.g., "names: first author X, USC affiliation — Yue Zhao is co-author").
+**Verify attribution in the original body or PDF.** Use snippets for discovery only. Hold blocked pages for follow-up. Items attributed to co-authors or institutions should note this in the entry (e.g., "names: first author X, USC affiliation — Yue Zhao is co-author").
 
 Items that only cover the same **topic** your work addresses (e.g., "AI agent security is important" without naming your tools) are **not coverage**. These may be useful as context for grant narratives but must be placed in a separate **"Topic Validation (Not Direct Coverage)"** appendix, clearly marked as not naming your work.
 

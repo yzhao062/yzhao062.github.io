@@ -8,9 +8,78 @@ Replace `{YEAR}` with the current year and `{YEAR-1}` with the previous year. Qu
 
 ## § Standing Lane: Auditable AI and Agent Auditability (run every round, every mode)
 
-Mandatory in all run modes, additive to the dimensions that mode selects. See "Standing Lane" in `SKILL.md` for the rationale, the full artifact table, and the watch items. Run the artifact queries first, then the vocabulary queries, then the watch queries.
+Mandatory in all run modes, additive to the dimensions that mode selects. See "Standing Lane" in `SKILL.md` for the rationale, the full artifact table, and the watch items. Start with the generated plan in SKILL.md. Supplement it with the artifact, vocabulary and watch queries below.
 
-**Artifacts by name and identifier:**
+### Research Questions and Evidence
+
+Each block supplies separate searches for the Standing Lane. Use the domain and outlet registries to rotate sources after the first pass. For additional questions, add a block with the same heading and fence format.
+
+If the first results are lab pages or mirrors, repeat the query with `-site:yzhao062.github.io -site:viterbi-web.usc.edu -site:auditable-agents.github.io -site:github.com/yzhao062` and exclude the dominant aggregator. Keep the original pass for independent USC mentions and repositories citing a lab URL. For software, also search native code indexes for imports, lockfiles, workflow configuration and benchmark tables. Inspect the matched file and owner before counting use.
+
+#### Authority and Delegation
+
+```
+"Yue Zhao" "AI agents" "delegation"
+"Yue Zhao" "AI agents" "authority"
+"Yue Zhao" "AI agents" "approvals"
+"Yi Nian" "agent auditability" -site:arxiv.org
+"FORTIS" "over-privilege" "skills" benchmark
+"AI agents" "when to ask" "presupposition" USC
+site:servicenow.com/workflow "Yue Zhao"
+site:cfodive.com "Yue Zhao"
+```
+
+#### Risk After a Change
+
+```
+"Risk Assessment for Changes to AI Agents" -site:arxiv.org
+"Yue Zhao" "AI agents" "risk assessment"
+"agent-risk" "targeted reruns" replay
+"Angela Huyue Zhang" "agent-risk" logs
+"ai-agent-risk" "pip install" -site:pypi.org
+```
+
+#### Insurability and Loss Attribution
+
+```
+"Insurable Agents" "Zhao" -site:ssrn.com
+"Yue Zhao" "AI agents" "underwriting"
+"Yue Zhao" "agentic AI" "insurance"
+"Insurable Agents" "refund" evidence
+site:insurancejournal.com "AI agents" "underwriting"
+site:genevaassociation.org "AI agents" insurance filetype:pdf
+```
+
+#### Audit Evidence in Standards and Enterprise Practice
+
+```
+"Yue Zhao" "auditability" "AI agents" -site:usc.edu
+"Auditability Card" "Auditable Agents" -site:arxiv.org
+site:nist.gov "Auditable Agents" filetype:pdf
+site:nist.gov "Yue Zhao" "agent" comments
+site:nist.gov "AI 300-1" "comments"
+site:nist.gov "AI 200-2" "comments"
+site:regulations.gov "Yue Zhao" "agents"
+site:owasp.org "agent-audit" "HeadyZhang"
+site:ietf.org "agent auditability" evidence
+"From Assistants to Coworkers" "auditability" -site:arxiv.org
+```
+
+#### Independent Reuse and Comparisons
+
+```
+"CatchBench" "baseline" agent failures -site:arxiv.org
+"Auditable Claims" "AI Agents" "comparison"
+"GRADE" "agent execution" dependency graph "baseline"
+site:github.com "from agentpile" -site:github.com/yzhao062
+site:github.com "auditable.bench" "catchbench"
+site:github.com "auditable-ai.readthedocs.io" "agent"
+site:github.com "agent-audit" "HeadyZhang" workflow
+site:huggingface.co "agent-risk-logs" -site:huggingface.co/datasets/yzhao062
+site:github.com "yzhao062/agent-defs" rules
+```
+
+### Additional Artifact Queries
 
 ```
 "Auditable Agents" USC OR "Yue Zhao" OR arXiv 2604.05485
@@ -25,6 +94,8 @@ FORTIS benchmark "over-privilege" agent skills arXiv 2605.09163
 "Auditability Card" agent disclosure
 ```
 
+### Concept Vocabulary
+
 **Concept vocabulary (expect mostly topic-validation; keep the citation rule strict):**
 
 ```
@@ -37,6 +108,8 @@ agent "decision replay" OR "compensating rollback" live state
 "pre-execution" mediation OR interception agent tool call firewall
 "post-run attribution" OR "post-hoc attribution" multi-agent responsibility
 ```
+
+### Watch Items
 
 **Watch items (baselines, standards, collisions, company):**
 
@@ -65,6 +138,16 @@ Collision guard for this lane: `Auditable AI` is used descriptively by FICO, Fra
 "Yue Zhao" "Carnegie Mellon" OR USC award fellowship recognition honor {YEAR-1} {YEAR}
 "Yue Zhao" cited quoted expert AI safety security agent news article {YEAR-1} {YEAR}
 ```
+
+### D1 Named Expert Quotes in Enterprise Publications
+
+Reuse the Authority and Delegation block above. Add one plain-language term from each active research topic. Rotate in a new corporate publication each round. Try the full affiliation when the name is ambiguous.
+
+```
+"Yue Zhao" "University of Southern California" "AI agents"
+```
+
+Check the article body for an attributed quote and matching affiliation or other identifying evidence. Keep the usual independence and substance checks. Count repeated quotes and pull quotes on the same page once. For a retrieval check, compare results against the November 19, 2026 Workflow article (Ledger 2, row 106) before deduplication, outside the date filter. Record a miss separately from new findings.
 
 ## § Dimension 2: Tools in Non-Academic Contexts
 
