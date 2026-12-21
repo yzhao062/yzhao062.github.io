@@ -1,9 +1,36 @@
 {
-  "generated_at": "2026-12-19T15:01:44Z",
+  "generated_at": "2026-12-21T18:49:31Z",
   "source": "meta-finder citation-tracker, Semantic Scholar Graph API",
-  "paper_count": 149,
-  "total_citations": 10307,
+  "paper_count": 154,
+  "total_citations": 10358,
   "papers": [
+    {
+      "id": "workshop-final-state-sufficiency-gsrvlm",
+      "title": "Testing Final-State Sufficiency in Multimodal Graph Reasoning",
+      "year": 2027,
+      "venue": "ICLR, 2027; AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+      "section": "conference",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
+      "id": "preprint-watermarking-reissuance",
+      "title": "Image Watermarking with Memory across Reissuance",
+      "year": 2027,
+      "venue": "ICLR, 2027",
+      "section": "conference",
+      "citation_count": 1,
+      "influential_citations": 0
+    },
+    {
+      "id": "workshop-good-papers",
+      "title": "Good Papers: Telling Which Research Papers Are Worth Reading",
+      "year": 2027,
+      "venue": "WSDM (Demo Track), 2027",
+      "section": "workshop",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
     {
       "id": "workshop-frontierpro-gsrvlm",
       "title": "FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across Digital and Physical Worlds",
@@ -23,20 +50,29 @@
       "influential_citations": 0
     },
     {
-      "id": "workshop-final-state-sufficiency-gsrvlm",
-      "title": "Testing Final-State Sufficiency in Multimodal Graph Reasoning",
-      "year": 2027,
-      "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
-      "section": "workshop",
-      "citation_count": 0,
-      "influential_citations": 0
-    },
-    {
       "id": "workshop-recursive-self-improvement-agenticse",
       "title": "Auditing Recursive Self-Improvement from Its Own Records",
       "year": 2027,
       "venue": "AgenticSE and Trust4RSI-Agent Workshops at AAAI 2027",
       "section": "workshop",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
+      "id": "preprint-insurable-agents",
+      "title": "Insurable Agents",
+      "year": 2026,
+      "venue": "SSRN preprint",
+      "section": "preprint",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
+      "id": "preprint-preplay",
+      "title": "Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "section": "preprint",
       "citation_count": 0,
       "influential_citations": 0
     },
@@ -50,12 +86,30 @@
       "influential_citations": 0
     },
     {
+      "id": "preprint-puzzling-bench",
+      "title": "Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "section": "preprint",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
       "id": "preprint-which-failure",
       "title": "Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall",
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 1,
+      "citation_count": 2,
+      "influential_citations": 0
+    },
+    {
+      "id": "preprint-explicit-style",
+      "title": "Explicit Style Extraction for Personalized Long-Form Text Generation",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "section": "preprint",
+      "citation_count": 0,
       "influential_citations": 0
     },
     {
@@ -64,21 +118,12 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citations": 0
     },
     {
       "id": "preprint-interpreting-deepstack",
       "title": "Interpreting DeepStack-Style Vision-Language Models: Do Input or Deeper-Layer Visual Tokens Drive Answers?",
-      "year": 2026,
-      "venue": "arXiv preprint",
-      "section": "preprint",
-      "citation_count": 1,
-      "influential_citations": 0
-    },
-    {
-      "id": "preprint-watermarking-reissuance",
-      "title": "Image Watermarking With Memory Across Reissuance",
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
@@ -244,7 +289,7 @@
       "year": 2026,
       "venue": "ACL, 2026",
       "section": "conference",
-      "citation_count": 18,
+      "citation_count": 19,
       "influential_citations": 0
     },
     {
@@ -325,7 +370,7 @@
       "year": 2025,
       "venue": "ACL (Findings), 2025",
       "section": "conference",
-      "citation_count": 54,
+      "citation_count": 55,
       "influential_citations": 3
     },
     {
@@ -352,7 +397,7 @@
       "year": 2025,
       "venue": "NeurIPS, 2025",
       "section": "conference",
-      "citation_count": 38,
+      "citation_count": 39,
       "influential_citations": 3
     },
     {
@@ -361,7 +406,7 @@
       "year": 2025,
       "venue": "CVPR, 2025",
       "section": "conference",
-      "citation_count": 40,
+      "citation_count": 41,
       "influential_citations": 4
     },
     {
@@ -415,7 +460,7 @@
       "year": 2025,
       "venue": "ICLR, 2025",
       "section": "conference",
-      "citation_count": 22,
+      "citation_count": 23,
       "influential_citations": 1
     },
     {
@@ -541,7 +586,7 @@
       "year": 2024,
       "venue": "ICML, 2024",
       "section": "conference",
-      "citation_count": 402,
+      "citation_count": 403,
       "influential_citations": 35
     },
     {
@@ -577,7 +622,7 @@
       "year": 2023,
       "venue": "ICML, 2023",
       "section": "conference",
-      "citation_count": 22,
+      "citation_count": 23,
       "influential_citations": 0
     },
     {
@@ -595,8 +640,8 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 582,
-      "influential_citations": 90
+      "citation_count": 587,
+      "influential_citations": 91
     },
     {
       "id": "conference-bond-benchmarking-unsupervised-outlier-node-detection-on-static-attributed-graphs",
@@ -604,8 +649,8 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 180,
-      "influential_citations": 20
+      "citation_count": 182,
+      "influential_citations": 21
     },
     {
       "id": "conference-contrastive-attributed-network-ad",
@@ -640,7 +685,7 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 300,
+      "citation_count": 302,
       "influential_citations": 35
     },
     {
@@ -667,8 +712,8 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 621,
-      "influential_citations": 78
+      "citation_count": 623,
+      "influential_citations": 80
     },
     {
       "id": "conference-data-denoising-scrna",
@@ -695,7 +740,7 @@
       "venue": "IEEE ICDM, 2020",
       "section": "conference",
       "citation_count": 524,
-      "influential_citations": 48
+      "influential_citations": 49
     },
     {
       "id": "workshop-combo",
@@ -739,7 +784,7 @@
       "year": 2020,
       "venue": "AAAI Workshop, 2020",
       "section": "workshop",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citations": 0
     },
     {
@@ -748,7 +793,7 @@
       "year": 2019,
       "venue": "SDM, 2019",
       "section": "conference",
-      "citation_count": 173,
+      "citation_count": 174,
       "influential_citations": 15
     },
     {
@@ -775,7 +820,7 @@
       "year": 2018,
       "venue": "IntelliSys, 2018",
       "section": "conference",
-      "citation_count": 163,
+      "citation_count": 166,
       "influential_citations": 5
     },
     {
@@ -820,7 +865,7 @@
       "year": 2026,
       "venue": "Transactions on Machine Learning Research (TMLR), 2026",
       "section": "journal",
-      "citation_count": 23,
+      "citation_count": 24,
       "influential_citations": 0
     },
     {
@@ -847,7 +892,7 @@
       "year": 2023,
       "venue": "ACM Computing Surveys, 2023",
       "section": "journal",
-      "citation_count": 2632,
+      "citation_count": 2648,
       "influential_citations": 83
     },
     {
@@ -875,7 +920,7 @@
       "venue": "TKDE, 2022",
       "section": "journal",
       "citation_count": 633,
-      "influential_citations": 55
+      "influential_citations": 56
     },
     {
       "id": "journal-pyod-a-python-toolbox-for-scalable-outlier-detection",
@@ -883,7 +928,7 @@
       "year": 2019,
       "venue": "JMLR, 2019.",
       "section": "journal",
-      "citation_count": 1018,
+      "citation_count": 1022,
       "influential_citations": 69
     },
     {
@@ -1009,7 +1054,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citations": 0
     },
     {
@@ -1135,8 +1180,8 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 13,
-      "influential_citations": 3
+      "citation_count": 15,
+      "influential_citations": 4
     },
     {
       "id": "preprint-agent-audit",
@@ -1216,7 +1261,7 @@
       "year": 2025,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 16,
+      "citation_count": 17,
       "influential_citations": 0
     },
     {
@@ -1333,7 +1378,7 @@
       "year": 2024,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 24,
+      "citation_count": 25,
       "influential_citations": 0
     },
     {
