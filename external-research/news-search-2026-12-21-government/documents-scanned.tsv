@@ -1,0 +1,243 @@
+item	outcome	url	file	pages	hits	note
+G1	skipped	https://apps.dtic.mil/sti/pdfs/ADA012250.pdf				DTIC scheduled maintenance
+G1	skipped	https://apps.dtic.mil/sti/tr/pdf/ADA146725.pdf				DTIC scheduled maintenance
+G2	saved	https://files.eric.ed.gov/fulltext/ED590387.pdf	ED590387.pdf	12	PyOD (p. 12)	Browser export
+G2	skipped	https://coag.gov/app/uploads/2023/11/ACTIVE-Collection-Agencies-11-17-23.pdf				HTTP 202
+G2	skipped	https://nvd.nist.gov/vuln/detail/CVE-2026-15529				HTTP 403
+G2	saved	https://sonoma.courts.ca.gov/system/files/tentative-rulings/06-02-25-cmcc.pdf	06-02-25-cmcc.pdf	1	PyOD (p. 1)	Public download
+G2	saved	https://par.nsf.gov/biblio/10225518-real-time-distance-based-outlier-detection-data-streams	10225518-real-time-distance-based-outlier-detection-data-streams.html	7		Public download
+G2	saved	https://www.iowaattorneygeneral.gov/media/cms/Formatted_Spreadsheet_3DE52390AE035.pdf	Formatted_Spreadsheet_3DE52390AE035.pdf	41	PyOD (p. 30)	Public download
+G2	skipped	https://downloads.regulations.gov/CMS-2026-0826-0313/attachment_1.pdf				HTTP 403
+G2	skipped	https://www.njcourts.gov/sites/default/files/mcl/lvnv-funding-llc-mcl-application.pdf				HTTP 403
+G2	saved	https://ntrs.nasa.gov/api/citations/19760017246/downloads/19760017246.pdf?attachment=true	19760017246.pdf	124	PyOD (p. 92)	Public download
+G2	saved	https://courtconnect.courts.delaware.gov/cc/cconnect/ck_public_qry_doct.cp_dktrpt_docket_report?case_id=JP9-20-003302	ck_public_qry_doct.cp_dktrpt_docket_report.html	6	PyOD (p. 1, 2)	Public download
+G2	saved	https://www.pbgc.gov/documents/lfad/Sea-Island-Response-to-Obj-to-Claims-FINAL.pdf	Sea-Island-Response-to-Obj-to-Claims-FINAL.pdf	35	PyOD (p. 11)	Public download
+G2	saved	https://www.cisa.gov/news-events/bulletins/sb26-201	sb26-201.html	461	yzhao062 (p. 283); PyOD (p. 283)	Public download
+G2	saved	https://hero.epa.gov/reference/4751810/	4751810.html	13	PyOD (p. 6)	Public download
+G2	saved	https://business.sos.ri.gov/CORP_DRIVE1/2025/0430/000000000/2642/backup/202572078630_1.pdf	202572078630_1.pdf	2	PyOD (p. 1)	Public download
+G2	saved	https://www.govinfo.gov/content/pkg/USCOURTS-scb-3_18-bk-01736/pdf/USCOURTS-scb-3_18-bk-01736-0.pdf	USCOURTS-scb-3_18-bk-01736-0.pdf	10	PyOD (p. 1, 3, 4, 5, 6, 7, 8, 9, 10)	Public download
+G2	saved	https://par.nsf.gov/servlets/purl/10225518	10225518.pdf	13		Public download
+G3	none					No in-scope document on available Google pages
+G4	saved	https://www.llnl.gov/article/51616/evaluating-trust-safety-large-language-models	evaluating-trust-safety-large-language-models.html	23	TrustLLM: Trustworthiness in Large Language Models (p. 6); TrustLLM (p. 6, 7, 8)	Public download
+G4	saved	https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=959735	959735.pdf	127	TrustLLM (p. 67, 91); TrustLLM: Trustworthiness in Large Language Models (p. 91); 2401.05561 (p. 91)	Public download
+G4	saved	https://data-science.llnl.gov/sites/data_science/files/2024-12/SafeAIforDOE%20Digital.pdf	SafeAIforDOE Digital.pdf	38	TrustLLM: Trustworthiness in Large Language Models (p. 32); TrustLLM (p. 32)	Public download
+G4	saved	https://lwrs.inl.gov/content/uploads/11/2024/11/5.3_Athe_NCSU_GAI-for-DIC-Design-Tasks-1.pdf	5.3_Athe_NCSU_GAI-for-DIC-Design-Tasks-1.pdf	40	TrustLLM: Trustworthiness in Large Language Models (p. 7); 2401.05561 (p. 7); TrustLLM (p. 7)	Public download
+G4	saved	https://www.hsgac.senate.gov/wp-content/uploads/2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf	2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf	46	TrustLLM: Trustworthiness in Large Language Models (p. 25); TrustLLM (p. 25)	Public download
+G4	saved	https://ldrd-annual.llnl.gov/ldrd-annual-2024/program-overview/program-accomplishments	program-accomplishments.html	185	TrustLLM: Trustworthiness in Large Language Models (p. 12); TrustLLM (p. 12, 13, 14)	Public download
+G4	saved	https://gear.doe.gov/system/files/resources/2026-07/TPC_June_2026_Tutorial_Training_Material-AI%20Evaluation%20Tutorial%20Consolidated%20Slides.pdf	TPC_June_2026_Tutorial_Training_Material-AI Evaluation Tutorial Consolidated Slides.pdf	214	TrustLLM: Trustworthiness in Large Language Models (p. 182); 2401.05561 (p. 182); TrustLLM (p. 182)	Public download
+G4	saved	https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-102e2026.ipd.pdf	NIST.SP.2400-102e2026.ipd.pdf	158	TrustLLM (p. 71, 115); TrustLLM: Trustworthiness in Large Language Models (p. 115); 2401.05561 (p. 115)	Public download
+G5	skipped	https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e512179486&appId=PPGMS				No usable document: Documents Download Module Documents Download Module Document download Dear
+G5	saved	https://cordis.europa.eu/project/id/101135671/reporting	reporting.html	29	TrustLLM (p. 16, 20, 21)	Public download
+G5	saved	https://language-data-space.ec.europa.eu/system/files/2024-12/01_CW-Hajic-S1-final.pdf	01_CW-Hajic-S1-final.pdf	11	TrustLLM (p. 6)	Public download
+G5	saved	https://data.europa.eu/sites/default/files/course/Webinar%20Language%20Data%20Space%20-%20Slides.pdf	Webinar Language Data Space - Slides.pdf	47	TrustLLM (p. 21)	Public download
+G5	saved	https://open-research-europe.ec.europa.eu/articles/6-213	6-213.html	120	PyOD (p. 101)	Public download
+G5	saved	https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5091d4ae6&appId=PPGMS	Attachment_0.pdf	25	TrustLLM (p. 21)	Browser download
+G5	saved	https://open-research-europe.ec.europa.eu/articles/5-8	5-8.html	53	ECOD (p. 21, 29, 32, 42); PyOD (p. 21, 38); yzhao062/pyod (p. 38); yzhao062 (p. 38); ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions (p. 42); 2201.00382 (p. 42)	Public download
+G5	saved	https://service.havant.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000KBaczIAD	068Sl00000KBaczIAD.pdf	25	PyOD (p. 17)	Public download
+G5	saved	https://publications.jrc.ec.europa.eu/repository/bitstream/JRC146034/JRC146034_01.pdf	JRC146034_01.pdf	67	AD-LLM: Benchmarking Large Language Models for Anomaly Detection (p. 58); TrustLLM: Trustworthiness in Large Language Models (p. 59); 2401.05561 (p. 59); TrustLLM (p. 59)	Public download
+G6	skipped	https://pubmed.ncbi.nlm.nih.gov/41520040/				HTTP 203
+G7	none					No in-scope document on available Google pages
+G8	saved	https://tethys.pnnl.gov/sites/default/files/publications/Schneider_et_al_2023.pdf	Schneider_et_al_2023.pdf	18	COPOD (p. 1, 5, 7, 8, 9, 10, 13, 15, 16, 17); PyOD (p. 5, 17); COPOD: Copula-Based Outlier Detection (p. 16, 17); PyOD: A Python Toolbox for Scalable Outlier Detection (p. 17); ADBench: Anomaly Detection Benchmark (p. 17); 2206.09426 (p. 17); ADBench (p. 17)	Public download
+G8	skipped	https://lfforms.westjordan.utah.gov/WebLink/DocView.aspx?id=171&dbid=0&repo=City-of-West-Jordan				No usable document: Error Cookies are not enabled for this website.  Cookies must be enabled in
+G8	saved	https://par.nsf.gov/servlets/purl/10683572	10683572.pdf	11	NLP-ADBench: NLP Anomaly Detection Benchmark (p. 1); USC-FORTIS/NLP-ADBench (p. 1); NLP-ADBench (p. 1, 2, 3, 4, 5, 6, 9); ADBench (p. 1, 2, 3, 4, 5, 6, 7, 9); FORTIS (p. 1); ECOD (p. 3, 4, 5, 10, 11); BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs (p. 7); PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection (p. 7); Revisiting Time Series Outlier Detection: Definitions and Benchmarks (p. 7); PyOD (p. 7, 8); ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions (p. 7); ADBench: Anomaly Detection Benchmark (p. 7); PyOD: A Python Toolbox for Scalable Outlier Detection (p. 8); 2412.11142 (p. 8); AD-LLM (p. 8); AD-LLM: Benchmarking Large Language Models for Anomaly Detection (p. 8); Automatic Unsupervised Outlier Model Selection (p. 8)	Public download
+G8	saved	https://par.nsf.gov/servlets/purl/10683571	10683571.pdf	24	AD-LLM: Benchmarking Large Language Models for Anomaly Detection (p. 1); AD-LLM (p. 1, 2, 8, 13, 14); USC-FORTIS/AD-LLM (p. 2); FORTIS (p. 2); ECOD (p. 4, 5, 7, 8, 13, 16, 18, 24); PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection (p. 9); 2412.12154 (p. 9); PyOD (p. 9, 12); TrustLLM: Trustworthiness in Large Language Models (p. 10); ADGym: Design Choices for Deep Anomaly Detection (p. 10); TrustLLM (p. 10); ADBench (p. 10, 11); ADBench: Anomaly Detection Benchmark (p. 10); NLP-ADBench: NLP Anomaly Detection Benchmark (p. 11); NLP-ADBench (p. 11); 2410.03074 (p. 11); 2412.04784 (p. 11); 2412.06864 (p. 11); MetaOOD (p. 11); PyGOD (p. 11); ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions (p. 11); Political-LLM: Large Language Models in Political Science (p. 11); MetaOOD: Automatic Selection of OOD Detection Models (p. 11); DSV: An Alignment Validation Loss for Self-supervised Outlier Model Selection (p. 12); Towards Reproducible, Automated, and Scalable Anomaly Detection (p. 12); PyOD: A Python Toolbox for Scalable Outlier Detection (p. 12); Automatic Unsupervised Outlier Model Selection (p. 12)	Public download
+G8	saved	https://par.nsf.gov/servlets/purl/10623624	10623624.pdf	17	ADBench (p. 14, 17); ADBench: Anomaly Detection Benchmark (p. 17)	Public download
+G8	saved	https://par.nsf.gov/servlets/purl/10570251	10570251.pdf	10	ADBench: Anomaly Detection Benchmark (p. 10); ADBench (p. 10)	Public download
+G8	skipped	https://par.nsf.gov/servlets/purl/10580771				NSF repository error page
+G8	saved	https://par.nsf.gov/servlets/purl/10628839	10628839.pdf	11	ADBench (p. 5, 10); ECOD (p. 5, 7); ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions (p. 10); ADBench: Anomaly Detection Benchmark (p. 10)	Public download
+G8	saved	https://par.nsf.gov/servlets/purl/10308799	10308799.pdf	14	ADBench (p. 1, 7, 8, 9)	Public download
+G8	saved	https://par.nsf.gov/servlets/purl/10417311	10417311.pdf	15	BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs (p. 1, 2); pygod-team/pygod (p. 1, 2); PyGOD (p. 1, 2, 3, 6, 13); BOND (p. 1, 2, 3, 4, 5, 6, 9, 10); Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development (p. 12); ADBench: Anomaly Detection Benchmark (p. 12); Therapeutics Data Commons (p. 12); ADBench (p. 12); ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions (p. 13); Revisiting Time Series Outlier Detection: Definitions and Benchmarks (p. 13); TODS: An Automated Time Series Outlier Detection System (p. 13); TODS (p. 13); Contrastive Attributed Network Anomaly Detection with Data Augmentation (p. 14); SUOD: Accelerating Large-scale Unsupervised Heterogeneous Outlier Detection (p. 15); LSCP: Locally Selective Combination in Parallel Outlier Ensembles (p. 15); PyOD: A Python Toolbox for Scalable Outlier Detection (p. 15); Automatic Unsupervised Outlier Model Selection (p. 15); 2208.11727 (p. 15); PyOD (p. 15); SUOD (p. 15)	Public download
+G8	saved	https://par.nsf.gov/servlets/purl/10397779	10397779.pdf	10	Revisiting Time Series Outlier Detection: Definitions and Benchmarks (p. 10); TODS: An Automated Time Series Outlier Detection System (p. 10); Automatic Unsupervised Outlier Model Selection (p. 10); ADBench: Anomaly Detection Benchmark (p. 10); 2206.09426 (p. 10); ADBench (p. 10); PyOD (p. 10); TODS (p. 10)	Public download
+G8	saved	https://par.nsf.gov/servlets/purl/10646970	10646970.pdf	25		Public download
+G8	saved	https://par.nsf.gov/servlets/purl/10654515	10654515.pdf	18		Public download
+G8	skipped	https://par.nsf.gov/servlets/purl/10597555				NSF repository error page
+G8	saved	https://par.nsf.gov/servlets/purl/10308801	10308801.pdf	18		Public download
+G9	saved	https://wordpress.cels.anl.gov/mochi/wp-content/uploads/sites/51/2022/05/ecp-mochi-bof-2022-kelly-chimbuko.pdf	ecp-mochi-bof-2022-kelly-chimbuko.pdf	12	COPOD (p. 4)	Public download
+G9	saved	https://indico.bnl.gov/event/14196/contributions/68972/attachments/43683/73603/seminar_v2.pdf	seminar_v2.pdf	22	COPOD (p. 10); COPOD: Copula-Based Outlier Detection (p. 10)	Public download
+G9	saved	https://tethys.pnnl.gov/sites/default/files/publications/Schneider_et_al_2023.pdf	Schneider_et_al_2023.pdf	18	COPOD (p. 1, 5, 7, 8, 9, 10, 13, 15, 16, 17); PyOD (p. 5, 17); COPOD: Copula-Based Outlier Detection (p. 16, 17); PyOD: A Python Toolbox for Scalable Outlier Detection (p. 17); ADBench: Anomaly Detection Benchmark (p. 17); 2206.09426 (p. 17); ADBench (p. 17)	Public download
+G9	saved	https://par.nsf.gov/servlets/purl/10358524	10358524.pdf	8	COPOD (p. 3, 5, 6, 8); PyOD (p. 3, 8); PyOD: A Python Toolbox for Scalable Outlier Detection (p. 8); COPOD: Copula-Based Outlier Detection (p. 8)	Public download
+G10	none					No in-scope document on available Google pages
+G11	none					No in-scope document on available Google pages
+G12	none					No in-scope document on available Google pages
+G13	none					No in-scope document on available Google pages
+G14	skipped	https://pmc.ncbi.nlm.nih.gov/articles/PMC13434820/				No usable document: Checking your browser - reCAPTCHA Checking your browser before accessing pm
+G15	saved	https://repository.library.noaa.gov/view/noaa/77467/noaa_77467_DS1.pdf	noaa_77467_DS1.pdf	27	Diffusion Models: A Comprehensive Survey of Methods and Applications (p. 8, 26); 2209.00796 (p. 8, 26)	Public download
+G15	saved	https://rosap.ntl.bts.gov/view/dot/91975/dot_91975_DS1.pdf	dot_91975_DS1.pdf	87	Diffusion Models: A Comprehensive Survey of Methods and Applications (p. 84)	Public download
+G15	saved	https://laro.lanl.gov/view/pdfCoverPage?instCode=01LANL_INST&filePid=13191059440003761&download=true	pdfCoverPage.pdf	13	Diffusion Models: A Comprehensive Survey of Methods and Applications (p. 12)	Public download
+G16	skipped	https://pmc.ncbi.nlm.nih.gov/articles/PMC12169281/				No usable document: Checking your browser - reCAPTCHA Checking your browser before accessing pm
+G16	skipped	https://par.nsf.gov/servlets/purl/10668277				HTTP 404
+G16	skipped	https://par.nsf.gov/servlets/purl/10683571				NSF repository error page
+G17	none					No in-scope document on available Google pages
+G18	none					No in-scope document on available Google pages
+G19	none					No in-scope document on available Google pages
+G20	none					No in-scope document on available Google pages
+G21	none					No in-scope document on available Google pages
+G22	none					No in-scope document on available Google pages
+G23	none					No in-scope document on available Google pages
+G24	none					No in-scope document on available Google pages
+G25	none					No in-scope document on available Google pages
+G26	skipped	https://www.sec.gov/comments/S7-2026-12/s7202612-865207-2665219.pdf				HTTP 403
+G27	saved	https://files.eric.ed.gov/fulltext/EJ1495238.pdf	EJ1495238.pdf	24	A Large-Scale Simulation on Large Language Models for Decision-Making in Political Science (p. 24); 2412.15291 (p. 24)	Public download
+G28	none					No in-scope document on available Google pages
+G29	saved	https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936880	936880.pdf	12	Therapeutics Data Commons (p. 1, 3, 5, 12); TDC (p. 1, 3, 5, 7, 8, 9); Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development (p. 12); 2102.09548 (p. 12)	Public download
+G29	saved	https://tethys.pnnl.gov/sites/default/files/publications/Schneider_et_al_2023.pdf	Schneider_et_al_2023.pdf	18	COPOD (p. 1, 5, 7, 8, 9, 10, 13, 15, 16, 17); PyOD (p. 5, 17); COPOD: Copula-Based Outlier Detection (p. 16, 17); PyOD: A Python Toolbox for Scalable Outlier Detection (p. 17); ADBench: Anomaly Detection Benchmark (p. 17); 2206.09426 (p. 17); ADBench (p. 17)	Public download
+G29	saved	https://open-research-europe.ec.europa.eu/articles/5-8	5-8.html	53	ECOD (p. 21, 29, 32, 42); PyOD (p. 21, 38); yzhao062/pyod (p. 38); yzhao062 (p. 38); ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions (p. 42); 2201.00382 (p. 42)	Same page as G5
+D1	saved	https://www.gao.gov/assets/gao-27-108458.pdf	gao-27-108458.pdf	70	AD-LLM: Benchmarking Large Language Models for Anomaly Detection (p. 44)	Browser download
+D2	saved	https://www.gao.gov/assets/gao-26-107624.pdf	gao-26-107624.pdf	82		Browser download
+D3	saved	https://www.gao.gov/assets/gao-26-107609.pdf	gao-26-107609.pdf	25		Browser download
+D4	saved	https://www.gao.gov/assets/900/892165.pdf	892165.pdf	70	AD-LLM: Benchmarking Large Language Models for Anomaly Detection (p. 44)	Browser download
+D5	saved	https://www.nsa.gov/Portals/75/documents/Cybersecurity/CSI_MCP_SECURITY.pdf	CSI_MCP_SECURITY.pdf	17		Browser PDF export
+D6	saved	https://media.defense.gov/2026/Apr/30/2003922823/-1/-1/0/CAREFULADOPTIONOFAGENTICAISERVICES_FINAL.PDF	CAREFULADOPTIONOFAGENTICAISERVICES_FINAL.PDF	35		Browser PDF export
+D7	saved	https://media.defense.gov/2026/Jan/12/2003855671/-1/-1/0/artificial-intelligence-strategy-for-the-department-of-war.pdf	artificial-intelligence-strategy-for-the-department-of-war.pdf	6		Browser PDF export
+D8	saved	https://media.defense.gov/2026/Mar/04/2003882809/-1/-1/0/AI_ML_SUPPLY_CHAIN_RISKS_AND_MITIGATIONS.PDF	AI_ML_SUPPLY_CHAIN_RISKS_AND_MITIGATIONS.PDF	17		Browser PDF export
+D9	saved	https://media.defense.gov/2026/Jul/02/2003957330/-1/-1/1/D2026-DEV0SI-0108.000_REDACTED_FINAL.PDF	D2026-DEV0SI-0108.000_REDACTED_FINAL.PDF	2		Browser PDF export
+D10	saved	https://media.defense.gov/2026/Apr/29/2003921530/-1/-1/0/20260429_BOYCE_WHEATON_NAGL_CANAIPASSTHEUSAWC_FINAL.PDF	20260429_BOYCE_WHEATON_NAGL_CANAIPASSTHEUSAWC_FINAL.PDF	26		Browser PDF export
+D11	saved	https://rosap.ntl.bts.gov/view/dot/86235/dot_86235_DS1.pdf	dot_86235_DS1.pdf	92		Public download
+D12	saved	https://rosap.ntl.bts.gov/view/dot/94684/dot_94684_DS1.pdf	dot_94684_DS1.pdf	159		Public download
+D13	saved	https://rosap.ntl.bts.gov/view/dot/89724/dot_89724_DS1.pdf	dot_89724_DS1.pdf	64		Public download
+D14	saved	https://repository.library.noaa.gov/view/noaa/66362/noaa_66362_DS1.pdf	noaa_66362_DS1.pdf	25	Diffusion Models: A Comprehensive Survey of Methods and Applications (p. 22)	Public download
+D15	skipped	https://apo.org.au/sites/default/files/resource-files/2026-02/apo-nid333514_1.pdf				Browser bot check or access block
+D16	saved	https://web-assets.bcg.com/dc/c5/1bcbfdc0405c85fb14972a57c20a/the-emerging-agentic-enterprise-how-leaders-must-navigate-a-new-age-of-ai.pdf	the-emerging-agentic-enterprise-how-leaders-must-navigate-a-new-age-of-ai.pdf	40		Public download
+D17	saved	https://www.pwc.com/gx/en/issues/technology/pwc-the-ai-trust-dividend-article-3-v2.pdf	pwc-the-ai-trust-dividend-article-3-v2.pdf	14		Public download
+D18	skipped	https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi-aug-2026.pdf				Browser PDF export unavailable and direct transfer failed
+D19	skipped	https://www.mckinsey.com/~/media/mckinsey/business%20functions/people%20and%20organizational%20performance/our%20insights/ai%20transformations%20run%20on%20trust/ai-transformations-run-on-trust.pdf				Browser PDF export unavailable and direct transfer failed
+D20	saved	https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/state-of-ai-trust-in-2026-shifting-to-the-agentic-era	state-of-ai-trust-in-2026-shifting-to-the-agentic-era.html	4		Rendered public page text saved as HTML
+D21	skipped	https://ieeexplore.ieee.org/document/11792850/				IEEE requires subscription
+D22	saved	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7234438	ssrn-7234438.pdf	40	Implicit Execution Tracing (p. 39); 2603.17445 (p. 39); When Only the Final Text Survives: Implicit Execution Tracing for Multi-Agent Auditing (p. 39); No Attacker Needed: Unintentional Cross-User Contamination in Shared-State LLM Agents (p. 40); 2604.01350 (p. 40)	Browser download
+D23	skipped	https://www.biorxiv.org/content/10.64898/2026.02.26.708193v1.full				HTTP 520
+D24	skipped	https://www.biorxiv.org/content/10.1101/2025.10.14.682427v2				HTTP 520
+D25	skipped	https://www.preprints.org/manuscript/202605.1532/v2				PDF viewer export unavailable and public download refused
+D26	skipped	https://link.springer.com/referenceworkentry/10.1007/978-3-030-97536-4_85-1				Springer page unavailable
+D27	skipped	https://openreview.net/forum?id=2412wDS7ZC				No usable document: Verifying your browser | OpenReview OpenReview .net Verifying your browser
+D28	skipped	https://openreview.net/forum?id=7QDIFrtAsB				No usable document: Verifying your browser | OpenReview OpenReview .net Verifying your browser
+D29	skipped	https://doi.org/10.1016/j.aej.2026.04.037				ScienceDirect CAPTCHA
+D30	skipped	https://doi.org/10.1109/icauc68182.2026.11441036				IEEE requires subscription
+D31	skipped	https://ls9-www.cs.tu-dortmund.de/publications/IJCNN2023.pdf				curl: (60) SSL certificate problem: certificate has expired
+D32	saved	https://zenodo.org/records/13460698/files/1-s2.0-S2666546823000964-main.pdf?download=1	1-s2.0-S2666546823000964-main.pdf	14	ECOD (p. 1, 4, 7, 8, 9, 13); PyOD (p. 7, 9, 14); ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions (p. 13); 2201.00382 (p. 13); PyOD: A Python Toolbox for Scalable Outlier Detection (p. 14); ADBench: Anomaly Detection Benchmark (p. 14); 2206.09426 (p. 14); ADBench (p. 14)	Public download
+D33	skipped	https://research-information.bris.ac.uk/en/studentTheses/interactive-agents-for-online-child-safety/				Browser verification
+D34	skipped	https://scholarworks.calstate.edu/downloads/4q77g219t				Browser verification
+D35	saved	https://mediatum.ub.tum.de/doc/1773695/1773695.pdf	1773695.pdf	104	Therapeutics Data Commons (p. 34, 66, 91); TDC (p. 34, 75, 76); Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development (p. 66, 91); 2102.09548 (p. 66)	Public download
+D36	skipped	http://umu.diva-portal.org/smash/record.jsf?pid=diva2:2076930				No usable document: Oh noes! Oh noes! Access Denied: error code a2077deadccb7b18. Go home Prote
+D37	skipped	https://news.pchome.com.tw/science/sunmedia/20260820/index-78723859558697329005.html				HTTP 403
+D38	saved	https://leho.com.tw/archives/364453	364453.html	7	FORTIS: Benchmarking Over-Privilege in Agent Skills (p. 4); agent-audit (p. 4); FORTIS (p. 4); Aegis (p. 4); Implicit Execution Tracing (p. 5); Auditable Agents (p. 5)	Public download
+D39	skipped	https://docs.oracle.com/en/cloud/saas/iot-asset-cloud/licensing-guide/licensing-information-user-manual-iot-intelligent-applications-cloud.pdf				HTTP 404
+D40	skipped	https://apps.dtic.mil/sti/pdfs/AD1150274.pdf				DTIC inaccessible (HTTP 403)
+D41	skipped	https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cfd6b621&appId=PPGMS				European Commission attachment download timed out
+D42	saved	https://cryptobriefing.com/google-gemini-helium-matches-claude-opus-cost/	google-gemini-helium-matches-claude-opus-cost.html	7		Rendered public page text saved as HTML
+D43	skipped	https://ieeexplore.ieee.org/document/11826792/				IEEE requires subscription
+D44	saved	https://www.jiqizhixin.com/articles/c65fb3ed-81b7-4e24-8324-e49c8944c0a1	c65fb3ed-81b7-4e24-8324-e49c8944c0a1.html	3		Rendered public page text saved as HTML
+D45	skipped	https://theses.hal.science/tel-03681871v1				Browser bot check or access block
+D46	saved	https://debono.co.jp/media/agent-audit-agent-code-kensa/	agent-audit-agent-code-kensa.html	10	github.com/HeadyZhang/agent-audit (p. 7); pypi.org/project/agent-audit (p. 7); HeadyZhang/agent-audit (p. 7); agent-audit (p. 7)	Rendered public page text saved as HTML
+D47	skipped	https://doi.org/10.1016/j.icte.2026.10.014				ScienceDirect CAPTCHA
+D48	skipped	https://openreview.net/forum?id=33HUq9rQlH				No usable document: Verifying your browser | OpenReview OpenReview .net Verifying your browser
+D49	skipped	https://openreview.net/forum?id=GV6yjHJ2W5				No usable document: Verifying your browser | OpenReview OpenReview .net Verifying your browser
+D50	saved	https://iogreview.skkmigas.go.id/index.php/iogjournal/article/view/28	IOGR+Vol2+No1+2026_Revised_Final-8-13.pdf	6	PyOD: A Python Toolbox for Scalable Outlier Detection (p. 6); PyOD (p. 6)	Browser download
+S1	saved	https://rosap.ntl.bts.gov/view/dot/72857/dot_72857_DS1.pdf	dot_72857_DS1.pdf	47	PyOD (p. 18, 42); PyOD: A Python Toolbox for Scalable Outlier Detection (p. 42)	Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/57043/dot_57043_DS1.pdf	dot_57043_DS1.pdf	64		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/79431/dot_79431_DS1.pdf	dot_79431_DS1.pdf	59		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/89538/dot_89538_DS1.pdf	dot_89538_DS1.pdf	202		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/68550/dot_68550_DS1.pdf	dot_68550_DS1.pdf	58		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/68403/dot_68403_DS1.pdf	dot_68403_DS1.pdf	108		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/89953/dot_89953_DS1.pdf	dot_89953_DS1.pdf	149		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/84750/dot_84750_DS1.pdf	dot_84750_DS1.pdf	90		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/32740/dot_32740_DS1.pdf	dot_32740_DS1.pdf	64		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/61174/dot_61174_DS1.pdf	dot_61174_DS1.pdf	59		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/73771/dot_73771_DS1.pdf	dot_73771_DS1.pdf	231		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/89141/dot_89141_DS1.pdf	dot_89141_DS1.pdf	101		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/62906/dot_62906_DS1.pdf	dot_62906_DS1.pdf	358		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/56861/dot_56861_DS1.pdf	dot_56861_DS1.pdf	177		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/31892/dot_31892_DS1.pdf	dot_31892_DS1.pdf	170		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/28737/dot_28737_DS1.pdf	dot_28737_DS1.pdf	459		Public PDF from site results
+S1	saved	https://rosap.ntl.bts.gov/view/dot/63022/dot_63022_DS1.pdf	dot_63022_DS1.pdf	151		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/58242/noaa_58242_DS1.pdf	noaa_58242_DS1.pdf	26		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/54574/noaa_54574_DS1.pdf	noaa_54574_DS1.pdf	28		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/45092/noaa_45092_DS1.pdf	noaa_45092_DS1.pdf	12		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/69885/noaa_69885_DS1.pdf	noaa_69885_DS1.pdf	55		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/54462/noaa_54462_DS1.pdf	noaa_54462_DS1.pdf	31		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/50998/noaa_50998_DS1.pdf	noaa_50998_DS1.pdf	13		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/22946/noaa_22946_DS1.pdf	noaa_22946_DS1.pdf	83		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/52493/noaa_52493_DS1.pdf	noaa_52493_DS1.pdf	31		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/56230/noaa_56230_DS1.pdf	noaa_56230_DS1.pdf	52		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/27671/noaa_27671_DS1.pdf	noaa_27671_DS1.pdf	17		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/37506/noaa_37506_DS1.pdf	noaa_37506_DS1.pdf	18		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/58028/noaa_58028_DS1.pdf	noaa_58028_DS1.pdf	19		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/34138/noaa_34138_DS1.pdf	noaa_34138_DS1.pdf	22		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/73498/noaa_73498_DS1.pdf	noaa_73498_DS1.pdf	30		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/64619/noaa_64619_DS1.pdf	noaa_64619_DS1.pdf	56		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/58720/noaa_58720_DS1.pdf	noaa_58720_DS1.pdf	24		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/70917/noaa_70917_DS1.pdf	noaa_70917_DS1.pdf	92		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/56377/noaa_56377_DS1.pdf	noaa_56377_DS1.pdf	535		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/68190/noaa_68190_DS1.pdf	noaa_68190_DS1.pdf	25		Public PDF from site results
+S2	saved	https://repository.library.noaa.gov/view/noaa/22923/noaa_22923_DS1.pdf	noaa_22923_DS1.pdf	90		Public PDF from site results
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/bde64739-556d-49c2-b7c2-9c7e9fa64917/content	26Sep_VanTassell_Niles.pdf	69		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/bde64739-556d-49c2-b7c2-9c7e9fa64917/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/1f3d3820-993d-4ad9-af45-b3269d3875fa/content	26Jun_Bell_Ryan.pdf	241		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/1f3d3820-993d-4ad9-af45-b3269d3875fa/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/fc3139ba-fecc-4f57-a6a4-ddf51f54b135/content	26Jun_Ruess_Brandon_Weigle.pdf	123		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/fc3139ba-fecc-4f57-a6a4-ddf51f54b135/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/507437a0-2f79-4682-aef3-5151ee2b0fd1/content	25Jun_Padilla_Ace.pdf	51		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/507437a0-2f79-4682-aef3-5151ee2b0fd1/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/1bf580eb-acc1-4354-9ad7-f108104f25de/content	24Jun_Mobilio_Sarah.pdf	141		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/1bf580eb-acc1-4354-9ad7-f108104f25de/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/7776c80e-b1a5-4898-b5e5-1eda7aa27e95/content	26Sep_Chase_Matthew et al.pdf	233		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/7776c80e-b1a5-4898-b5e5-1eda7aa27e95/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/0d1da3b0-50f3-4fd9-b24f-82de9b051896/content	25Sep_Taylor_Jason.pdf	75		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/0d1da3b0-50f3-4fd9-b24f-82de9b051896/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/6df9cfca-6f7b-40b6-880e-8b550a7a4c4e/content	25Jun_Harriott_Andrew.pdf	109		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/6df9cfca-6f7b-40b6-880e-8b550a7a4c4e/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/c77eba20-d4dc-4d1e-b0c6-d3a99c4f5536/content	26Jun_Werner_Justin.pdf	67		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/c77eba20-d4dc-4d1e-b0c6-d3a99c4f5536/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/b846db42-7c37-4fd5-9ebf-b448130a4421/content	26Jun_Cisneros_Otoniel.pdf	91		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/b846db42-7c37-4fd5-9ebf-b448130a4421/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/7f13ed37-6ec4-43d1-b0c8-02f278869df8/content	25Sep_Milanese_Roberto.pdf	129		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/7f13ed37-6ec4-43d1-b0c8-02f278869df8/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/6ee52407-490a-42df-bade-176db6db21d5/content	24Dec_Klawitter_Adam_Nguyen.pdf	93		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/6ee52407-490a-42df-bade-176db6db21d5/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/e19b8906-fec9-45e5-8ed7-22bf0442205d/content	25Sep_Asuncion_Justin.pdf	95		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/e19b8906-fec9-45e5-8ed7-22bf0442205d/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/3be6629a-adfa-40b9-863e-761571b20702/content	26Sep_Fuschino_Anthony.pdf	107		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/3be6629a-adfa-40b9-863e-761571b20702/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/c7e6476f-f778-4103-9ac8-5f848a6e3153/content	24Dec_Best_Ryan.pdf	115		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/c7e6476f-f778-4103-9ac8-5f848a6e3153/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/113daa27-9ab5-49c7-8f71-2c5fc020afe7/content	23Dec_Hedgepeth_Tagatac.pdf	275		Public DSpace PDF
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/40a8ccf8-2a97-4b9e-83f8-2b4a1e33fbff/content	25Mar_Smith_Jasmin.pdf	119		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/40a8ccf8-2a97-4b9e-83f8-2b4a1e33fbff/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/9b140c8e-ab6d-437d-90dc-235849c2798e/content	26Mar_Pereira-Ayala_Abelleny_Phillips_Needs_Supplemental.pdf	77		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/9b140c8e-ab6d-437d-90dc-235849c2798e/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/4869911d-98ac-427f-81dd-f706a0328f17/content	19Dec_Smeresky_Brendon.pdf	120		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/4869911d-98ac-427f-81dd-f706a0328f17/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/ee597439-cd04-46a2-8ce0-10144c974323/content	25Dec_Lecrivain_John.pdf	91		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/ee597439-cd04-46a2-8ce0-10144c974323/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/2330e1ad-0dfe-43bf-a8a9-c4dfe5419ec3/content	Garfinkel_Detecting_2013.pdf	8		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/2330e1ad-0dfe-43bf-a8a9-c4dfe5419ec3/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/274d7595-fbea-4dbe-b02c-842212544960/content	Garfinkel_2013-11-13_IEEE_HST.pdf	33		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/274d7595-fbea-4dbe-b02c-842212544960/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/057f4642-f0e0-4c2f-800f-05cea217a1ea/content	26Jun_Fusco_Robert.pdf	183		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/057f4642-f0e0-4c2f-800f-05cea217a1ea/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/8d9c4559-b7d4-4b60-a376-875c67fe0bd5/content	NPS-25-N235-A_NRP_TechReport_NPS-CS-26-004_Das.pdf	38		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/8d9c4559-b7d4-4b60-a376-875c67fe0bd5/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/239b44a5-832c-4a85-a697-ca86476ef34a/content	Garfinkel_2014-03-26_Cybersecurity.pdf	85		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/239b44a5-832c-4a85-a697-ca86476ef34a/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/56304c14-66c3-48c6-954f-9b4d9c39bee4/content	26Mar_Patterson_Thomas.pdf	67		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/56304c14-66c3-48c6-954f-9b4d9c39bee4/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/5632e819-d29b-4ae5-a8e9-5007a4d41358/content	20Sep_Welch_Josh.pdf	104	PyOD (p. 69, 101, 102); PyOD: A Python Toolbox for Scalable Outlier Detection (p. 101)	Public DSpace PDF from https://calhoun.nps.edu/bitstreams/5632e819-d29b-4ae5-a8e9-5007a4d41358/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/ca96df1a-9a38-4d77-b68e-ce2536058571/content	25Mar_Kimball_Jessica.pdf	125	PyGOD (p. 17, 54, 55, 70, 85, 113, 114, 117); BOND (p. 54, 121); BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs (p. 54, 121)	Public DSpace PDF from https://calhoun.nps.edu/bitstreams/ca96df1a-9a38-4d77-b68e-ce2536058571/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/be17f498-3cc0-4614-ac88-3552f025abd7/content	20Jun_Verkempinck_Arnell_Bullock.pdf	82		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/be17f498-3cc0-4614-ac88-3552f025abd7/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/1a9ae8a9-7335-4a48-9d5a-c1a464a85fbd/content	23Dec_Sill_Andrew.pdf	99		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/1a9ae8a9-7335-4a48-9d5a-c1a464a85fbd/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/1e8b5d1f-8fcd-4035-ad69-277362b087bf/content	26Jun_Ford_Jeramy_Vanluven.pdf	127		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/1e8b5d1f-8fcd-4035-ad69-277362b087bf/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/572e0674-db26-45d3-a207-37418949918d/content	21Jun_Gallagher_Charles.pdf	100		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/572e0674-db26-45d3-a207-37418949918d/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/a0467606-bd99-4477-a3c2-c38a51e0befd/content	25Dec_Nguyen_Michael Tam.pdf	89		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/a0467606-bd99-4477-a3c2-c38a51e0befd/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/46827594-d7e2-4b7a-8855-20b2de04d796/content	24Sep_Kukliansky_Alon.pdf	257		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/46827594-d7e2-4b7a-8855-20b2de04d796/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/6017e8e9-2eb6-4c5f-8936-ab1e6af4d882/content	13Dec_McAbee_Ashley.pdf	106		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/6017e8e9-2eb6-4c5f-8936-ab1e6af4d882/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/aa375a51-02ec-42b3-9244-2ed24e8f355a/content	25Sep_Heyliger-Fonseca_Paul.pdf	119		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/aa375a51-02ec-42b3-9244-2ed24e8f355a/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/5d47ba43-27c9-4a6b-bf04-0cc3fc2a5c10/content	Yoshida_Principal_component.pdf	23		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/5d47ba43-27c9-4a6b-bf04-0cc3fc2a5c10/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/ee6bbfd8-151a-4701-b328-e1fa22bed673/content	finitedifference00broc.pdf	43		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/ee6bbfd8-151a-4701-b328-e1fa22bed673/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/e2f80ef1-6004-478a-8289-80f1763a2582/content	17Jun_Young_Brian.pdf	76		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/e2f80ef1-6004-478a-8289-80f1763a2582/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/baf4e065-6298-4695-9b0d-4676b5d663ae/content	21Sep_Yang_Dongyu.pdf	66		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/baf4e065-6298-4695-9b0d-4676b5d663ae/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/3f7c055b-9b3d-44ee-8635-dcd611add0e4/content	Collins_On_Model_2009.pdf	18		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/3f7c055b-9b3d-44ee-8635-dcd611add0e4/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/69d9a312-72b2-4e40-916c-08f5d0dc5449/content	25Mar_Ang_Paul.pdf	89		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/69d9a312-72b2-4e40-916c-08f5d0dc5449/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/79f06c02-144f-42d0-88a7-2f6ebde1726a/content	packagesurvivalp00tirt.pdf	143		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/79f06c02-144f-42d0-88a7-2f6ebde1726a/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/4a329153-36ab-423c-90eb-2446534d23c2/content	cascadeapproachf00bake.pdf	167		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/4a329153-36ab-423c-90eb-2446534d23c2/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/7a20d9ed-5b3b-4e4f-bc11-06c491e9979c/content	exploitingnavyof00camp.pdf	43		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/7a20d9ed-5b3b-4e4f-bc11-06c491e9979c/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/6f1cbd9e-e7ed-4d7b-bab5-98a560c4bca0/content	Royset_Risk_Measures_2015.pdf	9		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/6f1cbd9e-e7ed-4d7b-bab5-98a560c4bca0/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/a814aa9c-c408-4dcf-8851-16de19ddf37a/content	World_Ocean_Isopycnal_Level_Absolute_data-03-00001.pdf	9		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/a814aa9c-c408-4dcf-8851-16de19ddf37a/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/8ff1570b-1880-4680-ade3-f16fb1332095/content	acousticnoiserem00forn.pdf	161		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/8ff1570b-1880-4680-ade3-f16fb1332095/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/60da553f-e842-4332-863d-63b53bd8aa7e/content	measuresofeffect00hale.pdf	109		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/60da553f-e842-4332-863d-63b53bd8aa7e/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/6a1b53ab-7793-4b3c-bab5-2763efa6b118/content	Giraldo_Neta_CMA_1999.pdf	17		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/6a1b53ab-7793-4b3c-bab5-2763efa6b118/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/3f26d949-6a1f-44b5-8a18-c1e9f78a084e/content	25Jun_O'Neil_Erin.pdf	79		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/3f26d949-6a1f-44b5-8a18-c1e9f78a084e/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/c5860ab7-9b1e-4afc-9006-f476fc99cd59/content	tradeoffstudyoft00wals.pdf	229		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/c5860ab7-9b1e-4afc-9006-f476fc99cd59/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/0ad5aa3e-49dc-4508-9d9d-38b661d99a29/content	statespaceanalys00krue.pdf	85		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/0ad5aa3e-49dc-4508-9d9d-38b661d99a29/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/ee91fd00-fa5a-4639-b0e9-656a8ec878c5/content	radartargetident00loli.pdf	129		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/ee91fd00-fa5a-4639-b0e9-656a8ec878c5/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/2c359611-dd7b-434d-a0c2-e6067b2642aa/content	05Jun_Gow.pdf	82	combo (p. 70)	Public DSpace PDF from https://calhoun.nps.edu/bitstreams/2c359611-dd7b-434d-a0c2-e6067b2642aa/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/a7f823cc-1fa1-4352-bbac-41477ee03cca/content	automatedsystems00cava.pdf	163		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/a7f823cc-1fa1-4352-bbac-41477ee03cca/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/b08859aa-5efe-4a17-ac2e-27a0950502a0/content	NPS_Hobby_Computer_Club_1984_Newsl_8503.pdf	23		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/b08859aa-5efe-4a17-ac2e-27a0950502a0/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/a06f25eb-fefa-4817-83c3-b7d446596c5f/content	programfordesign00papa.pdf	71		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/a06f25eb-fefa-4817-83c3-b7d446596c5f/download
+S3	saved	https://calhoun.nps.edu/server/api/core/bitstreams/aabd1be3-54ef-4a2c-897e-ed7f89738911/content	93Dec_Miller.pdf	112		Public DSpace PDF from https://calhoun.nps.edu/bitstreams/aabd1be3-54ef-4a2c-897e-ed7f89738911/download
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=9210&context=etd				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=2430&context=facpub				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=4205&context=etd				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=6362&context=etd				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=2432&context=facpub				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=6318&context=etd				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=2576&context=etd				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=1819&context=facpub				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=1958&context=facpub				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=4270&context=etd				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S4	skipped	https://scholar.afit.edu/cgi/viewcontent.cgi?article=1051&context=etd				HTTP 403  Just a moment... Enable JavaScript and cookies to continue
+S5	none	https://www.gao.gov/search				No results for PyOD, TrustLLM or "outlier detection" python
+S6	skipped	https://www.congress.gov				Cloudflare security verification

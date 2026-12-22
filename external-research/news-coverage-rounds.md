@@ -24,6 +24,12 @@ Moved verbatim from `news-coverage-audit.md` on 2026-10-17, with relative links 
 
 ---
 
+## 2026-12-21 Government Evidence Review
+
+Scanned 169 files. 56 had keyword matches. Every decision is in [verification.tsv](news-search-2026-12-21-government/verification.tsv), and every link tried is in [documents-scanned.tsv](news-search-2026-12-21-government/documents-scanned.tsv). Fifty-three links were skipped, including all 11 AFIT documents (HTTP 403), the DTIC links and Congress.gov, so those sources are unchecked rather than negative.
+
+Propagated to site: G4 (Chimbuko) and Ledger 3 rows 1424 (Welch) and 81 (Kimball) to the PyOD card; G15 (Argonne tutorial) to the TrustLLM card.
+
 ## 2026-12-21 Targeted Media Check
 
 The PI supplied [ServiceNow Workflow, November 19](https://www.servicenow.com/workflow/ai/5-rules-ai-agent-delegation.html). Rules 2, 3 and 5 quote Zhao. Count the article once as expert commentary (Ledger 2, row 106). It does not document a deployment or cite a specific paper.

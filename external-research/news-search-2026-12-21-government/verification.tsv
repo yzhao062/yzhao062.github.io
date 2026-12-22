@@ -1,0 +1,58 @@
+country	source	work	PDF pages	evidence	status	context	file	URL
+US	BNL Chimbuko	COPOD	4	supported algorithm	G4 corroboration	Li, Zhao et al, 2020	ecp-mochi-bof-2022-kelly-chimbuko.pdf	https://wordpress.cels.anl.gov/mochi/wp-content/uploads/sites/51/2022/05/ecp-mochi-bof-2022-kelly-chimbuko.pdf#page=4
+US	Naval Postgraduate School, Josh Welch (2020)	PyOD	6,69,72-74	MS thesis experiment	L3 1424	Civilian, Scholarship For Service	20Sep_Welch_Josh.pdf	https://calhoun.nps.edu/server/api/core/bitstreams/5632e819-d29b-4ae5-a8e9-5007a4d41358/content#page=69
+US	Argonne, DOE tutorial	TrustLLM	136,182	training citation	G15, uncounted	DecodingTrust	TPC_June_2026_Tutorial_Training_Material-AI Evaluation Tutorial Consolidated Slides.pdf	https://gear.doe.gov/system/files/resources/2026-07/TPC_June_2026_Tutorial_Training_Material-AI%20Evaluation%20Tutorial%20Consolidated%20Slides.pdf#page=182
+US	STRIDE, USDOT grant	PyOD	3,18,42	example only	grant	69A3551747104	dot_72857_DS1.pdf	https://rosap.ntl.bts.gov/view/dot/72857/dot_72857_DS1.pdf#page=3
+US	GAO	AD-LLM	44	false match	exclude	SECURE	gao-27-108458.pdf	https://www.gao.gov/assets/gao-27-108458.pdf#page=44
+US	GAO	AD-LLM	44	duplicate false match	exclude	SECURE	892165.pdf	https://www.gao.gov/assets/900/892165.pdf#page=44
+US/UK	PETs Prize Challenge paper	ADBench	14,17	citation	exclude	We refer readers to Adbench	10623624.pdf	https://par.nsf.gov/servlets/purl/10623624#page=14
+DE	DFKI et al.	PyOD, COPOD	1,5,10	research	S267, PNNL host	offshore wind	Schneider_et_al_2023.pdf	https://tethys.pnnl.gov/sites/default/files/publications/Schneider_et_al_2023.pdf#page=1
+DE	RWTH Aachen	PyOD, ECOD	1,7,9	research	academic	building energy systems	1-s2.0-S2666546823000964-main.pdf	https://zenodo.org/records/13460698/files/1-s2.0-S2666546823000964-main.pdf?download=1#page=1
+DE	TUM	TDC	34,75	dataset use	academic	toxicity	1773695.pdf	https://mediatum.ub.tum.de/doc/1773695/1773695.pdf#page=34
+ID	PT Pertamina Hulu Rokan	PyOD	2,6	citation	exclude	pump monitoring	IOGR+Vol2+No1+2026_Revised_Final-8-13.pdf	https://iogreview.skkmigas.go.id/index.php/iogjournal/article/view/28#page=2
+EU	JRC	TrustLLM	59	citation	L1 28	ref 27; p.58 AD-LLM false match (news summarization)	JRC146034_01.pdf	https://publications.jrc.ec.europa.eu/repository/bitstream/JRC146034/JRC146034_01.pdf#page=59
+UK	Havant	PyOD	17	encoded string	exclude	base64	068Sl00000KBaczIAD.pdf	https://service.havant.gov.uk/pr/sfc/servlet.shepherd/version/download/068Sl00000KBaczIAD#page=17
+US	BNL Chimbuko	COPOD	HTML	supported algorithm	G4 full text	scalability experiment uses HBOS	Kelly et al. (2025)	https://journals.sagepub.com/doi/10.1177/10943420251316253
+US	CCNY freight study	Diffusion Models survey	55,58,84	citation	additional source	Yang et al. 2023	dot_91975_DS1.pdf	https://rosap.ntl.bts.gov/view/dot/91975/dot_91975_DS1.pdf#page=55
+US	NOAA archive	Diffusion Models survey	3,22	citation	additional source	Yang et al. 2023	noaa_66362_DS1.pdf	https://repository.library.noaa.gov/view/noaa/66362/noaa_66362_DS1.pdf#page=3
+US	Los Alamos	Diffusion Models survey	4,12	citation	additional source	Yang et al. 2023	pdfCoverPage.pdf	https://laro.lanl.gov/view/pdfCoverPage?instCode=01LANL_INST&filePid=13191059440003761&download=true#page=4
+	files.eric.ed.gov	PyOD	12	false match	archive	G2	ED590387.pdf	https://files.eric.ed.gov/fulltext/ED590387.pdf
+	sonoma.courts.ca.gov	PyOD	1	false match	archive	G2	06-02-25-cmcc.pdf	https://sonoma.courts.ca.gov/system/files/tentative-rulings/06-02-25-cmcc.pdf
+	www.iowaattorneygeneral.gov	PyOD	30	false match	archive	G2	Formatted_Spreadsheet_3DE52390AE035.pdf	https://www.iowaattorneygeneral.gov/media/cms/Formatted_Spreadsheet_3DE52390AE035.pdf
+	ntrs.nasa.gov	PyOD	92	false match	archive	G2	19760017246.pdf	https://ntrs.nasa.gov/api/citations/19760017246/downloads/19760017246.pdf?attachment=true
+	courtconnect.courts.delaware.gov	PyOD	1, 2	false match	archive	G2	ck_public_qry_doct.cp_dktrpt_docket_report.html	https://courtconnect.courts.delaware.gov/cc/cconnect/ck_public_qry_doct.cp_dktrpt_docket_report?case_id=JP9-20-003302
+	www.pbgc.gov	PyOD	11	false match	archive	G2	Sea-Island-Response-to-Obj-to-Claims-FINAL.pdf	https://www.pbgc.gov/documents/lfad/Sea-Island-Response-to-Obj-to-Claims-FINAL.pdf
+	www.cisa.gov	yzhao062	283	previously recorded	L1 13	G2	sb26-201.html	https://www.cisa.gov/news-events/bulletins/sb26-201
+	hero.epa.gov	PyOD	6	false match	archive	G2	4751810.html	https://hero.epa.gov/reference/4751810/
+	business.sos.ri.gov	PyOD	1	false match	archive	G2	202572078630_1.pdf	https://business.sos.ri.gov/CORP_DRIVE1/2025/0430/000000000/2642/backup/202572078630_1.pdf
+	www.govinfo.gov	PyOD	1, 3, 4, 5, 6, 7, 8, 9, 10	false match	archive	G2	USCOURTS-scb-3_18-bk-01736-0.pdf	https://www.govinfo.gov/content/pkg/USCOURTS-scb-3_18-bk-01736/pdf/USCOURTS-scb-3_18-bk-01736-0.pdf
+	www.llnl.gov	TrustLLM: Trustworthiness in Large Language Models	6, 7, 8	previously recorded	L4 102	G4	evaluating-trust-safety-large-language-models.html	https://www.llnl.gov/article/51616/evaluating-trust-safety-large-language-models
+	tsapps.nist.gov	TrustLLM	67, 91	previously recorded	L1 3	G4	959735.pdf	https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=959735
+	data-science.llnl.gov	TrustLLM: Trustworthiness in Large Language Models	32	previously recorded	L1 8d	G4	SafeAIforDOE Digital.pdf	https://data-science.llnl.gov/sites/data_science/files/2024-12/SafeAIforDOE%20Digital.pdf
+	lwrs.inl.gov	TrustLLM: Trustworthiness in Large Language Models	7	previously recorded	G11	G4	5.3_Athe_NCSU_GAI-for-DIC-Design-Tasks-1.pdf	https://lwrs.inl.gov/content/uploads/11/2024/11/5.3_Athe_NCSU_GAI-for-DIC-Design-Tasks-1.pdf
+	www.hsgac.senate.gov	TrustLLM: Trustworthiness in Large Language Models	25	previously recorded	L1 1	G4	2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf	https://www.hsgac.senate.gov/wp-content/uploads/2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf
+	ldrd-annual.llnl.gov	TrustLLM: Trustworthiness in Large Language Models	12, 13, 14	previously recorded	L4 102	G4	program-accomplishments.html	https://ldrd-annual.llnl.gov/ldrd-annual-2024/program-overview/program-accomplishments
+	nvlpubs.nist.gov	TrustLLM	71, 115	previously recorded	L1 36	G4	NIST.SP.2400-102e2026.ipd.pdf	https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-102e2026.ipd.pdf
+	cordis.europa.eu	TrustLLM	16, 20, 21	false match	archive	G5	reporting.html	https://cordis.europa.eu/project/id/101135671/reporting
+	language-data-space.ec.europa.eu	TrustLLM	6	false match	archive	G5	01_CW-Hajic-S1-final.pdf	https://language-data-space.ec.europa.eu/system/files/2024-12/01_CW-Hajic-S1-final.pdf
+	data.europa.eu	TrustLLM	21	false match	archive	G5	Webinar Language Data Space - Slides.pdf	https://data.europa.eu/sites/default/files/course/Webinar%20Language%20Data%20Space%20-%20Slides.pdf
+	open-research-europe.ec.europa.eu	PyOD	101	previously recorded	L3 434	G5	6-213.html	https://open-research-europe.ec.europa.eu/articles/6-213
+	ec.europa.eu	TrustLLM	21	false match	archive	G5	Attachment_0.pdf	https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5091d4ae6&appId=PPGMS
+	open-research-europe.ec.europa.eu	ECOD	21, 29, 32, 42, 38	previously recorded	L3 676	G29	5-8.html	https://open-research-europe.ec.europa.eu/articles/5-8
+	par.nsf.gov	NLP-ADBench: NLP Anomaly Detection Benchmark	1, 2, 3, 4, 5, 6, 9, 7, 10, 11, 8	author overlap	archive	G8	10683572.pdf	https://par.nsf.gov/servlets/purl/10683572
+	par.nsf.gov	AD-LLM: Benchmarking Large Language Models for Anomaly Detection	1, 2, 8, 13, 14, 4, 5, 7, 16, 18, 24, 9, 12, 10, 11	author overlap	archive	G8	10683571.pdf	https://par.nsf.gov/servlets/purl/10683571
+	par.nsf.gov	ADBench: Anomaly Detection Benchmark	10	repository hosting	archive	G8	10570251.pdf	https://par.nsf.gov/servlets/purl/10570251
+	par.nsf.gov	ADBench	5, 10, 7	repository hosting	archive	G8	10628839.pdf	https://par.nsf.gov/servlets/purl/10628839
+	par.nsf.gov	ADBench	1, 7, 8, 9	false match	archive	G8	10308799.pdf	https://par.nsf.gov/servlets/purl/10308799
+	par.nsf.gov	BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs	1, 2, 3, 6, 13, 4, 5, 9, 10, 12, 14, 15	author overlap	archive	G8	10417311.pdf	https://par.nsf.gov/servlets/purl/10417311
+	par.nsf.gov	Revisiting Time Series Outlier Detection: Definitions and Benchmarks	10	repository hosting	archive	G8	10397779.pdf	https://par.nsf.gov/servlets/purl/10397779
+	indico.bnl.gov	COPOD	10	previously recorded	G4	G9	seminar_v2.pdf	https://indico.bnl.gov/event/14196/contributions/68972/attachments/43683/73603/seminar_v2.pdf
+	par.nsf.gov	COPOD	3, 5, 6, 8	repository hosting	archive	G9	10358524.pdf	https://par.nsf.gov/servlets/purl/10358524
+	repository.library.noaa.gov	Diffusion Models: A Comprehensive Survey of Methods and Applications	8, 26	previously recorded	L1 38	G15	noaa_77467_DS1.pdf	https://repository.library.noaa.gov/view/noaa/77467/noaa_77467_DS1.pdf
+	files.eric.ed.gov	A Large-Scale Simulation on Large Language Models for Decision-Making in Political Science	24	repository hosting	archive	G27	EJ1495238.pdf	https://files.eric.ed.gov/fulltext/EJ1495238.pdf
+	tsapps.nist.gov	Therapeutics Data Commons	1, 3, 5, 12, 7, 8, 9	previously recorded	L3 329	G29	936880.pdf	https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936880
+	papers.ssrn.com	Implicit Execution Tracing	39, 40	outside government scope	archive	D22	ssrn-7234438.pdf	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7234438
+	leho.com.tw	FORTIS: Benchmarking Over-Privilege in Agent Skills	4, 5	outside government scope	archive	D38	364453.html	https://leho.com.tw/archives/364453
+	debono.co.jp	github.com/HeadyZhang/agent-audit	7	outside government scope	archive	D46	agent-audit-agent-code-kensa.html	https://debono.co.jp/media/agent-audit-agent-code-kensa/
+US	Naval Postgraduate School, Jessica Kimball (2025)	PyGOD	54,55,70	PhD dissertation	L3 81	node threat scores	25Mar_Kimball_Jessica.pdf	https://calhoun.nps.edu/server/api/core/bitstreams/ca96df1a-9a38-4d77-b68e-ce2536058571/content#page=70
+	calhoun.nps.edu	combo	70	false match	archive	S3	05Jun_Gow.pdf	https://calhoun.nps.edu/server/api/core/bitstreams/2c359611-dd7b-434d-a0c2-e6067b2642aa/content
