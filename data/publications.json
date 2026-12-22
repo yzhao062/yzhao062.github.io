@@ -79,6 +79,18 @@
     "abstract": "This study traces how a self-modifying coding agent uses SWE-bench outcomes to promote agents, select parents, and choose tasks for the next round."
   },
   {
+    "id": "preprint-masked-video-action",
+    "section": "preprint",
+    "title": "Masked Video-Action Prediction",
+    "paper_url": "https://arxiv.org/abs/2612.29977",
+    "authors": "Zihan Jin, Dongze Ye, Shawn Li, Yuehan Qin, Defu Cao, Yue Zhao.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-12-18",
+    "links": [],
+    "abstract": "Actions are not merely conditions of a world model; they are part of the world being modeled. Today's latent world models learn a single mapping: given the current frame and an action, predict the next frame. Inferring the action behind a transition then needs a separate inverse dynamics model, and planning needs a policy head or thousands of sampled rollouts. We introduce the Video-Action Joint Predictor (VAJP), which writes a trajectory as one interleaved sequence of frames and actions and trains a single bidirectional Transformer to fill in whatever is masked. Masking the future gives forward prediction, masking the actions gives action inference, and keeping only the start and the goal gives planning: one model, different masks. Planning thus becomes masked inference rather than search. Naive joint training, however, collapses into action blindness: the model predicts frames accurately while its predictions become insensitive to the actions. We identify two causes of this collapse and eliminate both with block-span masking and visual-only regularization. The resulting 1.15M model plans in a single 1.8 ms forward pass without CEM, and this search-free plan already beats the CEM planners of matched and larger baselines on 3D Cube (76-78% vs. at most 66%) and on a Navier-Stokes fluid task (98% vs. 74%); when more accuracy is needed, the same plan warm-starts CEM. Overall, VAJP beats a matched forward-only predictor on three of four core domains and outperforms the 17x larger DINO-WM by 11% on average. It reaches 94% under a moving camera and 100% under brightness and noise shifts, and, trained from raw pixels with the same ViT-Tiny encoder as LeWM at less than half its size, beats LeWM on both tested domains."
+  },
+  {
     "id": "preprint-insurable-agents",
     "section": "preprint",
     "title": "Insurable Agents",
@@ -94,6 +106,44 @@
       }
     ],
     "abstract": "How can an insurer cover an LLM agent when the insured supplies the evidence? This paper proposes four conditions for pricing a deployment, keeping the price valid after changes, settling claims, and assigning each loss to a cause. No party with a stake in a decision should determine its outcome alone. A refund-agent testbed spanning 16 models shows that, under customer pressure, an agent's case notes can misstate where refunds went."
+  },
+  {
+    "id": "preprint-enterprise-agents",
+    "section": "preprint",
+    "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+    "paper_url": "https://arxiv.org/abs/2612.27320",
+    "authors": "Yuchen Ma, Yue Huang, Xiaoda Wang, Shuhang Lin, Taicheng Guo, Hai Wang, Hang Hua, Fangxu Yu, Jiefeng Chen, Yixin Liu, Kai Zhang, Haitian Zheng, Wei Xiong, Defu Cao, Yuli Lin, Yuetai Li, Paulo Salem, Romain Froger, Liangliang Cao, Swadheen Shukla, Prakhar Mehrotra, Daksh Vasistha, Carl Yang, Yue Zhao, Jie Chen, Enze Xie, Xin Chen, Chien-Sheng (Jason) Wu, Silvio Savarese, Shafiq Rayhan Joty, Dan Roth, Xiangliang Zhang, Philip S. Yu, Kush Varshney, Stefan Feuerriegel, Michel Galley, Jianfeng Gao.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-12-16",
+    "links": [
+      {
+        "type": "project",
+        "url": "https://enterprise-agent.github.io/"
+      }
+    ],
+    "abstract": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). Enterprise readiness then depends on whether the capability an agent has shown supports the authority it is granted and the work it is assigned. We propose a framework for analyzing how enterprise agents, including those in current commercial products, are built, connected to company systems, coordinated, evaluated, and governed. The evidence points to three limits on what can be concluded. Better task performance does not by itself ensure that an agent knows when not to act, exercises sound contextual judgment, or recovers safely from errors. Testing individual components does not validate the system built from them. Moreover, benchmark results do not show how an agent performs when work is delegated to it over time. We propose a checklist for reporting evaluations and set out open research problems concerning evaluation, authority, auditing, self-improvement, agents that expand their own authority, groups of agents, and effects on work. We close with Boundary, a reference agent framework that records each permission in a Connection between an Agent and an Enterprise Service, checks every action against the relevant permissions, and stores learned guidance at the Agent, Service type, or Connection level."
+  },
+  {
+    "id": "preprint-spike-sorting",
+    "section": "preprint",
+    "title": "Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting",
+    "paper_url": "https://arxiv.org/abs/2612.25262",
+    "authors": "Zihan Jin, Dongze Ye, Shawn Li, Yue Zhao, Dong Song.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-12-14",
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/spike-sorting-END2END/spikessl"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/Zihan-Zoe/spikessl"
+      }
+    ],
+    "abstract": "Spike sorting assigns each spike to the neuron that fired it without knowing the number of neurons K, yet learned spike representations are developed and evaluated with K given. This misses what sorting needs, because decodable is not clusterable: with K unknown, clustering recovers a neuron only if its spikes form one dense region separated from its neighbours by a low-density gap. Holding the encoder, views, data and training schedule fixed, four self-supervised objectives differ by less than two points in linear-probe accuracy yet seventeen-fold in the number of correctly sorted neurons. We then design each component of a self-supervised representation against these requirements: (i) neuron-centred channel tokens, position augmentation and larger local views keep the spikes of a neuron connected under probe drift and low signal-to-noise ratio (SNR); (ii) a scale-only anti-collapse objective (VICReg) replaces contrastive learning, preserving the gaps between neurons instead of repelling spikes of the same neuron; and (iii) spike location, removed as a nuisance during encoding, is fused back at clustering time to separate neurons with similar waveforms. With K unknown, the representation recovers up to four times more neurons than established sorters and published learned representations. A brief unlabelled calibration on a new recording is enough for online sorting to match offline training on the full recording."
   },
   {
     "id": "preprint-preplay",
