@@ -1,0 +1,131 @@
+Auditable Agents	"Auditable Agents"
+Auditable Agents	"2604.05485"
+Auditable Agents	"10.1145/3806096.3844816"
+Auditable Agents	"auditable-agents.github.io"
+Auditable Claims about AI Agents	"Auditable Claims about AI Agents"
+Auditable Claims about AI Agents	"2610.07459"
+Auditable Claims about AI Agents	"github.com/yzhao062/auditable-claims"
+Insurable Agents	"Insurable Agents"
+Insurable Agents	"10.2139/ssrn.7797978"
+Insurable Agents	"github.com/yzhao062/insurable-agents"
+Insurable Agents	"abstract_id=7797978"
+agent-risk	"agent-risk" "Zhao" logs
+agent-risk	"2610.16280"
+agent-risk	"github.com/yzhao062/agent-risk"
+agent-risk	"pypi.org/project/ai-agent-risk"
+agent-risk	"huggingface.co/datasets/yzhao062/agent-risk-logs"
+Aegis	"Aegis" "tool calls" firewall
+Aegis	"2603.12621"
+Aegis	"github.com/Justin0504/Aegis"
+agent-audit	"agent-audit" "HeadyZhang"
+agent-audit	"2603.22853"
+agent-audit	"github.com/HeadyZhang/agent-audit"
+agent-audit	"pypi.org/project/agent-audit"
+Implicit Execution Tracing	"Implicit Execution Tracing"
+Implicit Execution Tracing	"2603.17445"
+GRADE	"GRADE" "agent execution" "dependency"
+GRADE	"2606.22741"
+GRADE	"github.com/yzhao062/grade"
+FORTIS	"FORTIS" "agent skills" benchmark
+FORTIS	"2605.09163"
+WeClawArena	"WeClawArena"
+WeClawArena	"2608.03499"
+CatchBench	"CatchBench"
+CatchBench	"2608.22808"
+CatchBench	"github.com/yzhao062/catchbench"
+CatchBench	"pypi.org/project/catchbench"
+Which Failure Does an Intervention Repair?	"Which Failure Does an Intervention Repair?"
+Which Failure Does an Intervention Repair?	"2611.29290"
+Auditing Recursive Self-Improvement from Its Own Records	"Auditing Recursive Self-Improvement from Its Own Records"
+Auditing Recursive Self-Improvement from Its Own Records	"openreview.net/forum?id=rPgWlvf9X7"
+auditable	"auditable" "yzhao062" agent
+auditable	"github.com/yzhao062/auditable"
+auditable	"pypi.org/project/auditable"
+auditable	"auditable-ai.readthedocs.io"
+agentpile	"agentpile"
+agentpile	"github.com/yzhao062/agentpile"
+agentpile	"pypi.org/project/agentpile"
+agent-defs	"agent-defs"
+agent-defs	"github.com/yzhao062/agent-defs"
+awesome-auditable-ai	"awesome-auditable-ai"
+awesome-auditable-ai	"github.com/yzhao062/awesome-auditable-ai"
+Audit Commons	"Audit Commons"
+Audit Commons	"auditcommons.org"
+Audit Commons	"github.com/yzhao062/audit-commons"
+Auditability Card	"Auditability Card"
+From Assistants to Coworkers: AI Agents in the Enterprise	"From Assistants to Coworkers: AI Agents in the Enterprise"
+From Assistants to Coworkers: AI Agents in the Enterprise	"2612.27320"
+What LLM Agents See and What Users Say	"What LLM Agents See and What Users Say"
+What LLM Agents See and What Users Say	"2611.17639"
+What LLM Agents See and What Users Say	"github.com/yzhao062/agents-see-users-say"
+ProbeAgent	"ProbeAgent"
+ProbeAgent	"2611.26897"
+From Relevant Memories to Sufficient Evidence	"From Relevant Memories to Sufficient Evidence"
+From Relevant Memories to Sufficient Evidence	"2610.22668"
+No Attacker Needed	"No Attacker Needed" "cross-user"
+No Attacker Needed	"2604.01350"
+The Autonomy Tax	"The Autonomy Tax"
+The Autonomy Tax	"2603.19423"
+Agent Safety Is Action Alignment	"Agent Safety Is Action Alignment"
+Agent Safety Is Action Alignment	"2606.28739"
+MemoHarness	"MemoHarness"
+MemoHarness	"2607.14159"
+SkillCenter	"SkillCenter"
+SkillCenter	"2607.07676"
+SkillCenter	"github.com/LabRAI/SkillCenter"
+CHI-Bench	"CHI-Bench"
+CHI-Bench	"2605.16679"
+Topology Matters	"Topology Matters" "memory leakage"
+Topology Matters	"2512.04668"
+Defenses Against Prompt Attacks Learn Surface Heuristics	"Defenses Against Prompt Attacks Learn Surface Heuristics"
+Defenses Against Prompt Attacks Learn Surface Heuristics	"2601.07185"
+Authority and Delegation	"Yue Zhao" "AI agents" "delegation"
+Authority and Delegation	"Yue Zhao" "AI agents" "authority"
+Authority and Delegation	"Yue Zhao" "AI agents" "approvals"
+Authority and Delegation	"Yue Zhao" "AI agent" "delegation" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+Authority and Delegation	"Yue Zhao" "AI agents" "human oversight" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+Authority and Delegation	"Yue Zhao" "AI agent" "permissions" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+Authority and Delegation	"Yue Zhao" "agentic AI" "governance" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+Authority and Delegation	"Yue Zhao" "University of Southern California" "AI agents"
+Authority and Delegation	"Yi Nian" "agent auditability" -site:arxiv.org
+Authority and Delegation	"FORTIS" "over-privilege" "skills" benchmark
+Authority and Delegation	"AI agents" "when to ask" "presupposition" USC
+Authority and Delegation	site:servicenow.com/workflow "Yue Zhao"
+Authority and Delegation	site:cfodive.com "Yue Zhao"
+Risk After a Change	"Risk Assessment for Changes to AI Agents" -site:arxiv.org
+Risk After a Change	"Yue Zhao" "AI agents" "risk assessment"
+Risk After a Change	"agent-risk" "targeted reruns" replay
+Risk After a Change	"Angela Huyue Zhang" "agent-risk" logs
+Risk After a Change	"ai-agent-risk" "pip install" -site:pypi.org
+Insurability and Loss Attribution	"Insurable Agents" "Zhao" -site:ssrn.com
+Insurability and Loss Attribution	"Yue Zhao" "AI agents" "underwriting"
+Insurability and Loss Attribution	"Yue Zhao" "agentic AI" "insurance"
+Insurability and Loss Attribution	"Yue Zhao" "agentic AI" "liability" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+Insurability and Loss Attribution	"Insurable Agents" "refund" evidence
+Insurability and Loss Attribution	site:insurancejournal.com "AI agents" "underwriting"
+Insurability and Loss Attribution	site:genevaassociation.org "AI agents" insurance filetype:pdf
+Audit Evidence in Standards and Enterprise Practice	"Yue Zhao" "auditability" "AI agents" -site:usc.edu
+Audit Evidence in Standards and Enterprise Practice	"Auditability Card" "Auditable Agents" -site:arxiv.org
+Audit Evidence in Standards and Enterprise Practice	site:nist.gov "Auditable Agents" filetype:pdf
+Audit Evidence in Standards and Enterprise Practice	site:nist.gov "Yue Zhao" "agent" comments
+Audit Evidence in Standards and Enterprise Practice	site:nist.gov "AI 300-1" "comments"
+Audit Evidence in Standards and Enterprise Practice	site:nist.gov "AI 200-2" "comments"
+Audit Evidence in Standards and Enterprise Practice	site:regulations.gov "Yue Zhao" "agents"
+Audit Evidence in Standards and Enterprise Practice	site:owasp.org "agent-audit" "HeadyZhang"
+Audit Evidence in Standards and Enterprise Practice	site:ietf.org "agent auditability" evidence
+Audit Evidence in Standards and Enterprise Practice	"From Assistants to Coworkers" "auditability" -site:arxiv.org
+Agent Failures and Audit Trails	"Yue Zhao" "AI agents" "accountability" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+Agent Failures and Audit Trails	"Yue Zhao" "AI agent" "audit trail" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+Agent Failures and Audit Trails	"Yue Zhao" "AI agents" "logs" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+Agent Failures and Audit Trails	"Yue Zhao" "AI agents" "failures" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+Agent Failures and Audit Trails	"CatchBench" "agent failure" benchmark -site:arxiv.org -site:github.com/yzhao062
+Agent Failures and Audit Trails	"GRADE" "dependency graph" "agent execution" attribution -site:arxiv.org
+Independent Reuse and Comparisons	"CatchBench" "baseline" agent failures -site:arxiv.org
+Independent Reuse and Comparisons	"Auditable Claims" "AI Agents" "comparison"
+Independent Reuse and Comparisons	"GRADE" "agent execution" dependency graph "baseline"
+Independent Reuse and Comparisons	site:github.com "from agentpile" -site:github.com/yzhao062
+Independent Reuse and Comparisons	site:github.com "auditable.bench" "catchbench"
+Independent Reuse and Comparisons	site:github.com "auditable-ai.readthedocs.io" "agent"
+Independent Reuse and Comparisons	site:github.com "agent-audit" "HeadyZhang" workflow
+Independent Reuse and Comparisons	site:huggingface.co "agent-risk-logs" -site:huggingface.co/datasets/yzhao062
+Independent Reuse and Comparisons	site:github.com "yzhao062/agent-defs" rules

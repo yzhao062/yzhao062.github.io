@@ -59,7 +59,7 @@ EU Horizon and Framework Programme deliverables are PDFs hosted on project sites
 | Domain | Notes |
 |---|---|
 | cordis.europa.eu | EU research project metadata, deliverable links. |
-| zenodo.org | Open-access repository for EU project deliverables. |
+| zenodo.org | Open-access repository for EU project deliverables. Pages refuse scripts, but `zenodo.org/api/records/<id>` lists the files and serves them (2026-12-21). |
 | sedimark.eu | SEDIMARK project (cites PyOD in D3.1 p.18). |
 | swforum.eu | EU software-engineering project consortium pages. |
 
@@ -431,3 +431,25 @@ Classification follows the source text and authorship. A domain entry does not e
 | spectrum.library.concordia.ca | thesis-repository | [Trustworthiness of Large Language Models in Biomedical Question Answering](https://spectrum.library.concordia.ca/id/eprint/997727/1/Guven_MCompSc_F2026.pdf); Ledger 3 row 1307. |
 | stacks.stanford.edu | gov-pdf | [Generative ML and CSAM: Implications and Mitigations](https://stacks.stanford.edu/file/druid:jv206yg3793/20230624-sio-cg-csam-report.pdf); Ledger 1 row 39. |
 | web.cs.hacettepe.edu.tr | education | [CMP784 Deep Learning (Fall 2026) Lectures - Hacettepe University](https://web.cs.hacettepe.edu.tr/~erkut/cmp784.f26/lectures.html); Ledger 3 row 961 (folded into that row). |
+
+## Verified Sources Added 2026-12-21
+
+| Domain | Class | Verified Example |
+|---|---|---|
+| ai-druglab.smu.edu | education | [AI Drug Lab ADMET Prediction](https://ai-druglab.smu.edu/admet); Ledger 3 row 1407. |
+| air.tsinghua.edu.cn | education | [马维英：未来十年AI在生命科学领域会有爆发式发展](https://air.tsinghua.edu.cn/info/1007/1351.htm); Ledger 2 row 108. |
+| assets.claude.com | foundation-model | [Claude Opus 5.6 and Sonnet 5.6 system card](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf); Ledger 1 row 43. Reached by redirect from anthropic.com/document. |
+| bioinformatics.gatech.edu | education | [CSE7850/CX4803 syllabus, Spring 2024](https://bioinformatics.gatech.edu/sites/default/files/CX.4803.MLB_Syllabus.S24.pdf); Ledger 3 row 1405. |
+| ccs.neu.edu | education | [CS 4973/6983 Trustworthy Generative AI, Lecture 10](https://www.ccs.neu.edu/home/alina/classes/Fall2024/Lecture10.pdf); Ledger 3 row 1416. |
+| deepmirror.ai | enterprise | [deepmirror Engine on the TDC benchmark](https://www.deepmirror.ai/post/deepmirror-engine-put-to-the-test-in-the-therapeutics-data-commons-benchmark); Ledger 3 row 1403. |
+| eldorado.tu-dortmund.de | thesis-repository | [Unsupervised Temporal Anomaly Detection](https://eldorado.tu-dortmund.de/server/api/core/bitstreams/0a480645-4ea5-482e-81e8-7bf0b54f93fe/content); Ledger 3 row 1394. |
+| elib.dlr.de | intl-gov | [Improving Fault Diagnosis in Complex Systems](https://elib.dlr.de/220047/1/ODAS25.pptx.pdf); Ledger 3 row 1379. The record page states whether an item was refereed. |
+| fireworks.ai | enterprise | [FrontierPhysics leaderboard](https://fireworks.ai/specialized-intelligence-index/benchmarks/physics/frontierphysics); Ledger 3 row 1369. |
+| hse.ru | thesis-repository | [Разработка модели обнаружения и скоринга смысловых аномалий в текстовых данных](https://www.hse.ru/edu/vkr/1159676114); Ledger 3 row 1373. |
+| officechai.com | tier2-tech-press | [Claude Opus 5.6 Tops Artificial Analysis Intelligence Index](https://officechai.com/ai/claude-opus-5-6-tops-artificial-analysis-intelligence-index-with-3-point-lead-over-fable-5-2/); Ledger 2 row 107. |
+| openresearch.surrey.ac.uk | thesis-repository | [Few-Shot Image Anomaly Detection in Manufacturing](https://openresearch.surrey.ac.uk/view/pdfCoverPage?instCode=44SUR_INST&filePid=13198589310002346&download=true); Ledger 3 row 1313. |
+| politesi.polimi.it | thesis-repository | [Exploring Data Preparation Strategies for Data Stream Analysis](https://www.politesi.polimi.it/retrieve/307a7509-0a5b-480c-abb0-7a6dcd4fbb5a/2023_12_Siracusa_Executive_Summary_2.pdf); Ledger 3 row 1391. |
+| repository.tudelft.nl | thesis-repository | [SMURF: Privacy-Preserving Multi-Party Graph Mining for AML](https://repository.tudelft.nl/file/File_af910f8b-b4d9-4304-9967-671651eba38b); Ledger 3 row 1327. |
+| research.vibrantlabs.com | enterprise | [WorldSmith](https://research.vibrantlabs.com/projects/worldsmith); Ledger 3 row 1330. |
+| rse.shef.ac.uk | education | [Conda Environments for Effective and Reproducible Research](https://rse.shef.ac.uk/conda-environments-for-effective-and-reproducible-research/03-using-packages-and-channels/index.html); Ledger 3 row 1331. |
+| x-chemrx.com | enterprise | [ArtemisAI white paper](https://x-chemrx.com/wp-content/uploads/2025/06/X-Chem-ArtemisAI-White-Paper-sm.pdf); Ledger 3 row 1404. |

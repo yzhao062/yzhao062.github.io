@@ -57,7 +57,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.p
 # Each returns a set of canonical identifier strings for one line of the record.
 
 URL_RE = re.compile(r"https?://[^\s)\]|>\"']+")
-ARXIV_RE = re.compile(r"(?:arxiv[:\s/]*|abs/|pdf/)(\d{4}\.\d{4,5})", re.I)
+ARXIV_RE = re.compile(r"(?:arxiv[:\s/]*|abs/|pdf/|html/)(\d{4}\.\d{4,5})", re.I)
 DOI_RE = re.compile(r"\b10\.\d{4,9}/[-._;()/:A-Za-z0-9]+", re.I)
 # CN/US/EP/WO/DE/SK/JP/KR publication numbers as Google Patents spells them
 PATENT_RE = re.compile(r"\b([A-Z]{2}\d{6,12}[A-Z]?\d?)\b")
@@ -85,9 +85,16 @@ def norm_url(u):
 
 
 def patent_key(u):
-    """Language-stripped Google Patents key, so /en and /zh collapse to one document."""
-    m = re.search(r"patents\.google\.com/patent/([a-z0-9]+)", u)
-    return f"patent:{m.group(1).upper()}" if m else None
+    """Publication-number key, so one patent on Google Patents (any language), Patsnap or SureChEMBL
+    is one document."""
+    m = re.search(r"(?:patents\.google\.com/patent/|patsnap\.com/patent[/-]|surechembl\.org/api/patent/get_patent/)([a-z0-9-]+)", u)
+    return patent_number_key(m.group(1)) if m else None
+
+
+def patent_number_key(number):
+    """Country and number without the kind code: CN116455723A and CN116455723B are one application."""
+    m = re.match(r"([A-Z]{2})-?(\d+)", number.upper())
+    return f"patent:{m.group(1)}{m.group(2)}" if m else None
 
 
 def github_key(n):
@@ -140,7 +147,7 @@ def identifiers(line):
     for p in PATENT_RE.findall(line):
         # Require a patent-ish context word so ordinary alphanumerics do not become patent keys.
         if re.search(r"patent|CNIPA|USPTO|EPO|WIPO|DPMA", line, re.I):
-            out.add(("patent", f"patent:{p.upper()}"))
+            out.add(("patent", patent_number_key(p)))
     for o in OSTI_RE.findall(line):
         out.add(("osti", f"osti:{o}"))
     for i in ISBN_RE.findall(line):

@@ -51,6 +51,7 @@ from citation_audit_common import (
     screen_self_citation,
     short_label,
     source_display_label,
+    SOURCE_ORDER,
 )
 
 EMAIL = "yue.z@usc.edu"
@@ -509,7 +510,7 @@ def _write_markdown(merged: dict, total_papers: int, out_path: Path, coauthors: 
             "Each row is a citing paper with at least one author at a notable organization. "
             "It means researchers at that organization cited the work, not that the "
             "organization endorses it. Self-citations and co-author citations are excluded. "
-            "Both sources undercount computer-science citations, so treat every figure as a "
+            "Every source undercounts computer-science citations, so treat every figure as a "
             "lower bound.\n\n"
         )
 
@@ -517,7 +518,7 @@ def _write_markdown(merged: dict, total_papers: int, out_path: Path, coauthors: 
         f.write("|---|---:|---:|---|\n")
         for src in src_names:
             ps = per_source[src]
-            status = "complete"
+            status = ps.get("status_note") or "complete"
             if ps.get("budget_error"):
                 status = (f"incomplete: {ps.get('works_queried', 0)} works queried, "
                           f"{len(ps.get('works_unqueried') or [])} never queried")
@@ -709,7 +710,7 @@ def main(argv: Iterable[str] | None = None) -> int:
             per_source.update(raw["per_source"])
             generated = max(generated, raw["generated"])
             total = max(total, raw["total_papers"])
-        ordered = {s: per_source[s] for s in ("openalex", "dimensions") if s in per_source}
+        ordered = {s: per_source[s] for s in SOURCE_ORDER if s in per_source}
         merged = {"entries": dedup_entries(entries), "per_source": ordered}
         _write_markdown(merged, total, Path(args.out), coauthors, generated)
         print(f"Re-rendered {args.out} from {', '.join(args.from_raw)}")

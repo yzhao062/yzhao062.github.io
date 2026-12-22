@@ -60,6 +60,30 @@ class FocusTests(unittest.TestCase):
                              "2612.27320", "PyOD", "FORTIS", "2605.09163", "auditable.bench"} <= {t for p, t, _ in hits if p == 1})
             self.assertFalse([t for p, t, _ in hits if p == 2])
 
+    def test_pdf_short_names(self):
+        import fitz
+        from pdf_term_scan import scan
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "short.pdf"
+            with fitz.open() as doc:
+                doc.new_page().insert_text((40, 40), "science (Terminal-Bench-Science 0.1 and Frontier-\nPhysics)\nXGBOD")
+                doc.new_page().insert_text((40, 40), "frontierphysics FrontierPhysicsX good papers")
+                doc.save(path)
+            hits = scan(path)
+        self.assertEqual({(p, t) for p, t, _ in hits}, {(1, "FrontierPhysics"), (1, "XGBOD")})
+
+    def test_identity_keys_ignore_the_host(self):
+        from build_identity_index import candidate_identifiers, identifiers
+
+        for url in ("https://patents.google.com/patent/CN116455723A/en",
+                    "https://eureka.patsnap.com/patent/CN116455723B",
+                    "https://eureka.patsnap.com/patent-CN116455723B",
+                    "https://www.surechembl.org/api/patent/get_patent/CN-116455723-B"):
+            self.assertIn("patent:CN116455723", candidate_identifiers(url))
+        self.assertIn(("patent", "patent:CN116455723"), identifiers("| Patent | CN116455723A |"))
+        self.assertIn("arxiv:2611.28488", candidate_identifiers("https://arxiv.org/html/2611.28488"))
+
     def test_pdf_line_end_hyphens_in_isolated_mode(self):
         import fitz
 

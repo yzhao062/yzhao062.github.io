@@ -1,0 +1,132 @@
+{
+ "run_date": "2026-12-21",
+ "scope": "full_search_auditing_weighted_high_value_only",
+ "summary": {
+  "verdicts": 467,
+  "refute_results": 46,
+  "duplicates_identity": 3,
+  "duplicates_title": 1,
+  "status": {
+   "kept": 178,
+   "citation-handoff": 82,
+   "long_tail": 56,
+   "notes-only": 48,
+   "already_recorded": 38,
+   "patent_family_on_file": 21,
+   "duplicate": 12,
+   "first_party": 11,
+   "folded_into_existing": 9,
+   "paywall_or_blocked": 9,
+   "dropped": 3
+  },
+  "new_rows": {
+   "L1": 1,
+   "L2": 2,
+   "L3": 109,
+   "L6": 32,
+   "L7": 34
+  },
+  "l4_candidates_held_for_hand_rows": [],
+  "new_rows_auditing_line": {
+   "L3": 12,
+   "L6": 32
+  },
+  "patents_new_rows": 10,
+  "patents_ad_count_add": 8,
+  "patents_ad_by_country": {
+   "CN": 6,
+   "US": 1,
+   "KR": 1
+  },
+  "patents_held_family_unchecked": [],
+  "carryover_patents_family_clear": {},
+  "carryover_patents_by_country": {},
+  "refute_outcomes": {
+   "reclassified": 24,
+   "upheld": 21,
+   "unverifiable": 1
+  },
+  "unverified_queue_docs": 13,
+  "units_complete": 34,
+  "status_basis": "the 467 records that have a verdict; labels as in candidates.jsonl",
+  "second_check": {
+   "codex_units": 8,
+   "grok_units": 1,
+   "records_challenged": 135,
+   "verdicts": {
+    "upheld": 85,
+    "relabel": 46,
+    "relabel_applied": 36,
+    "unverifiable": 3,
+    "refuted": 1
+   },
+   "patent_rows_with_claims_read": 137,
+   "blocked_documents_searched": 12
+  }
+ },
+ "net_change": {
+  "L1": 1,
+  "L2": 2,
+  "L3": 108,
+  "L6": 32,
+  "L7": 34
+ },
+ "coordinator_adjustments": [
+  "Ledger 3 row 1134 moved to Ledger 7 row S388 (AMP-OD, accepted at KDD 2027)",
+  "Seven patents that the 2026-11-17 integration set aside by mistake entered as Ledger 3 rows and joined the count",
+  "Artificial Analysis pages folded into Ledger 3 row 1199",
+  "18 late citers read through the Zenodo API and challenged by two Agy units; 15 became Ledger 6 rows",
+  "Ledger 3 rows 1408 and 1414 removed (a code deposit of the article in S131, and a registry copy of the TrustLLM team's page)",
+  "Ledger 7 row S402 replaced by Ledger 3 row 1423 (the author's dissertation, which was read, instead of the conference paper, which was not)"
+ ],
+ "patent_count": {
+  "before": 251,
+  "after": 259,
+  "by_country": {
+   "China": 193,
+   "US": 47,
+   "Korea": 6,
+   "WIPO": 5,
+   "EPO": 4,
+   "Germany": 1,
+   "Japan": 1,
+   "Slovakia": 1,
+   "Turkiye": 1
+  },
+  "claim_level": {
+   "before": 27,
+   "after": 51,
+   "recount_ledger_3_rows": {
+    "917": [1],
+    "923": [1, 7, 8],
+    "926": [1, 4, 8],
+    "929": [5],
+    "930": [1, 5],
+    "940": [1],
+    "941": [1, 9],
+    "942": [1, 9],
+    "943": [1, 4, 10],
+    "945": [1, 6],
+    "971": [1, 5],
+    "973": [2],
+    "977": [1, 8],
+    "983": [3, 9],
+    "986": [1, 4, 5, 10],
+    "989": [1, 2, 7],
+    "990": [1, 6],
+    "991": [1, 5],
+    "993": [1, 3, 8],
+    "994": [5],
+    "995": [1, 8, 10],
+    "1062": [6],
+    "1360": [7],
+    "1362": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+   },
+   "names_only_lunar_not_counted": [934, 1011],
+   "claims_not_available": [1194, 1380]
+  }
+ },
+ "claude_searches": 657,
+ "agy_queries": 6828,
+ "documents_after_dedup": 815
+}

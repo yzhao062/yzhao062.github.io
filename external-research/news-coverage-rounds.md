@@ -29,6 +29,109 @@ Moved verbatim from `news-coverage-audit.md` on 2026-10-17, with relative links 
 Scanned 169 files. 56 had keyword matches. Every decision is in [verification.tsv](news-search-2026-12-21-government/verification.tsv), and every link tried is in [documents-scanned.tsv](news-search-2026-12-21-government/documents-scanned.tsv). Fifty-three links were skipped, including all 11 AFIT documents (HTTP 403), the DTIC links and Congress.gov, so those sources are unchecked rather than negative.
 
 Propagated to site: G4 (Chimbuko) and Ledger 3 rows 1424 (Welch) and 81 (Kimball) to the PyOD card; G15 (Argonne tutorial) to the TrustLLM card.
+## 2026-12-21 Full Search on the New Auditing Query Plan
+
+Method and counts are in the [run archive](news-search-2026-12-21/README.md), and the plan is in its [PLAN.md](news-search-2026-12-21/PLAN.md). This entry records the decisions, the corrections, the personal repositories and what reached the site.
+
+### Decisions
+
+- Of nine Ledger 1 and Ledger 1b candidates, one is new. The CVE.org record, an OECD.AI copy of the SDAIA guidelines, the TxGemma product page and the NVIDIA KERMT card were on file under other addresses. Artificial Analysis is a benchmarking company, so its three pages are folded into Ledger 3 row 1199. A German Aerospace Center workshop deck is Ledger 3, because it was not refereed.
+- Of the eight Ledger 2 candidates challenged, two stand. The others are two machine-assisted rewrites, an aggregator page, a press-release rewrite, an article with one passing mention, and a second address of row 90.
+- A coordinator check folded 28 Ledger 3 candidates into rows from the same organization, product or book. Nine more fell below the high-value bar, among them an entry in a training blocklist, a stub marked "not implemented", and a stale translation of a Google Cloud package list whose current English page no longer names PyOD.
+- Two pairs of Zenodo papers by one author each were counted once (Gessler, row A143, and Vuppari, whose earlier version has no row). A five-page format specification by Bin Afif ([Zenodo 24719801](https://zenodo.org/records/24719801)) reflects the conditions of Auditable Claims, but it is one author's draft and not a paper, so it has no row.
+- Two papers by authors of the cited TDC paper were set aside as first-party. One of them cites TDC-2 instead of the lab paper.
+- The Asset's copy of the PI's Project Syndicate commentary joins the republications in Ledger 4 row 103. Table.Briefings printed "Regulation: Why AI models need independent audits" by the same two authors on December 6. The site refuses scripts. A search extract of its opening closely paraphrases the end of the Project Syndicate text, so it may be an edited version, and it has no row.
+- GRAD (row A128) names AEGIS without a reference entry. The identification rests on the authors' public code, which names arXiv:2603.12621.
+
+### Corrections
+
+- **Seven November 17 patents were missing from the record.** The integration step merged a patent into an existing family whenever its verifier's note contained the number of a patent on file, even where the note said the two were different inventions. The seven are CN115392355A, CN114399407B, CN115993498A, CN119628855A, CN121619158A, CN121690706A and US20260219980A1. December 13 then skipped the last one, because the archive listed it as recorded. A check of all 50 family merges of the two rounds found no other case.
+- `build_identity_index.py` keyed patents only on Google Patents addresses and missed `arxiv.org/html` links, so patents on file came back as new from Patsnap and SureChEMBL. It now keys a patent on country and number, whatever the host or kind code, and reads both address forms of Patsnap.
+- `pdf_term_scan.py` held paper titles but not their short names, so it reported no match on the Anthropic system card that names FrontierPhysics. It now holds the coined name before a title's colon.
+- Ledger 3 row 1165 now records version -02 of the IETF draft, and row 781 the Zenodo deposit of its manuscript. Row 1134 moved to Ledger 7 as S388.
+- **Claim-level patents move from 27 to 51.** The November 17 patents had waited for a claims-text recount. One Codex unit checked the 139 patent rows added since then and read the numbered claims of 137, because two Korean grants have none on SureChEMBL. A separate text match agreed on 25 of its 26 finds, and the unit's reading settled the two differences. Twenty finds were flagged in November; the other two November rows are 977 (claims 1 and 8) and 994 (claim 5), which spell out ECOD's full name in translation. The manifest lists every row with its claim numbers. Two of the 26 name only LUNAR, which is by Goodge et al. and not a lab work, so 24 count.
+- LUNAR was listed among the lab's tools on the site from September 22. No patent or other row rests on it alone, so the counts stand. The name is gone from `opensource.html` and `llms.txt`, and Ledger 3 row 265 now names COPOD, which its quotation also tests.
+- Ledger 5 row 77 pointed to a dead address of the CCC blog and now uses the one in the CV.
+
+### Second Check of the New Rows
+
+The commit review found four faulty rows among those with a single verifier, so Codex challenged the rest. Of 135 records, 85 held, 1 was removed, 3 could not be confirmed, and 46 came back with a suggested correction. Thirty-six of those were applied, 21 of them in a ledger row and 15 in the archive alone. The other ten were declined: eight asked for another title, version or author entry of the same work or document, one named the paper behind a tool, and one retyped a book verified through its companion code, which earlier rounds file as a book.
+
+- Removed: row 1414, a registry copy of the TrustLLM team's own page. The review also folded row 1408, a code deposit, into the row of its article (S131).
+- Replaced: S402. Its quotation came from the author's dissertation and the conference paper could not be opened, so the dissertation is now Ledger 3 row 1423.
+- Wrong work: S390 runs ECOD and cites COPOD only as related work, row 1397 cites MetaOD, and S387 runs PyOD and not HPOD.
+- Wrong label: six rows quote a document and not code, so they are now Documentation, among them the UK AISI registry entry for CHI-Bench. Row 1420 was read in abstract only.
+- Unconfirmed: the Korean patent has no second open source. The other two unconfirmed records are row 1420 and the paper behind S402.
+- The other corrections are titles, dates and quotations.
+
+### Process Notes
+
+- All 131 rows of the generated query plan ran: 127 returned results and four returned none. The ServiceNow article that the December 13 round missed came back for three of them.
+- Zenodo refused the Agy verifiers' page requests, so eight papers were first marked as blocked. Its public API served all eight, and six of them are now Ledger 6 rows.
+- OpenAlex lists 58 citers of Auditable Agents and Semantic Scholar 25. The free OpenAlex quota ran out early in the run, so the last citation agent finished after the reset, with ten papers no other lane had found.
+- GitHub code search, tried by one agent, found 13 organization files, 33 personal repositories and one paper, none of them on file. Ten of the 12 new auditing-line rows in Ledger 3 come from it. The agent judged that web search would miss nearly all of them, but ran no web queries to test that. The route is not part of the skill yet.
+- Seven patents were read again at a second host, and SureChEMBL's family search listed every member of each. That search works by family number (`query=fam:<number>`) and covers US, EP, WO, JP and CN publications only.
+- Registry harvest: 17 domains from this round's Ledger 1, 2 and 3 rows were added to `skills/news-search/references/domain-registry.md`.
+- D10 was not run. `external-research/PROMPT-2026-12-21.md` replaces the December 13 prompt and is waiting for a manual run in external tools.
+- The citation audit generated on December 13 is not committed yet, so the audit's citation section still summarizes October 21.
+
+### Held Items
+
+- A Grok unit looked for open copies of the documents in the next item, except the jiqizhixin.com page (a workshop call for papers), and also of the preprint in Ledger 3 row 1420 and the Table.Briefings op-ed. It found no open full text for any of them. A search extract of the Crypto Briefing page names FrontierPhysics as an addition to the Artificial Analysis index. The SSRN paper is "When Agents Call Agents" by Lavkesh Dwivedi, and like the CARS, ICOCO and ICT Express papers it is known to cite the work from reference data alone.
+- Blocked bodies: the IEEE CARS 2026 paper that lists AEGIS as reference 13 (DOI 10.1109/CARS70730.2026.11826792), the ICT Express survey (DOI 10.1016/j.icte.2026.10.014), an SSRN paper that OpenAlex lists as citing Implicit Execution Tracing (DOI 10.2139/ssrn.7234438), an IEEE ICOCO paper that cites Topology Matters (DOI 10.1109/ICOCO71370.2026.11792850), two OpenReview submissions, a HAL thesis (tel-03681871), and pages at debono.co.jp, iogreview.skkmigas.go.id, cryptobriefing.com and jiqizhixin.com.
+- Not opened: a sibling of the ServiceNow article (`workflow/ethics/state-agentic-security.html`), because the site refuses scripts. Yue supplied Microsoft's *New Future of Work 2026* report; a text scan of its 73 pages found no lab work.
+- Government and company reports: a further 78 PDFs and two GAO web versions were scanned on 2026-12-21, by paper title, identifier and tool name in the text and by address in the embedded links, among them 40 Congressional Research Service reports from 2025 and 2026. One names a lab work: the University of Sydney AI Centre's submission 165 to an Australian Senate committee cites TrustLLM in its body. It is not filed yet. The round of 2026-10-14 had found it and could not open it, and the round of 2026-10-21 then dropped it as already recorded. GAO, Defense Department, Transportation and NOAA document hosts refuse scripts, so a browser session will download from them ([list](news-search-2026-12-21/CUA-HANDOFF.md)), and the DTIC public search is offline.
+- Award links checked on 2026-12-21 and left as they are: the INFORMS Design Science Award page opens but does not name Yue Zhao or PyOD yet, and the Meta AI4AI announcement returned HTTP 400 to a script. The links for the USC CCSL, SFF and USC IETC awards open general pages.
+- One lab paper is missing from `data/publications.json`: arXiv:2605.09502. Whether to add it is open.
+- Three December preprints joined the site after the lanes had started. The lanes searched arXiv:2612.27320 as a related-line work, but not arXiv:2612.29977 or arXiv:2612.25262. All three are in the D10 prompt.
+
+### Personal Repositories on the Auditing Line
+
+Under the rule in `skills/news-search/SKILL.md`, these 46 public repositories outside the lab have no row and no count.
+
+**Runs, ports or configures a lab tool**
+
+| Repository | File | Commit | Lab Work | Use |
+|---|---|---|---|---|
+| askalf/redstamp | `arena/adapters/aegis.mjs` | `330f218a31c3` | AEGIS | Runs Aegis in its CI benchmark and publishes the scores; the repository already has Ledger 3 row 885 |
+| stafordtituss/amep | `interop/auditable-claims/README.md` | `2d2f391f6dae` | Auditable Claims about AI Agents | Encodes the paper's worked case as executable packets and reaches the same five verdicts |
+| onpremialabs/opaas | `README.md` | `b066d829f723` | Auditable Agents | Implements the paper's five dimensions and their metrics in an audit suite; the repository already has Ledger 3 rows 896 and 902 |
+| brianlzhou/benchmark-almanac | `scripts/leaderboards/fortis.ts` | `616d17cfe6a8` | FORTIS | Builds a leaderboard page from the FORTIS tables |
+| Hermit127/GRAD | `code/project/code/repro/fidelity_fix_20260916/aegis_fixed.py` | `98b6ecf3e1f3` | Aegis | Ports the Aegis classifier for the GRAD benchmark (Ledger 6 row A128) |
+| MuminjonGuru/Project-Sonic | `src/agentsec_evidence/exports/sarif.py` | `15b2b2d15986` | agent-audit | Accepts agent-audit output in its evidence exporter |
+| 2314611942/dsh-pentester-hardened | `skills/ai-agent-static-audit.skill/SKILL.md` | `625479ac3973` | agent-audit | Configures `agent-audit scan` in an agent skill |
+
+**Compares or adapts**
+
+| Repository | File | Commit | Lab Work | Use |
+|---|---|---|---|---|
+| Rethymus/Aionis | `state/backlog.md` | `a83ec3415a72` | CatchBench | Maps CatchBench's information states to its own |
+| Dawe583/nomo | `docs/COMPETITIVE-WEDGE.md` | `ab6e6faacc97` | auditable; AEGIS | Compares itself with auditable and Aegis |
+| th00masml/record-linkage-commercial | `pull request 2` | `9c611e122beb` | What LLM Agents See and What Users Say | Adapts the paper's act, look and ask grid |
+| Ad1th/TOCTOU | `FINAL_PREIMPLEMENTATION_AUDIT.md` | `1deae93a6280` | agent-audit | Compares its scope with Agent Audit |
+| s1300105/auth_gap | `AUTHGAP_BRIEF_v3.md` | `43572182c813` | agent-audit | Compares its analysis with Agent Audit |
+| dogrucanemek-alt/conarium | `docs/PRIOR-ART.md` | `6e6c8e25abf3` | Auditable Agents | Compares itself with Auditable Agents in its prior-art page |
+| Blockchain-Oracle/phoenix-audit | `research/google-cloud-rapid-agent/brainstorm/26-oss-monitoring-landscape.md` | `7cfc81d80624` | agent-audit | Compares itself with agent-audit |
+| code-with-kishan/Prompt_shield | `docs/research-post-cross-domain-techniques.md` | `9119038cfd56` | agent-audit | Compares its taint tracker with agent-audit |
+| sebastianfoerste/legal-function-operating-system | `supervised-agent/docs/competitive-research-2026-06-30.md` | `f67720d65477` | Aegis | Compares its design with Aegis |
+| jeremylongshore/claude-code-slack-channel | `000-docs/research-admin-commands-2026-05-17.md` | `6365c957ad58` | Aegis | Compares its policy check with Aegis |
+| atharvgaur1845/actionproof-v2 | `docs/stage2/RELATED_WORK.md` | `96b852a45165` | Aegis | Places Aegis in its related-work matrix |
+| crazy-coder-neel/code_kavach | `more_info.md` | `335e987498a4` | Aegis | Compares its hook with Aegis across ten lines |
+| SJeffZhang/Safebank | `PRD.md` | `3b44e0e65af8` | Aegis | Compares itself with Aegis from the abstract |
+| malikarpit/k-argus | `specs/core-problems/09_Problem_9_Cross_Problem_Global_Security_Semantics.md` | `638fb0ecfe7f` | Auditable Agents | Maps the five dimensions to its own invariants |
+| kshafeekm/handoff-witness | `paper/main.tex` | `ab73485a1272` | Auditable Agents | Compares with Auditable Agents in an undeposited manuscript |
+| Rudransh-1508/ai-agent-research-run | `c39-accountability-memory/paper/sections/07-related.tex` | `4d351b983ec7` | Implicit Execution Tracing | Contrasts with the paper in an undeposited manuscript |
+| standardgalactic/admissibility-lab | `cost_of_future_admissibility.tex` | `fb6ef05baa67` | Auditable Claims about AI Agents | Compares its theorem with the paper |
+
+**Cites it in notes, a survey or related work:** jvastola/nanogpt (`PRIOR_ART.md`, `6cc522d7ebcb`, agentpile); caiotheodoro/lacuna (`issue 12`, Auditable Agents); gfrmin/agent-court (`issue 39`, Auditable Claims about AI Agents), which already has Ledger 3 row 1164; alexandrapaiz/Ursa (`pull request 319`, `4229da18495a`, Auditable Claims about AI Agents); anizmo/fencing-token (`README.md`, `79b3a7a58dd8`, Auditable Agents; Auditability Card); NTLx/agentic-work-atlas (`wiki/research/20260907--agent-effect-settlement-post-state--research.md`, `3ff7911b1a08`, Auditable Agents; Aegis); kacper38/agent-change-control (`docs/PLAN-2026-12-rev-4.md`, `c16ccd0139fc`, Auditable Claims about AI Agents); josericardo-fo/iac-agent-eval-harness (`docs/design/pesquisa-direcoes-2026-12.md`, `6e786ba40775`, FORTIS); tinxai/hot_terminal (`README.md`, `c7871bf11f1f`, auditable); david-a-wheeler/compart (`research/bin/survey-references.txt`, `9dad9d580ccb`, agent-audit); ririnto/workgraph (`docs/research.md`, `5fc73dc1746b`, GRADE); oyinkanchekwas/ai-assurance-workbench (`docs/related-work.md`, `02cdd6ebbfe0`, Auditable Claims about AI Agents); grnbtqdbyx-create/contextforge (`docs/research/adjacent-tools.md`, `552026c4a8df`, agent-audit); qte77/ai-agents-research (`docs/sdlc-lcm/agent-code-analysis-landscape.md`, `69c09172b719`, agent-audit); Ritesh-Root/agent-self-report-survey (`research_notes/rq2_verification_and_guards.md`, `1b34f82ba7c3`, Aegis); niyama-admin/learning-lab (`agents/connectivity/arxiv-evidence.md`, `59ce957e0687`, Auditable Agents); onpremialabs/onprem-agent-factory (`docs/specs/SPEC-049-paper-type-position.md`, `039373f587ff`, Auditable Agents); BichengWang/ai-decision-system (`docs/paper/paper.tex`, `c480e5dfe222`, Auditable Claims about AI Agents); AryanM65/Multi-Agent-LLM-System (`paper/main.tex`, `56b00cb401a9`, CatchBench); drews31415/CodexBench (`docs/research/LITERATURE_REVIEW.md`, `25ac06ca8761`, GRADE); Hamish-MarshallDawson/Poseidon (`research/hamish+aiden/aiden-research/browser-wave/br-multiagent.md`, `8bcf04ca64ff`, WeClawArena); jinngimk-lang/agentci (`.company/research/external/agent-sandbox-landscape-2026-08-11.md`, `a80b6f9da4ed`, WeClawArena).
+
+### Propagated to the Site
+
+- Patent figure 251 to 259 with the new country split, and claim-level 27 to 51: `opensource.html`, `files/bio.txt`, `index.html` (prerendered) and `llms.txt`.
+- The Anthropic system card joins the Selected Research Visibility card of `opensource.html` and the foundation-model line of `llms.txt`, described as one mention inside a third-party index of a benchmark Yue Zhao co-authored.
+- Artificial Analysis has its own row in the same card, because it runs FrontierPhysics itself and gives it 10% of its Intelligence Index v5.1. The evidence stays in Ledger 3 row 1199. Added at Yue's request.
+- The IEEE Access article that builds on GRADE joins the Agent Auditability card of `opensource.html` and the auditing line of `llms.txt`.
+- Held back: the other new Ledger 6 papers, the Hamilton Health Sciences MetaOD service and the UK AISI listing of CHI-Bench. No card headline depends on them.
 
 ## 2026-12-21 Targeted Media Check
 

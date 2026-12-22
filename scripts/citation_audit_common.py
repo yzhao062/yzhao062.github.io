@@ -47,8 +47,9 @@ EXCLUDE_TITLES_CONTAINING = [
 SOURCE_DISPLAY: dict[str, str] = {
     "openalex": "OpenAlex",
     "dimensions": "Dimensions",
+    "semanticscholar": "Semantic Scholar",
 }
-SOURCE_ORDER: list[str] = ["openalex", "dimensions"]
+SOURCE_ORDER: list[str] = ["openalex", "dimensions", "semanticscholar"]
 
 
 def _source_sort_key(token: str) -> tuple[int, str]:

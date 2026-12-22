@@ -110,7 +110,7 @@ coverage from a new URL. The check is local and cheap, so it runs first, over ev
 With no `--audit`, the index reads the audit, the citation-affiliation audit and the round notes; every run archive's `candidates.jsonl` is always added.
 
 **Match on document identity, not on URL string.** The script extracts every identifier a recorded
-document carries: normalized URL, arXiv ID, DOI, language-stripped Google Patents number, OSTI
+document carries: normalized URL, arXiv ID, DOI, patent number (without its kind code), OSTI
 accession, ISBN, YouTube video ID, and podcast episode. One round lost to the same defect five times
 in a day because the index held URL strings only; the write-up in `references/fan-out-reliability.md`
 Failure 14 names all five.
@@ -143,7 +143,8 @@ coverage.
 items recorded as paywalled or blocked yielded to a free, legitimate alternate route. Before setting
 `status: paywall_or_blocked`, try the identifier-based API (`api.crossref.org/works/<doi>` returns the
 publisher's full deposited reference list, which answers "does this paper cite X" through a 403 on the
-paper), the companion code repository for a book, `api.stackexchange.com` for a forum thread, and a real
+paper), `zenodo.org/api/records/<id>` for a Zenodo page that refuses scripts, the companion code
+repository for a book, `api.stackexchange.com` for a forum thread, and a real
 browser User-Agent for a 403 that is bot detection rather than a paywall. Record which routes were tried.
 Never bypass access control: no credential sharing, no cookie injection, no paywall-removal mirrors. A
 `still_blocked` that names four failed routes is a usable finding; a bare "blocked" is not.
@@ -358,7 +359,7 @@ See `references/search-queries.md` § Dimension 7 Education/Ecosystem for querie
 ### Strategy
 
 1. **Identify candidate PDFs** — search for government/think tank reports on topics your work addresses (AI agent security, anomaly detection, LLM trustworthiness, AI auditing). Collect the PDF URLs.
-2. **Fetch and search inside each PDF** — download or fetch the PDF, extract text (via PyMuPDF, pdftotext, or the WebFetch tool), and search for: tool names (PyOD, TrustLLM, Aegis, agent-audit, etc.), paper titles, author names ("Yue Zhao", "Zhao et al."), arXiv IDs, and repo URLs.
+2. **Fetch and search inside each PDF** — download the PDFs into one folder, write its `log.tsv`, and run the intake command in "Last Output: Browser Download Handoff" below. It searches the text and the addresses behind link text for every tool name, paper title, arXiv ID, DOI, OpenReview ID, and repository. Do not search by author name: the author position varies, so most citations of a lab paper never print "Zhao". When a host refuses the script, add the address to the round's `download-queue.tsv` and move on. GAO, NSA, `media.defense.gov`, the Transportation and NOAA repositories, McKinsey, BCG, and PwC refused scripts on 2026-12-21. Congressional Research Service reports are open to scripts through the catalogue at `https://www.everycrsreport.com/reports.csv`.
 3. **Verify and classify** — if found, note the exact page, footnote number, and surrounding context.
 
 ### High-priority PDF sources to search
@@ -416,7 +417,7 @@ These companies publish system cards and safety evaluations as PDFs or long-form
 
 ### Why web search misses these
 
-Government PDFs are hosted as static files (e.g., `.senate.gov/wp-content/uploads/...pdf`). Web search engines index the hosting page but not the text inside the PDF. A search for `site:senate.gov TrustLLM` returns nothing because the word "TrustLLM" only appears inside the PDF, not on any HTML page. The only way to find these is to identify candidate documents by topic, then search inside the PDFs directly.
+Government PDFs are hosted as static files (e.g., `.senate.gov/wp-content/uploads/...pdf`), and the search tools available to scripts rarely reach the text inside them. Google in a browser does better. On 2026-12-21 the first results page for ten arXiv IDs held six government or European Commission documents that cite a lab work, among them a NIST special publication; five were already on file and the sixth, on `gear.doe.gov`, was a new lead. Use both routes: collect candidate documents by topic and search inside them, and send the identifier queries to the browser session (see "Last Output: Browser Download Handoff").
 
 ---
 
@@ -473,7 +474,7 @@ Non-FM-co careers pages (Wells Fargo, Capital One, JPMC, Pfizer, Goldman, etc.) 
 
 `news-coverage-audit.md` holds evidence, not process. Keep it to these sections, in this order:
 
-1. **Summary Statistics**: rows and counted items per ledger, each with its counting basis, plus the patent line. No combined total, because the ledgers measure different things and overlap. The patent line counts distinct inventions. Before a new patent row counts, intersect its Google Patents "Also Published As" and priority lists with the numbers already on file; merge a family member into the older row. On 2026-10-17 two of 13 new patent rows were family members of existing rows, and an earlier round had counted a US continuation twice.
+1. **Summary Statistics**: rows and counted items per ledger, each with its counting basis, plus the patent line. No combined total, because the ledgers measure different things and overlap. The patent line counts distinct inventions. Before a new patent row counts, intersect its Google Patents "Also Published As" and priority lists with the numbers already on file; merge a family member into the older row. Only a number in the verdict's `family` field makes two patents one family. A number in the notes may name a different invention, and reading the notes as family lists dropped seven patents on 2026-11-17. On 2026-10-17 two of 13 new patent rows were family members of existing rows, and an earlier round had counted a US continuation twice.
 2. **Run History**: one table row per round (method, net new by ledger, headline result).
 3. **Coverage ledgers**, each ending in a count line computed from its own table:
    - **Ledger 1, Government/Policy citations** (Tier 0) and **Ledger 1b, Government technical reports**
@@ -522,22 +523,46 @@ Run this step after the audit file is written, never before, so that only verifi
 
 The reverse direction also holds: when a public claim on the site cannot be traced to a row in the audit, treat that as a defect in the site, not as evidence the audit is incomplete.
 
+### Last Output: Browser Download Handoff
+
+Many agency, consulting, and publisher sites refuse scripts and open normally in a browser. Every full audit, quick check, and PDF deep search therefore ends with a download list that a separate browser session (a computer-use agent, or CUA) works through. Without the list a refused document is lost: a University of Sydney submission to the Australian Senate that cites TrustLLM was found and refused on 2026-10-14, then dropped on 2026-10-21 as already recorded.
+
+Run these commands from the repository root. The run folder is `external-research/news-search-<date>/`.
+
+1. **During the round**, add each public document that refused a script to `download-queue.tsv` in the run folder (tab-separated, header `url` and `why`), and create the file even when it holds only the header. Candidates with `status: paywall_or_blocked` join the list on their own. Queue reports, papers, theses, and news articles; leave out aggregator pages and mirrors.
+2. **After the site handoff**, write the list and give the user its path as the last line of the final report:
+
+   ```
+   python skills/news-search/scripts/cua_handoff.py make external-research/news-search-<date>
+   ```
+
+   Do not rerun `make` once a browser session has the list, because `log.tsv` refers to its item numbers. The resulting `CUA-HANDOFF.md` stands alone, so the browser session needs no other context. It holds the rules, the log format, the Google queries (including one per ten arXiv IDs, so new papers join without an edit), the downloads, and the site searches. The fixed parts live in `references/cua-handoff.md`. Commit the file with the run folder.
+3. **When the browser session has finished**, scan what it saved:
+
+   ```
+   python -I skills/news-search/scripts/cua_handoff.py intake external-research/news-search-<date> ~/Downloads/news-search-<date>
+   ```
+
+   The command prints each hit with its page and context, and names every item without a log line, file without an address, and file without readable text. It records all documents in `documents-scanned.tsv`. Treat a hit as a candidate: open the document, apply the citation verification rule and the author-overlap check, and file it as a separate batch with its own Run History row. Short names such as BOND also match ordinary words.
+4. **The next round** carries over every address that was neither saved nor skipped. A script that fetched documents itself uses the same intake, with the `item` column of `log.tsv` left empty, so later rounds can see what was already read.
+
 ---
 
 ## Run Modes
 
 | Mode | When | Dimensions to run |
 |------|------|-------------------|
-| **Full audit** | Once per semester, before portfolio updates | All 9 news-coverage dimensions (D1-D8 + D10) plus a freshness-gated hook into the standalone [[citation-audit]] skill (see "Cross-skill: citation-audit integration" below) |
+| **Full audit** | Once per semester, before portfolio updates | All 9 news-coverage dimensions (D1-D8 + D10) plus a freshness-gated hook into the standalone [[citation-audit]] skill (see "Cross-skill: citation-audit integration" below). Ends with the browser download handoff |
 | **Targeted** | After a specific paper acceptance or tool release | Dims 1, 3, 4, 5 scoped to that item, plus D8 when policy or PDF evidence is plausible |
 | **Quick check** | Before grant submissions | Dims 1, 6, 8, 10 (citations, impact, government PDFs, external deep research) |
 | **Topic monitor** | When a trending topic connects to your work | Dim 4 only, focused on that topic |
 | **Ecosystem check** | Before broader-impact statements | Dim 7 (education, code ecosystem, global) |
 | **PDF deep search** | Before tenure materials or when a specific gov report is suspected | Dim 8 only, with candidate PDF list |
+| **Download intake** | When the browser session has filled the save folder | No search: step 3 of "Last Output: Browser Download Handoff" |
 | **Affiliation audit** | Before tenure / promotion, after major citation milestones | Invoke the standalone `/citation-audit` skill (was D9 here before; split out as its own skill at `skills/citation-audit/SKILL.md`) |
 | **External deep research** | After automated audit, as a complement pass | Dim 10 (external LLM deep research) |
 
-**Every mode above also runs the Standing Lane** (Auditable AI and agent auditability), on top of the dimensions listed for that mode. The Dimensions column says what varies by mode; the Standing Lane does not vary. See "Standing Lane: Auditable AI and Agent Auditability" above for the artifact table, the concept vocabulary, and the watch items.
+**Every mode above except the download intake also runs the Standing Lane** (Auditable AI and agent auditability), on top of the dimensions listed for that mode. The Dimensions column says what varies by mode; the Standing Lane does not vary. See "Standing Lane: Auditable AI and Agent Auditability" above for the artifact table, the concept vocabulary, and the watch items.
 
 ---
 

@@ -1,17 +1,17 @@
 # Citation Affiliation Audit
 
-*Generated 2026-10-21 via OpenAlex + Dimensions over 129 non-survey papers in `data/publications.json`.*
+*Generated 2026-12-13 via OpenAlex + Dimensions over 143 non-survey papers in `data/publications.json`.*
 
-Each row is a citing paper with at least one author at a notable organization. It means researchers at that organization cited the work, not that the organization endorses it. Self-citations and co-author citations are excluded. Both sources undercount computer-science citations, so treat every figure as a lower bound.
+Each row is a citing paper with at least one author at a notable organization. It means researchers at that organization cited the work, not that the organization endorses it. Self-citations and co-author citations are excluded. Every source undercounts computer-science citations, so treat every figure as a lower bound.
 
 | Source | Papers with citations | Unique citing papers | Run status |
 |---|---:|---:|---|
-| OpenAlex | 54 / 129 | 1,914 | complete |
-| Dimensions | 45 / 129 | 1,501 | complete |
+| OpenAlex | 54 / 143 | 1,914 | carried over from the 2026-10-21 run; the daily credit budget was exhausted on 2026-12-13 |
+| Dimensions | 52 / 143 | 1,674 | complete |
 
 ## Tier 0: Government, National Labs, Space Agencies, Central Banks, Defense, Research Institutes, Foundation Model Companies
 
-**31 rows: 26 citing papers, 16 organizations.**
+**32 rows: 27 citing papers, 16 organizations.**
 
 | Category | Organization | Country | Work Cited | Citing Paper | Year | Source |
 |---|---|---|---|---|---|---|
@@ -31,6 +31,7 @@ Each row is a citing paper with at least one author at a notable organization. I
 | National Lab | Brookhaven National Laboratory | United States | PyOD | Pilot-Edge: Distributed Resource Management Along the Edge-to-Cloud Continuum | 2021 | openalex |
 | National Lab | Los Alamos National Laboratory | United States | Therapeutics Data Commons: Machine… | Linear graphlet models for accurate and interpretable cheminformatics | 2024 | openalex |
 | National Lab | Oak Ridge National Laboratory | United States | TrustLLM | SciTrust: Evaluating the Trustworthiness of Large Language Models for Science | 2024 | openalex |
+| National Lab | Sandia National Laboratories | United States | ADBench | Time-dependent density estimation using binary classifiers | 2027 | dimensions |
 | National Lab | Sandia National Laboratories | United States | COPOD | Performance analysis and data reduction for exascale scientific workflows | 2025 | dimensions |
 | National Lab | Sandia National Laboratories | United States | LSCP | Ensemble Grammar Induction For Detecting Anomalies in Time Series | 2020 | openalex |
 | Research Institute | Fraunhofer | Germany | Artificial Intelligence Foundation for… | Human-supervised Agentic AI for Hypothesis Generation and Experimental Assistance in Drug… | 2026 | openalex+dimensions |
@@ -49,7 +50,7 @@ Each row is a citing paper with at least one author at a notable organization. I
 
 ## Tier 1: Big Tech, Finance, Pharma, Healthcare, Industrial, Telecom
 
-**132 rows: 109 citing papers, 29 organizations.**
+**135 rows: 112 citing papers, 30 organizations.**
 
 | Category | Organization | Country | Work Cited | Citing Paper | Year | Source |
 |---|---|---|---|---|---|---|
@@ -160,8 +161,10 @@ Each row is a citing paper with at least one author at a notable organization. I
 | Industrial | Siemens | China | ADBench | PARs: Predicate-based Association Rules for Efficient and Accurate Anomaly Explanation | 2024 | openalex |
 | Pharma | AstraZeneca | United States | Therapeutics Data Commons: Machine… | Practical Use of Advanced AI Frameworks on Real-Life Scientific Problems: Three Case… | 2026 | openalex+dimensions |
 | Pharma | AstraZeneca | United Kingdom | Artificial Intelligence Foundation for… | Chemogenomic maps reveal a PRDX1-dependent iron–damage axis in the DNA damage response | 2026 | openalex+dimensions |
-| Pharma | AstraZeneca | United Kingdom, Sweden | DrugAgent | From Benchmark to Bench: Can Agents Survive Real-World Drug Discovery? | 2026 | dimensions |
+| Pharma | AstraZeneca | Sweden, United Kingdom | DrugAgent | From Benchmark to Bench: Can Agents Survive Real-World Drug Discovery? | 2026 | dimensions |
 | Pharma | AstraZeneca | Sweden, United Kingdom | DrugAgent | Democratising real-world drug discovery through agentic AI | 2026 | dimensions |
+| Pharma | AstraZeneca | Sweden | Artificial Intelligence Foundation for… | Generative models in industrial drug discovery: perspectives from REINVENT | 2026 | dimensions |
+| Pharma | AstraZeneca | United Kingdom | Artificial Intelligence Foundation for… | Improving molecular property prediction with score-based diffusion models | 2026 | dimensions |
 | Pharma | AstraZeneca | Sweden | Therapeutics Data Commons: Machine… | Machine Learning for Toxicity Prediction Using Chemical Structures: Pillars for Success… | 2025 | openalex+dimensions |
 | Pharma | AstraZeneca | Sweden, United Kingdom | Therapeutics Data Commons: Machine… | Enhancing uncertainty quantification in drug discovery with censored regression labels | 2025 | openalex |
 | Pharma | AstraZeneca | Sweden | Therapeutics Data Commons: Machine… | Human-in-the-loop active learning for goal-oriented molecule generation | 2024 | openalex+dimensions |
@@ -179,6 +182,7 @@ Each row is a citing paper with at least one author at a notable organization. I
 | Pharma | Novartis | Switzerland | Therapeutics Data Commons: Machine… | Chemoinformatics and Artificial Intelligence Colloquium: Progress and Challenges to… | 2022 | openalex |
 | Pharma | Pfizer | United States, Germany | Therapeutics Data Commons: Machine… | Machine Learning for Toxicity Prediction Using Chemical Structures: Pillars for Success… | 2025 | openalex+dimensions |
 | Pharma | Pfizer | Germany | Artificial Intelligence Foundation for… | A call for an industry-led initiative to critically assess machine learning for… | 2024 | openalex+dimensions |
+| Pharma | Roche | Switzerland | Therapeutics Data Commons: Machine… | Predicting CYP450 Induction and PXR Activation with Machine Learning Approaches… | 2026 | dimensions |
 | Pharma | Sanofi | France | Therapeutics Data Commons: Machine… | In Silico ADMET: From Current Practices to Novel Profilers | 2026 | openalex+dimensions |
 | Pharma | Sanofi | France, United States, China, Germany | Artificial Intelligence Foundation for… | Deep Batch Active Learning for Drug Discovery | 2024 | openalex+dimensions |
 | Retail | Walmart | United States | PyOD | Anomaly Detection for an E-commerce Pricing System | 2019 | openalex |
@@ -193,9 +197,9 @@ Each row is a citing paper with at least one author at a notable organization. I
 | Fraunhofer | Research Institute | 0 | 4 | 5 |
 | Meta | Foundation Model Co | 0 | 4 | 2 |
 | Brookhaven National Laboratory | National Lab | 0 | 3 | 3 |
+| Sandia National Laboratories | National Lab | 0 | 3 | 3 |
 | Deutsche Bundesbank | Central Bank | 0 | 2 | 2 |
 | NIH | US Government | 0 | 2 | 2 |
-| Sandia National Laboratories | National Lab | 0 | 2 | 2 |
 | Argonne National Laboratory | National Lab | 0 | 1 | 2 |
 | CDC | US Government | 0 | 1 | 1 |
 | European Space Agency | Space Agency | 0 | 1 | 1 |
@@ -208,7 +212,7 @@ Each row is a citing paper with at least one author at a notable organization. I
 | RAND Corporation | Defense/Research | 0 | 1 | 1 |
 | Huawei | Big Tech | 1 | 15 | 11 |
 | IBM | Big Tech | 1 | 15 | 10 |
-| AstraZeneca | Pharma | 1 | 12 | 3 |
+| AstraZeneca | Pharma | 1 | 14 | 3 |
 | Microsoft | Big Tech | 1 | 9 | 7 |
 | Tencent | Big Tech | 1 | 8 | 6 |
 | Alibaba | Big Tech | 1 | 6 | 5 |
@@ -234,6 +238,7 @@ Each row is a citing paper with at least one author at a notable organization. I
 | Eli Lilly | Pharma | 1 | 1 | 1 |
 | Mayo Clinic | Healthcare | 1 | 1 | 1 |
 | NVIDIA | Big Tech | 1 | 1 | 1 |
+| Roche | Pharma | 1 | 1 | 1 |
 | Walmart | Retail | 1 | 1 | 1 |
 
 ## Excluded and Flagged Citations
@@ -300,6 +305,6 @@ Excluded: 14 rows where the PI is a citing author, 24 rows where an author of th
 ## Coverage
 
 - **OpenAlex**: 54 papers with citations, 70 indexed with zero citations, 5 not found: DecAlign: Hierarchical Cross-Modal Alignment for D... (ICLR, 2026); HPOD: Hyperparameter Optimization for Unsupervised... (AutoML, 2024); DCSO: Dynamic Combination of Detector Scores for O... (KDD Workshop, 2018); DOG-DPO: Dynamic Optimization in Geometry for Safe... (EMNLP Findings, 2026); Can Molecular Foundation Models Know What They Don... (arXiv preprint).
-- **Dimensions**: 45 papers with citations, 81 indexed with zero citations, 3 not found: PersonaCUABench: Benchmarking Computer-Use Agents ... (arXiv preprint); HPOD: Hyperparameter Optimization for Unsupervised... (AutoML, 2024); Revisiting Time Series Outlier Detection: Definiti... (NeurIPS, 2021).
+- **Dimensions**: 52 papers with citations, 86 indexed with zero citations, 5 not found: FrontierPro: Benchmarking Computer-Use Agents on C... (AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)); Testing Final-State Sufficiency in Multimodal Grap... (AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)); Auditing Recursive Self-Improvement from Its Own R... (AgenticSE and Trust4RSI-Agent Workshops at AAAI 2027); HPOD: Hyperparameter Optimization for Unsupervised... (AutoML, 2024); Revisiting Time Series Outlier Detection: Definiti... (NeurIPS, 2021).
 
 Rows are deduplicated by (organization, normalized citing title, work cited). Legal entities of one company, a preprint and its journal version, and the two sources' records of one paper therefore count once. Recent preprints are indexed with a lag; re-run each semester.

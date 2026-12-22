@@ -1,0 +1,94 @@
+{
+  "checked": "2026-11-24",
+  "people": [
+    {
+      "name": "Chenxiao Yu",
+      "email": "cyu96374@usc.edu",
+      "photo": "Chenxiao.webp",
+      "paper": "Tracing Moral Foundations in Large Language Models",
+      "venue": "NeurIPS 2026 \u00b7 Main Track",
+      "paper_source": "https://aihemaotai.github.io/",
+      "topics": [
+        "Human-Centered AI \u00b7 NLP",
+        "Interpretable and Controllable Foundation Models",
+        "AI Safety and Robustness"
+      ],
+      "source": "https://aihemaotai.github.io/"
+    },
+    {
+      "name": "Li Li (Shawn Li)",
+      "email": "li.li02@usc.edu",
+      "photo": "lili.jpg",
+      "paper": "Geometry over Density: Few-Shot Cross-Domain OOD Detection",
+      "venue": "NeurIPS 2026 \u00b7 Main Track",
+      "paper_source": "https://lili0415.github.io/",
+      "topics": [
+        "Trustworthy and Robust Multimodal Foundation Models",
+        "Secure and Reliable Large Language Models",
+        "Agentic, Interactive & Structure-Aware AI Systems"
+      ],
+      "source": "https://lili0415.github.io/"
+    },
+    {
+      "name": "Tiankai Yang",
+      "email": "tiankaiy@usc.edu",
+      "photo": "tiankai.webp",
+      "paper": "Cat-DPO: Category-Adaptive Safety Alignment",
+      "venue": "NeurIPS 2026 \u00b7 Main Track",
+      "paper_source": "https://raymondy.github.io/publications/",
+      "topics": [
+        "Post-training Alignment for Trustworthy LLMs",
+        "Robust and Reliable LLM Inference",
+        "Trustworthy LLM Agents and Agentic Systems"
+      ],
+      "source": "https://raymondy.github.io/"
+    },
+    {
+      "name": "Wei Yang",
+      "email": "wyang930@usc.edu",
+      "photo": "wei.webp",
+      "paper": "SynCo: Data Synthesis Co-Training for Self-Evolving LLMs via Multi-Agent Reinforcement Learning",
+      "venue": "NeurIPS 2026 \u00b7 TTCL Workshop",
+      "paper_source": "https://yqin43.github.io/publication/",
+      "presentation_note": "Accepted paper and first authorship verified; personal presentation assignment awaiting confirmation.",
+      "topics": [
+        "Multi-Agent LLM Systems \u00b7 Multi-Agent RL",
+        "Agentic Data Synthesis \u00b7 Self-Evolving LLMs",
+        "Generative & Multimodal Ranking"
+      ],
+      "source": "https://weiyang930.github.io/"
+    },
+    {
+      "name": "Yuehan Qin",
+      "email": "yuehanqi@usc.edu",
+      "photo": "qin.webp",
+      "paper": "Memory Retrieval for Changing Preferences",
+      "venue": "NeurIPS 2026 \u00b7 Main Track",
+      "paper_source": "https://yqin43.github.io/publication/",
+      "topics": [
+        "Trustworthy and reliable AI systems under distribution shift",
+        "Machine learning",
+        "Large language and multimodal models",
+        "Agentic AI"
+      ],
+      "source": "https://yqin43.github.io/"
+    },
+    {
+      "name": "Zixiang Xu",
+      "email": "zixiangx@usc.edu",
+      "photo": "zixiang.webp",
+      "paper": "Natural-Context Redirection in Decision Models",
+      "venue": "NeurIPS 2026 \u00b7 Agenthon Workshop",
+      "paper_source": "https://www.agenthon.net/",
+      "topics": [
+        "Frontier Model Evaluation and Post-Training",
+        "AI, Science, and Society"
+      ],
+      "source": "https://xzx34.github.io/"
+    }
+  ],
+  "emails_source": "https://yzhao062.github.io/lab.html",
+  "zixiang_email_source": "https://xzx34.github.io/",
+  "dates_source": "https://neurips.cc/Conferences/2026/Dates",
+  "attendance_source": "neurips-2026-travel-plan.md"
+}
