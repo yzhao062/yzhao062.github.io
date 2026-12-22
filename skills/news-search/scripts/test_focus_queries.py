@@ -1,4 +1,6 @@
 import json
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -19,6 +21,13 @@ class FocusTests(unittest.TestCase):
                   '"2612.27320"', '"Yue Zhao" "AI agents" "delegation"',
                   '"Yue Zhao" "AI agents" "underwriting"']:
             self.assertIn(q, queries)
+        for focus, start in [
+            ("Authority and Delegation", '"Yue Zhao" "AI agent" "delegation" -site:'),
+            ("Authority and Delegation", '"Yue Zhao" "University of Southern California"'),
+            ("Agent Failures and Audit Trails", '"Yue Zhao" "AI agents" "accountability"'),
+            ("Agent Failures and Audit Trails", '"Yue Zhao" "AI agent" "audit trail"'),
+        ]:
+            self.assertTrue(any(f == focus and q.startswith(start) for f, q in rows), start)
 
     def test_log(self):
         queries = [q for _, q in plan()]
@@ -50,6 +59,22 @@ class FocusTests(unittest.TestCase):
             self.assertTrue({"Insurable Agents", "10.2139/ssrn.7797978", "agent-risk",
                              "2612.27320", "PyOD", "FORTIS", "2605.09163", "auditable.bench"} <= {t for p, t, _ in hits if p == 1})
             self.assertFalse([t for p, t, _ in hits if p == 2])
+
+    def test_pdf_line_end_hyphens_in_isolated_mode(self):
+        import fitz
+
+        script = Path(__file__).with_name("pdf_term_scan.py")
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "hyphens.pdf"
+            with fitz.open() as doc:
+                doc.new_page().insert_text((40, 40), "Audit-\nable Agents\nInsur-\nable Agents\nagent-\nrisk")
+                doc.new_page().insert_text((40, 40), "well-\nknown TrustLLM and Trust-\nLLM")
+                doc.save(path)
+            out = subprocess.run([sys.executable, "-I", str(script), str(path)],
+                                 check=True, capture_output=True, text=True).stdout
+        for hit in ("p1 [Auditable Agents]", "p1 [Insurable Agents]", "p1 [agent-risk]"):
+            self.assertIn(hit, out)
+        self.assertEqual(out.count("p2 [TrustLLM]"), 2)
 
 
 if __name__ == "__main__":

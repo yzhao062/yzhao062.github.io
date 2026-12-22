@@ -40,7 +40,7 @@ Read these reference files before starting:
 5. `references/disclaimer-patterns.md`: AI-generated, aggregator, translation, templated-database, and blocked-page detection
 6. `references/domain-registry.md`: seed domains by source class and `outlet_class` values for Phase A
 7. `references/disambiguation-registry.md`: cumulative tool-name and person-name collision rules + verified-negative leads from prior rounds (consult before counting any borderline match)
-8. `scripts/pdf_term_scan.py`: PyMuPDF-based FORTIS-term scanner with built-in false-positive filters; canonical Phase B PDF-deep-search tool. Run as `python skills/news-search/scripts/pdf_term_scan.py <pdf_path>`.
+8. `scripts/pdf_term_scan.py`: PyMuPDF-based FORTIS-term scanner with built-in false-positive filters; canonical Phase B PDF-deep-search tool. Run as `python -I skills/news-search/scripts/pdf_term_scan.py <pdf_path>`.
 9. `scripts/focus_queries.py`: generate and check the Standing Lane queries as described below.
 10. `references/fan-out-reliability.md`: the four ways a lane fan-out has silently lost work, and the checklist that prevents each. Required reading before building a launcher.
 11. `scripts/dispatch_lanes.sh`: hardened lane dispatcher implementing that checklist. It strips CR from unit ids, verifies each launch by polling for `STATE-DIR`, uses `nohup` rather than the absent `setsid`, and exits non-zero when any dispatched unit has no complete result. Run as `bash skills/news-search/scripts/dispatch_lanes.sh --prompts <dir> --results <dir> --cap 4 <unit> ...`, and re-check a detached wave later with `--reconcile-only`.
@@ -61,6 +61,8 @@ Run the two-phase pipeline described below. Phase A gathers candidates into `new
 ### High-Value Evidence Only
 
 From the 2026-11-17 round on, lanes search for and verify only evidence that can reach Tier 0 to Tier 2, Ledger 6, Ledger 7, or the high-value Ledger 3 types: patents, theses, books, university courses, enterprise documents, organization-owned code and framework integrations, specifications, datasets, and any document that benchmarks or compares against a lab work. The long tail is neither searched for nor verified. That covers individual blog posts and tutorials, aggregator and machine-written pages, newsletter digests that only list a link, personal repositories, curated lists, videos other than interviews with the PI, forum and social posts, and platform listings. Yue judged their value limited (2026-11-16). Verification only moves a Phase A tier down (110 of 420 candidates moved down and none moved up), so dropping the long tail costs little at the top. Existing Ledger 3 cluster rows stay as recorded and stop growing, and held long-tail records stay held. Every paper and tool is still searched; only what a lane reports narrows.
+
+One exception applies to the auditing line. Lanes also report a public personal repository, owned by someone outside the lab and its co-authors, that imports, runs, configures, benchmarks or cites a lab tool. Record its owner, path and commit in the round notes. It gets no ledger row and enters no count, so a later `[notes]` match on it is not an unwritten promotion. Forks and link lists do not qualify.
 
 ### Query Bank Triage Rules
 
@@ -225,7 +227,7 @@ python skills/news-search/scripts/focus_queries.py > "$ROUND/focus.tsv"
 python skills/news-search/scripts/focus_queries.py --check "$ROUND/queries.jsonl" --plan "$ROUND/focus.tsv"
 ```
 
-Run the first command before discovery and the second after merging logs. Assign each TSV row once, copying the actual query into the worker prompt. Workers may have no checkout. Share results across dimensions. Keep the other query-bank searches, citation graphs, PDF searches and the full inventory sweep. Start with the five research questions and the homepage's lead works. In a bounded run, report any unfinished rows.
+Run the first command before discovery and the second after merging logs. Assign each TSV row once, copying the actual query into the worker prompt. Workers may have no checkout. Share results across dimensions. Keep the other query-bank searches, citation graphs, PDF searches and the full inventory sweep. Start with the research-question blocks and the homepage's lead works. In a bounded run, report any unfinished rows.
 
 Pair public identifiers with practitioner language and searches for downstream evidence. Follow a promising topic match through its references and linked implementations. Verify each destination separately. Track expert commentary, citations, baseline comparisons and independent use separately in the round notes. A topic match alone earns no credit. A coauthored survey or a PI submission hosted by a government agency is a lead, not independent uptake. Check later reports, responses to comments and third-party implementations for direct attribution.
 
@@ -298,7 +300,7 @@ Find coverage that names the PI or lab, regardless of which paper or tool.
 
 Search for: name + university + research area + various contexts (news, interview, podcast, keynote, expert quote, award, fellowship, grant). Also search for lab name and industry partner names (Amazon, NVIDIA, Google, Meta, Anthropic, NSF).
 
-Include the named expert queries in `references/search-queries.md` § Dimension 1 in every D1 assignment, even when the search focuses on a paper. Search enterprise editorial publications for quotes attributed to Yue Zhao by name. Pair the name with plain-language topics without requiring paper titles, project names, or words like "interview". Run both open-web and outlet-specific searches. Log each query, engine and result count in `queries.jsonl`, including zero hits. Check the known article before filtering out previous coverage and record the result in the round notes.
+See `references/search-queries.md` § Dimension 1 for the base queries and the known article used as a retrieval check. Include the rows that name Yue Zhao in its research-question blocks in every D1 assignment, even when the search focuses on a paper. Search enterprise editorial publications for quotes attributed to Yue Zhao by name. Pair the name with plain-language topics without requiring paper titles, project names, or words like "interview". Run both open-web and outlet-specific searches. Log each query, engine and result count in `queries.jsonl`, including zero hits. Check the known article before filtering out previous coverage and record the result in the round notes.
 
 ## Dimension 2: Tools in Non-Academic Contexts
 
@@ -459,7 +461,7 @@ A first-party foundation-model-company job posting that names a FORTIS tool as e
 
 1. **First-party host.** The canonical URL is the company's own careers domain (`openai.com/careers/...`, `anthropic.com/jobs/...`, `deepmind.google/careers/...`, `ai.meta.com/careers/...`, etc.), not a Greenhouse / Lever / Ashby / DFJ Growth / Glassdoor / LinkedIn / Indeed mirror. ATS mirrors are kept under `mirrors[]` in the candidate record but never count as the load-bearing citation.
 2. **Tool named as operational tooling, not background literature.** The mention sits in Qualifications, Responsibilities, or Tech Stack as a tool the hire is expected to use, not in a "see also" or "related work" footnote.
-3. **Durable snapshot exists.** A Wayback Machine archive URL OR a committed local sidecar pair (HTML + PDF in `news-snapshots/<slug>-<YYYY-MM-DD>.{html,pdf}`) is in the repo, with a Markdown index file documenting the live URL, capture date, verification method, and verbatim quote. Sidecars must be captured from a logged-in browser session when the live URL is behind Cloudflare; PDF must be re-verified with `python skills/news-search/scripts/pdf_term_scan.py <pdf_path>`.
+3. **Durable snapshot exists.** A Wayback Machine archive URL OR a committed local sidecar pair (HTML + PDF in `news-snapshots/<slug>-<YYYY-MM-DD>.{html,pdf}`) is in the repo, with a Markdown index file documenting the live URL, capture date, verification method, and verbatim quote. Sidecars must be captured from a logged-in browser session when the live URL is behind Cloudflare; PDF must be re-verified with `python -I skills/news-search/scripts/pdf_term_scan.py <pdf_path>`.
 
 When all three hold, the candidate goes into Ledger 1 (Government/Policy citations) under Tier 0(b) with a Source URLs row that includes the live URL, mirror URLs, and the snapshot index path. The #8g precedent (`news-snapshots/openai-careers-technical-intelligence-analyst-2026-05-07.md`) is the reference shape; new entries follow that index format.
 

@@ -212,7 +212,7 @@ Added 2026-08-09. Google Cloud now ships a Gemini Enterprise feature literally n
 | Yue Zhao (Carnegie Mellon HCII / different Yue Zhao) | HCI researcher, distinct from FORTIS PI | Multiple D1 sweeps |
 | Yue Zhao (University of Arkansas) | Associate professor of electrical engineering, NCREPT / UA Power Group, power electronics. Tell: co-listed with Alan Mantooth, Jingxian Wu, Juan Carlos Balda, Xiangbo Meng | 2026-08-09; two award and ranking pages that read as USC-adjacent |
 | Yue Zhao (astrophysics) | Astrophysics author in the NASA NTRS corpus | 2026-08-09 NTRS API sweep |
-| Yue Zhao (product leader, Barcelona) | Venture partner at LifeX Ventures, formerly CPTO at Fuzzy Pet Health, PM at Meta and Thumbtack | 2026-08-09; a Forbes interview that ranks on "Yue Zhao" |
+| Yue Zhao (product leader, Barcelona) | Venture partner at LifeX Ventures, formerly CPTO at Fuzzy Pet Health, PM at Meta and Thumbtack | 2026-08-09; a Forbes interview that ranks on "Yue Zhao". 2026-12-21; a maven.com page seen in search results for "Yue Zhao" "AI agents" "delegation", not opened |
 | 赵越 (Xidian University) | Electromagnetic spectrum monitoring, emitter localization, UAV trajectory optimization | 2026-08-09 Chinese-language university sweep |
 | 赵越 (Peking University HSBC Business School) | Data-driven and robust optimization, supply chain and logistics | 2026-08-09 Chinese-language university sweep |
 | **Summer Yue** (Meta, director of safety and alignment) | Not a Zhao at all, but the "Yue" token reads as a hit in security coverage. Sighted twice in one round | 2026-08-09; Krebs on Security and a Fortune piece |

@@ -1,6 +1,6 @@
 """Scan a PDF for FORTIS Lab terms using PyMuPDF and report hits with page + context.
 
-Usage: python pdf_term_scan.py <pdf_path>
+Usage: python -I pdf_term_scan.py <pdf_path>
 
 Term list combines a curated SEED_TERMS set (tool names, author signals, distinctive
 phrases) with every paper title in data/publications.json and every project name in
@@ -15,6 +15,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # python -I leaves it out
 from focus_queries import artifacts
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
@@ -76,39 +77,54 @@ FALSE_POSITIVE_CTX = {
 }
 
 
+def _page_texts(raw):
+    """Return the page text with line-end hyphens kept (agent-risk), then dropped (Audit-able)."""
+    raw = unicodedata.normalize("NFKC", raw)
+    raw = raw.replace("‐", "-").replace("‑", "-").replace("\u00ad", "")
+    for text in (raw, re.sub(r"(?<=[A-Za-z])-\s*\n\s*(?=[A-Za-z])", "", raw)):
+        text = re.sub(r"(?:(?<=[-/])|(?<=\.)(?=\s*\d))\s*\n\s*", "", text)
+        yield " ".join(text.split())
+
+
+def _match(text):
+    hits = []
+    for term in TERMS:
+        # Word-boundary regex for short tool names to avoid false positives
+        if (len(term) <= 4 and term.isupper()) or term == "FORTIS":
+            pattern = r"\b" + re.escape(term) + r"\b"
+            flags = 0
+        else:
+            pattern = re.escape(term)
+            flags = re.IGNORECASE
+        if re.fullmatch(r"\d{4}\.\d{5}", term):
+            pattern = rf"(?<!\d){pattern}(?!\d)"
+        elif term in {"agent-risk", "agent-audit", "agent-defs"}:
+            pattern = rf"(?<![\w-]){pattern}(?![\w-])"
+        for m in re.finditer(pattern, text, flags=flags):
+            start = max(0, m.start() - 120)
+            end = min(len(text), m.end() + 120)
+            ctx = text[start:end].replace("\n", " ").replace("  ", " ").strip()
+            # Filter known false positives based on adjacent characters
+            fp_markers = FALSE_POSITIVE_CTX.get(term, [])
+            # Look at characters immediately around the match
+            pre = text[max(0, m.start() - 4):m.start()]
+            post = text[m.end():m.end() + 4]
+            if any(fp.lower() in (pre + post).lower() for fp in fp_markers):
+                continue
+            # Hyphens excluded, a mention has the same position in both page texts.
+            hits.append(((term, m.start() - text.count("-", 0, m.start())), ctx))
+    return hits
+
+
 def scan(pdf_path):
     doc = fitz.open(pdf_path)
     hits = []
     for pno in range(len(doc)):
-        page = doc[pno]
-        text = unicodedata.normalize("NFKC", page.get_text("text"))
-        text = text.replace("‐", "-").replace("‑", "-").replace("\u00ad", "")
-        text = re.sub(r"(?:(?<=[-/])|(?<=\.)(?=\s*\d))\s*\n\s*", "", text)
-        text = " ".join(text.split())
-        for term in TERMS:
-            # Word-boundary regex for short tool names to avoid false positives
-            if (len(term) <= 4 and term.isupper()) or term == "FORTIS":
-                pattern = r"\b" + re.escape(term) + r"\b"
-                flags = 0
-            else:
-                pattern = re.escape(term)
-                flags = re.IGNORECASE
-            if re.fullmatch(r"\d{4}\.\d{5}", term):
-                pattern = rf"(?<!\d){pattern}(?!\d)"
-            elif term in {"agent-risk", "agent-audit", "agent-defs"}:
-                pattern = rf"(?<![\w-]){pattern}(?![\w-])"
-            for m in re.finditer(pattern, text, flags=flags):
-                start = max(0, m.start() - 120)
-                end = min(len(text), m.end() + 120)
-                ctx = text[start:end].replace("\n", " ").replace("  ", " ").strip()
-                # Filter known false positives based on adjacent characters
-                fp_markers = FALSE_POSITIVE_CTX.get(term, [])
-                # Look at characters immediately around the match
-                pre = text[max(0, m.start() - 4):m.start()]
-                post = text[m.end():m.end() + 4]
-                if any(fp.lower() in (pre + post).lower() for fp in fp_markers):
-                    continue
-                hits.append((pno + 1, term, ctx))
+        found = {}
+        for text in _page_texts(doc[pno].get_text("text")):
+            for mention, ctx in _match(text):
+                found.setdefault(mention, ctx)
+        hits.extend((pno + 1, term, ctx) for (term, _), ctx in found.items())
     doc.close()
     return hits
 

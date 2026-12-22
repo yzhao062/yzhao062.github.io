@@ -22,6 +22,11 @@ If the first results are lab pages or mirrors, repeat the query with `-site:yzha
 "Yue Zhao" "AI agents" "delegation"
 "Yue Zhao" "AI agents" "authority"
 "Yue Zhao" "AI agents" "approvals"
+"Yue Zhao" "AI agent" "delegation" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+"Yue Zhao" "AI agents" "human oversight" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+"Yue Zhao" "AI agent" "permissions" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+"Yue Zhao" "agentic AI" "governance" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+"Yue Zhao" "University of Southern California" "AI agents"
 "Yi Nian" "agent auditability" -site:arxiv.org
 "FORTIS" "over-privilege" "skills" benchmark
 "AI agents" "when to ask" "presupposition" USC
@@ -45,6 +50,7 @@ site:cfodive.com "Yue Zhao"
 "Insurable Agents" "Zhao" -site:ssrn.com
 "Yue Zhao" "AI agents" "underwriting"
 "Yue Zhao" "agentic AI" "insurance"
+"Yue Zhao" "agentic AI" "liability" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
 "Insurable Agents" "refund" evidence
 site:insurancejournal.com "AI agents" "underwriting"
 site:genevaassociation.org "AI agents" insurance filetype:pdf
@@ -63,6 +69,17 @@ site:regulations.gov "Yue Zhao" "agents"
 site:owasp.org "agent-audit" "HeadyZhang"
 site:ietf.org "agent auditability" evidence
 "From Assistants to Coworkers" "auditability" -site:arxiv.org
+```
+
+#### Agent Failures and Audit Trails
+
+```
+"Yue Zhao" "AI agents" "accountability" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+"Yue Zhao" "AI agent" "audit trail" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+"Yue Zhao" "AI agents" "logs" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+"Yue Zhao" "AI agents" "failures" -site:usc.edu -site:github.com -site:arxiv.org -site:maven.com
+"CatchBench" "agent failure" benchmark -site:arxiv.org -site:github.com/yzhao062
+"GRADE" "dependency graph" "agent execution" attribution -site:arxiv.org
 ```
 
 #### Independent Reuse and Comparisons
@@ -141,11 +158,7 @@ Collision guard for this lane: `Auditable AI` is used descriptively by FICO, Fra
 
 ### D1 Named Expert Quotes in Enterprise Publications
 
-Reuse the Authority and Delegation block above. Add one plain-language term from each active research topic. Rotate in a new corporate publication each round. Try the full affiliation when the name is ambiguous.
-
-```
-"Yue Zhao" "University of Southern California" "AI agents"
-```
+Run every row that names Yue Zhao in the research-question blocks above, and reuse results already logged for the Standing Lane. Add one plain-language term from each active research topic, in the words a reporter would use. Vary "AI agent", "AI agents" and "agentic AI". In a December 21, 2026 check, one engine returned the known article only after the query switched to the singular and added the `-site:` exclusions. Rotate in a new corporate publication each round.
 
 Check the article body for an attributed quote and matching affiliation or other identifying evidence. Keep the usual independence and substance checks. Count repeated quotes and pull quotes on the same page once. For a retrieval check, compare results against the November 19, 2026 Workflow article (Ledger 2, row 106) before deduplication, outside the date filter. Record a miss separately from new findings.
 
