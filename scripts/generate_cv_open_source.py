@@ -108,8 +108,8 @@ def generate():
     lines.append(r"\vspace{-0.08in}")
     lines.append(r"{\small")
     lines.append(
-        r"Representative open-source research artifacts spanning anomaly detection, "
-        r"trustworthy AI, agent security, and research tooling."
+        r"Selected projects in AI auditing, anomaly detection, "
+        r"and research software development."
     )
     lines.append(r"\vspace{-0.08in}")
     lines.append("")

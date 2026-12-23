@@ -2,12 +2,10 @@
    Above 880px of content width, each kind gets one stroke: from its circle in the packing to the
    top rule of its text, then along that rule, fading outwards. Side kinds join at 45 degrees (the
    45-degree line from the rule's inner end towards the circle, cut where it meets the circle, or,
-   when it misses, run to the circle's centre height and then level into the circle); Software and
-   Media drop vertically onto their rules. Corners get a 6px fillet. Hovering a circle or its text
+   when it misses, run to the circle's centre height and then level into the circle); the two bottom
+   kinds drop vertically onto their rules. Corners get a 6px fillet. Hovering a circle or its text
    lights the circle, the stroke, and the text together. */
-(function () {
-  var box = document.querySelector('.eco-frame');
-  if (!box) return;
+document.querySelectorAll('.eco-frame').forEach(function (box) {
   var cq = box.closest('.eco-cq') || box, ov = box.querySelector('.eco-links'), F = 6, WIDE = 880;
 
   function n(v) { return v.toFixed(1); }
@@ -50,8 +48,8 @@
       }
       var id = 'eco-grad-' + k;
       defs += '<linearGradient id="' + id + '" gradientUnits="userSpaceOnUse" x1="' + n(ix) + '" y1="0" x2="' + n(ex) + '" y2="0">'
-        + '<stop offset="0" stop-color="#990000" stop-opacity=".7"/><stop offset=".55" stop-color="#990000" stop-opacity=".32"/>'
-        + '<stop offset="1" stop-color="#990000" stop-opacity=".08"/></linearGradient>';
+        + '<stop offset="0" stop-opacity=".7"/><stop offset=".55" stop-opacity=".32"/>'
+        + '<stop offset="1" stop-opacity=".08"/></linearGradient>';
       s += '<path data-l="' + k + '" stroke="url(#' + id + ')" d="' + d + '"/>' + extra
         + '<circle data-l="' + k + '" class="eco-dot" cx="' + n(px) + '" cy="' + n(py) + '" r="2.8"/>';
     });
@@ -81,4 +79,4 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
   window.addEventListener('load', draw);
   draw();
-})();
+});

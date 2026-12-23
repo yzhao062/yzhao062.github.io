@@ -103,128 +103,22 @@
 
 \section{\sc Research Summary}
 
-My research on \textbf{Auditable AI Systems} develops the science of auditing AI agents to assess
-their risks and improve their safety. It grows from my continuing work in anomaly
-detection and trustworthy AI.
-Our four directions are \textit{detection in data},
-\textit{verification of output}, \textit{auditing of action}, and \textit{modeling of risk}.
-We study how to detect unfamiliar inputs, check the evidence for model answers,
-and determine whether agents act within their permissions. Risk modeling is a
-developing direction that asks what existing records can tell us about the likelihood
-and severity of harm in a particular deployment. We also study how AI systems affect people
-and their decisions. These four research directions guide the theories, benchmarks,
-and tools we develop in the Auditable AI Ecosystem to audit agents before, during,
-and after a run.
+Can we infer what \textit{should} happen from what \textit{usually} happens? An AI agent can carry out a routine action without permission, and a rare action may be exactly what the user requested. This distinction connects the two open-source research ecosystems I lead at USC.
 
-{\color{uscred}\textbf{1. Auditing of Action: Auditability and Control of Agent Systems}}\\
-When a system acts through tools, APIs, and shared state, what it does becomes the
-primary failure surface. This thread covers auditability
-frameworks, runtime control surfaces, agent-specific failure modes, and
-post-run attribution and recovery, spanning the full lifecycle from
-pre-deployment to after a run. It also studies how defense training
-affects an agent's ability to finish a task, and how workflows can be built and
-adjusted during a run.
+{\color{uscred}\textbf{\href{https://viterbi-web.usc.edu/~yzhao010/\#ecosystem}{The Auditable AI Ecosystem}}}\\
+My lab develops the \textbf{science of auditing AI agents}. We study what an agent must record so an auditor can reconstruct its actions and verify that it had permission to act. Our work on \textit{GRADE} traces how an agent's decisions depend on earlier steps. With \textit{CatchBench}, we test whether a failure can be identified before a run, while it unfolds, or only after it ends.
 
-\vspace{-0.15in}
-\begin{tabular}{@{}p{0.475\textwidth}p{0.475\textwidth}}
-\begin{list1}
-\item Agent Auditability
-\item Agent Systems
-\item Multi-Agent Systems
-\item Behavior Verification
-\item Evidence Sufficiency
-\end{list1}
-&
-\begin{list1}
-\item AI Agent Security
-\item Runtime Guardrails
-\item Policy Enforcement
-\item Agent Efficiency
-\item Multi-Agent Attribution
-\end{list1}
-\end{tabular}
+Giving an agent new capabilities can change its risk. We study when records of past runs suffice to assess a proposed change and when we need new tests. This evidence could inform decisions about deployment and insurance coverage.
 
+{\color{uscred}\textbf{\href{https://viterbi-web.usc.edu/~yzhao010/\#anomaly-detection}{The Anomaly Detection Ecosystem}}}\\
+How can we detect outliers when few or no examples are labeled? We develop interpretable detectors such as \textit{ECOD} and \textit{COPOD}. Our benchmark \textit{ADBench} compares methods across anomaly types and levels of supervision. \textit{MetaOD} uses performance on previous datasets to select a detector for an unlabeled dataset.
 
-{\color{uscred}\textbf{2. Verification of Output: Trust and Robustness of Foundation Models}}\\
-Between the input and the action, foundation models add their own failure surface:
-behavior under attack, hallucination, and adversarial robustness of retrieval.
-Failures on these surfaces can propagate downstream when model output is passed
-to an agent or a user-facing system. My lab
-measures these surfaces through jailbreak detection for vision-language models,
-causal analysis of hallucination, retrieval-augmented generation attacks, and
-LLM-as-anomaly-detector benchmarks. Choosing which model answers is part of the
-same question, treated as an online cost-quality decision.
+I created \textit{PyOD} to make anomaly detection methods available in a common Python library. Our systems \textit{SUOD} and \textit{TOD} reduce the cost of running many detectors, and \textit{AD-AGENT} turns plain-language requests into anomaly detection workflows.
 
-\vspace{-0.15in}
-\begin{tabular}{@{}p{0.475\textwidth}p{0.475\textwidth}}
-\begin{list1}
-\item Foundation-Model Trust
-\item Trustworthiness Benchmarks
-\item LLM Hallucination
-\item Jailbreak Detection
-\end{list1}
-&
-\begin{list1}
-\item RAG Security
-\item Adversarial Robustness
-\item Multimodal Trust
-\end{list1}
-\end{tabular}
-
-
-{\color{uscred}\textbf{3. Detection in Data: Anomaly and Out-of-Distribution Detection}}\\
-Here the question is whether an input departed from the
-conditions represented during development and evaluation. This is my
-methodological and open-source base, built through the PyOD ecosystem and
-ADBench. It continues through benchmarks for NLP, automatic OOD detector
-selection, modality-specific OOD methods for graphs, multimodal data, and
-video, and few-shot cross-domain OOD detection. When an incident involves
-distribution shift, these methods supply evidence about whether unfamiliar
-input conditions contributed to it. Large-scale detection systems cut the compute
-cost of running many detectors.
-
-\vspace{-0.15in}
-\begin{tabular}{@{}p{0.475\textwidth}p{0.475\textwidth}}
-\begin{list1}
-\item Anomaly Detection
-\item Outlier Detection
-\item Out-of-Distribution Detection
-\item Distribution Shift
-\end{list1}
-&
-\begin{list1}
-\item Multimodal OOD
-\item Graph OOD
-\item Benchmark Design
-\end{list1}
-\end{tabular}
-
-
-{\color{uscred}\textbf{4. Modeling of Risk: Agent Risk, Loss, and Decision-Making}}\\
-This developing direction connects behavioral evidence from the other three
-threads to the likelihood and severity of losses in a specified deployment. It
-accounts for permissions, controls, exposure, and the time horizon. The thread studies
-how risk changes as agents, tools, and workflows evolve, and how estimates could
-inform deployment decisions, risk controls, and insurance underwriting. Losses
-include harm from a wrong action and the cost of work that was not needed.
-
-\vspace{-0.15in}
-\begin{tabular}{@{}p{0.475\textwidth}p{0.475\textwidth}}
-\begin{list1}
-\item Agent Risk Modeling
-\item Loss Estimation
-\item Dynamic Risk Assessment
-\item Harm Bounds
-\end{list1}
-&
-\begin{list1}
-\item Deployment Decisions
-\item Insurance Underwriting
-\item Logged-Episode Replay
-\end{list1}
-\end{tabular}
+\textbf{AI for Science.} When a model reproduces an observed pattern, what can it tell us about the process that produced it? We study this question in the natural and social sciences, from typhoon track forecasting to simulations of human behavior.
 
 \vspace{0.05in}
+\Needspace{6\baselineskip}
 {\small
 Tools from this group have been cited in a
 \href{https://www.hsgac.senate.gov/wp-content/uploads/2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf}{U.S.\ Senate committee report},
@@ -315,6 +209,7 @@ and \href{https://cs.uic.edu/profiles/philip-yu/}{Prof. Philip S. Yu} at UIC.
 % \end{itemize}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Funds and Awards %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\Needspace{24\baselineskip}
 \section{\textcolor{uscred}{\faAward} \sc Awards, Grants, and Funding}
 
 \vspace{-0.2in}

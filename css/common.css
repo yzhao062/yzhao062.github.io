@@ -185,6 +185,17 @@
             color: #6b6b6b !important;
         }
 
+        /* Research Interests list in the sidebar. */
+        #sidebar .research-interests ul {
+            margin: 4px 0 0;
+            font-size: 0.93rem;
+            line-height: 1.45;
+        }
+
+        #sidebar .research-interests li {
+            text-wrap: pretty;
+        }
+
         /* Footer (includes/footer.html): no text, only a closing hairline with air above and below. */
         #myFooter footer {
             margin-top: 30px;
