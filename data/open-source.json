@@ -27,7 +27,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10139,
+    "stars": 10140,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -121,7 +121,7 @@
     "docs_url": "https://trustllmbenchmark.github.io/TrustLLM-Website/",
     "paper_url": "https://arxiv.org/abs/2401.05561",
     "demo_url": "",
-    "stars": 638,
+    "stars": 640,
     "tags": [
       "Trustworthy AI",
       "LLM Evaluation",
@@ -286,7 +286,7 @@
     "docs_url": "https://tdcommons.ai",
     "paper_url": "https://arxiv.org/abs/2102.09548",
     "demo_url": "",
-    "stars": 1311,
+    "stars": 1312,
     "tags": [
       "Therapeutics",
       "Benchmark",
@@ -397,7 +397,7 @@
     "docs_url": "https://anywhere-agents.readthedocs.io",
     "paper_url": "",
     "demo_url": "",
-    "stars": 284,
+    "stars": 300,
     "tags": [
       "Claude Code",
       "Codex",
