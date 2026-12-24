@@ -8,7 +8,16 @@
     "venue": "ICLR, 2027; AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
     "year": 2027,
     "sort_date": "2027-04-26",
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/xzx34/State-Tracking-MLLM"
+      },
+      {
+        "type": "project",
+        "url": "https://xzx34.github.io/state-tracking-mllm/"
+      }
+    ],
     "abstract": "This work tests whether multimodal models give the same answer distribution when different sequences of graph updates lead to the same final state."
   },
   {
@@ -33,10 +42,6 @@
     "year": 2027,
     "sort_date": "2027-02-15",
     "links": [
-      {
-        "type": "project",
-        "url": "https://www.goodpapers.org"
-      },
       {
         "type": "github",
         "url": "https://github.com/LzyFischer/good-papers"
@@ -63,7 +68,12 @@
     "authors": "Prince Zizhuang Wang, Yuding Wang, Yingtao Luo, Zelong Xu, Aojie Yuan, Xiaolin Zhou, Xueying Ding, Chenhao Liang, Haiyue Zhang, Chaorui Yao, Defu Cao, Yifu Lu, Yuhang Yao, Yiyue Qian, Yue Zhao, Xiyang Hu, Shuli Jiang.",
     "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
     "year": 2027,
-    "links": [],
+    "links": [
+      {
+        "type": "project",
+        "url": "https://agentfrontierlab.org/LiveWorldBench/"
+      }
+    ],
     "abstract": "LiveWorldBench tests computer-use agents on tasks where the environment keeps changing while the agent observes, plans, and acts."
   },
   {
@@ -87,7 +97,20 @@
     "venue": "arXiv preprint",
     "year": 2026,
     "sort_date": "2026-12-18",
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/Zihan-Zoe/VA-Joint-Predictor"
+      },
+      {
+        "type": "project",
+        "url": "https://zihan-zoe.github.io/VA-Joint-Predictor/"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/Zihan-Zoe/VA-Joint-Predictor"
+      }
+    ],
     "abstract": "Actions are not merely conditions of a world model; they are part of the world being modeled. Today's latent world models learn a single mapping: given the current frame and an action, predict the next frame. Inferring the action behind a transition then needs a separate inverse dynamics model, and planning needs a policy head or thousands of sampled rollouts. We introduce the Video-Action Joint Predictor (VAJP), which writes a trajectory as one interleaved sequence of frames and actions and trains a single bidirectional Transformer to fill in whatever is masked. Masking the future gives forward prediction, masking the actions gives action inference, and keeping only the start and the goal gives planning: one model, different masks. Planning thus becomes masked inference rather than search. Naive joint training, however, collapses into action blindness: the model predicts frames accurately while its predictions become insensitive to the actions. We identify two causes of this collapse and eliminate both with block-span masking and visual-only regularization. The resulting 1.15M model plans in a single 1.8 ms forward pass without CEM, and this search-free plan already beats the CEM planners of matched and larger baselines on 3D Cube (76-78% vs. at most 66%) and on a Navier-Stokes fluid task (98% vs. 74%); when more accuracy is needed, the same plan warm-starts CEM. Overall, VAJP beats a matched forward-only predictor on three of four core domains and outperforms the 17x larger DINO-WM by 11% on average. It reaches 94% under a moving camera and 100% under brightness and noise shifts, and, trained from raw pixels with the same ViT-Tiny encoder as LeWM at less than half its size, beats LeWM on both tested domains."
   },
   {
@@ -158,6 +181,10 @@
       {
         "type": "github",
         "url": "https://github.com/Zihan-Zoe/PreplayWM"
+      },
+      {
+        "type": "project",
+        "url": "https://zihan-zoe.github.io/PreplayWM/"
       },
       {
         "type": "huggingface",
@@ -234,7 +261,12 @@
     "venue": "arXiv preprint",
     "year": 2026,
     "sort_date": "2026-11-20",
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/jenithapatel/what-drives-personalization"
+      }
+    ],
     "abstract": "Personalized long-form generation asks a language model to write new text the way a specific user would. The standard recipe, retrieval-augmented generation, places a few of the user's past texts in the prompt but leaves the model to decide what to take from them. We introduce StylePrism, a taxonomy of 28 stylistic aspects in seven categories, and SP-Refine, an inference-time method that makes style extraction an explicit step: the model first fills StylePrism with the user's patterns, quoted evidence, and habits to avoid, then drafts from the user's samples and revises the draft twice against this profile, guided by its own style scores. On the three long-form tasks of LongLaMP with three LLMs, SP-Refine outperforms LongLaMP's retrieval-augmented baseline in 25 of 27 ROUGE and METEOR comparisons, by 10.2% on average and by up to 35.8%. Annotating users' own texts with the extracted profiles shows that StylePrism captures concrete, checkable habits, from the order of rhetorical moves to a reviewer's sign-off. Ablations show that the profile helps as revision guidance, not as a replacement for the samples: writing from the profile alone is worse in all 27 comparisons, while a single implicit-inference call is a cheaper alternative that comes close. Oracle variants that let the reviser see the reference, together with reference-free controls, show that larger refinement gains require information unavailable at inference time."
   },
   {
@@ -309,7 +341,20 @@
     "venue": "arXiv preprint",
     "year": 2026,
     "sort_date": "2026-11-04",
-    "links": [],
+    "links": [
+      {
+        "type": "project",
+        "url": "https://www.benchflow.ai/frontierphysics"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/collections/benchflow/frontierphysics-task-datasets"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#frontierphysics-impact"
+      }
+    ],
     "abstract": "AI agents are playing an increasingly important role in physics research. However, existing physics benchmarks only evaluate fixed questions, isolated sub-tasks, or paper reproduction with given solutions, and rarely check research quality alongside correctness. We introduce FrontierPhysics, an end-to-end benchmark with 56 tasks made by 42 physicists based on their own research, covering nine domains across theoretical, computational, and experimental physics. Each task requires agents to review the literature, develop a research plan, conduct research and experiments, and produce structured outputs and scientific manuscripts. Combining deterministic verifiers with expert-authored rubrics, FrontierPhysics evaluates whether agents' research is correct and publishable. Across 22 models in 26 configurations, no configuration passes more than 46 of its 168 rollouts. Manual review of agent trajectories shows that frontier agents' main weaknesses are insufficiently rigorous reasoning and limited expert intuition, rather than gaps in physics knowledge or execution errors."
   },
   {
@@ -488,6 +533,10 @@
       {
         "type": "github",
         "url": "https://github.com/Justin0504/Verifiable_agent"
+      },
+      {
+        "type": "project",
+        "url": "https://aojieyuan.com/papers/seva"
       }
     ],
     "abstract": "Hallucination is the reliability bottleneck for LLM-based agents, and fact attribution verifiers are the last line of defense, yet today's verifiers emit only opaque binary labels, leaving agents unable to self-correct and operators unable to audit. We present SEVA, a structured verification agent that emits evidence alignments, step-by-step reasoning chains, calibrated confidence, and a six-category error diagnosis with actionable fixes. Training such an agent with RL is non-trivial: standard binary reward on multi-component output triggers advantage collapse, within-group reward variance vanishes and the GRPO gradient disappears. We resolve this with a process reward that decomposes verification quality into five independent components weighted 70/30 toward process signals, restoring the gradient and inducing an implicit curriculum: the agent first masters verification behavior (alignment 0.917 to 0.997, format 72% to 100%), then outcomes (F1 64.9 to 69.0). Structured output further enables a Verify, Reflect, Probe, Refine self-evolution loop, which over four rounds on a 7B model surfaces an unexpected structural finding: each round produces a benchmark-specialist, not a generalist (+15 pp on HaluEval, -10 to -14 pp on TruthfulQA in the same model, persistent at 4x data). On ClearFacts, SEVA-3B matches GPT-4o-mini (69.0 vs. 69.8 F1) while producing substantially richer, auditable output, confirming a principle that should generalize: for any RL task with multi-component generation, reward granularity must match output granularity."
@@ -500,7 +549,12 @@
     "authors": "Bo Ni, Leyao Wang, Yu Wang, Branislav Kveton, Franck Dernoncourt, Yu Xia, Hongjie Chen, Reuben Leura, Samyadeep Basu, Subhojyoti Mukherjee, Puneet Mathur, Nesreen Ahmed, Junda Wu, Li Li, Huixin Zhang, Ruiyi Zhang, Tong Yu, Sungchul Kim, Jiuxiang Gu, Zhengzhong Tu, Alexa Siu, Zichao Wang, David Seunghyun Yoon, Nedim Lipka, Namyong Park, Zihao Lin, Trung Bui, Yue Zhao, Tyler Derr, Ryan A. Rossi.",
     "venue": "EACL, 2026",
     "year": 2026,
-    "links": [],
+    "links": [
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2604.24977"
+      }
+    ],
     "abstract": "User simulation has long played a vital role in computer science due to its potential to support a wide range of applications. Language, as the primary medium of human communication, forms the foundation of social interaction and behavior. Consequently, simulating conversational behavior has become a key area of study. Recent advancements in large language models (LLMs) have significantly catalyzed progress in this domain by enabling high-fidelity generation of synthetic user conversation. In this paper, we survey recent advancements in LLM-based conversational user simulation. We introduce a novel taxonomy covering user granularity and simulation objectives. Additionally, we systematically analyze core techniques and evaluation methodologies."
   },
   {
@@ -515,6 +569,14 @@
       {
         "type": "github",
         "url": "https://github.com/mllm-ts/VisualTimeAnomaly"
+      },
+      {
+        "type": "project",
+        "url": "https://mllm-ts.github.io/#tsad"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#visual-time-anomaly-impact"
       }
     ],
     "abstract": "Time series anomaly detection (TSAD) has been a long-standing pillar problem in Web-scale systems and online infrastructures, such as service reliability monitoring, system fault diagnosis, and performance optimization. Large language models (LLMs) have demonstrated unprecedented capabilities in time series analysis, the potential of multimodal LLMs (MLLMs), particularly vision-language models, in TSAD remains largely under-explored. One natural way for humans to detect time series anomalies is through visualization and textual description. It motivates our research question: Can multimodal LLMs perform time series anomaly detection? Existing studies often oversimplify the problem by treating point-wise anomalies as special cases of range-wise ones or by aggregating point anomalies to approximate range-wise scenarios. They limit our understanding for realistic scenarios such as multi-granular anomalies and irregular time series. To address the gap, we build a VisualTimeAnomaly benchmark to comprehensively investigate zero-shot capabilities of MLLMs for TSAD, progressively from point-, range-, to variate-wise anomalies, and extends to irregular sampling conditions. Our study reveals several key insights in multimodal MLLMs for TSAD. Built on these findings, we propose a MLLMs-based multi-agent framework TSAD-Agents to achieve automatic TSAD. Our framework comprises scanning, planning, detection, and checking agents that synergistically collaborate to reason, plan, and self-reflect to enable automatic TSAD. These agents adaptively invoke tools such as traditional methods and MLLMs and dynamically switch between text and image modalities to optimize detection performance."
@@ -579,6 +641,10 @@
       {
         "type": "project",
         "url": "https://taco-group.github.io/DecAlign/"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#decalign-impact"
       }
     ],
     "abstract": "Multimodal representation learning aims to capture both shared and complementary semantic information across multiple modalities. However, the intrinsic heterogeneity of diverse modalities presents substantial challenges to achieve effective cross-modal collaboration and integration. To address this, we introduce DecAlign, a novel hierarchical cross-modal alignment framework designed to decouple multimodal representations into modality-unique (heterogeneous) and modality-common (homogeneous) features. For handling heterogeneity, we employ a prototype-guided optimal transport alignment strategy leveraging gaussian mixture modeling and multi-marginal transport plans, thus mitigating distribution discrepancies while preserving modality-unique characteristics. To reinforce homogeneity, we ensure semantic consistency across modalities by aligning latent distribution matching with Maximum Mean Discrepancy regularization. Furthermore, we incorporate a multimodal transformer to enhance high-level semantic feature fusion, thereby further reducing cross-modal inconsistencies. Our extensive experiments on four widely used multimodal benchmarks demonstrate that DecAlign consistently outperforms existing state-of-the-art methods across five metrics. These results highlight the efficacy of DecAlign in enhancing superior cross-modal alignment and semantic consistency while preserving modality-unique features, marking a significant advancement in multimodal representation learning scenarios. Our project page is at https://taco-group.github.io/DecAlign."
@@ -596,7 +662,7 @@
     "links": [
       {
         "type": "github",
-        "url": "https://github.com/AiChiMoCha/MEval"
+        "url": "https://github.com/AiHeMaotai/MEval"
       }
     ],
     "abstract": "Large language models (LLMs) are increasingly deployed in security-sensitive applications, where they must follow system- or developer-specified instructions that define the intended task behavior, while completing benign user requests. When adversarial instructions appear in user queries or externally retrieved content, models may override intended logic. Recent defenses rely on supervised fine-tuning with benign and malicious labels. Although these methods achieve high attack rejection rates, we find that they rely on narrow correlations in defense data rather than harmful intent, leading to systematic rejection of safe inputs. We analyze three recurring shortcut behaviors induced by defense fine-tuning. \\emph{Position bias} arises when benign content placed later in a prompt is rejected at much higher rates; across reasoning benchmarks, suffix-task rejection rises from below \\textbf{10\\%} to as high as \\textbf{90\\%}. \\emph{Token trigger bias} occurs when strings common in attack data raise rejection probability even in benign contexts; inserting a single trigger token increases false refusals by up to \\textbf{50\\%}. \\emph{Topic generalization bias} reflects poor generalization beyond the defense data distribution, with defended models suffering test-time accuracy drops of up to \\textbf{40\\%}. These findings suggest that current prompt-injection defenses frequently respond to attack-like surface patterns rather than the underlying intent. We introduce controlled diagnostic datasets and a systematic evaluation across two base models and multiple defense pipelines, highlighting limitations of supervised fine-tuning for reliable LLM security."
@@ -641,6 +707,10 @@
       {
         "type": "github",
         "url": "https://github.com/MrLYG/CDCR-SFT"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2508.12495"
       }
     ],
     "abstract": "Large language models (LLMs) exhibit logically inconsistent hallucinations that appear coherent yet violate reasoning principles, with recent research suggesting an inverse relationship between causal reasoning capabilities and such hallucinations. However, existing reasoning approaches in LLMs, such as Chain-of-Thought (CoT) and its graph-based variants, operate at the linguistic token level rather than modeling the underlying causal relationships between variables, lacking the ability to represent conditional independencies or satisfy causal identification assumptions. To bridge this gap, we introduce causal-DAG construction and reasoning (CDCR-SFT), a supervised fine-tuning framework that trains LLMs to explicitly construct variable-level directed acyclic graph (DAG) and then perform reasoning over it. Moreover, we present a dataset comprising 25,368 samples (CausalDR), where each sample includes an input question, explicit causal DAG, graph-based reasoning trace, and validated answer. Experiments on four LLMs across eight tasks show that CDCR-SFT improves the causal reasoning capability with the state-of-the-art 95.33% accuracy on CLADDER (surpassing human performance of 94.8% for the first time) and reduces the hallucination on HaluEval with 10% improvements. It demonstrates that explicit causal structure modeling in LLMs can effectively mitigate logical inconsistencies in LLM outputs. Code is available at https://github.com/MrLYG/CDCR-SFT."
@@ -680,6 +750,10 @@
       {
         "type": "huggingface",
         "url": "https://huggingface.co/datasets/liu1111121/MAMA-SPIRIT"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#topology-matters-impact"
       }
     ],
     "abstract": "Graph topology is a fundamental determinant of memory leakage in multi-agent LLM systems, yet its effects remain poorly quantified. We introduce MAMA (Multi-Agent Memory Attack), a controlled evaluation framework for comparing topology-conditioned memory leakage in multi-agent LLM systems. MAMA operates on synthetic documents containing labeled Personally Identifiable Information (PII) entities, from which we generate sanitized task instructions. We execute a two-phase protocol: Engram (seeding private information into a target agent's memory) and Resonance (multi-round interaction where an attacker attempts extraction). Over 10 rounds, we measure leakage using a two-stage recovery criterion that combines exact-match extraction with LLM-based inference over the attacker's final output. We evaluate six canonical topologies (complete, circle, chain, tree, star, star-ring) across $n\\in\\{4,5,6\\}$, attacker-target placements, and base models. Results are consistent: denser connectivity, shorter attacker-target distance, and higher target centrality increase leakage; most leakage occurs in early rounds and then plateaus; model choice shifts absolute rates but preserves broad structural trends; spatiotemporal/location attributes leak more readily than identity credentials or regulated identifiers. We distill practical guidance for system design: favor sparse or hierarchical connectivity, maximize attacker-target separation, and restrict hub/shortcut pathways via topology-aware access control. Our code is available at https://github.com/llll121/mama-eval."
@@ -700,6 +774,10 @@
       {
         "type": "project",
         "url": "https://trustgen.github.io"
+      },
+      {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/TrustGen/Trustgen_dataset"
       },
       {
         "type": "impact",
@@ -742,7 +820,16 @@
     "authors": "Kaixiang Zhao, Lincan Li, Kaize Ding, Neil Zhenqiang Gong, Yue Zhao, Yushun Dong.",
     "venue": "KDD (Lecture-Style Tutorial Track), 2025",
     "year": 2025,
-    "links": [],
+    "links": [
+      {
+        "type": "project",
+        "url": "https://labrai.github.io/KDD2025_Tutorial/"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#llm-extraction-survey-impact"
+      }
+    ],
     "abstract": "Model extraction attacks pose significant security threats to deployed language models, potentially compromising intellectual property and user privacy. This survey provides a comprehensive taxonomy of LLM-specific extraction attacks and defenses, categorizing attacks into functionality extraction, training data extraction, and prompt-targeted attacks. We analyze various attack methodologies including API-based knowledge distillation, direct querying, parameter recovery, and prompt stealing techniques that exploit transformer architectures. We then examine defense mechanisms organized into model protection, data privacy protection, and prompt-targeted strategies, evaluating their effectiveness across different deployment scenarios. We propose specialized metrics for evaluating both attack effectiveness and defense performance, addressing the specific challenges of generative language models. Through our analysis, we identify critical limitations in current approaches and propose promising research directions, including integrated attack methodologies and adaptive defense mechanisms that balance security with model utility. This work serves NLP researchers, ML engineers, and security professionals seeking to protect language models in production environments."
   },
   {
@@ -761,6 +848,10 @@
       {
         "type": "project",
         "url": "https://usc-fortis.github.io/AD-AGENT/"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#ad-agent-impact"
       }
     ],
     "abstract": "Anomaly detection (AD) is essential in areas such as fraud detection, network monitoring, and scientific research. However, the diversity of data modalities and the increasing number of specialized AD libraries pose challenges for non-expert users who lack in-depth library-specific knowledge and advanced programming skills. To tackle this, we present AD-AGENT, an LLM-driven multi-agent framework that turns natural-language instructions into fully executable AD pipelines. AD-AGENT coordinates specialized agents for intent parsing, data preparation, library and model selection, documentation mining, and iterative code generation and debugging. Using a shared short-term workspace and a long-term cache, the agents integrate popular AD libraries like PyOD, PyGOD, and TSLib into a unified workflow. Experiments demonstrate that AD-AGENT produces reliable scripts and recommends competitive models across libraries. The system is open-sourced to support further research and practical applications in AD."
@@ -777,6 +868,10 @@
       {
         "type": "github",
         "url": "https://github.com/USC-FORTIS/AD-LLM"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#ad-llm-impact"
       }
     ],
     "abstract": "Anomaly detection (AD) is an important machine learning task with many real-world uses, including fraud detection, medical diagnosis, and industrial monitoring. Within natural language processing (NLP), AD helps detect issues like spam, misinformation, and unusual user activity. Although large language models (LLMs) have had a strong impact on tasks such as text generation and summarization, their potential in AD has not been studied enough. This paper introduces AD-LLM, the first benchmark that evaluates how LLMs can help with NLP anomaly detection. We examine three key tasks: (i) zero-shot detection, using LLMs' pre-trained knowledge to perform AD without tasks-specific training; (ii) data augmentation, generating synthetic data and category descriptions to improve AD models; and (iii) model selection, using LLMs to suggest unsupervised AD models. Through experiments with different datasets, we find that LLMs can work well in zero-shot AD, that carefully designed augmentation methods are useful, and that explaining model selection for specific datasets remains challenging. Based on these results, we outline six future research directions on LLMs for AD."
@@ -793,6 +888,10 @@
       {
         "type": "github",
         "url": "https://github.com/lili0415/DPU-OOD-Detection"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2411.08227"
       }
     ],
     "badges": [
@@ -815,6 +914,10 @@
       {
         "type": "github",
         "url": "https://github.com/Steven51516/drugagent"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2411.15692"
       }
     ],
     "abstract": "Recent progress in Large Language Models (LLMs) has drawn attention to their potential for accelerating drug discovery. However, a central problem remains: translating theoretical ideas into robust implementations in the highly specialized context of pharmaceutical research. This limitation prevents practitioners from making full use of the latest AI developments in drug discovery. To address this challenge, we introduce DrugAgent, a multi-agent framework that automates machine learning (ML) programming for drug discovery tasks. DrugAgent employs an LLM Planner that formulates high-level ideas and an LLM Instructor that identifies and integrates domain knowledge when implementing those ideas. We present case studies on three representative drug discovery tasks. Our results show that DrugAgent consistently outperforms leading baselines, including a relative improvement of 4.92% in ROC-AUC compared to ReAct for drug-target interaction (DTI). DrugAgent is publicly available at https://anonymous.4open.science/r/drugagent-5C42/."
@@ -835,6 +938,10 @@
       {
         "type": "huggingface",
         "url": "https://huggingface.co/wyf23187/DyPlanner"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#dyflow-impact"
       }
     ],
     "abstract": "Agent systems based on large language models (LLMs) have shown great potential in complex reasoning tasks, but building efficient and generalizable workflows remains a major challenge. Most existing approaches rely on manually designed processes, which limits their adaptability across different tasks. To address these limitations, we propose DyFlow, a dynamic workflow generation framework that adaptively constructs and adjusts reasoning procedures based on task requirements and real-time intermediate feedback, thereby enhancing cross-task generalization. DyFlow consists of two core components: a designer and an executor. We systematically evaluate DyFlow across diverse domains, including social reasoning, biomedical tasks, mathematical problem solving, and code generation. Results demonstrate that DyFlow significantly outperforms existing baselines."
@@ -851,6 +958,14 @@
       {
         "type": "github",
         "url": "https://github.com/taco-group/FaceLock"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2411.16832"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#facelock-impact"
       }
     ],
     "abstract": "Recent advancements in diffusion models have made generative image editing more accessible than ever. While these developments allow users to generate creative edits with ease, they also raise significant ethical concerns, particularly regarding malicious edits to human portraits that threaten individuals’ privacy and identity security. Existing general-purpose image protection methods primarily focus on generating adversarial perturbations to nullify edit effects. However, these approaches often exhibit instability to protect against diverse editing requests. In this work, we introduce a novel perspective to personal human portrait protection against malicious editing. Unlike traditional methods aiming to prevent edits from taking effect, our method, FaceLock, optimizes adversarial perturbations to ensure that original biometric information—such as facial features—is either destroyed or substantially altered post-editing, rendering the subject in the edited output biometrically unrecognizable. Our approach innovatively integrates facial recognition and visual perception factors into the perturbation optimization process, ensuring robust protection against a variety of editing attempts. Besides, we shed light on several critical issues with commonly used evaluation metrics in image editing and reveal cheating methods by which they can be easily manipulated, leading to deceptive assessments of protection. Through extensive experiments, we demonstrate that FaceLock significantly outperforms all baselines in defense performance against a wide range of malicious edits. Moreover, our method also exhibits strong robustness against purification techniques. Comprehensive ablation studies confirm the stability and broad applicability of our method across diverse diffusion-based editing algorithms. Our work not only advances the state-of-the-art in biometric defense but also sets the foundation for more secure and privacy-preserving practices in image editing. The code is publicly available at: https://github.com/taco-group/FaceLock."
@@ -863,7 +978,12 @@
     "authors": "Haoyan Xu†, Zhengtao Yao†, Yushun Dong, Ziyi Wang, Ryan A. Rossi, Mengyuan Li, Yue Zhao.",
     "venue": "ECML PKDD, 2025",
     "year": 2025,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/zhengtaoyao/LLM_GOOD"
+      }
+    ],
     "abstract": "Existing methods for graph out-of-distribution (OOD) detection typically depend on training graph neural network (GNN) classifiers using a substantial amount of labeled in-distribution (ID) data. However, acquiring high-quality labeled nodes in text-attributed graphs (TAGs) is challenging and costly due to their complex textual and structural characteristics. Large language models (LLMs), known for their powerful zero-shot capabilities in textual tasks, show promise but struggle to naturally capture the critical structural information inherent to TAGs, limiting their direct effectiveness. To address these challenges, we propose LLM-GOOD, a general framework that effectively combines the strengths of LLMs and GNNs to enhance data efficiency in graph OOD detection. Specifically, we first leverage LLMs' strong zero-shot capabilities to filter out likely OOD nodes, significantly reducing the human annotation burden. To minimize the usage and cost of the LLM, we employ it only to annotate a small subset of unlabeled nodes. We then train a lightweight GNN filter using these noisy labels, enabling efficient predictions of ID status for all other unlabeled nodes by leveraging both textual and structural information. After obtaining node embeddings from the GNN filter, we can apply informativeness-based methods to select the most valuable nodes for precise human annotation. Finally, we train the target ID classifier using these accurately annotated ID nodes. Extensive experiments on four real-world TAG datasets demonstrate that LLM-GOOD significantly reduces human annotation costs and outperforms state-of-the-art baselines in terms of both ID classification accuracy and OOD detection performance."
   },
   {
@@ -889,6 +1009,10 @@
       {
         "type": "github",
         "url": "https://github.com/ShenzheZhu/JailDAM"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#jaildam-impact"
       }
     ],
     "abstract": "Multimodal large language models (MLLMs) excel in vision-language tasks but also pose significant risks of generating harmful content, particularly through jailbreak attacks. Detecting such attacks is critical to ensuring the responsible deployment of MLLMs. We introduce JAILDAM, a test-time adaptive framework that leverages a memory-based approach guided by policy-driven unsafe knowledge representations, eliminating the need for explicit exposure to harmful data. By dynamically updating unsafe knowledge during test-time, our framework improves generalization to unseen jailbreak strategies while maintaining efficiency. Experiments on multiple VLM jailbreak benchmarks demonstrate that JAILDAM delivers state-of-the-art performance in harmful content detection."
@@ -897,7 +1021,7 @@
     "id": "conference-llm-empowered-patient-provider-communication-a-data-centric-survey-from-a-clinical-perspective",
     "section": "conference",
     "title": "LLM-Empowered Patient-Provider Communication: A Data-Centric Survey From a Clinical Perspective",
-    "paper_url": "https://openreview.net/forum?id=q7uKFPxLws",
+    "paper_url": "https://aclanthology.org/2025.findings-ijcnlp.40/",
     "authors": "Ruosi Shao, Md Shamim Seraj, Kangyi Zhao, Yingtao Luo, Lincan Li, Bolin Shen, Averi Bates, Yue Zhao, Chongle Pan, Lisa Hightow-Weidman, Shayok Chakraborty, Yushun Dong.",
     "venue": "Findings of IJCNLP-AACL, 2025",
     "year": 2025,
@@ -953,6 +1077,10 @@
       {
         "type": "huggingface",
         "url": "https://huggingface.co/datasets/kendx/NLP-ADBench"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#nlp-adbench-impact"
       }
     ],
     "abstract": "Anomaly detection (AD) is an important machine learning task with applications in fraud detection, content moderation, and user behavior analysis. However, AD is relatively understudied in a natural language processing (NLP) context, limiting its effectiveness in detecting harmful content, phishing attempts, and spam reviews. We introduce NLP-ADBench, the most comprehensive NLP anomaly detection (NLP-AD) benchmark to date, which includes eight curated datasets and 19 state-of-the-art algorithms. These span 3 end-to-end methods and 16 two-step approaches that adapt classical, non-AD methods to language embeddings from BERT and OpenAI. Our empirical results show that no single model dominates across all datasets, indicating a need for automated model selection. Moreover, two-step methods with transformer-based embeddings consistently outperform specialized end-to-end approaches, with OpenAI embeddings outperforming those of BERT. We release NLP-ADBench at https://github.com/USC-FORTIS/NLP-ADBench, providing a unified framework for NLP-AD and supporting future investigations."
@@ -986,6 +1114,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/pyod"
+      },
+      {
+        "type": "project",
+        "url": "https://pyod.readthedocs.io/en/latest/"
       },
       {
         "type": "impact",
@@ -1038,6 +1170,10 @@
       {
         "type": "github",
         "url": "https://github.com/TrustGen/TrustEval-toolkit"
+      },
+      {
+        "type": "project",
+        "url": "https://trusteval-docs.readthedocs.io/en/latest/"
       }
     ],
     "abstract": "Ensuring the trustworthiness of Generative Foundation Models (GenFMs) is a pressing challenge as they gain widespread use. This paper introduces TRUSTEVAL, a dynamic and comprehensive toolkit designed for evaluating GenFMs across various dimensions. TRUSTEVAL supports both dynamic dataset generation and evaluation, offering advanced features including comprehensiveness, usability, and flexibility."
@@ -1054,6 +1190,10 @@
       {
         "type": "github",
         "url": "https://github.com/TREE985/Treble-Counterfactual-VLMs"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2503.06169"
       }
     ],
     "abstract": "Vision-Language Models (VLMs) have advanced multi-modal tasks like image captioning, visual question answering, and reasoning. However, they often generate hallucinated outputs inconsistent with the visual context or prompt, limiting reliability in critical applications like autonomous driving and medical imaging. Existing studies link hallucination to statistical biases, language priors, and biased feature learning but lack a structured causal understanding. In this work, we introduce a causal perspective to analyze and mitigate hallucination in VLMs. We hypothesize that hallucination arises from unintended direct influences of either the vision or text modality, bypassing proper multi-modal fusion. To address this, we construct a causal graph for VLMs and employ counterfactual analysis to estimate the Natural Direct Effect (NDE) of vision, text, and their cross-modal interaction on the output. We systematically identify and mitigate these unintended direct effects to ensure that responses are primarily driven by genuine multi-modal fusion. Our approach consists of three steps: (1) designing structural causal graphs to distinguish correct fusion pathways from spurious modality shortcuts, (2) estimating modality-specific and cross-modal NDE using perturbed image representations, hallucinated text embeddings, and degraded visual inputs, and (3) implementing a test-time intervention module to dynamically adjust the model's dependence on each modality. Experimental results demonstrate that our method significantly reduces hallucination while preserving task performance, providing a robust and interpretable framework for improving VLM reliability. To enhance accessibility and reproducibility, our code is publicly available at https://github.com/TREE985/Treble-Counterfactual-VLMs."
@@ -1158,12 +1298,7 @@
     "authors": "Yue Zhao.",
     "venue": "AAAI New Faculty Highlights, 2024",
     "year": 2024,
-    "links": [
-      {
-        "type": "github",
-        "url": "https://github.com/yzhao062"
-      }
-    ],
+    "links": [],
     "abstract": "Anomaly detection (AD), often termed outlier detection, is a key machine learning (ML) task, aiming to identify uncommon yet crucial patterns in data. With the increasing complexity of the modern world, the applications of AD span wide. Here, I will traverse my AD works with promising new directions, particularly emphasizing reproducible benchmarks, automated algorithms, and scalable systems."
   },
   {
@@ -1255,6 +1390,10 @@
       {
         "type": "github",
         "url": "https://github.com/shipxu123/NAC"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2305.14065"
       }
     ],
     "abstract": "Neural architecture search (NAS) for Graph neural networks (GNNs), called NAS-GNNs, has achieved significant performance over manually designed GNN architectures. However, these methods inherit issues from the conventional NAS methods, such as high computational cost and optimization difficulty. We derive a novel NAS-GNNs method, namely neural architecture coding (NAC), which holds a no-update scheme on GNNs and can efficiently compute in linear time. Empirical evaluations on multiple GNN benchmark datasets demonstrate state-of-the-art performance."
@@ -1271,6 +1410,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/pytod/"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2110.14007"
       }
     ],
     "abstract": "Outlier detection (OD) is a key learning task for finding rare and deviant data samples. In this work, we propose TOD, the first tensor-based system for efficient and scalable outlier detection on distributed multi-GPU machines. A key idea behind TOD is decomposing complex OD applications into a small collection of basic tensor algebra operators. Extensive evaluation on 11 real and 3 synthetic OD datasets shows that TOD is on average 10.9x faster than the leading CPU-based OD system PyOD."
@@ -1307,6 +1450,10 @@
       {
         "type": "github",
         "url": "https://github.com/pygod-team/pygod/"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#bond-impact"
       }
     ],
     "abstract": "Detecting which nodes in graphs are outliers is a relatively new machine learning task with numerous applications. We present the first comprehensive benchmark for unsupervised outlier node detection on static attributed graphs called BOND. We benchmark the outlier detection performance of 14 methods ranging from classical matrix factorization to the latest graph neural networks across nine real datasets."
@@ -1342,7 +1489,11 @@
     "links": [
       {
         "type": "github",
-        "url": "https://github.com/Minqi824/ADBench"
+        "url": "https://github.com/yzhao062/ELECT"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#elect-impact"
       }
     ],
     "abstract": "Today there exists no shortage of outlier detection algorithms in the literature, yet the complementary and critical problem of unsupervised outlier model selection (UOMS) is vastly understudied. In this work we propose ELECT, a new approach to select an effective candidate model, i.e. an outlier detection algorithm and its hyperparameter(s), to employ on a new dataset without any labels. At its core, ELECT is based on meta-learning; transferring prior knowledge (e.g. model performance) on historical datasets that are similar to the new one to facilitate UOMS. Uniquely, it employs a dataset similarity measure that is performance-based, which is more direct and goal-driven than other measures used in the past. ELECT adaptively searches for similar historical datasets, as such, it can serve an output on-demand, being able to accommodate varying time budgets. Extensive experiments show that ELECT significantly outperforms a wide range of basic UOMS baselines, including no model selection (always using the same popular model such as iForest) as well as more recent selection strategies based on meta-features."
@@ -1382,7 +1533,11 @@
     "links": [
       {
         "type": "github",
-        "url": "https://github.com/datamllab/tods"
+        "url": "https://github.com/datamllab/tods/tree/benchmark"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#time-series-outliers-impact"
       }
     ],
     "abstract": "Time series outlier detection has been extensively studied with many advanced algorithms. We propose a behavior-driven taxonomy for time series outliers and categorize outliers into point- and pattern-wise outliers with clear context definitions. Following the new taxonomy, we present a general synthetic criterion and generate 35 synthetic datasets. We further identify 4 multivariate real-world datasets from different domains and benchmark 9 algorithms."
@@ -1399,6 +1554,14 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/SUOD"
+      },
+      {
+        "type": "project",
+        "url": "https://suod.readthedocs.io/en/latest/"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2003.05731"
       },
       {
         "type": "impact",
@@ -1421,6 +1584,10 @@
         "url": "https://github.com/datamllab/tods"
       },
       {
+        "type": "project",
+        "url": "https://tods-doc.github.io/"
+      },
+      {
         "type": "impact",
         "url": "opensource.html#pyod-impact"
       }
@@ -1438,6 +1605,10 @@
     "links": [
       {
         "type": "github",
+        "url": "https://github.com/mims-harvard/TDC"
+      },
+      {
+        "type": "project",
         "url": "https://tdcommons.ai/"
       },
       {
@@ -1475,6 +1646,14 @@
       {
         "type": "github",
         "url": "https://github.com/mengchillee/AutoAudit"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2011.00447"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#autoaudit-impact"
       }
     ],
     "abstract": "How can we spot money laundering in large-scale graph-like accounting datasets? We propose a flexible system called AutoAudit with four major advantages: Smurfing Detection that spots nearly 100% of injected money laundering transactions, Attention Routing to the most suspicious part of time-evolving graphs, Insight Discovery identifying similar month-pair patterns, and Scalability ensuring linear scaling."
@@ -1491,6 +1670,10 @@
       {
         "type": "github",
         "url": "https://github.com/winstonll/COPOD"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2009.09463"
       },
       {
         "type": "impact",
@@ -1511,6 +1694,14 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/combo"
+      },
+      {
+        "type": "project",
+        "url": "https://pycombo.readthedocs.io/en/latest/"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/1910.07988"
       }
     ],
     "abstract": "Model combination, often regarded as a key sub-field of ensemble learning, has been widely used in both academic research and industry applications. To facilitate this process, we propose and implement an easy-to-use Python toolkit, combo, to aggregate models and scores under various scenarios, including classification, clustering, and anomaly detection. In a nutshell, combo provides a unified and consistent way to combine both raw and pretrained models from popular machine learning libraries, e.g., scikit-learn, XGBoost, and LightGBM. With accessibility and robustness in mind, combo is designed with detailed documentation, interactive examples, continuous integration, code coverage, and maintainability check; it can be installed easily through Python Package Index (PyPI) or {https://github.com/yzhao062/combo}."
@@ -1540,6 +1731,10 @@
         "url": "https://github.com/yzhao062/SUOD"
       },
       {
+        "type": "project",
+        "url": "https://suod.readthedocs.io/en/latest/"
+      },
+      {
         "type": "impact",
         "url": "opensource.html#pyod-impact"
       }
@@ -1558,6 +1753,14 @@
       {
         "type": "github",
         "url": "https://github.com/winstonll/SynC"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2009.09471"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#sync-impact"
       }
     ],
     "abstract": "We study a specific synthetic data generation task called downscaling, a procedure to infer high-resolution information from many low-resolution easy-to-collect sources, and propose SynC (Synthetic Data Generation via Gaussian Copula). For given low-resolution datasets, SynC fits Gaussian copula models to each dataset to correctly capture dependencies and marginal distributions, and then samples from the fitted models to obtain the desired high-resolution subsets."
@@ -1592,6 +1795,10 @@
         "url": "https://github.com/yzhao062/LSCP"
       },
       {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/1812.01528"
+      },
+      {
         "type": "impact",
         "url": "opensource.html#pyod-impact"
       }
@@ -1610,6 +1817,10 @@
       {
         "type": "github",
         "url": "https://github.com/ZainNasrullah/music-artist-classification-crnn"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/1901.04555"
       }
     ],
     "abstract": "This paper revisits artist classification with deep convolutional and recurrent models and empirically explores the impacts of incorporating temporal structure in the feature representation. A Convolutional Recurrent Neural Network (CRNN) is applied to the artist20 music artist identification dataset. The best performing model achieves an average F1 score of 0.937 across three independent trials."
@@ -1657,6 +1868,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/XGBOD"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/1912.00290"
       },
       {
         "type": "impact",
@@ -1805,6 +2020,10 @@
     "links": [
       {
         "type": "github",
+        "url": "https://github.com/mims-harvard/TDC"
+      },
+      {
+        "type": "project",
         "url": "https://tdcommons.ai/"
       },
       {
@@ -1846,6 +2065,14 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/pyod/"
+      },
+      {
+        "type": "project",
+        "url": "https://pyod.dev/"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/1901.01588"
       },
       {
         "type": "impact",
@@ -1895,6 +2122,10 @@
       {
         "type": "huggingface",
         "url": "https://huggingface.co/datasets/xzx34/SocialMaze"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#socialmaze-impact"
       }
     ],
     "sort_date": "2026-10-24",
@@ -1904,7 +2135,7 @@
     "id": "conference-financellm-survey-of-llms-in-finance",
     "section": "conference",
     "title": "FinanceLLM: A Survey of Large Language Models in Finance",
-    "paper_url": "https://openreview.net/forum?id=VBjIqgKJ7O",
+    "paper_url": "https://aclanthology.org/2026.findings-emnlp.2265/",
     "authors": "Ojas Nimase, Zhengao Li, Xinyu Wei, Jinglin Hu, Luojia Liu, Kangyi Zhao, Yue Zhao, Yushun Dong",
     "venue": "EMNLP Findings, 2026",
     "year": 2026,
@@ -1924,6 +2155,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/auditable-claims"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#auditable-claims-impact"
       }
     ],
     "abstract": "This paper extends the Policy Checkability dimension of Auditable Agents from single actions to claims. An auditable claim fixes its policy, scope, decision rule, and the obtainable records and their writers before a verdict. Under an explicit model, the paper proves three conditions necessary for support where their hypotheses hold: independent coverage, authorization bound to action arguments, and completeness beyond integrity. A claim-check table covers six common claims, and an illustrative worked case follows one claim through five evidence states."
@@ -2065,6 +2300,10 @@
         "url": "https://github.com/LabRAI/SkillCenter"
       },
       {
+        "type": "project",
+        "url": "https://labrai.github.io/SkillCenter/"
+      },
+      {
         "type": "huggingface",
         "url": "https://huggingface.co/datasets/Tommysha/skillcenter-bundles"
       }
@@ -2114,6 +2353,10 @@
       {
         "type": "github",
         "url": "https://github.com/Jackwwj619/SpecAlign"
+      },
+      {
+        "type": "project",
+        "url": "https://specalign.readthedocs.io/"
       }
     ],
     "abstract": "As large language models (LLMs) are increasingly deployed in real-world applications, alignment is no longer governed by a single universal notion of safety or helpfulness, but instead by provider- or application-specific model specifications. These specifications are typically long, structured, and frequently updated, yet existing alignment pipelines lack a systematic mechanism to operationalize them as training signals. In this paper, we propose specification-grounded alignment, a new alignment paradigm that treats provider-authored model specifications as the primary alignment target rather than abstract principles or static benchmarks. To instantiate this paradigm, we introduce SpecAlign, a framework that synthesizes alignment data directly from specification documents. SpecAlign combines structured rule annotation, controllable specification instantiation, and multi-agent adversarial data synthesis to generate fine-grained, boundary-aware preference pairs that capture both compliant behaviors and meaningful specification violations. Experiments across multiple model specifications and backbone models demonstrate that training with SpecAlign consistently improves rule compliance while preserving general capabilities and avoiding over-conservative behavior. These results suggest that grounding alignment in explicit model specifications enables rapid, precise, and scalable adaptation of LLM behavior to evolving policy requirements.",
@@ -2128,7 +2371,12 @@
     "authors": "Yi Nian, Tiankai Yang, Yudi Zhang, Qi Pan, Zelong Xu, Shenzhe Zhu, Qingqing Luan, Yue Huang, Xiangliang Zhang, Yue Zhao",
     "venue": "EMNLP Findings, 2026",
     "year": 2026,
-    "links": [],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/langzippkk/DOG-DPO"
+      }
+    ],
     "abstract": "Safety alignment for large language models relies on preference data, but current pipelines often train on large, redundant datasets. Existing data selection methods typically score each preference pair independently, collapsing directional preference information into scalar quality or diversity scores. This sample-centric view is especially limiting in multi-dataset settings, where shared safety directions coexist with dataset-specific residual risks. We propose DOG-DPO, a training-free data selection framework that treats preference pairs as structured geometric signals. DOG-DPO first represents each preference pair as a direction in model representation space. It then decomposes multi-dataset preference geometry into a global anchor subspace and dataset-specific residual subspaces. Finally, it selects subsets by maximizing diversity-based coverage, encouraging broad, non-redundant coverage of alignment directions before DPO training. Across six safety benchmarks and two model backbones, DOG-DPO achieves a strong utility-robustness trade-off using only 11% of the preference pairs. It recovers most of the safety gains of full-data training while remaining entirely teacher-free, training-free, and substantially faster than representative selection baselines.",
     "sort_date": "2026-10-24"
   },
@@ -2237,6 +2485,10 @@
         "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html"
       },
       {
+        "type": "huggingface",
+        "url": "https://huggingface.co/datasets/ShawnLi02/FORTIS_Agent_Skill_Safety"
+      },
+      {
         "type": "impact",
         "url": "opensource.html#agent-auditing-impact"
       }
@@ -2296,6 +2548,10 @@
       {
         "type": "github",
         "url": "https://github.com/RaymondY/Cat-DPO"
+      },
+      {
+        "type": "impact",
+        "url": "opensource.html#cat-dpo-impact"
       }
     ],
     "abstract": "Aligning large language models with human preferences must balance two competing goals: responding helpfully to legitimate requests and reliably refusing harmful ones. Most preference-based safety alignment methods collapse safety into a single scalar that is applied uniformly to every preference pair. The result is a model that looks safe on average but stays relatively unsafe on a minority of harm categories. We cast safety alignment as a per-category constrained optimization problem and derive Cat-DPO, a direct-preference-optimization algorithm with a separate adaptive safety margin for each harm category. The margin tightens when the model still produces unsafe responses on a category and relaxes once the model catches up, so the training signal tracks each category's current difficulty rather than averaging under one global rate. Across two LLM backbones and six preference-learning baselines, Cat-DPO improves aggregate helpfulness and harmlessness and compresses per-category safety variance and the best-to-worst gap, offering a drop-in per-category refinement of direct preference safety alignment."
@@ -2311,6 +2567,10 @@
     "sort_date": "2026-08-30",
     "sort_priority": 0,
     "links": [
+      {
+        "type": "project",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html"
+      },
       {
         "type": "arxiv",
         "url": "https://arxiv.org/abs/2604.05485"
@@ -2347,11 +2607,15 @@
         "url": "https://github.com/Justin0504/Aegis"
       },
       {
+        "type": "project",
+        "url": "https://aegistraces.com/"
+      },
+      {
         "type": "impact",
         "url": "opensource.html#agent-auditing-impact"
       }
     ],
-    "abstract": "AI agents increasingly act through external tools: they query databases, execute shell commands, read and write files, and send network requests. Yet in most current agent stacks, model-generated tool calls are handed to the execution layer with no framework-agnostic control point in between. Post-execution observability can record these actions, but it cannot stop them before side effects occur. We present AEGIS, a pre-execution firewall and audit layer for AI agents. AEGIS interposes on the tool-execution path and applies a three-stage pipeline: (i) deep string extraction from tool arguments, (ii) content-first risk scanning, and (iii) composable policy validation. High-risk calls can be held for human approval, and all decisions are recorded in a tamper-evident audit trail based on Ed25519 signatures and SHA-256 hash chaining. In the current implementation, AEGIS supports 14 agent frameworks across Python, JavaScript, and Go with lightweight integration. On a curated suite of 48 attackinstances, AEGIS blocks all attacks in the suite before execution; on 500 benign tool calls, it yields a 1.2% false positive rate; and across 1,000 consecutive interceptions, it adds 8.3 ms median latency. The live demo will show end-to-end interception of benign, malicious, and human-escalated tool calls, allowing attendees to observe real-time blocking, approval workflows, and audit-trail generation. These results suggest that pre-execution mediation for AI agents can be practical, low-overhead, and directly deployable."
+    "abstract": "[Excerpt from the original abstract] AI agents increasingly act through external tools: they query databases, execute shell commands, read and write files, and send network requests. Yet in most current agent stacks, model-generated tool calls are handed to the execution layer with no framework-agnostic control point in between. Post-execution observability can record these actions, but it cannot stop them before side effects occur. We present AEGIS, a pre-execution firewall and audit layer for AI agents. AEGIS interposes on the tool-execution path and applies a three-stage pipeline: (i) deep string extraction from tool arguments, (ii) content-first risk scanning, and (iii) composable policy validation. High-risk calls can be held for human approval, and all decisions are recorded in a tamper-evident audit trail based on Ed25519 signatures and SHA-256 hash chaining. In the current implementation, AEGIS supports 14 agent frameworks across Python, JavaScript, and Go with lightweight integration. [The authors have withdrawn the evaluation results from the first arXiv version. See the AEGIS repository for the correction.]"
   },
   {
     "id": "preprint-agent-audit",
@@ -2505,7 +2769,12 @@
     "authors": "Kaixiang Zhao, Lincan Li, Kaize Ding, Neil Zhenqiang Gong, Yue Zhao, Yushun Dong",
     "venue": "arXiv preprint",
     "year": 2025,
-    "links": [],
+    "links": [
+      {
+        "type": "impact",
+        "url": "opensource.html#distributed-model-extraction-impact"
+      }
+    ],
     "abstract": "Model Extraction Attacks (MEAs) threaten modern machine learning systems by enabling adversaries to steal models, exposing intellectual property and training data. With the increasing deployment of machine learning models in distributed computing environments, including cloud, edge, and federated learning settings, each paradigm introduces distinct vulnerabilities and challenges. Without a unified perspective on MEAs across these distributed environments, organizations risk fragmented defenses, inadequate risk assessments, and substantial economic and privacy losses. This survey is motivated by the urgent need to understand how the unique characteristics of cloud, edge, and federated deployments shape attack vectors and defense requirements. We systematically examine the evolution of attack methodologies and defense mechanisms across these environments, demonstrating how environmental factors influence security strategies in critical sectors such as autonomous vehicles, healthcare, and financial services. By synthesizing recent advances in MEAs research and discussing the limitations of current evaluation practices, this survey provides essential insights for developing robust and adaptive defense strategies. Our comprehensive approach highlights the importance of integrating protective measures across the entire distributed computing landscape to ensure the secure deployment of machine learning models."
   },
   {
@@ -2554,7 +2823,12 @@
     "authors": "Haoyan Xu†, Zhengtao Yao†, Xuzhi Zhang, Ziyi Wang, Langzhou He, Yushun Dong, Philip S. Yu, Mengyuan Li, Yue Zhao",
     "venue": "arXiv preprint",
     "year": 2025,
-    "links": [],
+    "links": [
+      {
+        "type": "impact",
+        "url": "opensource.html#graph-ood-impact"
+      }
+    ],
     "abstract": "Out-of-distribution (OOD) detection is critical for ensuring the safety and reliability of machine learning systems, particularly in dynamic and open-world environments. In the vision and text domains, zero-shot OOD detection - which requires no training on in-distribution (ID) data - has advanced significantly through the use of large-scale pretrained models, such as vision-language models (VLMs) and large language models (LLMs). However, zero-shot OOD detection in graph-structured data remains largely unexplored, primarily due to the challenges posed by complex relational structures and the absence of powerful, large-scale pretrained models for graphs. In this work, we take the first step toward enabling zero-shot graph OOD detection by leveraging a graph foundation model (GFM). Our experiments show that, when provided only with class label names for both ID and OOD categories, the GFM can effectively perform OOD detection - often surpassing existing \"supervised\" OOD detection methods that rely on extensive labeled node data. We further address the practical scenario in which OOD label names are not available in real-world settings by introducing GLIP-OOD, a framework that uses LLMs to generate semantically informative pseudo-OOD labels from unlabeled data. These generated OOD labels allow the GFM to better separate ID and OOD classes, facilitating more precise OOD detection - all without any labeled nodes (only ID label names). To our knowledge, this is the first approach to achieve node-level graph OOD detection in a fully zero-shot setting, and it attains performance comparable to state-of-the-art supervised methods on four benchmark text-attributed graph datasets."
   },
   {
@@ -2565,7 +2839,12 @@
     "authors": "Haoyan Xu, Zhengtao Yao, Ziyi Wang, Zhan Cheng, Xiyang Hu, Mengyuan Li, Yue Zhao",
     "venue": "arXiv preprint",
     "year": 2025,
-    "links": [],
+    "links": [
+      {
+        "type": "impact",
+        "url": "opensource.html#graph-ood-impact"
+      }
+    ],
     "abstract": "Out-of-distribution (OOD) detection in graphs is critical for ensuring model robustness in open-world and safety-sensitive applications. Existing graph OOD detection approaches typically train an in-distribution (ID) classifier on ID data alone, then apply post-hoc scoring to detect OOD instances. While OOD exposure - adding auxiliary OOD samples during training - can improve detection, current graph-based methods often assume access to real OOD nodes, which is often impractical or costly. In this paper, we present GOE-LLM, a framework that leverages Large Language Models (LLMs) to achieve OOD exposure on text-attributed graphs without using any real OOD nodes. GOE-LLM introduces two pipelines: (1) identifying pseudo-OOD nodes from the initially unlabeled graph using zero-shot LLM annotations, and (2) generating semantically informative synthetic OOD nodes via LLM-prompted text generation. These pseudo-OOD nodes are then used to regularize ID classifier training and enhance OOD detection awareness. Empirical results on multiple benchmarks show that GOE-LLM substantially outperforms state-of-the-art methods without OOD exposure, achieving up to a 23.5% improvement in AUROC for OOD detection, and attains performance on par with those relying on real OOD labels for exposure."
   },
   {
@@ -2621,7 +2900,12 @@
     "venue": "COLM, 2026",
     "year": 2026,
     "sort_date": "2026-10-06",
-    "links": [],
+    "links": [
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2609.38585"
+      }
+    ],
     "abstract": ""
   },
   {

@@ -285,7 +285,7 @@
           <p class="aa-kh">
             <strong class="aa-kind">Enforce</strong>
             <span class="aa-when"> &middot; Runtime</span>
-            <span class="aa-stat">8.3 ms overhead</span>
+            <span class="aa-stat">Signed audit trail</span>
           </p>
           <p>
             <a href="aegis.html"><strong>Aegis</strong></a>
@@ -294,7 +294,9 @@
             (<a href="https://arxiv.org/abs/2603.12621">arXiv</a>).
             Every intercepted tool call gets a signed, hash-chained record covering
             <em>Action Recoverability</em>, <em>Policy Checkability</em>, and
-            <em>Evidence Integrity</em> in a single pass, at 8.3 ms median overhead.
+            <em>Evidence Integrity</em> in a single pass.
+            The authors <a href="https://github.com/Justin0504/Aegis#readme">withdrew the evaluation results</a>
+            from the first arXiv version of Aegis.
           </p>
           <p>
             <a href="anywhere-agents.html"><strong>anywhere-agents</strong></a>
@@ -335,9 +337,8 @@
           </p>
           <p>
             <a href="https://arxiv.org/abs/2603.19423"><strong>The Autonomy Tax</strong></a>:
-            defense training degrades agent task performance. This tension motivates why Enforce
-            mechanisms must be lightweight; 8.3 ms overhead is practical precisely because it
-            does not impose a capability tax.
+            defense training can degrade agent task performance. How much can runtime checks
+            reduce risk while preserving the agent’s ability to complete its task?
           </p>
         </div>
 

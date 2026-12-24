@@ -522,7 +522,7 @@
                             <td>An independent technical report tests the policy checkability of <a href="auditable-agents.html">Auditable Agents</a> on redacted agent logs with a three-valued reviewer. After redaction, a reviewer can confirm an authorized action only when the log establishes every condition of the rule; one condition visibly failing still establishes a violation.</td>
                             <td class="impact-source"><a href="https://doi.org/10.5281/zenodo.24163832">Prashun</a></td>
                           </tr>
-                          <tr>
+                          <tr id="auditable-claims-impact">
                             <td><span class="impact-type type-policy">IETF Draft</span></td>
                             <td>An individual IETF Internet-Draft on evidence for agent-initiated payments under changing authorization takes its method from <a href="https://arxiv.org/abs/2610.07459">Auditable Claims</a>. It quotes Lemma 1 as the basis of its argument, cites Corollary 2 for its baseline dependencies, and states "The method is that of [ZHAO]." No working group has adopted the draft.</td>
                             <td class="impact-source"><a href="https://datatracker.ietf.org/doc/draft-garg-audit-authorization-in-force/">IETF Datatracker</a></td>
@@ -539,7 +539,7 @@
                           </tr>
                           <tr>
                             <td><span class="impact-type type-enterprise">Industry Blog</span></td>
-                            <td>WIDTH applies the Auditable Agents five dimensions and the 8.3 ms firewall-overhead result to compliance infrastructure</td>
+                            <td>WIDTH applies the five dimensions of Auditable Agents to compliance infrastructure.</td>
                             <td class="impact-source"><a href="https://www.width.com/blog/ai-compliance-workflows-accountability">WIDTH</a></td>
                           </tr>
                           <tr>
@@ -780,7 +780,7 @@
                             <td>A Newsweek opinion essay discusses CHI-Bench and its 75 clinical and administrative tasks in an assessment of healthcare agent reliability.</td>
                             <td class="impact-source"><a href="https://www.newsweek.com/have-health-cares-ai-ambitions-hit-a-reliability-wall-12235130">Newsweek</a></td>
                           </tr>
-                          <tr>
+                          <tr id="frontierphysics-impact">
                             <td><span class="impact-type type-enterprise">AI Evaluation</span></td>
                             <td>Artificial Analysis made FrontierPhysics 10% of its Intelligence Index v5.1 in December 2026 and reports scores on it for frontier models. The benchmark comes from BenchFlow, with Yue Zhao among its many authors.</td>
                             <td class="impact-source"><a href="https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1">Index v5.1</a> &middot; <a href="https://artificialanalysis.ai/evaluations/frontierphysics">Scores</a></td>
@@ -789,6 +789,16 @@
                             <td><span class="impact-type type-enterprise">System Card</span></td>
                             <td>Anthropic's system card for Claude Opus 5.6 and Sonnet 5.6 reports a third-party index, the Artificial Analysis Intelligence Index v5.1, and names FrontierPhysics among its science evaluations (p. 221). Yue Zhao is one of the many authors of the FrontierPhysics benchmark.</td>
                             <td class="impact-source"><a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf">System card</a> &middot; <a href="https://arxiv.org/abs/2611.06910">FrontierPhysics</a></td>
+                          </tr>
+                          <tr id="llm-extraction-survey-impact">
+                            <td><span class="impact-type type-policy">Georgetown CSET</span></td>
+                            <td>Georgetown’s Center for Security and Emerging Technology cites the KDD survey on model extraction in its guidance on protecting large language models (reference 742).</td>
+                            <td class="impact-source"><a href="https://cset.georgetown.edu/wp-content/uploads/CSET-Operationalizing-AI-Guidance.pdf#page=56">Policy guide</a> &middot; <a href="https://cset.georgetown.edu/wp-content/uploads/CSET-Operationalizing-AI-Guidance.pdf#page=148">Reference</a></td>
+                          </tr>
+                          <tr id="distributed-model-extraction-impact">
+                            <td><span class="impact-type type-policy">OWASP</span></td>
+                            <td>OWASP cites the survey on model extraction in distributed computing environments when discussing how deployment settings affect risk.</td>
+                            <td class="impact-source"><a href="https://github.com/OWASP/AISVS/blob/main/1.0/research/chapters/C11-Adversarial-Robustness/C11-03-Model-Extraction-Defense.md">AISVS research notes</a></td>
                           </tr>
                           <tr>
                             <td><span class="impact-type type-policy">European Parliament</span></td>
@@ -799,6 +809,102 @@
                             <td><span class="impact-type type-policy">International Report</span></td>
                             <td>The 2024 interim International Scientific Report on the Safety of Advanced AI cites the diffusion-model survey in its discussion of generative capabilities (reference 8).</td>
                             <td class="impact-source"><a href="https://assets.publishing.service.gov.uk/media/6716673b96def6d27a4c9b24/international_scientific_report_on_the_safety_of_advanced_ai_interim_report.pdf">Interim report</a></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+
+                    <!-- Research use -->
+                    <div id="research-use" class="impact-card">
+                      <h3>How Others Use Our Work</h3>
+                      <div class="impact-subtitle">Selected studies that use our methods, code, or datasets.</div>
+                      <table class="impact-table">
+                        <colgroup><col class="col-type"><col class="col-evidence"><col class="col-source"></colgroup><thead><tr><th>Work</th><th>Use</th><th>Source</th></tr></thead>
+                        <tbody>
+                          <tr id="elect-impact">
+                            <td><span class="impact-type">ELECT</span></td>
+                            <td>The MetaEns team used ELECT as a baseline on the 39 datasets from the original study.</td>
+                            <td class="impact-source"><a href="https://arxiv.org/pdf/2605.16567#page=6">MetaEns</a></td>
+                          </tr>
+                          <tr id="ad-agent-impact">
+                            <td><span class="impact-type">AD-AGENT</span></td>
+                            <td>AutoAnoEval compared how well AD-AGENT, MetaOD, and PyOD 2 select a detector for a new dataset.</td>
+                            <td class="impact-source"><a href="https://aclanthology.org/2026.findings-eacl.183.pdf#page=15">EACL, Table 6</a></td>
+                          </tr>
+                          <tr id="ad-llm-impact">
+                            <td><span class="impact-type">AD-LLM</span></td>
+                            <td>Chen and colleagues adapted AD-LLM to study whether language models could distinguish mild from severe symptoms reported by patients receiving radiotherapy.</td>
+                            <td class="impact-source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13202976/">BioData Mining</a></td>
+                          </tr>
+                          <tr id="nlp-adbench-impact">
+                            <td><span class="impact-type">NLP-ADBench</span></td>
+                            <td>Cao and colleagues used the datasets and embeddings from NLP-ADBench to test a new method for detecting anomalies in text. Saito and colleagues used its code.</td>
+                            <td class="impact-source"><a href="https://aclanthology.org/2025.findings-emnlp.680.pdf#page=7">Cao et&nbsp;al.</a>&nbsp;&middot; <a href="https://aclanthology.org/2026.luhme-1.4.pdf#page=15">Saito et&nbsp;al.</a></td>
+                          </tr>
+                          <tr id="bond-impact">
+                            <td><span class="impact-type">BOND</span></td>
+                            <td>The GAD-NR team followed BOND’s evaluation protocol to compare graph anomaly detectors.</td>
+                            <td class="impact-source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11867731/">WSDM</a></td>
+                          </tr>
+                          <tr id="time-series-outliers-impact">
+                            <td><span class="impact-type">Time series</span></td>
+                            <td>The TimeSeriesBench team modified the code from Revisiting Time Series Outlier Detection to generate specific types of anomalies.</td>
+                            <td class="impact-source"><a href="https://arxiv.org/pdf/2402.10802#page=6">TimeSeriesBench</a></td>
+                          </tr>
+                          <tr id="visual-time-anomaly-impact">
+                            <td><span class="impact-type">VisualTime<wbr>Anomaly</span></td>
+                            <td>The AnomSeer team used VisualTimeAnomaly to test whether its model could detect anomalies in unfamiliar time series.</td>
+                            <td class="impact-source"><a href="https://proceedings.mlr.press/v306/zhang26aw.html">ICML</a>&nbsp;&middot; <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26aw/zhang26aw.pdf#page=8">Section 5.4</a></td>
+                          </tr>
+                          <tr id="sync-impact">
+                            <td><span class="impact-type">SynC</span></td>
+                            <td>Researchers at Statistics Netherlands and CWI extended SynC to study how access to individual records affects the quality of synthetic data for official statistics.</td>
+                            <td class="impact-source"><a href="https://ir.cwi.nl/pub/34440/34440.pdf#page=4">Case study</a></td>
+                          </tr>
+                          <tr id="autoaudit-impact">
+                            <td><span class="impact-type">AutoAudit</span></td>
+                            <td>The SMoTeF study used AutoAudit’s AA-SMURF algorithm as a baseline for detecting suspicious transaction patterns.</td>
+                            <td class="impact-source"><a href="https://web.archive.org/web/20251230010730id_/https://link.springer.com/article/10.1007/s10489-024-05545-4">Applied Intelligence</a></td>
+                          </tr>
+                          <tr id="dyflow-impact">
+                            <td><span class="impact-type">DyFlow</span></td>
+                            <td>The CADENZA team compared its query processing system with an extended version of DyFlow. HierFlow used DyFlow’s pretrained workflow designer.</td>
+                            <td class="impact-source"><a href="https://arxiv.org/pdf/2606.29151#page=11">CADENZA</a>&nbsp;&middot; <a href="https://arxiv.org/html/2607.21609">HierFlow</a></td>
+                          </tr>
+                          <tr id="socialmaze-impact">
+                            <td><span class="impact-type">SocialMaze</span></td>
+                            <td>The COBRA-Skills team used a subset of tasks from the SocialMaze hard split to evaluate how well agents reason about social interactions.</td>
+                            <td class="impact-source"><a href="https://arxiv.org/html/2609.11682">Study</a>&nbsp;&middot; <a href="https://github.com/Jerry-LuP/COBRA-Skills/blob/main/THIRD_PARTY_NOTICES.md">Data credits</a></td>
+                          </tr>
+                          <tr id="topology-matters-impact">
+                            <td><span class="impact-type">Topology Matters</span></td>
+                            <td>Oxford and Amazon researchers adapted the MAMA method from Topology Matters to measure how communication patterns affect privacy in a multi-agent recommender system.</td>
+                            <td class="impact-source"><a href="https://cdn.amazon.science/af/da/a9aeb8844ae496e2ac4a6b3cfda9/acm-camera-ready-recsys26-33.pdf#page=4">RecSys</a></td>
+                          </tr>
+                          <tr id="cat-dpo-impact">
+                            <td><span class="impact-type">Cat-DPO</span></td>
+                            <td>Kim and colleagues used the authors’ code to reimplement Cat-DPO for a comparison of safety training methods for Korean language models.</td>
+                            <td class="impact-source"><a href="https://aclanthology.org/2026.aacl-long.78.pdf#page=6">IJCNLP-AACL</a></td>
+                          </tr>
+                          <tr id="jaildam-impact">
+                            <td><span class="impact-type">JailDAM</span></td>
+                            <td>The JailNeurons team compared its method with JailDAM for detecting jailbreaks in vision-language models.</td>
+                            <td class="impact-source"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/096347b4efc264ae7f07742fea34af1f-Paper-Conference.pdf#page=7">ICLR, Table 1</a></td>
+                          </tr>
+                          <tr id="facelock-impact">
+                            <td><span class="impact-type">FaceLock</span></td>
+                            <td>Zerkowski and colleagues could not reproduce the performance trends reported for FaceLock. A separate study in Sensors evaluated FaceLock as a baseline.</td>
+                            <td class="impact-source"><a href="https://openreview.net/forum?id=5Q1gr80AXU">TMLR</a>&nbsp;&middot; <a href="https://github.com/Luizerko/revisiting_facelock">Code</a>&nbsp;&middot; <a href="https://www.mdpi.com/1424-8220/26/19/6003">Sensors</a></td>
+                          </tr>
+                          <tr id="decalign-impact">
+                            <td><span class="impact-type">DecAlign</span></td>
+                            <td>The DTA-CBF team reproduced DecAlign to compare methods for aligning information across modalities.</td>
+                            <td class="impact-source"><a href="https://www.mdpi.com/1099-4300/28/12/1321">Entropy</a></td>
+                          </tr>
+                          <tr id="graph-ood-impact">
+                            <td><span class="impact-type">GLIP-OOD and GOE-LLM</span></td>
+                            <td>Zhu and colleagues compared GLIP-OOD and GOE-LLM in a study of out-of-distribution detection on graphs with text attributes.</td>
+                            <td class="impact-source"><a href="https://arxiv.org/pdf/2602.11641#page=6">Table 1</a></td>
                           </tr>
                         </tbody>
                       </table>
