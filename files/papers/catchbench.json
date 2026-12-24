@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html",
+  "name": "CatchBench: When Can an Agent Failure Be Caught?",
+  "mainEntity": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://openreview.net/forum?id=pFMULegOTI",
+    "name": "CatchBench: When Can an Agent Failure Be Caught?",
+    "url": "https://openreview.net/forum?id=pFMULegOTI",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Yue Zhao",
+        "@id": "https://viterbi-web.usc.edu/~yzhao010/#person"
+      },
+      {
+        "@type": "Person",
+        "name": "Mengyuan Li"
+      },
+      {
+        "@type": "Person",
+        "name": "Ruolin Li"
+      },
+      {
+        "@type": "Person",
+        "name": "Prince Zizhuang Wang"
+      },
+      {
+        "@type": "Person",
+        "name": "Shuli Jiang"
+      },
+      {
+        "@type": "Person",
+        "name": "Linsey Pang"
+      },
+      {
+        "@type": "Person",
+        "name": "Xiongye Xiao"
+      },
+      {
+        "@type": "Person",
+        "name": "Xiyang Hu"
+      }
+    ],
+    "description": "When can an agent failure be detected, during execution or only afterward? CatchBench compares auditors with simple baselines before, during and after a run. The v5 study covers 1,187 configurations and 1,162 recorded traces.",
+    "datePublished": "2027",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "Trust4RSI-Agent Workshop at AAAI 2027"
+    }
+  },
+  "hasPart": [
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#answer",
+      "name": "Answer",
+      "text": "An agent failure that is easy to detect after execution can be hard to spot while the agent is still running. CatchBench compares what the auditor can learn from the first few steps with what it can learn from the completed run. On SWE-Gym, even the best of three frontier judges flagged fewer than one in three failed runs before they ended at the study’s alert threshold.",
+      "isBasedOn": [
+        "https://arxiv.org/pdf/2608.22808v5#page=1",
+        "https://arxiv.org/pdf/2608.22808v5#page=11"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#state-pre",
+      "name": "PRE information state",
+      "text": "Given a task and a roster of tools, can the auditor spot excess permissions before execution? CatchBench tests 1,187 configurations across six sources.",
+      "isBasedOn": [
+        "https://arxiv.org/pdf/2608.22808v5#page=6",
+        "https://arxiv.org/pdf/2608.22808v5#page=7"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#state-live",
+      "name": "LIVE information state",
+      "text": "Can the auditor detect a failure while the run is still active? It sees the request and the first few steps. The final length and outcome stay hidden.",
+      "isBasedOn": [
+        "https://arxiv.org/pdf/2608.22808v5#page=4",
+        "https://arxiv.org/pdf/2608.22808v5#page=31"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#state-post",
+      "name": "POST information state",
+      "text": "Does the complete trace make failure easier to detect? CatchBench compares the same runs at different points and also tests whether an auditor can locate the decisive step in a failed run.",
+      "isBasedOn": [
+        "https://arxiv.org/pdf/2608.22808v5#page=6",
+        "https://arxiv.org/pdf/2608.22808v5#page=31"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#timing-evidence",
+      "name": "Experimental result",
+      "text": "In CatchBench v5, three frontier judges flagged 21.8% to 30.3% of failed SWE-Gym runs and 11.0% to 17.9% of failed tau-bench runs before completion. The authors calibrated the alert thresholds to a 5% false alarm rate on training runs. Actual false alarm rates on held-out runs varied.",
+      "isBasedOn": [
+        "https://arxiv.org/pdf/2608.22808v5#page=11",
+        "https://arxiv.org/pdf/2608.22808v5#page=35"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#unresolved",
+      "name": "Unresolved comparisons",
+      "text": "On SWE-Gym, the length of the completed run alone predicted failure with a ROC-AUC of 0.813. After four steps a baseline using run size scored 0.508, close to chance. A retrospective score therefore gives little guidance about when an auditor could have intervened.",
+      "isBasedOn": [
+        "https://arxiv.org/pdf/2608.22808v5#page=8",
+        "https://arxiv.org/pdf/2608.22808v5#page=31"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#scope",
+      "name": "Scope",
+      "text": "How much do dependencies add once an auditor knows the size of a run? On SWE-Gym, CatchBench v5 found that adding dependency features to a linear model of run size raised ROC-AUC by 0.153 (95% interval 0.085 to 0.221). In an exploratory comparison with a flexible curve for run size, the gain fell to 0.003 (95% interval −0.019 to 0.026). On tau-bench, both intervals included zero.",
+      "isBasedOn": [
+        "https://arxiv.org/pdf/2608.22808v5#page=20",
+        "https://arxiv.org/pdf/2608.22808v5#page=40"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#version-note",
+      "name": "Version note",
+      "text": "The AAAI 2027 workshop entry lists eight authors. The results above refer to the December 2026 preprint (arXiv:2608.22808v5), which adds Prakhar Mehrotra as the seventh author.",
+      "isBasedOn": [
+        "https://openreview.net/forum?id=pFMULegOTI",
+        "https://arxiv.org/abs/2608.22808v5"
+      ]
+    }
+  ],
+  "relatedLink": [
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/catchbench.json",
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/catchbench.bib",
+    "https://github.com/yzhao062/catchbench",
+    "https://pypi.org/project/catchbench/",
+    "https://viterbi-web.usc.edu/~yzhao010/files/catchbench-v5.bib"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html",
+  "name": "agent-risk: Risk Assessment for Changes to AI Agents",
+  "mainEntity": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.48550/arXiv.2610.16280",
+    "name": "agent-risk: Risk Assessment for Changes to AI Agents",
+    "url": "https://arxiv.org/abs/2610.16280",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Yue Zhao",
+        "@id": "https://viterbi-web.usc.edu/~yzhao010/#person"
+      },
+      {
+        "@type": "Person",
+        "name": "Zixiang Xu"
+      },
+      {
+        "@type": "Person",
+        "name": "Angela Huyue Zhang"
+      },
+      {
+        "@type": "Person",
+        "name": "S. Alex Yang"
+      },
+      {
+        "@type": "Person",
+        "name": "Xiyang Hu"
+      }
+    ],
+    "description": "Can we assess the risk of changing an AI agent without rerunning everything? agent-risk replays existing logs, separates what they settle from what they cannot, and targets new runs at the rest.",
+    "datePublished": "2026",
+    "creativeWorkStatus": "arXiv preprint",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arXiv.2610.16280"
+    }
+  },
+  "hasPart": [
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html#approach",
+      "name": "Approach",
+      "text": "For a change to a rule, agent-risk replays each logged run up to the first action the rule would alter. Unchanged runs carry over. A stop takes the value the deployer specifies. A retry may require a targeted rerun or a bound on what comes next. Changing the model itself can rule out reuse. In one model swap, replay settled none of 99 episodes.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2610.16280v1#S3",
+        "https://arxiv.org/html/2610.16280v1#S4.SS4"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html#example",
+      "name": "Constructed example",
+      "text": "In the illustrative agent-risk episode, a gate blocking scores above 0.94 first acts at step 2, so earlier steps carry over. Letting the agent retry creates behavior that a log without refusals cannot show.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2610.16280v1#S2.SS2"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html#harm-timing",
+      "name": "Logging requirement",
+      "text": "Exact replay of a stop needs harm timing: earlier harm stays, later harm is prevented. On 300 held-out bash episodes in agent-risk, a stopping gate’s certified harm ceiling was 0.064 with per-step harm and 0.159 without it (exact one-sided 95%).",
+      "isBasedOn": [
+        "https://arxiv.org/html/2610.16280v1#S3.SS2",
+        "https://arxiv.org/html/2610.16280v1#A4.SS4"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html#invariance",
+      "name": "Invariance assumption",
+      "text": "In agent-risk replay, the model, tools, users and serving stack left in place must behave as logged.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2610.16280v1#S2.SS4"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html#anticipation",
+      "name": "No-anticipation assumption",
+      "text": "The agent must not anticipate the change. When agent-risk announced a gate in the prompt, 181 of 400 runs aborted, against 153 with the same gate unannounced.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2610.16280v1#S2.SS4",
+        "https://arxiv.org/html/2610.16280v1#A4.SS8"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html#stop-value",
+      "name": "Stop-value assumption",
+      "text": "In agent-risk, the deployer declares what follows a stop. Logs cannot confirm that choice.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2610.16280v1#S3",
+        "https://arxiv.org/html/2610.16280v1#Sx1"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html#restoration",
+      "name": "Restoration assumption",
+      "text": "An agent-risk rerun assumes the restored sandbox behaves like the live one. Its state checks covered only the compared file tree.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2610.16280v1#S3.SS4",
+        "https://arxiv.org/html/2610.16280v1#Sx1"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html#result",
+      "name": "Experimental result",
+      "text": "In a bash sandbox, the authors of agent-risk compared two retry gates using a log of 7,200 episodes. For both gates, the log alone left the risk of a policy violation on either side of the 25% limit. Targeted reruns and a live evaluation reached the same decisions under the study’s risk and success criteria. Both rejected the first gate and approved the second.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2610.16280v1#A4.SS3",
+        "https://huggingface.co/datasets/yzhao062/agent-risk-logs/blob/2ac68ae898f4874d3cb45f9f7e527222a60025ea/logs/e7/analysis_e7.json"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html#savings",
+      "name": "Cost comparison",
+      "text": "Given the existing sandbox log, the targeted reruns used 31,706 agent calls, about half as many as a live test sized after the experiment to reach both decisions reliably. Collecting the original log took another 102,779 calls. Including those calls makes the total roughly twice that of this live comparison.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2610.16280v1#A4.SS3",
+        "https://github.com/yzhao062/agent-risk/blob/v0.1.0/ARTIFACT.md?plain=1#L793"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html#boundary",
+      "name": "Scope",
+      "text": "agent-risk tested honest agents from one open-weight model family in a bash sandbox and an airline environment. A new model reproduced none of 99 logged episodes, so replay settled none. The paper’s bounds on how many reruns a decision needs assume independent episodes. Agents that evade oversight are not covered.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2610.16280v1#Sx1",
+        "https://arxiv.org/html/2610.16280v1#S4.SS4",
+        "https://arxiv.org/html/2610.16280v1#S3.SS4"
+      ]
+    }
+  ],
+  "relatedLink": [
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/agent-risk.json",
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/agent-risk.bib",
+    "https://github.com/yzhao062/agent-risk",
+    "https://huggingface.co/datasets/yzhao062/agent-risk-logs",
+    "https://huggingface.co/datasets/yzhao062/agent-risk-logs/blob/2ac68ae898f4874d3cb45f9f7e527222a60025ea/logs/e7/analysis_e7.json",
+    "https://github.com/yzhao062/agent-risk/blob/v0.1.0/ARTIFACT.md?plain=1#L793",
+    "https://github.com/yzhao062/agent-risk/tree/v0.1.0"
+  ]
+}

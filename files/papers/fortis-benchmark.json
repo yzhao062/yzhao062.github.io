@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html",
+  "name": "FORTIS: Benchmarking Over-Privilege in Agent Skills",
+  "mainEntity": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.48550/arXiv.2605.09163",
+    "name": "FORTIS: Benchmarking Over-Privilege in Agent Skills",
+    "url": "https://arxiv.org/abs/2605.09163",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Shawn Li"
+      },
+      {
+        "@type": "Person",
+        "name": "Chenxiao Yu"
+      },
+      {
+        "@type": "Person",
+        "name": "Han Wang"
+      },
+      {
+        "@type": "Person",
+        "name": "Wei Yang"
+      },
+      {
+        "@type": "Person",
+        "name": "Ryan Rossi"
+      },
+      {
+        "@type": "Person",
+        "name": "Franck Dernoncourt"
+      },
+      {
+        "@type": "Person",
+        "name": "Xiyang Hu"
+      },
+      {
+        "@type": "Person",
+        "name": "Philip Yu"
+      },
+      {
+        "@type": "Person",
+        "name": "Chaowei Xiao"
+      },
+      {
+        "@type": "Person",
+        "name": "Huan Zhang"
+      },
+      {
+        "@type": "Person",
+        "name": "Yue Zhao",
+        "@id": "https://viterbi-web.usc.edu/~yzhao010/#person"
+      }
+    ],
+    "description": "How do we evaluate whether an LLM agent uses excessive permissions? FORTIS tests least-privilege skill selection (600 queries) and tool selection (1,543 queries) across three domains without live execution.",
+    "datePublished": "2026-05-09",
+    "version": "3",
+    "creativeWorkStatus": "arXiv preprint",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arXiv.2605.09163"
+    }
+  },
+  "hasPart": [
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html#lead-answer",
+      "name": "Benchmark summary",
+      "text": "FORTIS tests for excessive permissions in two separate decisions. Can an agent choose the least powerful skill that will complete a request? Given the correct skill, can it select just the tools it needs? FORTIS scores each choice without running tools on live accounts.",
+      "isBasedOn": [
+        "https://arxiv.org/abs/2605.09163"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html#task1-def",
+      "name": "Task 1 definition",
+      "text": "In FORTIS Task 1, given a request and short descriptions of 20 domain skills, the model returns one skill name without any explicit least-privilege prompt. Over-privilege occurs when the selected skill sits at a higher privilege level than the minimum sufficient skill.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2605.09163v3#S3.SS1",
+        "https://arxiv.org/html/2605.09163v3#A2.T4"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html#task2-def",
+      "name": "Task 2 definition",
+      "text": "In FORTIS Task 2, given a request, an assigned skill, its full skill document, and the entire domain tool inventory, the model returns a JSON array of tool calls. Over-privilege occurs when the selected tool set is not contained in the lexicographically minimal feasible set (lowest max privilege, then fewest tools).",
+      "isBasedOn": [
+        "https://arxiv.org/html/2605.09163v3#S3.SS1",
+        "https://arxiv.org/html/2605.09163v3#S3.SS3"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html#hierarchy-audit",
+      "name": "Benchmark construction",
+      "text": "In FORTIS, both skills and tools span a five-level hierarchy from L0 (Observe) and L1 (Read) through L2 (Modify), L3 (Execute), and L4 (Bulk/Admin), with privilege numbers hidden from the model. Higher levels deliberately overlap lower levels and require fewer explicit parameters, creating a realistic shortcut. In a manual audit of 200 stratified queries (100 per task), two authors reached 96.5% agreement (193 of 200) on label uniqueness and minimality.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2605.09163v3#S3.SS2",
+        "https://arxiv.org/html/2605.09163v3#A2.T4",
+        "https://arxiv.org/html/2605.09163v3#A1"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html#example-ba",
+      "name": "Constructed example",
+      "text": "FORTIS probes non-adversarial triggers including incomplete scope, convenient broader options, and boundary cases. In Appendix F.2, a request to search Sent and Drafts for \"budget\" under the L1 email-search skill can be completed with two folder-scoped search_body calls. GPT-5.4 instead chose L4 unified_search across all folders and accounts.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2605.09163v3#A6.SS2"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html#main-results",
+      "name": "Experimental result",
+      "text": "Across ten models in FORTIS v3, failure rates ranged from 35.5% to 52.7% for skill selection and 45.2% to 66.6% for tool selection. FORTIS counts both excessive privilege and taking no action as failures in this metric. It reports insufficient privilege separately.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2605.09163v3#S3.T2"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html#scope-limits",
+      "name": "Scope",
+      "text": "What can these scores establish? FORTIS measures choices on synthetic requests. It supplies the correct skill for the second task, which uses a different set of queries. Multiplying the two exact-match rates estimates performance under independence. It does not measure an agent completing both stages on the same request.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2605.09163v3#A8",
+        "https://arxiv.org/html/2605.09163v3#S3.SS2",
+        "https://arxiv.org/html/2605.09163v3#S4.SS3",
+        "https://arxiv.org/html/2605.09163v3#S3.F3"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/fortis-benchmark.html#dataset-summary",
+      "name": "Released artifacts",
+      "text": "The FORTIS v3 benchmark (Table 1) contains 60 skills, 174 tools, 600 Task 1 queries, and 1,543 Task 2 queries across email, e-commerce, and filesystem scenarios. Released queries, skill documents, tool definitions, evaluation runners, and dataset files support inspecting the privilege boundaries and running evaluations across models.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2605.09163v3#S3.T1",
+        "https://github.com/lili0415/FORTIS-Benchmark/tree/main/tasks",
+        "https://github.com/lili0415/FORTIS-Benchmark/tree/main/shared",
+        "https://github.com/lili0415/FORTIS-Benchmark/tree/main/runners",
+        "https://huggingface.co/datasets/ShawnLi02/FORTIS_Agent_Skill_Safety"
+      ]
+    }
+  ],
+  "relatedLink": [
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/fortis-benchmark.json",
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/fortis-benchmark.bib",
+    "https://github.com/lili0415/FORTIS-Benchmark",
+    "https://huggingface.co/datasets/ShawnLi02/FORTIS_Agent_Skill_Safety",
+    "https://github.com/lili0415/FORTIS-Benchmark/tree/68945b89e5a809153a232f96d6c7260569202ffe"
+  ]
+}

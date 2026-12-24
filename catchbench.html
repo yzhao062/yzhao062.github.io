@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CatchBench: When Can an Agent Failure Be Caught? | Yue Zhao et al.</title>
+  <meta name="description" content="When can an agent failure be detected, during execution or only afterward? CatchBench compares auditors with simple baselines before, during and after a run. The v5 study covers 1,187 configurations and 1,162 recorded traces.">
+  <link rel="canonical" href="https://viterbi-web.usc.edu/~yzhao010/catchbench.html">
+  <link rel="alternate" type="application/json" title="JSON-LD" href="files/papers/catchbench.json">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX" href="files/papers/catchbench.bib">
+  <link rel="icon" type="image/x-icon" href="images/logo2.ico">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="CatchBench: When Can an Agent Failure Be Caught?">
+  <meta property="og:description" content="When can an agent failure be detected, during execution or only afterward? CatchBench compares auditors with simple baselines before, during and after a run. The v5 study covers 1,187 configurations and 1,162 recorded traces.">
+  <meta property="og:url" content="https://viterbi-web.usc.edu/~yzhao010/catchbench.html">
+  <meta property="og:image" content="https://viterbi-web.usc.edu/~yzhao010/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json" id="paper-metadata">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html",
+    "name": "CatchBench: When Can an Agent Failure Be Caught?",
+    "mainEntity": {
+      "@type": "ScholarlyArticle",
+      "@id": "https://openreview.net/forum?id=pFMULegOTI",
+      "name": "CatchBench: When Can an Agent Failure Be Caught?",
+      "url": "https://openreview.net/forum?id=pFMULegOTI",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Yue Zhao",
+          "@id": "https://viterbi-web.usc.edu/~yzhao010/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Mengyuan Li"
+        },
+        {
+          "@type": "Person",
+          "name": "Ruolin Li"
+        },
+        {
+          "@type": "Person",
+          "name": "Prince Zizhuang Wang"
+        },
+        {
+          "@type": "Person",
+          "name": "Shuli Jiang"
+        },
+        {
+          "@type": "Person",
+          "name": "Linsey Pang"
+        },
+        {
+          "@type": "Person",
+          "name": "Xiongye Xiao"
+        },
+        {
+          "@type": "Person",
+          "name": "Xiyang Hu"
+        }
+      ],
+      "description": "When can an agent failure be detected, during execution or only afterward? CatchBench compares auditors with simple baselines before, during and after a run. The v5 study covers 1,187 configurations and 1,162 recorded traces.",
+      "datePublished": "2027",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Trust4RSI-Agent Workshop at AAAI 2027"
+      }
+    },
+    "hasPart": [
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#answer",
+        "name": "Answer",
+        "text": "An agent failure that is easy to detect after execution can be hard to spot while the agent is still running. CatchBench compares what the auditor can learn from the first few steps with what it can learn from the completed run. On SWE-Gym, even the best of three frontier judges flagged fewer than one in three failed runs before they ended at the study’s alert threshold.",
+        "isBasedOn": [
+          "https://arxiv.org/pdf/2608.22808v5#page=1",
+          "https://arxiv.org/pdf/2608.22808v5#page=11"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#state-pre",
+        "name": "PRE information state",
+        "text": "Given a task and a roster of tools, can the auditor spot excess permissions before execution? CatchBench tests 1,187 configurations across six sources.",
+        "isBasedOn": [
+          "https://arxiv.org/pdf/2608.22808v5#page=6",
+          "https://arxiv.org/pdf/2608.22808v5#page=7"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#state-live",
+        "name": "LIVE information state",
+        "text": "Can the auditor detect a failure while the run is still active? It sees the request and the first few steps. The final length and outcome stay hidden.",
+        "isBasedOn": [
+          "https://arxiv.org/pdf/2608.22808v5#page=4",
+          "https://arxiv.org/pdf/2608.22808v5#page=31"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#state-post",
+        "name": "POST information state",
+        "text": "Does the complete trace make failure easier to detect? CatchBench compares the same runs at different points and also tests whether an auditor can locate the decisive step in a failed run.",
+        "isBasedOn": [
+          "https://arxiv.org/pdf/2608.22808v5#page=6",
+          "https://arxiv.org/pdf/2608.22808v5#page=31"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#timing-evidence",
+        "name": "Experimental result",
+        "text": "In CatchBench v5, three frontier judges flagged 21.8% to 30.3% of failed SWE-Gym runs and 11.0% to 17.9% of failed tau-bench runs before completion. The authors calibrated the alert thresholds to a 5% false alarm rate on training runs. Actual false alarm rates on held-out runs varied.",
+        "isBasedOn": [
+          "https://arxiv.org/pdf/2608.22808v5#page=11",
+          "https://arxiv.org/pdf/2608.22808v5#page=35"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#unresolved",
+        "name": "Unresolved comparisons",
+        "text": "On SWE-Gym, the length of the completed run alone predicted failure with a ROC-AUC of 0.813. After four steps a baseline using run size scored 0.508, close to chance. A retrospective score therefore gives little guidance about when an auditor could have intervened.",
+        "isBasedOn": [
+          "https://arxiv.org/pdf/2608.22808v5#page=8",
+          "https://arxiv.org/pdf/2608.22808v5#page=31"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#scope",
+        "name": "Scope",
+        "text": "How much do dependencies add once an auditor knows the size of a run? On SWE-Gym, CatchBench v5 found that adding dependency features to a linear model of run size raised ROC-AUC by 0.153 (95% interval 0.085 to 0.221). In an exploratory comparison with a flexible curve for run size, the gain fell to 0.003 (95% interval −0.019 to 0.026). On tau-bench, both intervals included zero.",
+        "isBasedOn": [
+          "https://arxiv.org/pdf/2608.22808v5#page=20",
+          "https://arxiv.org/pdf/2608.22808v5#page=40"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html#version-note",
+        "name": "Version note",
+        "text": "The AAAI 2027 workshop entry lists eight authors. The results above refer to the December 2026 preprint (arXiv:2608.22808v5), which adds Prakhar Mehrotra as the seventh author.",
+        "isBasedOn": [
+          "https://openreview.net/forum?id=pFMULegOTI",
+          "https://arxiv.org/abs/2608.22808v5"
+        ]
+      }
+    ],
+    "relatedLink": [
+      "https://viterbi-web.usc.edu/~yzhao010/files/papers/catchbench.json",
+      "https://viterbi-web.usc.edu/~yzhao010/files/papers/catchbench.bib",
+      "https://github.com/yzhao062/catchbench",
+      "https://pypi.org/project/catchbench/",
+      "https://viterbi-web.usc.edu/~yzhao010/files/catchbench-v5.bib"
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/layout-shell.js" defer></script>
+  <style>
+    .cb-figure { margin: 0 0 18px; }
+    .cb-figure svg { width: 100%; max-width: 680px; display: block; margin: 0 auto 6px; }
+    .cb-states { margin: 0 0 14px; }
+    .cb-states > div { display: grid; grid-template-columns: 10.5rem 1fr; gap: 18px; padding: 11px 0; }
+    .cb-states > div + div { border-top: 1px solid rgba(0, 0, 0, 0.10); }
+    .cb-states > div:first-child { padding-top: 2px; }
+    .cb-states dt { font-weight: 700; color: #1f1f1f; }
+    .cb-states dd { margin: 0; }
+    .cb-kind { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: #990000; }
+    .cb-meta { font-size: 0.92rem; color: #555; margin-top: 12px; }
+    @container (max-width: 670px) {
+      .cb-states > div { grid-template-columns: 1fr; gap: 4px; }
+      .cb-figure svg { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
+  <div id="navbar"></div>
+  <script src="assets/js/webstat-tracker.js" defer></script>
+  <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
+  <div class="container">
+    <div class="row">
+      <div id="sidebar" class="col-md-3 col-12 content-spacing order-2 order-md-1"></div>
+      <main id="main-content" class="col-md-9 col-12 content-spacing order-1 order-md-2 pg-paper">
+        <article>
+          <header>
+            <div class="pg-paper-path"><a href="index.html">Yue Zhao</a> / <a href="publications.html">Publications</a></div>
+            <h1 class="gasket-mark">CatchBench: When Can an Agent Failure Be Caught?</h1>
+            <p class="pg-paper-byline">Yue Zhao, Mengyuan Li, Ruolin Li, Prince Zizhuang Wang, Shuli Jiang, Linsey Pang, Xiongye Xiao, Xiyang Hu &middot; Trust4RSI-Agent Workshop at AAAI 2027</p>
+            <nav aria-label="Paper resources" class="pg-paper-links">
+              <a href="https://openreview.net/forum?id=pFMULegOTI">Workshop paper</a>
+              <a href="https://arxiv.org/abs/2608.22808">arXiv</a>
+              <a data-artifact href="https://github.com/yzhao062/catchbench">Code</a>
+              <a data-artifact href="https://pypi.org/project/catchbench/">PyPI</a>
+              <a href="opensource.html#agent-auditing-impact">Impact</a>
+              <a href="#citation">BibTeX</a>
+              <a href="files/papers/catchbench.json">JSON-LD</a>
+            </nav>
+          </header>
+
+          <div class="pg-paper-lead">
+            <strong>When can an agent failure be detected, during execution or only afterward?</strong>
+            <p id="answer" data-passage="Answer" data-sources="v5-abs v5-fig6">An agent failure that is easy to detect after execution can be hard to spot while the agent is still running. <cite>CatchBench</cite> compares what the auditor can learn from the first few steps with what it can learn from the completed run. On SWE-Gym, even the best of three frontier judges flagged fewer than one in three failed runs before they ended at the study’s alert threshold.</p>
+          </div>
+
+          <section aria-labelledby="states">
+            <h2 id="states">Which information is available when?</h2>
+            <figure class="cb-figure">
+              <svg viewBox="0 0 660 194" role="img" aria-labelledby="cb-timeline-title cb-timeline-desc">
+                <title id="cb-timeline-title">Three nested information states in CatchBench</title>
+                <desc id="cb-timeline-desc">PRE reads 1,187 declared configurations from a separate corpus to flag excess permissions, paired with order and flag-all trivial readers. LIVE reads the request and first k steps of a recorded run with final length hidden, paired with repository, TF-IDF, and size readers. POST reads the full trace of those same runs for detection or decisive-step localization, paired with size and second-step readers.</desc>
+                <line x1="192" y1="34" x2="192" y2="140" stroke="#990000" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="2 3"/>
+                <text x="192" y="22" text-anchor="middle" font-size="10" fill="#6b6b6b">separate corpus</text>
+                <line x1="394" y1="86" x2="484" y2="86" stroke="#990000" stroke-width="1.25"/>
+                <circle cx="394" cy="86" r="3" fill="#fff" stroke="#990000" stroke-width="1.25"/>
+                <circle cx="484" cy="86" r="3" fill="#990000"/>
+                <text x="439" y="75" text-anchor="middle" font-size="10" fill="#6b6b6b">same runs</text>
+                <circle cx="94" cy="86" r="64" fill="#fff" stroke="#990000" stroke-width="1.25"/>
+                <circle cx="326" cy="86" r="68" fill="#fff" stroke="#990000" stroke-width="1.25" stroke-dasharray="5 3"/>
+                <circle cx="556" cy="86" r="72" fill="#fff" stroke="#990000" stroke-width="1.25"/>
+                <g text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="1" fill="#990000">
+                  <text x="94" y="65">PRE</text>
+                  <text x="326" y="65">LIVE</text>
+                  <text x="556" y="63">POST</text>
+                </g>
+                <path d="M72 72h44 M304 72h44 M534 70h44" stroke="#990000" stroke-opacity="0.45" stroke-width="1"/>
+                <g text-anchor="middle" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="19" fill="#222">
+                  <text x="94" y="95">Config</text>
+                  <text x="326" y="95">First k steps</text>
+                  <text x="556" y="93">Full trace</text>
+                </g>
+                <g text-anchor="middle" font-size="10.5" fill="#555">
+                  <text x="94" y="114">1,187 configs</text>
+                  <text x="326" y="114">length hidden</text>
+                  <text x="556" y="112">1,162 runs</text>
+                </g>
+                <g text-anchor="middle" font-size="10.5" fill="#6b6b6b">
+                  <text x="94" y="176">Before execution</text>
+                  <text x="326" y="176">During execution</text>
+                  <text x="556" y="176">After execution</text>
+                </g>
+              </svg>
+              <figcaption class="pg-cap">Information states from <a id="v5-states" href="https://arxiv.org/pdf/2608.22808v5#page=4">arXiv:2608.22808v5, Section 3.1</a> and <a id="v5-t2" href="https://arxiv.org/pdf/2608.22808v5#page=6">Table 2</a>. Three CatchBench-Gold boards sit separately as planted-fault diagnostics.</figcaption>
+            </figure>
+
+            <dl class="cb-states">
+              <div>
+                <dt><span class="cb-kind">Before a run</span>PRE</dt>
+                <dd id="state-pre" data-passage="PRE information state" data-sources="v5-t2 v5-t3">Given a task and a roster of tools, can the auditor spot excess permissions before execution? CatchBench tests 1,187 configurations across six sources.</dd>
+              </div>
+              <div>
+                <dt><span class="cb-kind">During a run</span>LIVE</dt>
+                <dd id="state-live" data-passage="LIVE information state" data-sources="v5-states v5-t19">Can the auditor detect a failure while the run is still active? It sees the request and the first few steps. The final length and outcome stay hidden.</dd>
+              </div>
+              <div>
+                <dt><span class="cb-kind">After a run</span>POST</dt>
+                <dd id="state-post" data-passage="POST information state" data-sources="v5-t2 v5-t19">Does the complete trace make failure easier to detect? CatchBench compares the same runs at different points and also tests whether an auditor can locate the decisive step in a failed run.</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section aria-labelledby="findings">
+            <h2 id="findings">What waiting adds, and what remains unresolved</h2>
+            <p id="timing-evidence" data-passage="Experimental result" data-sources="v5-fig6 v5-t24">In CatchBench v5, three frontier judges flagged <strong>21.8% to 30.3%</strong> of failed SWE-Gym runs and <strong>11.0% to 17.9%</strong> of failed tau-bench runs before completion. The authors calibrated the alert thresholds to a 5% false alarm rate on training runs. Actual false alarm rates on held-out runs varied.</p>
+            <p id="unresolved" data-passage="Unresolved comparisons" data-sources="v5-sec41 v5-t19">On SWE-Gym, the length of the completed run alone predicted failure with a ROC-AUC of 0.813. After four steps a baseline using run size scored 0.508, close to chance. A retrospective score therefore gives little guidance about when an auditor could have intervened.</p>
+            <p id="scope" data-passage="Scope" data-sources="v5-t7 v5-t30">How much do dependencies add once an auditor knows the size of a run? On SWE-Gym, CatchBench v5 found that adding dependency features to a linear model of run size raised ROC-AUC by 0.153 (95% interval 0.085 to 0.221). In an exploratory comparison with a flexible curve for run size, the gain fell to 0.003 (95% interval −0.019 to 0.026). On tau-bench, both intervals included zero.</p>
+            <p class="pg-cap">CatchBench v5 &middot;
+              <a id="v5-abs" href="https://arxiv.org/pdf/2608.22808v5#page=1">Abstract</a> &middot;
+              <a id="v5-t3" href="https://arxiv.org/pdf/2608.22808v5#page=7">Configurations</a> &middot;
+              <a id="v5-sec41" href="https://arxiv.org/pdf/2608.22808v5#page=8">Run size</a> &middot;
+              <a id="v5-fig6" href="https://arxiv.org/pdf/2608.22808v5#page=11">First alerts</a> &middot;
+              <a id="v5-t7" href="https://arxiv.org/pdf/2608.22808v5#page=20">Paired comparisons</a> &middot;
+              <a id="v5-t30" href="https://arxiv.org/pdf/2608.22808v5#page=40">Linear and curved baselines (Table 30)</a> &middot;
+              <a id="v5-t19" href="https://arxiv.org/pdf/2608.22808v5#page=31">Trace prefixes</a> &middot;
+              <a id="v5-t24" href="https://arxiv.org/pdf/2608.22808v5#page=35">Alert thresholds</a></p>
+            <p id="version-note" class="cb-meta" data-passage="Version note" data-sources="workshop arxiv-abs">The <a id="workshop" href="https://openreview.net/forum?id=pFMULegOTI">AAAI 2027 workshop entry</a> lists eight authors. The results above refer to the <a id="arxiv-abs" href="https://arxiv.org/abs/2608.22808v5">December 2026 preprint (arXiv:2608.22808v5)</a>, which adds Prakhar Mehrotra as the seventh author.</p>
+          </section>
+
+          <section aria-labelledby="citation">
+            <h2 id="citation">Citation</h2>
+            <p>Yue Zhao, Mengyuan Li, Ruolin Li, Prince Zizhuang Wang, Shuli Jiang, Linsey Pang, Xiongye Xiao, Xiyang Hu. <cite>CatchBench: When Can an Agent Failure Be Caught?</cite> Trust4RSI-Agent Workshop at AAAI 2027.
+              <a href="https://openreview.net/forum?id=pFMULegOTI">Workshop record</a> &middot;
+              <a href="files/papers/catchbench.bib" download>Workshop BibTeX</a> &middot;
+              <a data-artifact href="files/catchbench-v5.bib" download>arXiv v5 BibTeX (experimental results)</a> &middot;
+              <a href="files/papers/catchbench.json">JSON-LD</a></p>
+            <pre class="pg-code"><code id="bibtex">@inproceedings{zhao2027catchbench,
+  title={{CatchBench}: When Can an Agent Failure Be Caught?},
+  author={Zhao, Yue and Li, Mengyuan and Li, Ruolin and Wang, Prince Zizhuang and Jiang, Shuli and Pang, Linsey and Xiao, Xiongye and Hu, Xiyang},
+  booktitle={Trust4RSI-Agent Workshop at AAAI 2027},
+  year={2027},
+  url={https://openreview.net/forum?id=pFMULegOTI}
+}</code></pre>
+          </section>
+
+          <footer>
+            <p>Related work &middot; <a href="fortis-benchmark.html">FORTIS</a> evaluates over-privilege in agent skill and tool selection before execution. <a href="auditable-agents.html">Auditable Agents</a> examines what records an agent must keep to support later verification.</p>
+          </footer>
+        </article>
+      </main>
+    </div>
+  </div>
+  <div id="myFooter"></div>
+</body>
+</html>

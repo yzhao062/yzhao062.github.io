@@ -85,7 +85,12 @@
     "venue": "AgenticSE and Trust4RSI-Agent Workshops at AAAI 2027",
     "year": 2027,
     "sort_date": "2027-02-16",
-    "links": [],
+    "links": [
+      {
+        "type": "project",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html"
+      }
+    ],
     "abstract": "This study traces how a self-modifying coding agent uses SWE-bench outcomes to promote agents, select parents, and choose tasks for the next round."
   },
   {
@@ -126,6 +131,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/insurable-agents"
+      },
+      {
+        "type": "project",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html"
       }
     ],
     "abstract": "How can an insurer cover an LLM agent when the insured supplies the evidence? This paper proposes four conditions for pricing a deployment, keeping the price valid after changes, settling claims, and assigning each loss to a cause. No party with a stake in a decision should determine its outcome alone. A refund-agent testbed spanning 16 models shows that, under customer pressure, an agent's case notes can misstate where refunds went."
@@ -450,6 +459,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/agent-risk"
+      },
+      {
+        "type": "project",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/agent-risk.html"
       },
       {
         "type": "huggingface",
@@ -2237,7 +2250,7 @@
     "id": "workshop-catchbench",
     "section": "workshop",
     "title": "CatchBench: When Can an Agent Failure Be Caught?",
-    "paper_url": "https://arxiv.org/abs/2608.22808",
+    "paper_url": "https://openreview.net/forum?id=pFMULegOTI",
     "authors": "Yue Zhao, Mengyuan Li, Ruolin Li, Prince Zizhuang Wang, Shuli Jiang, Linsey Pang, Xiongye Xiao, Xiyang Hu",
     "venue": "Trust4RSI-Agent Workshop at AAAI 2027",
     "year": 2027,
@@ -2246,6 +2259,14 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/catchbench"
+      },
+      {
+        "type": "project",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/catchbench.html"
+      },
+      {
+        "type": "arxiv",
+        "url": "https://arxiv.org/abs/2608.22808"
       },
       {
         "type": "impact",
@@ -2333,6 +2354,10 @@
       {
         "type": "github",
         "url": "https://github.com/yzhao062/grade"
+      },
+      {
+        "type": "project",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html"
       },
       {
         "type": "impact",

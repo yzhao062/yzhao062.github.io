@@ -704,13 +704,16 @@ class SearchMetadataParser(HTMLParser):
         self.meta = {}
         self.canonicals = []
         self.schemas = []
+        self._in_head = False
         self._in_title = False
         self._in_schema = False
         self._schema = ""
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if tag == "title":
+        if tag == "head":
+            self._in_head = True
+        if tag == "title" and self._in_head:
             self._in_title = True
         if tag == "meta":
             self.meta[attrs.get("name", attrs.get("property"))] = attrs.get("content", "")
@@ -727,6 +730,8 @@ class SearchMetadataParser(HTMLParser):
             self._schema += data
 
     def handle_endtag(self, tag):
+        if tag == "head":
+            self._in_head = False
         if tag == "title":
             self._in_title = False
         if tag == "script" and self._in_schema:
@@ -811,6 +816,32 @@ def check_search_metadata(errors: list[str]) -> None:
             errors.append(f"{page}: {kind} {field} must reference the same Person")
 
 
+def check_paper_exports(errors: list[str]) -> None:
+    """Catch stale citations when a publication changes venue or ID."""
+    folder = ROOT / "files/papers"
+    slugs = {p.stem for p in folder.glob("*") if p.suffix in {".json", ".bib"}}
+    if not slugs:
+        return
+    publications = load_json(ROOT / "data/publications.json", errors)
+    if not isinstance(publications, list):
+        return
+    for slug in sorted(slugs):
+        url = f"https://viterbi-web.usc.edu/~yzhao010/{slug}.html"
+        ids = [p["id"] for p in publications if isinstance(p, dict) and p.get("id")
+               and isinstance(p.get("links"), list) and any(
+                   isinstance(link, dict) and link.get("type") == "project" and link.get("url") == url
+                   for link in p["links"])]
+        if len(ids) != 1:
+            errors.append(f"{slug}: expected one publication with project URL {url}")
+            continue
+        result = subprocess.run(
+            [sys.executable, str(ROOT / "skills/paper-page/scripts/page.py"), "check", ids[0], slug],
+            capture_output=True, text=True,
+        )
+        if result.returncode:
+            errors.append(f"{ids[0]} ({slug}): {result.stderr.strip()}")
+
+
 def main() -> None:
     errors: list[str] = []
     warnings: list[str] = []
@@ -825,6 +856,7 @@ def main() -> None:
     check_impact_claims_agree(errors, warnings)
     check_bio_prerender_agrees(errors, warnings)
     check_search_metadata(errors)
+    check_paper_exports(errors)
     check_public_urls(errors, warnings)
 
     if errors:

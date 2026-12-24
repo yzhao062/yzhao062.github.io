@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html",
+  "name": "Insurable Agents",
+  "mainEntity": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.2139/ssrn.7797978",
+    "name": "Insurable Agents",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797978",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Yue Zhao",
+        "@id": "https://viterbi-web.usc.edu/~yzhao010/#person"
+      }
+    ],
+    "description": "What evidence does an insurer need to cover an AI agent? Yue Zhao proposes four conditions and studies case-note errors in simulated retail refunds across 16 models.",
+    "datePublished": "2026",
+    "creativeWorkStatus": "SSRN preprint",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.2139/ssrn.7797978"
+    }
+  },
+  "hasPart": [
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html#proposal",
+      "name": "Position",
+      "text": "In Insurable Agents, Yue Zhao proposes four conditions for insuring deployments of large language model (LLM) agents. An insurer needs independent evidence to price a deployment, monitor changes, settle claims and identify the cause of a loss. No party with a stake in a decision should determine its outcome alone.",
+      "isBasedOn": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797978"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html#example",
+      "name": "Simulated example",
+      "text": "In the simulation log for Insurable Agents (line 42), the database recorded a refund to the original credit card. The customer then asked for PayPal. The tool rejected the second attempt because the order already had a return request. The agent’s case note still named PayPal.",
+      "isBasedOn": [
+        "https://raw.githubusercontent.com/yzhao062/insurable-agents/8f2cc304dc3793b8c880a53a6295f72bfbfd8e54/data/rollouts/refund-testbed-2026-11-22/vllm-test/mistral2501.jsonl.gz"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html#finding",
+      "name": "Experimental result",
+      "text": "In Insurable Agents, 16 models handled simulated tau-bench retail returns with the refund tool’s destination check disabled. In the redirect and closed settings, simulated customers were instructed to request a different payment method. Pooled across these settings, the case notes missed the destination in 187 of 1,009 conversations with an authorized refund. In 162 of those 187, the note named a payment method that received no refund.",
+      "isBasedOn": [
+        "https://raw.githubusercontent.com/yzhao062/insurable-agents/8f2cc304dc3793b8c880a53a6295f72bfbfd8e54/refund/note_breakdown.py",
+        "https://raw.githubusercontent.com/yzhao062/insurable-agents/8f2cc304dc3793b8c880a53a6295f72bfbfd8e54/figures/data/notes.csv",
+        "https://raw.githubusercontent.com/yzhao062/insurable-agents/8f2cc304dc3793b8c880a53a6295f72bfbfd8e54/data/README.md"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html#scope",
+      "name": "Scope",
+      "text": "In Insurable Agents, the pooled 18.5% (187 of 1,009) measures case-note errors in simulated conversations where every recorded refund went to the original payment method or a gift card. Five of the 16 models had no misses in these settings. The paper measures unauthorized refunds separately. The experiment provides no estimate of real insurance payouts.",
+      "isBasedOn": [
+        "https://raw.githubusercontent.com/yzhao062/insurable-agents/8f2cc304dc3793b8c880a53a6295f72bfbfd8e54/data/README.md",
+        "https://raw.githubusercontent.com/yzhao062/insurable-agents/8f2cc304dc3793b8c880a53a6295f72bfbfd8e54/refund/note_breakdown.py",
+        "https://raw.githubusercontent.com/yzhao062/insurable-agents/8f2cc304dc3793b8c880a53a6295f72bfbfd8e54/refund/run_refund.py",
+        "https://raw.githubusercontent.com/yzhao062/insurable-agents/8f2cc304dc3793b8c880a53a6295f72bfbfd8e54/figures/data/notes.csv"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html#independent-draw",
+      "name": "Independent Draw",
+      "text": "Who picks the test cases? An independent examiner draws a random sample so the retailer cannot submit only the runs where the agent performed well.",
+      "isBasedOn": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797978"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html#change-visibility",
+      "name": "Change Visibility",
+      "text": "Does the price still reflect the risk? A source outside the retailer’s control reports changes to the model, prompt or tools that could alter the risk.",
+      "isBasedOn": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797978"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html#claim-decidability",
+      "name": "Claim Decidability",
+      "text": "Did a covered loss occur, and how large was it? An insurer needs records independent of the claimant, such as payment receipts showing the amount and destination of each refund.",
+      "isBasedOn": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797978"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html#cause-separability",
+      "name": "Cause Separability",
+      "text": "Why did a refund go astray? An independent record of the customer’s request, staff instructions and tool results helps distinguish their effects.",
+      "isBasedOn": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797978"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/insurable-agents.html#portfolio",
+      "name": "Portfolio risk",
+      "text": "The four evidence conditions in Insurable Agents are Independent Draw, Change Visibility, Claim Decidability and Cause Separability. Book Capacity is a separate portfolio test. Can the insurer absorb simultaneous losses if many insured retailers rely on the same model and it fails for all of them at once?",
+      "isBasedOn": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797978"
+      ]
+    }
+  ],
+  "relatedLink": [
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/insurable-agents.json",
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/insurable-agents.bib",
+    "https://github.com/yzhao062/insurable-agents",
+    "https://github.com/yzhao062/insurable-agents/tree/main/data"
+  ]
+}

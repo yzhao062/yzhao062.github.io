@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GRADE: Graph Representation of LLM Agent Dependency and Execution | Yue Zhao</title>
+  <meta name="description" content="How can we reconstruct dependencies from an agent’s execution trace? GRADE by Yue Zhao separates execution order from observed, declared and inferred dependencies.">
+  <link rel="canonical" href="https://viterbi-web.usc.edu/~yzhao010/grade.html">
+  <link rel="alternate" type="application/json" title="JSON-LD" href="files/papers/grade.json">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX" href="files/papers/grade.bib">
+  <link rel="icon" type="image/x-icon" href="images/logo2.ico">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="GRADE: Graph Representation of LLM Agent Dependency and Execution">
+  <meta property="og:description" content="How can we reconstruct dependencies from an agent’s execution trace? GRADE by Yue Zhao separates execution order from observed, declared and inferred dependencies.">
+  <meta property="og:url" content="https://viterbi-web.usc.edu/~yzhao010/grade.html">
+  <meta property="og:image" content="https://viterbi-web.usc.edu/~yzhao010/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json" id="paper-metadata">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html",
+    "name": "GRADE: Graph Representation of LLM Agent Dependency and Execution",
+    "mainEntity": {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.48550/arXiv.2606.22741",
+      "name": "GRADE: Graph Representation of LLM Agent Dependency and Execution",
+      "url": "https://arxiv.org/abs/2606.22741",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Yue Zhao",
+          "@id": "https://viterbi-web.usc.edu/~yzhao010/#person"
+        }
+      ],
+      "description": "How can we reconstruct dependencies from an agent’s execution trace? GRADE by Yue Zhao separates execution order from observed, declared and inferred dependencies.",
+      "datePublished": "2026",
+      "version": "3",
+      "creativeWorkStatus": "arXiv preprint",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.48550/arXiv.2606.22741"
+      }
+    },
+    "hasPart": [
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#answer",
+        "name": "Method",
+        "text": "GRADE, by Yue Zhao, keeps execution order and dependency in separate layers. Read order from the trace. Recover dependencies from logged reads and writes, or infer them under a named assumption. Mark each dependency observed, declared or inferred.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2606.22741v3#S2.SS1",
+          "https://arxiv.org/html/2606.22741v3#A1.SS1"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#example",
+        "name": "Illustrative example",
+        "text": "In GRADE’s illustrative coding run, an agent inspects files (1), edits config.py (2), adds a test (3), runs tests (4) and submits a patch (5). The record shows step 2 writing config.py@v2 and step 4 reading it. Step order alone does not contain that link.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2606.22741v3#S1.F1"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#execution-order",
+        "name": "Execution order",
+        "text": "In GRADE, execution edges record control and handoffs. In its illustrative coding run, 3 → 4 says testing followed test writing. Order alone does not show what the test step used.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2606.22741v3#S2.SS1",
+          "https://arxiv.org/html/2606.22741v3#A1.SS1"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#observed",
+        "name": "Observed dependency",
+        "text": "An observed edge in GRADE has access evidence in the raw trace. In the illustrative coding run, step 2’s write and test step 4’s read of config.py@v2 give 2 → 4; Figure 1 also marks 3 → 4 observed. An observed edge records shared access, not proven reliance.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2606.22741v3#S2.SS1",
+          "https://arxiv.org/html/2606.22741v3#S1.F1",
+          "https://arxiv.org/html/2606.22741v3#S4.SS1"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#declared",
+        "name": "Declared dependency",
+        "text": "A declared edge in GRADE comes from added read and write logging. Had the raw trace omitted the illustrative run’s accesses and instrumentation captured them, the same links into test step 4 would be declared. The six-corpus experiments do not test this grade, and event-level validation remains open.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2606.22741v3#S2.SS1",
+          "https://arxiv.org/html/2606.22741v3#A1.SS1",
+          "https://arxiv.org/html/2606.22741v3#S4.SS1",
+          "https://arxiv.org/html/2606.22741v3#A6"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#inferred",
+        "name": "Inferred dependency",
+        "text": "An inferred edge in GRADE rests on a named assumption where no access is logged. Under full history, test step 4 depends on steps 1, 2 and 3. That layer’s edge count follows from run length, not observed use.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2606.22741v3#A1.SS1",
+          "https://arxiv.org/html/2606.22741v3#S5.SS1"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#rules",
+        "name": "Attachment rules",
+        "text": "Observed edges in GRADE depend on attachment rules. In tau-bench, a consequential write attaches to every prior database read, an upper bound. File and web corpora link an access to the latest earlier access of the same resource. tau2-bench links a step to the latest producer of an identifier it consumes.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2606.22741v3#A3.SS1"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#code",
+        "name": "Released code",
+        "text": "At commit fe6e54d, GRADE’s build_graph defaults to full history. For logged links, set dependency=\"explicit\", supply each step’s deps and set shared_resource=False. It stores no edge grade, and depends_on points from consumer to source. The OpenHands loader gives shell commands no file path, so it draws no file edge into a bash test run.",
+        "isBasedOn": [
+          "https://github.com/yzhao062/grade/blob/fe6e54d57aff6fd66347561bcc82314017c42707/src/grade/__init__.py#L28-L84",
+          "https://github.com/yzhao062/grade/blob/fe6e54d57aff6fd66347561bcc82314017c42707/experiment/agent_graph_openhands.py#L28-L73"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#scope",
+        "name": "Scope",
+        "text": "A recovered GRADE edge does not establish why a run failed, and individual edges are not checked against ground-truth reliance labels. Adding observed-layer features to a linear run-size baseline improved failure prediction on three of six corpora, sensitive to learner and task sampling. A preregistered within-corpus test did not separate that layer from a rewiring that keeps each step’s source count.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2606.22741v3#Sx1",
+          "https://arxiv.org/html/2606.22741v3#S4.SS2"
+        ]
+      }
+    ],
+    "relatedLink": [
+      "https://viterbi-web.usc.edu/~yzhao010/files/papers/grade.json",
+      "https://viterbi-web.usc.edu/~yzhao010/files/papers/grade.bib",
+      "https://github.com/yzhao062/grade",
+      "https://github.com/yzhao062/grade/blob/fe6e54d57aff6fd66347561bcc82314017c42707/src/grade/__init__.py#L28-L84",
+      "https://github.com/yzhao062/grade/blob/fe6e54d57aff6fd66347561bcc82314017c42707/experiment/agent_graph_openhands.py#L28-L73"
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/layout-shell.js" defer></script>
+  <style>
+    .gr-page p code, .gr-page dd code { color: #222; }
+    .gr-ledger { margin: 6px 0 12px; }
+    .gr-ledger > div { display: grid; grid-template-columns: 204px 1fr; gap: 6px 24px; align-items: center; padding: 12px 0; border-top: 1px solid rgba(0,0,0,0.10); }
+    .gr-ledger svg { display: block; width: 204px; max-width: 100%; margin-top: 2px; }
+    .gr-ledger dd { margin: 0; }
+    .gr-kind { display: block; font-size: 0.69rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: #990000; }
+    @container (max-width: 560px) {
+      .gr-ledger > div { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
+  <div id="navbar"></div>
+  <script src="assets/js/webstat-tracker.js" defer></script>
+  <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
+  <div class="container">
+    <div class="row">
+      <div id="sidebar" class="col-md-3 col-12 content-spacing order-2 order-md-1"></div>
+      <main id="main-content" class="col-md-9 col-12 content-spacing order-1 order-md-2 pg-paper">
+        <article class="gr-page" data-version="3">
+          <header>
+            <div class="pg-paper-path"><a href="index.html">Yue Zhao</a> / <a href="publications.html">Publications</a></div>
+            <h1 class="gasket-mark">GRADE: Graph Representation of LLM Agent Dependency and Execution</h1>
+            <p class="pg-paper-byline">Yue Zhao &middot; arXiv preprint, 2026</p>
+            <nav aria-label="Paper resources" class="pg-paper-links">
+              <a href="https://arxiv.org/abs/2606.22741">Paper</a>
+              <a data-artifact href="https://github.com/yzhao062/grade">Code</a>
+              <a href="opensource.html#agent-auditing-impact">Impact</a>
+              <a href="#citation">BibTeX</a>
+              <a href="files/papers/grade.json">JSON-LD</a>
+            </nav>
+          </header>
+
+
+          <div class="pg-paper-lead">
+            <strong>How can we reconstruct dependencies from an agent&rsquo;s execution trace?</strong>
+            <p id="answer" data-passage="Method" data-sources="src-edges src-formal"><cite>GRADE</cite>, by Yue Zhao, keeps execution order and dependency in separate layers. Read order from the trace. Recover dependencies from logged reads and writes, or infer them under a named assumption. Mark each dependency observed, declared or inferred.</p>
+          </div>
+
+          <section aria-labelledby="test-run">
+            <h2 id="test-run">What did the test run depend on?</h2>
+            <p id="example" data-passage="Illustrative example" data-sources="src-figure">In <cite>GRADE</cite>&rsquo;s illustrative coding run, an agent inspects files (1), edits <code>config.py</code> (2), adds a test (3), runs tests (4) and submits a patch (5). The record shows step 2 writing <code>config.py@v2</code> and step 4 reading it. Step order alone does not contain that link.</p>
+            <dl class="gr-ledger">
+              <div>
+                <dt><span class="gr-kind">Execution order</span>
+                  <svg viewBox="0 30 204 30" role="img" aria-label="Execution edges from step 1 through step 4"><path d="M34 46H62M58 42.5L62 46L58 49.5M86 46H114M110 42.5L114 46L110 49.5M138 46H166M162 42.5L166 46L162 49.5" fill="none" stroke="#6b6b6b" stroke-width="1.2"/><circle cx="22" cy="46" r="12" fill="white" stroke="#8a8a8a" stroke-width="1.25"/><text x="22" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">1</text><circle cx="74" cy="46" r="12" fill="white" stroke="#8a8a8a" stroke-width="1.25"/><text x="74" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">2</text><circle cx="126" cy="46" r="12" fill="white" stroke="#990000" stroke-width="1.25"/><text x="126" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">3</text><circle cx="178" cy="46" r="12" fill="#fbf1f1" stroke="#990000" stroke-width="1.25"/><text x="178" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">4</text></svg></dt>
+                <dd id="execution-order" data-passage="Execution order" data-sources="src-edges src-formal">In <cite>GRADE</cite>, execution edges record control and handoffs. In its illustrative coding run, 3&nbsp;&rarr;&nbsp;4 says testing followed test writing. Order alone does not show what the test step used.</dd>
+              </div>
+              <div>
+                <dt><span class="gr-kind">Observed</span>
+                  <svg viewBox="0 0 204 60" role="img" aria-label="Solid dependency edges from steps 2 and 3 to step 4"><path d="M74 34A52 28 0 0 1 178 34M126 34A26 13 0 0 1 178 34" fill="none" stroke="#990000" stroke-width="1.5"/><path d="M174.5 30L178 34L181.5 30" fill="none" stroke="#990000" stroke-width="1.3"/><circle cx="22" cy="46" r="12" fill="white" stroke="#8a8a8a" stroke-width="1.25"/><text x="22" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">1</text><circle cx="74" cy="46" r="12" fill="white" stroke="#990000" stroke-width="1.25"/><text x="74" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">2</text><circle cx="126" cy="46" r="12" fill="white" stroke="#990000" stroke-width="1.25"/><text x="126" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">3</text><circle cx="178" cy="46" r="12" fill="#fbf1f1" stroke="#990000" stroke-width="1.25"/><text x="178" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">4</text></svg></dt>
+                <dd id="observed" data-passage="Observed dependency" data-sources="src-edges src-figure src-results">An observed edge in <cite>GRADE</cite> has access evidence in the raw trace. In the illustrative coding run, step 2&rsquo;s write and test step 4&rsquo;s read of <code>config.py@v2</code> give 2&nbsp;&rarr;&nbsp;4; Figure&nbsp;1 also marks 3&nbsp;&rarr;&nbsp;4 observed. An observed edge records shared access, not proven reliance.</dd>
+              </div>
+              <div>
+                <dt><span class="gr-kind">Declared</span>
+                  <svg viewBox="0 0 204 60" role="img" aria-label="Dashed dependency edges from steps 2 and 3 to step 4"><path d="M74 34A52 28 0 0 1 178 34M126 34A26 13 0 0 1 178 34" fill="none" stroke="#990000" stroke-width="1.5" stroke-dasharray="5 3"/><path d="M174.5 30L178 34L181.5 30" fill="none" stroke="#990000" stroke-width="1.3"/><circle cx="22" cy="46" r="12" fill="white" stroke="#8a8a8a" stroke-width="1.25"/><text x="22" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">1</text><circle cx="74" cy="46" r="12" fill="white" stroke="#990000" stroke-width="1.25"/><text x="74" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">2</text><circle cx="126" cy="46" r="12" fill="white" stroke="#990000" stroke-width="1.25"/><text x="126" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">3</text><circle cx="178" cy="46" r="12" fill="#fbf1f1" stroke="#990000" stroke-width="1.25"/><text x="178" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">4</text></svg></dt>
+                <dd id="declared" data-passage="Declared dependency" data-sources="src-edges src-formal src-results src-declared">A declared edge in <cite>GRADE</cite> comes from added read and write logging. Had the raw trace omitted the illustrative run&rsquo;s accesses and instrumentation captured them, the same links into test step 4 would be declared. The six-corpus experiments do not test this grade, and event-level validation remains open.</dd>
+              </div>
+              <div>
+                <dt><span class="gr-kind">Inferred</span>
+                  <svg viewBox="0 0 204 60" role="img" aria-label="Dotted dependency edges from steps 1, 2 and 3 to step 4"><path d="M22 34A78 30 0 0 1 178 34M74 34A52 22 0 0 1 178 34M126 34A26 13 0 0 1 178 34" fill="none" stroke="#990000" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="1 4"/><path d="M174.5 30L178 34L181.5 30" fill="none" stroke="#990000" stroke-width="1.3"/><circle cx="22" cy="46" r="12" fill="white" stroke="#990000" stroke-width="1.25"/><text x="22" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">1</text><circle cx="74" cy="46" r="12" fill="white" stroke="#990000" stroke-width="1.25"/><text x="74" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">2</text><circle cx="126" cy="46" r="12" fill="white" stroke="#990000" stroke-width="1.25"/><text x="126" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">3</text><circle cx="178" cy="46" r="12" fill="#fbf1f1" stroke="#990000" stroke-width="1.25"/><text x="178" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#222">4</text></svg></dt>
+                <dd id="inferred" data-passage="Inferred dependency" data-sources="src-formal src-collapse">An inferred edge in <cite>GRADE</cite> rests on a named assumption where no access is logged. Under full history, test step 4 depends on steps 1, 2 and 3. That layer&rsquo;s edge count follows from run length, not observed use.</dd>
+              </div>
+            </dl>
+            <p class="pg-cap">Each diagram shows the links into step 4. Declared and inferred are variations on the paper&rsquo;s example. <a id="src-figure" href="https://arxiv.org/html/2606.22741v3#S1.F1">Figure 1</a> &middot;
+              <a id="src-edges" href="https://arxiv.org/html/2606.22741v3#S2.SS1">&sect;2.1, edge grades</a> &middot;
+              <a id="src-formal" href="https://arxiv.org/html/2606.22741v3#A1.SS1">Appendix A.1, definitions</a> &middot;
+              <a id="src-results" href="https://arxiv.org/html/2606.22741v3#S4.SS1">&sect;4.1, observed edges</a> &middot;
+              <a id="src-collapse" href="https://arxiv.org/html/2606.22741v3#S5.SS1">&sect;5.1, full history</a> &middot;
+              <a id="src-declared" href="https://arxiv.org/html/2606.22741v3#A6">Appendix F, declared workflow graphs</a></p>
+          </section>
+
+          <section aria-labelledby="attachment">
+            <h2 id="attachment">Which earlier step gets the edge?</h2>
+            <p id="rules" data-passage="Attachment rules" data-sources="src-rules">Observed edges in <cite>GRADE</cite> depend on attachment rules. In tau-bench, a consequential write attaches to every prior database read, an upper bound. File and web corpora link an access to the latest earlier access of the same resource. tau2-bench links a step to the latest producer of an identifier it consumes.</p>
+            <p class="pg-cap"><a id="src-rules" href="https://arxiv.org/html/2606.22741v3#A3.SS1">Appendix C.1, attachment rules</a></p>
+          </section>
+
+          <section aria-labelledby="package">
+            <h2 id="package">What does the released code recover?</h2>
+            <p id="code" data-passage="Released code" data-sources="src-builder src-loader">At commit <code>fe6e54d</code>, <cite>GRADE</cite>&rsquo;s <code>build_graph</code> defaults to full history. For logged links, set <code>dependency="explicit"</code>, supply each step&rsquo;s <code>deps</code> and set <code>shared_resource=False</code>. It stores no edge grade, and <code>depends_on</code> points from consumer to source. The OpenHands loader gives shell commands no file path, so it draws no file edge into a bash test run.</p>
+            <p class="pg-cap"><a data-artifact id="src-builder" href="https://github.com/yzhao062/grade/blob/fe6e54d57aff6fd66347561bcc82314017c42707/src/grade/__init__.py#L28-L84">Graph builder</a> &middot;
+              <a data-artifact id="src-loader" href="https://github.com/yzhao062/grade/blob/fe6e54d57aff6fd66347561bcc82314017c42707/experiment/agent_graph_openhands.py#L28-L73">OpenHands loader</a>. This 8 September 2026 commit predates arXiv v3.</p>
+          </section>
+
+          <section aria-labelledby="limits">
+            <h2 id="limits">Does an edge explain the failure?</h2>
+            <p id="scope" data-passage="Scope" data-sources="src-limitations src-test">A recovered <cite>GRADE</cite> edge does not establish why a run failed, and individual edges are not checked against ground-truth reliance labels. Adding observed-layer features to a linear run-size baseline improved failure prediction on three of six corpora, sensitive to learner and task sampling. A preregistered within-corpus test did not separate that layer from a rewiring that keeps each step&rsquo;s source count.</p>
+            <p class="pg-cap"><a id="src-limitations" href="https://arxiv.org/html/2606.22741v3#Sx1">Limitations</a> &middot;
+              <a id="src-test" href="https://arxiv.org/html/2606.22741v3#S4.SS2">&sect;4.2, rewiring test</a></p>
+          </section>
+
+          <section aria-labelledby="citation">
+            <h2 id="citation">Citation</h2>
+            <p>Yue Zhao. <cite>GRADE: Graph Representation of LLM Agent Dependency and Execution</cite>. arXiv:2606.22741, 2026.
+              <a href="https://doi.org/10.48550/arXiv.2606.22741">doi:10.48550/arXiv.2606.22741</a>. Section links above cite version 3.</p>
+            <p class="pg-paper-links">
+              <a href="files/papers/grade.bib" download>Download .bib</a>
+              <a href="files/papers/grade.json">JSON-LD</a>
+            </p>
+            <pre class="pg-code"><code id="bibtex">@article{zhao2026grade,
+  title={{GRADE}: Graph Representation of {LLM} Agent Dependency and Execution},
+  author={Yue Zhao},
+  journal={arXiv preprint arXiv:2606.22741},
+  year={2026},
+  doi={10.48550/arXiv.2606.22741},
+  url={https://arxiv.org/abs/2606.22741}
+}</code></pre>
+          </section>
+          <footer>
+            <p>Related work &middot; <a href="auditable-agents.html">Auditable Agents</a> explains which records let an auditor check an agent’s actions. <a href="catchbench.html">CatchBench</a> asks when a failure can be caught.</p>
+          </footer>
+        </article>
+      </main>
+    </div>
+  </div>
+  <div id="myFooter"></div>
+</body>
+</html>

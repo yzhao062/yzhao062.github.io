@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html",
+  "name": "Auditing Recursive Self-Improvement from Its Own Records",
+  "mainEntity": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://openreview.net/forum?id=rPgWlvf9X7",
+    "name": "Auditing Recursive Self-Improvement from Its Own Records",
+    "url": "https://openreview.net/forum?id=rPgWlvf9X7",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Yue Zhao",
+        "@id": "https://viterbi-web.usc.edu/~yzhao010/#person"
+      },
+      {
+        "@type": "Person",
+        "name": "Defu Cao"
+      },
+      {
+        "@type": "Person",
+        "name": "Mengyuan Li"
+      },
+      {
+        "@type": "Person",
+        "name": "Xiongye Xiao"
+      },
+      {
+        "@type": "Person",
+        "name": "Hua Wei"
+      },
+      {
+        "@type": "Person",
+        "name": "Xiyang Hu"
+      }
+    ],
+    "description": "How can we verify whether a self-improving coding agent actually improves? This AAAI 2027 workshop paper audits the Darwin Gödel Machine SWE-bench run records, promotion rules, and selection effects.",
+    "datePublished": "2027",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "AgenticSE and Trust4RSI-Agent Workshops at AAAI 2027"
+    }
+  },
+  "hasPart": [
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#summary",
+      "name": "Summary",
+      "text": "To verify that a self-improving agent actually improves, test it on tasks that played no part in choosing it. Selecting agents for high scores can raise their average score on the same tasks even when their abilities stay fixed. In Auditing Recursive Self-Improvement from Its Own Records, Zhao and colleagues trace how the Darwin Gödel Machine (DGM) uses the same SWE-bench results for three search decisions.",
+      "isBasedOn": [
+        "https://openreview.net/forum?id=rPgWlvf9X7"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#promotion-rule",
+      "name": "Audit finding",
+      "text": "The released DGM code computes a threshold for the widest evaluation and passes it to a function that never reads it. The code alone leaves open which rule actually advanced an agent to that stage.",
+      "isBasedOn": [
+        "https://openreview.net/forum?id=rPgWlvf9X7",
+        "https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/DGM_outer.py#L192-L219",
+        "https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/DGM_outer.py#L296",
+        "https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/self_improve_step.py#L234"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#ref-model",
+      "name": "Reference model",
+      "text": "Suppose an agent’s ability stays fixed. Only candidates that solve at least four of ten tasks advance. For true success probabilities between 20% and 50%, the selected agents’ expected score on those same ten tasks exceeds their true rate by 5 to 23 percentage points in the paper’s reference model. Figure 3, p. 5.",
+      "isBasedOn": [
+        "https://openreview.net/forum?id=rPgWlvf9X7"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#selection-scope",
+      "name": "Scope",
+      "text": "The 5 to 23 percentage point difference comes from conditioning on selection in a model with no improvement. It does not measure inflation in DGM’s reported results.",
+      "isBasedOn": [
+        "https://openreview.net/forum?id=rPgWlvf9X7"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#general-gains",
+      "name": "Limit",
+      "text": "To test whether a revision generalizes, evaluate it on tasks that played no part in choosing the revision. The DGM decision audit alone cannot establish that gain.",
+      "isBasedOn": [
+        "https://openreview.net/forum?id=rPgWlvf9X7"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#audit-records",
+      "name": "Logging guidance",
+      "text": "To audit a self-improvement curve, preserve the scores available at each decision, the promotion rule as executed, the instructions behind each change and the workspace each task started from.",
+      "isBasedOn": [
+        "https://openreview.net/forum?id=rPgWlvf9X7"
+      ]
+    }
+  ],
+  "relatedLink": [
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/auditing-recursive-self-improvement.json",
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/auditing-recursive-self-improvement.bib"
+  ]
+}

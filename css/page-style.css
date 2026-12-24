@@ -96,4 +96,17 @@ details.smart-details > summary::before { border-color: rgba(153, 0, 0, 0.55) !i
    an h2[id] at a smaller size and tighter spacing; the color, rule, and mark come from h2[id] */
 .container h2.pg-sec { font-size: 1.3rem; line-height: 1.25; padding-bottom: 6px; margin: 24px 0 10px; }
 
+/* Paper pages keep the article ahead of the profile on phones. */
+.pg-paper { container-type: inline-size; overflow-wrap: anywhere; }
+.pg-paper-path { font-size: 0.88rem; color: #6b6b6b; }
+.pg-paper h1 { margin: 14px 0 6px; font: 700 clamp(1.75rem, 4.2cqi, 2.35rem)/1.18 Poppins, sans-serif; color: #1f1f1f; }
+.pg-paper-byline { margin: 0; color: #555; }
+.pg-paper-links { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 12px 0 22px; font-size: 0.94rem; font-weight: 700; }
+.pg-paper-lead { border-left: 2px solid #990000; padding-left: 16px; margin-bottom: 26px; }
+.pg-paper-lead strong { display: block; font-size: 1.14rem; line-height: 1.35; margin-bottom: 6px; }
+.pg-paper h2[id] { font-size: clamp(1.3rem, 2.7cqi, 1.55rem); margin: 30px 0 16px; }
+.pg-paper .pg-code { white-space: pre-wrap; overflow-wrap: anywhere; user-select: all; }
+.pg-paper [id] { scroll-margin-top: 1rem; }
+.pg-paper footer { border-top: 1px solid rgba(0,0,0,0.12); padding-top: 14px; margin-top: 26px; font-size: 0.92rem; }
+
 @media (prefers-reduced-motion: reduce) { a { transition: none; } }

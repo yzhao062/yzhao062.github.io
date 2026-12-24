@@ -189,8 +189,11 @@ def render_material_links(item: Mapping[str, Any]) -> list[str]:
         if kind == "impact":
             continue
         label = LINK_LABELS.get(kind, "Link")
+        href = str(link["url"])
+        if kind == "project":
+            href = href.removeprefix(SITE_BASE)
         anchors.append(
-            f'<a href="{escaped(str(link["url"]))}" aria-label="{label}" title="{label}">'
+            f'<a href="{escaped(href)}" aria-label="{label}" title="{label}">'
             f'{LINK_ICONS.get(kind, DEFAULT_ICON)}</a>'
         )
     impact = next((link for link in links if link.get("type") == "impact"), None)

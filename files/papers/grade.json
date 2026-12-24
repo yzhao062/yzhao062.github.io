@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html",
+  "name": "GRADE: Graph Representation of LLM Agent Dependency and Execution",
+  "mainEntity": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.48550/arXiv.2606.22741",
+    "name": "GRADE: Graph Representation of LLM Agent Dependency and Execution",
+    "url": "https://arxiv.org/abs/2606.22741",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Yue Zhao",
+        "@id": "https://viterbi-web.usc.edu/~yzhao010/#person"
+      }
+    ],
+    "description": "How can we reconstruct dependencies from an agent’s execution trace? GRADE by Yue Zhao separates execution order from observed, declared and inferred dependencies.",
+    "datePublished": "2026",
+    "version": "3",
+    "creativeWorkStatus": "arXiv preprint",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arXiv.2606.22741"
+    }
+  },
+  "hasPart": [
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#answer",
+      "name": "Method",
+      "text": "GRADE, by Yue Zhao, keeps execution order and dependency in separate layers. Read order from the trace. Recover dependencies from logged reads and writes, or infer them under a named assumption. Mark each dependency observed, declared or inferred.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2606.22741v3#S2.SS1",
+        "https://arxiv.org/html/2606.22741v3#A1.SS1"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#example",
+      "name": "Illustrative example",
+      "text": "In GRADE’s illustrative coding run, an agent inspects files (1), edits config.py (2), adds a test (3), runs tests (4) and submits a patch (5). The record shows step 2 writing config.py@v2 and step 4 reading it. Step order alone does not contain that link.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2606.22741v3#S1.F1"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#execution-order",
+      "name": "Execution order",
+      "text": "In GRADE, execution edges record control and handoffs. In its illustrative coding run, 3 → 4 says testing followed test writing. Order alone does not show what the test step used.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2606.22741v3#S2.SS1",
+        "https://arxiv.org/html/2606.22741v3#A1.SS1"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#observed",
+      "name": "Observed dependency",
+      "text": "An observed edge in GRADE has access evidence in the raw trace. In the illustrative coding run, step 2’s write and test step 4’s read of config.py@v2 give 2 → 4; Figure 1 also marks 3 → 4 observed. An observed edge records shared access, not proven reliance.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2606.22741v3#S2.SS1",
+        "https://arxiv.org/html/2606.22741v3#S1.F1",
+        "https://arxiv.org/html/2606.22741v3#S4.SS1"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#declared",
+      "name": "Declared dependency",
+      "text": "A declared edge in GRADE comes from added read and write logging. Had the raw trace omitted the illustrative run’s accesses and instrumentation captured them, the same links into test step 4 would be declared. The six-corpus experiments do not test this grade, and event-level validation remains open.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2606.22741v3#S2.SS1",
+        "https://arxiv.org/html/2606.22741v3#A1.SS1",
+        "https://arxiv.org/html/2606.22741v3#S4.SS1",
+        "https://arxiv.org/html/2606.22741v3#A6"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#inferred",
+      "name": "Inferred dependency",
+      "text": "An inferred edge in GRADE rests on a named assumption where no access is logged. Under full history, test step 4 depends on steps 1, 2 and 3. That layer’s edge count follows from run length, not observed use.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2606.22741v3#A1.SS1",
+        "https://arxiv.org/html/2606.22741v3#S5.SS1"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#rules",
+      "name": "Attachment rules",
+      "text": "Observed edges in GRADE depend on attachment rules. In tau-bench, a consequential write attaches to every prior database read, an upper bound. File and web corpora link an access to the latest earlier access of the same resource. tau2-bench links a step to the latest producer of an identifier it consumes.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2606.22741v3#A3.SS1"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#code",
+      "name": "Released code",
+      "text": "At commit fe6e54d, GRADE’s build_graph defaults to full history. For logged links, set dependency=\"explicit\", supply each step’s deps and set shared_resource=False. It stores no edge grade, and depends_on points from consumer to source. The OpenHands loader gives shell commands no file path, so it draws no file edge into a bash test run.",
+      "isBasedOn": [
+        "https://github.com/yzhao062/grade/blob/fe6e54d57aff6fd66347561bcc82314017c42707/src/grade/__init__.py#L28-L84",
+        "https://github.com/yzhao062/grade/blob/fe6e54d57aff6fd66347561bcc82314017c42707/experiment/agent_graph_openhands.py#L28-L73"
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "url": "https://viterbi-web.usc.edu/~yzhao010/grade.html#scope",
+      "name": "Scope",
+      "text": "A recovered GRADE edge does not establish why a run failed, and individual edges are not checked against ground-truth reliance labels. Adding observed-layer features to a linear run-size baseline improved failure prediction on three of six corpora, sensitive to learner and task sampling. A preregistered within-corpus test did not separate that layer from a rewiring that keeps each step’s source count.",
+      "isBasedOn": [
+        "https://arxiv.org/html/2606.22741v3#Sx1",
+        "https://arxiv.org/html/2606.22741v3#S4.SS2"
+      ]
+    }
+  ],
+  "relatedLink": [
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/grade.json",
+    "https://viterbi-web.usc.edu/~yzhao010/files/papers/grade.bib",
+    "https://github.com/yzhao062/grade",
+    "https://github.com/yzhao062/grade/blob/fe6e54d57aff6fd66347561bcc82314017c42707/src/grade/__init__.py#L28-L84",
+    "https://github.com/yzhao062/grade/blob/fe6e54d57aff6fd66347561bcc82314017c42707/experiment/agent_graph_openhands.py#L28-L73"
+  ]
+}

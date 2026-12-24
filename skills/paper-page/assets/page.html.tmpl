@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$page_title</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$canonical">
+  <link rel="alternate" type="application/json" title="JSON-LD" href="files/papers/$slug.json">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX" href="files/papers/$slug.bib">
+  <link rel="icon" type="image/x-icon" href="images/logo2.ico">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:image" content="https://viterbi-web.usc.edu/~yzhao010/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json" id="paper-metadata">{}</script>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/layout-shell.js" defer></script>
+</head>
+<body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
+  <div id="navbar"></div>
+  <script src="assets/js/webstat-tracker.js" defer></script>
+  <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
+  <div class="container">
+    <div class="row">
+      <div id="sidebar" class="col-md-3 col-12 content-spacing order-2 order-md-1"></div>
+      <main id="main-content" class="col-md-9 col-12 content-spacing order-1 order-md-2 pg-paper">
+        <article>
+          <header>
+            <div class="pg-paper-path"><a href="index.html">Yue Zhao</a> / <a href="publications.html">Publications</a></div>
+            <h1 class="gasket-mark">$title</h1>
+            <p class="pg-paper-byline">$authors &middot; $venue</p>
+            <nav aria-label="Paper resources" class="pg-paper-links">
+$links
+            </nav>
+          </header>
+
+          <!-- Mark self-contained paragraphs with id and data-passage. See SKILL.md. -->
+
+          <section aria-labelledby="citation">
+            <h2 id="citation">Citation</h2>
+            <p class="pg-paper-links">
+              <a href="files/papers/$slug.bib" download>Download .bib</a>
+              <a href="files/papers/$slug.json">JSON-LD</a>
+            </p>
+            <pre class="pg-code"><code id="bibtex"></code></pre>
+          </section>
+        </article>
+      </main>
+    </div>
+  </div>
+  <div id="myFooter"></div>
+</body>
+</html>

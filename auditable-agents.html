@@ -4,44 +4,231 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Yue Zhao">
-  <meta name="description" content="Agent auditability is the system property that makes accountability possible. Auditable Agents defines five dimensions and three mechanism classes.">
+  <meta name="description" content="What makes an AI agent auditable? Auditable Agents defines five dimensions of auditability and three mechanism classes: detect, enforce and recover.">
   <meta name="keywords" content="Auditable Agents, Agent Systems, AI Agent Auditing, AI Behavior Verification, Agentic AI, AI Risk Audit and Control, AI Risk, AI Auditing, AI Defense, Adversarial Robustness, Agent Auditability, Agent Accountability, Runtime Guardrails, AI Safety, AI Security, LLM Agents, Execution Tracing, Policy Checking, Auditability Card, agent-audit, Aegis, Yue Zhao, USC, FORTIS Lab">
-  <title>Agent Auditability | Auditable Agents</title>
+  <title>Auditable Agents | Yi Nian et al.</title>
   <link rel="canonical" href="https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html">
+  <link rel="alternate" type="application/json" title="JSON-LD" href="files/papers/auditable-agents.json">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX" href="files/papers/auditable-agents.bib">
   <link rel="icon" type="image/x-icon" href="images/logo2.ico">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Agent Auditability | Auditable Agents">
-  <meta property="og:description" content="Agent auditability is the system property that makes accountability possible. Auditable Agents defines five dimensions and three mechanism classes.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Auditable Agents">
+  <meta property="og:description" content="What makes an AI agent auditable? Auditable Agents defines five dimensions of auditability and three mechanism classes: detect, enforce and recover.">
   <meta property="og:url" content="https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html">
   <meta property="og:image" content="https://viterbi-web.usc.edu/~yzhao010/images/auditable-agents-overview.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Agent Auditability | Auditable Agents">
-  <meta name="twitter:description" content="Agent auditability is the system property that makes accountability possible. Auditable Agents defines five dimensions and three mechanism classes.">
+  <meta name="twitter:title" content="Auditable Agents">
+  <meta name="twitter:description" content="What makes an AI agent auditable? Auditable Agents defines five dimensions of auditability and three mechanism classes: detect, enforce and recover.">
   <meta name="twitter:image" content="https://viterbi-web.usc.edu/~yzhao010/images/auditable-agents-overview.png">
-  <script type="application/ld+json">
+  <script type="application/ld+json" id="paper-metadata">
   {
     "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
-    "name": "Auditable Agents",
-    "description": "A position paper defining five dimensions of auditability for LLM agent systems and three mechanism classes for accountable deployment. Published in the proceedings of the ACM AI Leadership Summit 2026; an earlier version was presented non-archivally at the ACL 2026 KnowFM Workshop.",
+    "@type": "WebPage",
     "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html",
-    "author": [
-      {"@type": "Person", "name": "Yi Nian"},
-      {"@type": "Person", "name": "Aojie Yuan"},
-      {"@type": "Person", "name": "Haiyue Zhang"},
-      {"@type": "Person", "name": "Jiate Li"},
-      {"@type": "Person", "name": "Shawn Li"},
-      {"@type": "Person", "name": "Xiyang Hu"},
-      {"@type": "Person", "name": "Hua Wei"},
-      {"@type": "Person", "name": "Xiongye Xiao"},
-      {"@type": "Person", "name": "Chaowei Xiao"},
-      {"@type": "Person", "name": "Yue Zhao"}
+    "name": "Auditable Agents",
+    "mainEntity": {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1145/3806096.3844816",
+      "name": "Auditable Agents",
+      "url": "https://doi.org/10.1145/3806096.3844816",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Yi Nian"
+        },
+        {
+          "@type": "Person",
+          "name": "Aojie Yuan"
+        },
+        {
+          "@type": "Person",
+          "name": "Haiyue Zhang"
+        },
+        {
+          "@type": "Person",
+          "name": "Jiate Li"
+        },
+        {
+          "@type": "Person",
+          "name": "Shawn Li"
+        },
+        {
+          "@type": "Person",
+          "name": "Xiyang Hu"
+        },
+        {
+          "@type": "Person",
+          "name": "Hua Wei"
+        },
+        {
+          "@type": "Person",
+          "name": "Xiongye Xiao"
+        },
+        {
+          "@type": "Person",
+          "name": "Chaowei Xiao"
+        },
+        {
+          "@type": "Person",
+          "name": "Yue Zhao",
+          "@id": "https://viterbi-web.usc.edu/~yzhao010/#person"
+        }
+      ],
+      "description": "What makes an AI agent auditable? Auditable Agents defines five dimensions of auditability and three mechanism classes: detect, enforce and recover.",
+      "datePublished": "2026-08-31",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Proceedings of the ACM AI Leadership Summit 2026"
+      },
+      "pagination": "1–5",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1145/3806096.3844816"
+      }
+    },
+    "hasPart": [
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#definition",
+        "name": "Definition",
+        "text": "An AI agent is auditable when its records let an independent reviewer reconstruct what happened, check the relevant policies and trace responsibility. In Auditable Agents, Nian and colleagues propose five conditions for that judgment, including a way to detect changes to the record itself.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S2",
+          "https://arxiv.org/html/2604.05485v4#S2.SS6"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#scenario",
+        "name": "Illustrative scenario",
+        "text": "Auditable Agents opens with an illustrative case. An enterprise agent reads customer records and sends an email for a human operator. The next day, the recipient reports that it disclosed information it should not have. An auditor now needs four answers from the record.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S1"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#what-happened",
+        "name": "Reconstruction",
+        "text": "For the disputed email in Auditable Agents, a log that notes a database call but omits its arguments and returned data cannot reconstruct the action. A trace that skips a blocked first draft, the retry and a human approval cannot show whether the final send circumvented policy.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S2.SS1",
+          "https://arxiv.org/html/2604.05485v4#S2.SS2"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#compliance",
+        "name": "Undecidable verdict",
+        "text": "Auditable Agents illustrates a rule: no external send after customer-record access without sanitization. If the record omits a field needed to decide it, such as whether sanitization ran, the verdict is neither “comply” nor “violate”. It is undecidable.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S2.SS3"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#who-is-responsible",
+        "name": "Delegation example",
+        "text": "In a delegation example from Auditable Agents, Agent A hands a task to Agent B, which uses a third-party skill to call an API. A log of B’s call alone does not show that A started the task or that the skill was selected dynamically.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S2.SS4"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#record-trust",
+        "name": "Integrity levels",
+        "text": "Even a detailed record may have been edited afterward. Auditable Agents ranks integrity protection as none, append-only, hash-chained or signed. A signature can help a third party detect later changes. It cannot reveal an event that the system never logged.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S2.SS5"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#dimensions-claim",
+        "name": "Framework",
+        "text": "Auditable Agents treats five conditions as jointly necessary for a defensible post-deployment audit verdict: action recoverability, lifecycle coverage, policy checkability, responsibility attribution and evidence integrity. The paper argues this from the structure of the verdict and gives no formal completeness proof.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S2",
+          "https://arxiv.org/html/2604.05485v4#S7"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#mechanism-limits",
+        "name": "Mechanism classes",
+        "text": "Auditable Agents places three mechanism classes at different times. Detect inspects code and configuration before deployment, enforce mediates actions as they run, and recover works from surviving records afterward. Recovery cannot restore a field that was never recorded and left no trace, or certify that a record was unmodified before it was protected.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S3",
+          "https://arxiv.org/html/2604.05485v4#A2.SS8"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#scan-result",
+        "name": "Static scan result",
+        "text": "An archived report from agent-audit v0.15.1 lists 617 security findings across six open-source agent projects. Auditable Agents uses this static scan to identify missing prerequisites for reconstructing actions. The findings alone cannot confirm a vulnerability or establish that an audit would fail.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S4.SS1",
+          "https://github.com/HeadyZhang/agent-audit/blob/8c4c5cb9bddd4758b064577c912ee8afcaf5330f/docs/reports/state-of-ai-agent-security-2026.md"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#recovery-result",
+        "name": "Recovery experiment",
+        "text": "Implicit Execution Tracing embeds agent-specific signals into token distributions, enabling post-hoc recovery of which agent produced which output even when identity metadata and orchestration logs have been stripped. In the controlled runs cited by Auditable Agents, with 4 to 6 agents, token attribution accuracy is 0.82 to 0.87 across star, chain, and tree layouts, directly addressing Responsibility Attribution under degraded conditions. The signal must be embedded as the text is generated, and the auditor needs a registry of agent keys.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S4.SS3",
+          "https://arxiv.org/html/2603.17445v5#S3.T1"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#scope",
+        "name": "Scope",
+        "text": "The studies behind Auditable Agents are separate, rely on the authors’ own tools and examine open-source systems. The paper reports no end-to-end audit of all five dimensions on one deployed system, gives no calibrated pass thresholds and limits its formal policy checks to structural rules.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S7"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#integrity-is-not-compliance",
+        "name": "Unsupported inference",
+        "text": "Under the Auditable Agents framework, a signed or hash-chained log does not prove that an agent obeyed policy. Dimensions can fail separately: a protected record may still lack the approval field or data-flow marker that a rule needs.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S2.SS6"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#withdrawn-runtime",
+        "name": "Withdrawn result",
+        "text": "The Aegis authors have withdrawn the evaluation results of their first arXiv version, which supplied the runtime evidence in Auditable Agents. The runtime performance figures that the paper took from that evaluation should not be cited. Newer measurements in the Aegis repository belong to a later study, not to this paper.",
+        "isBasedOn": [
+          "https://github.com/Justin0504/Aegis/blob/daeeb24677f3d9dca818f0ec829b72bf6d159040/README.md?plain=1#L308",
+          "https://arxiv.org/html/2604.05485v4#S4.SS2"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditable-agents.html#card-purpose",
+        "name": "Reporting proposal",
+        "text": "The Auditability Card proposed in Auditable Agents is a compact reporting artifact, analogous to model cards, that forces disclosure of auditability properties. A system can answer these questions well or badly, but it should not be allowed to answer them ambiguously. The card sets no pass mark.",
+        "isBasedOn": [
+          "https://arxiv.org/html/2604.05485v4#S6"
+        ]
+      }
     ],
-    "datePublished": "2026-08-31",
-    "identifier": "10.1145/3806096.3844816",
-    "sameAs": "https://doi.org/10.1145/3806096.3844816",
-    "pagination": "1–5",
-    "releasedEvent": {"@type": "PublicationEvent", "name": "ACM AI Leadership Summit 2026"}
+    "relatedLink": [
+      "https://viterbi-web.usc.edu/~yzhao010/files/papers/auditable-agents.json",
+      "https://viterbi-web.usc.edu/~yzhao010/files/papers/auditable-agents.bib",
+      "https://github.com/HeadyZhang/agent-audit",
+      "https://github.com/Justin0504/Aegis",
+      "https://github.com/HeadyZhang/agent-audit/blob/8c4c5cb9bddd4758b064577c912ee8afcaf5330f/docs/reports/state-of-ai-agent-security-2026.md"
+    ]
   }
   </script>
   <script type="application/ld+json">
@@ -146,14 +333,14 @@
     .aa-stat { margin-left: auto; font-size: 0.95rem; font-weight: 700; color: #1f1f1f; }
 
     /* the Auditability Card: a hairline frame in the accent, no fill, no shadow */
-    .aa-card { max-width: 640px; margin: 16px 0; border: 1px solid rgba(153, 0, 0, 0.30); border-radius: 4px; }
+    .aa-card { overflow-x: auto; max-width: 640px; margin: 16px 0; border: 1px solid rgba(153, 0, 0, 0.30); border-radius: 4px; }
     .aa-card-head {
       display: flex; justify-content: space-between; align-items: baseline; gap: 0 12px; flex-wrap: wrap;
       padding: 10px 16px; border-bottom: 1px solid rgba(153, 0, 0, 0.30);
     }
     .aa-card-head strong { font-family: 'Poppins', 'Roboto', sans-serif; font-size: 1.05rem; color: #1f1f1f; }
     .aa-card-head span { font-size: 0.85rem; color: #6a6a6a; }
-    .aa-card-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    .aa-card-table { min-width: 360px; width: 100%; border-collapse: collapse; font-size: 0.92rem; }
     .aa-card-table th {
       padding: 9px 16px; text-align: left; border-bottom: 1px solid rgba(0, 0, 0, 0.12);
       font-size: 0.68rem; letter-spacing: 0.09em; text-transform: uppercase; font-weight: 700; color: #6a6a6a;
@@ -168,6 +355,24 @@
       .aa-card-head { padding: 10px 9px; }
       .aa-card-table th, .aa-card-table td { padding-left: 9px; padding-right: 9px; }
     }
+
+    /* the audit trace: one thread, and a circle for each audit question holding its slot in the verdict */
+    .aa-trace { list-style: none; margin: 20px 0 6px; padding: 0; }
+    .aa-trace li { position: relative; display: grid; grid-template-columns: 46px 12rem minmax(0, 1fr); column-gap: 16px; align-items: start; padding-bottom: 22px; }
+    .aa-trace li::before { content: ""; position: absolute; left: 22.5px; top: 46px; bottom: 0; width: 1px; background: rgba(153, 0, 0, 0.35); }
+    .aa-trace li:last-child::before { display: none; }
+    .aa-node {
+      grid-row: span 2; width: 46px; height: 46px; display: flex; align-items: center; justify-content: center;
+      border: 1.2px solid #990000; border-radius: 50%; background: #fff; color: #222;
+      font: italic 1.08rem 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+    }
+    .aa-ask strong { display: block; color: #1f1f1f; line-height: 1.35; }
+    .aa-trace p { margin: 0; font-size: 0.95rem; line-height: 1.55; }
+    .aa-group { margin: 20px 0 -12px; }
+    @container (max-width: 640px) {
+      .aa-trace li { grid-template-columns: 46px minmax(0, 1fr); }
+      .aa-trace li > p { grid-column: 2; margin-top: 4px; }
+    }
   </style>
 </head>
 <body>
@@ -178,48 +383,67 @@
 
   <div class="container">
     <div class="row">
-      <div id="sidebar" class="col-md-3 col-12 content-spacing"></div>
-      <div class="col-md-9 col-12 content-spacing aa-page">
-        <h1 id="agent-auditability" class="gasket-mark">Agent Auditability</h1>
-        <p class="pg-tag"><strong>Auditable Agents</strong>: A Framework for Accountable AI Agent Systems</p>
-        <p>
-          <strong>Agent auditability</strong> is the enabling system property through which an agent system
-          produces, preserves, and exposes enough trustworthy evidence to make accountability possible.
-        </p>
-        <p class="aa-pub"><i class="fas fa-award" aria-hidden="true"></i> Published in the proceedings of the <b>ACM AI Leadership Summit 2026</b>, Atlanta, pp. 1–5. An earlier version was presented non-archivally at the <b>ACL 2026 KnowFM Workshop</b>.</p>
+      <div id="sidebar" class="col-md-3 col-12 content-spacing order-2 order-md-1"></div>
+      <main id="main-content" class="col-md-9 col-12 content-spacing order-1 order-md-2 pg-paper aa-page">
+        <article data-published="2026-08-31">
+        <header>
+          <div class="pg-paper-path"><a href="index.html">Yue Zhao</a> / <a href="publications.html">Publications</a></div>
+          <h1 id="agent-auditability" class="gasket-mark">Auditable Agents</h1>
+          <p class="pg-paper-byline">Yi Nian, Aojie Yuan, Haiyue Zhang, Jiate Li, Shawn Li, Xiyang Hu, Hua Wei, Xiongye Xiao, Chaowei Xiao, and Yue Zhao &middot; ACM AI Leadership Summit, 2026, pp. 1–5; earlier version at ACL 2026 KnowFM Workshop</p>
+          <nav aria-label="Paper resources" class="pg-paper-links">
+            <a href="https://doi.org/10.1145/3806096.3844816"><i class="fas fa-book" aria-hidden="true"></i> ACM (DOI)</a>
+            <a href="https://arxiv.org/abs/2604.05485"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper (arXiv)</a>
+            <a href="https://arxiv.org/pdf/2604.05485"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper (PDF)</a>
+            <a data-artifact href="https://github.com/HeadyZhang/agent-audit"><i class="fab fa-github" aria-hidden="true"></i> agent-audit</a>
+            <a data-artifact href="https://github.com/Justin0504/Aegis"><i class="fab fa-github" aria-hidden="true"></i> Aegis</a>
+            <a href="opensource.html#agent-auditing-impact">Impact</a>
+            <a href="#citation">BibTeX</a>
+            <a href="files/papers/auditable-agents.json">JSON-LD</a>
+          </nav>
+        </header>
 
-        <p>
-          LLM agents call tools, query databases, delegate tasks, and trigger external side effects.
-          Once an agent system can act in the world, the question is no longer only whether harmful
-          actions can be prevented; it is whether those actions remain answerable after deployment.
-        </p>
-        <p>
-          <strong>Auditable Agents</strong> is a position paper published in the proceedings of the ACM AI Leadership Summit 2026,
-          with an earlier version presented non-archivally at the ACL 2026 KnowFM workshop. It defines what
-          auditability means for agent systems, introduces five jointly necessary
-          dimensions, identifies three mechanism classes operating at successive temporal points, and
-          provides layered empirical evidence that the auditability gap is real, closable, and practically
-          addressable.
-        </p>
-        <p>
-          This position paper sets out the framework behind our <a href="index.html#ecosystem">Auditable AI Ecosystem</a>.
-          The paper introduces the Auditability Card and tests how well auditors can trace responsibility when logs are incomplete.
-        </p>
+        <div class="pg-paper-lead">
+          <strong>What makes an AI agent auditable?</strong>
+          <p id="definition" data-passage="Definition" data-sources="src-dimensions src-independence">An AI agent is auditable when its records let an independent reviewer reconstruct what happened, check the relevant policies and trace responsibility. In <cite>Auditable Agents</cite>, Nian and colleagues propose five conditions for that judgment, including a way to detect changes to the record itself.</p>
+        </div>
 
-        <p>
-          <a href="https://doi.org/10.1145/3806096.3844816"><i class="fas fa-book" aria-hidden="true"></i> ACM (DOI)</a>
-          |
-          <a href="https://arxiv.org/abs/2604.05485"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper (arXiv)</a>
-          |
-          <a href="https://arxiv.org/pdf/2604.05485"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper (PDF)</a>
-          |
-          <a href="https://github.com/HeadyZhang/agent-audit"><i class="fab fa-github" aria-hidden="true"></i> agent-audit</a>
-          |
-          <a href="https://github.com/Justin0504/Aegis"><i class="fab fa-github" aria-hidden="true"></i> Aegis</a>
-        </p>
+        <p>This position paper anchors the <a href="index.html#ecosystem">Auditable AI Ecosystem</a>. The <a href="#auditability-card">Auditability Card</a> lists what to record and which questions the evidence leaves open. Section references below use the extended arXiv version. See the <a href="#limits">limits of the reported evidence</a>.</p>
 
-        <hr>
+        <section aria-labelledby="email-trace">
+          <h2 id="email-trace">What should an agent log before sending an email?</h2>
+          <p id="scenario" data-passage="Illustrative scenario" data-sources="src-case"><cite>Auditable Agents</cite> opens with an illustrative case. An enterprise agent reads customer records and sends an email for a human operator. The next day, the recipient reports that it disclosed information it should not have. An auditor now needs four answers from the record.</p>
+          <ol class="aa-trace">
+            <li>
+              <span class="aa-node" aria-hidden="true">s, c</span>
+              <div class="aa-ask"><strong>What happened?</strong><span class="aa-kind">Actions and lifecycle</span></div>
+              <p id="what-happened" data-passage="Reconstruction" data-sources="src-actions src-lifecycle">For the disputed email in <cite>Auditable Agents</cite>, a log that notes a database call but omits its arguments and returned data cannot reconstruct the action. A trace that skips a blocked first draft, the retry and a human approval cannot show whether the final send circumvented policy.</p>
+            </li>
+            <li>
+              <span class="aa-node" aria-hidden="true">ν</span>
+              <div class="aa-ask"><strong>Did it comply?</strong><span class="aa-kind">Policy checkability</span></div>
+              <p id="compliance" data-passage="Undecidable verdict" data-sources="src-policy"><cite>Auditable Agents</cite> illustrates a rule: no external send after customer-record access without sanitization. If the record omits a field needed to decide it, such as whether sanitization ran, the verdict is neither “comply” nor “violate”. It is undecidable.</p>
+            </li>
+            <li>
+              <span class="aa-node" aria-hidden="true">r</span>
+              <div class="aa-ask"><strong>Who is responsible?</strong><span class="aa-kind">Attribution</span></div>
+              <p id="who-is-responsible" data-passage="Delegation example" data-sources="src-attribution">In a delegation example from <cite>Auditable Agents</cite>, Agent A hands a task to Agent B, which uses a third-party skill to call an API. A log of B’s call alone does not show that A started the task or that the skill was selected dynamically.</p>
+            </li>
+            <li>
+              <span class="aa-node" aria-hidden="true">σ</span>
+              <div class="aa-ask"><strong>Can the record be trusted?</strong><span class="aa-kind">Integrity</span></div>
+              <p id="record-trust" data-passage="Integrity levels" data-sources="src-integrity">Even a detailed record may have been edited afterward. <cite>Auditable Agents</cite> ranks integrity protection as none, append-only, hash-chained or signed. A signature can help a third party detect later changes. It cannot reveal an event that the system never logged.</p>
+            </li>
+          </ol>
+          <p class="pg-cap">From the paper: <a id="src-case" href="https://arxiv.org/html/2604.05485v4#S1">§1, the case</a> &middot;
+            <a id="src-actions" href="https://arxiv.org/html/2604.05485v4#S2.SS1">§2.1, actions</a> &middot;
+            <a id="src-lifecycle" href="https://arxiv.org/html/2604.05485v4#S2.SS2">§2.2, lifecycle</a> &middot;
+            <a id="src-policy" href="https://arxiv.org/html/2604.05485v4#S2.SS3">§2.3, policy</a> &middot;
+            <a id="src-attribution" href="https://arxiv.org/html/2604.05485v4#S2.SS4">§2.4, attribution</a> &middot;
+            <a id="src-integrity" href="https://arxiv.org/html/2604.05485v4#S2.SS5">§2.5, integrity</a>.
+            Section numbers on this page refer to arXiv v4, the extended version.</p>
+        </section>
 
+        <h2 id="five-dimensions">The Five Dimensions of Agent Auditability</h2>
         <a href="images/auditable-agents-overview.png"><img src="images/auditable-agents-overview.png"
              alt="Figure 1 of the paper. Panel (a): five auditability dimensions (Action Recoverability, Lifecycle Coverage, Policy Checkability, Responsibility Attribution, Evidence Integrity) support a defensible audit verdict, illustrated on an agent that queries customer records and sends a message. Panel (b): Detect, Enforce, and Recover act before deployment, during execution, and after execution, each with its own limit."
              class="aa-fig" width="2400" height="1380"
@@ -232,11 +456,14 @@
           and after execution, and each keeps a distinct limit. Records and policy examples are illustrative.
         </p>
 
-        <h2 id="five-dimensions">The Five Dimensions of Agent Auditability</h2>
-        <p>
-          The framework treats these five conditions as jointly necessary for a defensible
-          post-deployment audit verdict.
+        <p id="dimensions-claim" data-passage="Framework" data-sources="src-dimensions src-limits">
+          <cite>Auditable Agents</cite> treats five conditions as jointly necessary for a defensible
+          post-deployment audit verdict: action recoverability, lifecycle coverage, policy checkability,
+          responsibility attribution and evidence integrity. The paper argues this from the structure of
+          the verdict and gives no formal completeness proof.
         </p>
+        <p class="pg-cap">Source: <a id="src-dimensions" href="https://arxiv.org/html/2604.05485v4#S2">§2, five dimensions</a> &middot;
+          <a id="src-independence" href="https://arxiv.org/html/2604.05485v4#S2.SS6">§2.6, dependencies and thresholds</a></p>
         <dl class="aa-dl">
           <dt id="action-recoverability">Action Recoverability</dt>
           <dd>The record captures policy-relevant actions and enough fields to reconstruct what happened.</dd>
@@ -254,6 +481,10 @@
           <dd>The record has verifiable protections against silent modification, allowing auditors to determine whether the evidence can be trusted.</dd>
         </dl>
 
+        <h2 id="mechanisms">Detect, Enforce and Recover</h2>
+        <p id="mechanism-limits" data-passage="Mechanism classes" data-sources="src-mechanisms src-bounds"><cite>Auditable Agents</cite> places three mechanism classes at different times. Detect inspects code and configuration before deployment, enforce mediates actions as they run, and recover works from surviving records afterward. Recovery cannot restore a field that was never recorded and left no trace, or certify that a record was unmodified before it was protected.</p>
+        <p class="pg-cap">Source: <a id="src-mechanisms" href="https://arxiv.org/html/2604.05485v4#S3">§3, mechanisms</a> &middot;
+          <a id="src-bounds" href="https://arxiv.org/html/2604.05485v4#A2.SS8">Appendix B.8, recovery bounds</a></p>
         <p>
           The framework did not emerge in isolation. It grew out of building tools that address
           specific auditability gaps, and from studying failure modes that make auditability
@@ -262,26 +493,23 @@
         </p>
 
         <!-- Detect block -->
-        <div class="aa-note">
+        <div class="aa-note" id="detect">
           <p class="aa-kh">
             <strong class="aa-kind">Detect</strong>
             <span class="aa-when"> &middot; Pre-deployment</span>
             <span class="aa-stat">617 findings</span>
           </p>
-          <p>
-            <a href="agent-audit.html"><strong>agent-audit</strong></a>
-            is the underlying scanning tool
-            (<a href="https://arxiv.org/abs/2603.22853">arXiv</a>).
-            In this paper, we used it to scan six prominent open-source agent projects and surfaced
-            617 security findings
-            (<a href="https://arxiv.org/abs/2604.05485">details in the paper</a>),
-            showing that basic prerequisites for <em>Action Recoverability</em> are widely unmet
-            before agents even run.
+          <p id="scan-result" data-passage="Static scan result" data-sources="src-ecosystem src-scan">
+            An archived report from <a href="agent-audit.html"><strong>agent-audit</strong></a> v0.15.1 lists 617 security findings across six open-source agent projects.
+            <a href="https://arxiv.org/abs/2604.05485"><cite>Auditable Agents</cite></a> uses this <a href="https://arxiv.org/abs/2603.22853">static scan</a> to identify missing prerequisites for reconstructing actions.
+            The findings alone cannot confirm a vulnerability or establish that an audit would fail.
           </p>
+          <p class="pg-cap"><a id="src-ecosystem" href="https://arxiv.org/html/2604.05485v4#S4.SS1">§4.1, ecosystem evidence</a> &middot;
+            <a data-artifact id="src-scan" href="https://github.com/HeadyZhang/agent-audit/blob/8c4c5cb9bddd4758b064577c912ee8afcaf5330f/docs/reports/state-of-ai-agent-security-2026.md">Archived scan report</a></p>
         </div>
 
         <!-- Enforce block -->
-        <div class="aa-note">
+        <div class="aa-note" id="enforce">
           <p class="aa-kh">
             <strong class="aa-kind">Enforce</strong>
             <span class="aa-when"> &middot; Runtime</span>
@@ -292,9 +520,10 @@
             is a pre-execution firewall that sits between agents and tools, enforcing policies and
             generating tamper-evident audit trails
             (<a href="https://arxiv.org/abs/2603.12621">arXiv</a>).
-            Every intercepted tool call gets a signed, hash-chained record covering
+            The paper describes a signed, hash-chained record for each intercepted tool call, covering
             <em>Action Recoverability</em>, <em>Policy Checkability</em>, and
-            <em>Evidence Integrity</em> in a single pass.
+            <em>Evidence Integrity</em> in a single pass. The current Aegis README describes
+            Ed25519 signing as optional.
             The authors <a href="https://github.com/Justin0504/Aegis#readme">withdrew the evaluation results</a>
             from the first arXiv version of Aegis.
           </p>
@@ -308,23 +537,26 @@
         </div>
 
         <!-- Recover block -->
-        <div class="aa-note">
+        <div class="aa-note" id="recover">
           <p class="aa-kh">
             <strong class="aa-kind">Recover</strong>
             <span class="aa-when"> &middot; Post-hoc</span>
             <span class="aa-stat">0.82 to 0.87 accuracy</span>
           </p>
-          <p>
+          <p id="recovery-result" data-passage="Recovery experiment" data-sources="src-recovery src-iet">
             <a href="https://arxiv.org/abs/2603.17445"><strong>Implicit Execution Tracing</strong></a>
             embeds agent-specific signals into token distributions, enabling post-hoc recovery of
             which agent produced which output even when identity metadata and orchestration logs
-            have been stripped. In controlled runs with 4 to 6 agents, token attribution accuracy is 0.82 to 0.87 across star, chain, and tree layouts,
+            have been stripped. In the controlled runs cited by <cite>Auditable Agents</cite>, with 4 to 6 agents, token attribution accuracy is 0.82 to 0.87 across star, chain, and tree layouts,
             directly addressing <em>Responsibility Attribution</em> under degraded conditions.
+            The signal must be embedded as the text is generated, and the auditor needs a registry of agent keys.
           </p>
+          <p class="pg-cap"><a id="src-recovery" href="https://arxiv.org/html/2604.05485v4#S4.SS3">§4.3, recovery evidence</a> &middot;
+            <a id="src-iet" href="https://arxiv.org/html/2603.17445v5#S3.T1">Tracing paper, Table 1</a></p>
         </div>
 
         <!-- Failure modes block -->
-        <div class="aa-note">
+        <div class="aa-note" id="failure-modes">
           <p class="aa-kh">
             <strong class="aa-kind">Why auditability is needed</strong>
             <span class="aa-when"> &middot; Failure modes</span>
@@ -342,7 +574,16 @@
           </p>
         </div>
 
+        <h2 id="limits">What the Evidence Does Not Show</h2>
+        <p id="scope" data-passage="Scope" data-sources="src-limits">The studies behind <cite>Auditable Agents</cite> are separate, rely on the authors’ own tools and examine open-source systems. The paper reports no end-to-end audit of all five dimensions on one deployed system, gives no calibrated pass thresholds and limits its formal policy checks to structural rules.</p>
+        <p id="integrity-is-not-compliance" data-passage="Unsupported inference" data-sources="src-independence">Under the <cite>Auditable Agents</cite> framework, a signed or hash-chained log does not prove that an agent obeyed policy. Dimensions can fail separately: a protected record may still lack the approval field or data-flow marker that a rule needs.</p>
+        <p id="withdrawn-runtime" data-passage="Withdrawn result" data-sources="aegis-withdrawal src-runtime">The Aegis authors have withdrawn the evaluation results of their first arXiv version, which supplied the runtime evidence in <cite>Auditable Agents</cite>. The runtime performance figures that the paper took from that evaluation should not be cited. Newer measurements in the Aegis repository belong to a later study, not to this paper.</p>
+        <p class="pg-cap"><a id="src-limits" href="https://arxiv.org/html/2604.05485v4#S7">§7, limitations</a> &middot;
+          <a id="aegis-withdrawal" href="https://github.com/Justin0504/Aegis/blob/daeeb24677f3d9dca818f0ec829b72bf6d159040/README.md?plain=1#L308">Aegis withdrawal notice</a> &middot;
+          <a id="src-runtime" href="https://arxiv.org/html/2604.05485v4#S4.SS2">§4.2, the affected section</a></p>
+
         <h2 id="agent-auditability-faq">Agent Auditability FAQ</h2>
+        <p class="aa-kind aa-group">Terms</p>
         <h3 class="pg-h3">What Is Agent Auditability?</h3>
         <p>
           Agent auditability is the enabling system property through which an agent system produces,
@@ -355,6 +596,7 @@
           uses available evidence to reconstruct behavior, check policy, and assign responsibility.
         </p>
 
+        <p class="aa-kind aa-group">Requirements</p>
         <h3 class="pg-h3">Why Is Auditability Necessary for Accountability?</h3>
         <p>
           Accountability requires an auditor to determine compliance and assign responsibility. Those
@@ -368,11 +610,13 @@
         </p>
 
         <h2 id="auditability-card">The Auditability Card</h2>
-        <p>
-          A compact reporting artifact, analogous to model cards, that forces disclosure of auditability
-          properties. A system can answer these questions well or badly, but it should not be allowed
-          to answer them ambiguously.
+        <p id="card-purpose" data-passage="Reporting proposal" data-sources="src-card">
+          The Auditability Card proposed in <cite>Auditable Agents</cite> is a compact reporting artifact,
+          analogous to model cards, that forces disclosure of auditability properties. A system can answer
+          these questions well or badly, but it should not be allowed to answer them ambiguously.
+          The card sets no pass mark.
         </p>
+        <p class="pg-cap">Source: <a id="src-card" href="https://arxiv.org/html/2604.05485v4#S6">§6, the Auditability Card</a></p>
 
         <div class="aa-card">
           <!-- Card header -->
@@ -467,9 +711,33 @@
         </div>
         <p class="pg-cap">
           Q1 through Q5 map to the five auditability dimensions; Q6 stress-tests what happens when
-          logging assumptions break. The Aegis column is an illustrative partial card, not a canonical answer.
+          logging assumptions break down. The Aegis column is an illustrative partial card, not a canonical answer.
+          It follows the paper’s Table 5; the <a href="https://github.com/Justin0504/Aegis/blob/daeeb24677f3d9dca818f0ec829b72bf6d159040/README.md?plain=1#L766">current README</a> lists Ed25519 signing as optional.
         </p>
-      </div>
+
+        <section aria-labelledby="citation">
+          <h2 id="citation">Citation</h2>
+        <p class="aa-pub"><i class="fas fa-award" aria-hidden="true"></i> Published in the proceedings of the <b>ACM AI Leadership Summit 2026</b>, Atlanta, pp. 1–5. An earlier version was presented non-archivally at the <b>ACL 2026 KnowFM Workshop</b>.</p>
+          <p class="pg-paper-links">
+            <a href="files/papers/auditable-agents.bib" download>Download .bib</a>
+            <a href="files/papers/auditable-agents.json">JSON-LD</a>
+          </p>
+          <pre class="pg-code"><code id="bibtex">@inproceedings{nian2026auditable,
+  title={Auditable Agents},
+  author={Nian, Yi and Yuan, Aojie and Zhang, Haiyue and Li, Jiate and Li, Shawn and Hu, Xiyang and Wei, Hua and Xiao, Xiongye and Xiao, Chaowei and Zhao, Yue},
+  booktitle={Proceedings of the ACM AI Leadership Summit 2026},
+  pages={1--5},
+  publisher={ACM},
+  year={2026},
+  doi={10.1145/3806096.3844816},
+  url={https://doi.org/10.1145/3806096.3844816}
+}</code></pre>
+        </section>
+        <footer>
+          <p>Related work &middot; <a href="catchbench.html">CatchBench</a> asks whether an agent failure can be caught before, during or only after a run. <a href="insurable-agents.html">Insurable Agents</a> asks what evidence an insurer needs when the insured supplies it.</p>
+        </footer>
+        </article>
+      </main>
     </div>
   </div>
 

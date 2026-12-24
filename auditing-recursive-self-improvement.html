@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auditing Recursive Self-Improvement from Its Own Records | Yue Zhao et al.</title>
+  <meta name="description" content="How can we verify whether a self-improving coding agent actually improves? This AAAI 2027 workshop paper audits the Darwin Gödel Machine SWE-bench run records, promotion rules, and selection effects.">
+  <link rel="canonical" href="https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html">
+  <link rel="alternate" type="application/json" title="JSON-LD" href="files/papers/auditing-recursive-self-improvement.json">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX" href="files/papers/auditing-recursive-self-improvement.bib">
+  <link rel="icon" type="image/x-icon" href="images/logo2.ico">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Auditing Recursive Self-Improvement from Its Own Records">
+  <meta property="og:description" content="How can we verify whether a self-improving coding agent actually improves? This AAAI 2027 workshop paper audits the Darwin Gödel Machine SWE-bench run records, promotion rules, and selection effects.">
+  <meta property="og:url" content="https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html">
+  <meta property="og:image" content="https://viterbi-web.usc.edu/~yzhao010/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json" id="paper-metadata">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html",
+    "name": "Auditing Recursive Self-Improvement from Its Own Records",
+    "mainEntity": {
+      "@type": "ScholarlyArticle",
+      "@id": "https://openreview.net/forum?id=rPgWlvf9X7",
+      "name": "Auditing Recursive Self-Improvement from Its Own Records",
+      "url": "https://openreview.net/forum?id=rPgWlvf9X7",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Yue Zhao",
+          "@id": "https://viterbi-web.usc.edu/~yzhao010/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Defu Cao"
+        },
+        {
+          "@type": "Person",
+          "name": "Mengyuan Li"
+        },
+        {
+          "@type": "Person",
+          "name": "Xiongye Xiao"
+        },
+        {
+          "@type": "Person",
+          "name": "Hua Wei"
+        },
+        {
+          "@type": "Person",
+          "name": "Xiyang Hu"
+        }
+      ],
+      "description": "How can we verify whether a self-improving coding agent actually improves? This AAAI 2027 workshop paper audits the Darwin Gödel Machine SWE-bench run records, promotion rules, and selection effects.",
+      "datePublished": "2027",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "AgenticSE and Trust4RSI-Agent Workshops at AAAI 2027"
+      }
+    },
+    "hasPart": [
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#summary",
+        "name": "Summary",
+        "text": "To verify that a self-improving agent actually improves, test it on tasks that played no part in choosing it. Selecting agents for high scores can raise their average score on the same tasks even when their abilities stay fixed. In Auditing Recursive Self-Improvement from Its Own Records, Zhao and colleagues trace how the Darwin Gödel Machine (DGM) uses the same SWE-bench results for three search decisions.",
+        "isBasedOn": [
+          "https://openreview.net/forum?id=rPgWlvf9X7"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#promotion-rule",
+        "name": "Audit finding",
+        "text": "The released DGM code computes a threshold for the widest evaluation and passes it to a function that never reads it. The code alone leaves open which rule actually advanced an agent to that stage.",
+        "isBasedOn": [
+          "https://openreview.net/forum?id=rPgWlvf9X7",
+          "https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/DGM_outer.py#L192-L219",
+          "https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/DGM_outer.py#L296",
+          "https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/self_improve_step.py#L234"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#ref-model",
+        "name": "Reference model",
+        "text": "Suppose an agent’s ability stays fixed. Only candidates that solve at least four of ten tasks advance. For true success probabilities between 20% and 50%, the selected agents’ expected score on those same ten tasks exceeds their true rate by 5 to 23 percentage points in the paper’s reference model. Figure 3, p. 5.",
+        "isBasedOn": [
+          "https://openreview.net/forum?id=rPgWlvf9X7"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#selection-scope",
+        "name": "Scope",
+        "text": "The 5 to 23 percentage point difference comes from conditioning on selection in a model with no improvement. It does not measure inflation in DGM’s reported results.",
+        "isBasedOn": [
+          "https://openreview.net/forum?id=rPgWlvf9X7"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#general-gains",
+        "name": "Limit",
+        "text": "To test whether a revision generalizes, evaluate it on tasks that played no part in choosing the revision. The DGM decision audit alone cannot establish that gain.",
+        "isBasedOn": [
+          "https://openreview.net/forum?id=rPgWlvf9X7"
+        ]
+      },
+      {
+        "@type": "WebPageElement",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/auditing-recursive-self-improvement.html#audit-records",
+        "name": "Logging guidance",
+        "text": "To audit a self-improvement curve, preserve the scores available at each decision, the promotion rule as executed, the instructions behind each change and the workspace each task started from.",
+        "isBasedOn": [
+          "https://openreview.net/forum?id=rPgWlvf9X7"
+        ]
+      }
+    ],
+    "relatedLink": [
+      "https://viterbi-web.usc.edu/~yzhao010/files/papers/auditing-recursive-self-improvement.json",
+      "https://viterbi-web.usc.edu/~yzhao010/files/papers/auditing-recursive-self-improvement.bib"
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/page-style.css">
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/layout-shell.js" defer></script>
+  <style>
+    .rsi-module { margin: 18px 0 20px; }
+    .rsi-diagram { margin: 0 0 18px; }
+    .rsi-diagram svg { width: 100%; max-width: 480px; display: block; margin: 0 auto; }
+    .rsi-table { width: 100%; border-collapse: collapse; font-size: 0.94rem; line-height: 1.48; }
+    .rsi-table th { text-align: left; font-size: 0.69rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: #990000; padding: 0 12px 8px 0; border-bottom: 1px solid rgba(153, 0, 0, 0.30); }
+    .rsi-table td { vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid rgba(0, 0, 0, 0.10); color: #222; }
+    .rsi-table th:last-child, .rsi-table td:last-child { padding-right: 0; }
+    .rsi-table .rsi-decision { font-weight: 700; color: #1f1f1f; width: 26%; }
+    .rsi-kind { display: block; font-size: 0.69rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: #990000; }
+    .rsi-contrast > div { display: grid; grid-template-columns: 12.5rem 1fr; gap: 18px; padding: 11px 0; }
+    .rsi-contrast > div + div { border-top: 1px solid rgba(0, 0, 0, 0.10); }
+    .rsi-contrast > div:first-child { padding-top: 0; }
+    .rsi-contrast dd { margin: 0; }
+    @container (max-width: 670px) {
+      .rsi-contrast > div { grid-template-columns: 1fr; gap: 5px; }
+      .rsi-table, .rsi-table thead, .rsi-table tbody, .rsi-table th, .rsi-table td, .rsi-table tr { display: block; }
+      .rsi-table thead { display: none; }
+      .rsi-table tr { border-top: 1px solid rgba(0, 0, 0, 0.10); padding: 10px 0; }
+      .rsi-table tr:first-child { border-top: 1px solid rgba(153, 0, 0, 0.30); }
+      .rsi-table td { border: 0; padding: 2px 0; }
+      .rsi-table td[data-label]::before { content: attr(data-label) ": "; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #6b6b6b; }
+      .rsi-table .rsi-decision { width: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>
+  <div id="navbar"></div>
+  <script src="assets/js/webstat-tracker.js" defer></script>
+  <noscript><img src="https://app.ardalio.com/7/5/1866123.png" alt=""></noscript>
+  <div class="container">
+    <div class="row">
+      <div id="sidebar" class="col-md-3 col-12 content-spacing order-2 order-md-1"></div>
+      <main id="main-content" class="col-md-9 col-12 content-spacing order-1 order-md-2 pg-paper">
+        <article>
+          <header>
+            <div class="pg-paper-path"><a href="index.html">Yue Zhao</a> / <a href="publications.html">Publications</a></div>
+            <h1 class="gasket-mark">Auditing Recursive Self-Improvement from Its Own Records</h1>
+            <p class="pg-paper-byline">Yue Zhao, Defu Cao, Mengyuan Li, Xiongye Xiao, Hua Wei, Xiyang Hu &middot; AgenticSE and Trust4RSI-Agent Workshops at AAAI 2027</p>
+            <nav aria-label="Paper resources" class="pg-paper-links">
+              <a href="https://openreview.net/forum?id=rPgWlvf9X7">Paper</a>
+              <a href="#citation">BibTeX</a>
+              <a href="files/papers/auditing-recursive-self-improvement.json">JSON-LD</a>
+            </nav>
+          </header>
+
+          <div class="pg-paper-lead">
+            <strong>How can we verify whether a self-improving coding agent actually improves?</strong>
+            <p id="summary" data-passage="Summary">To verify that a self-improving agent actually improves, test it on tasks that played no part in choosing it. Selecting agents for high scores can raise their average score on the same tasks even when their abilities stay fixed. In <cite>Auditing Recursive Self-Improvement from Its Own Records</cite>, Zhao and colleagues trace how the Darwin Gödel Machine (DGM) uses the same SWE-bench results for three search decisions.</p>
+          </div>
+
+          <section aria-labelledby="decisions">
+            <h2 id="decisions">How One Set of Scores Steers Three Decisions</h2>
+            <div class="rsi-module">
+              <figure class="rsi-diagram">
+                <svg viewBox="0 0 460 256" role="img" aria-labelledby="rsi-fig-title rsi-fig-desc">
+                  <title id="rsi-fig-title">Three DGM decisions drawn from one SWE-bench outcome pool</title>
+                  <desc id="rsi-fig-desc">One top circle labeled Outcome pool, SWE-bench connects down to three circles: Promotion to wider evaluation, Weighting the parent draw, and Targeting a failed task next.</desc>
+                  <g fill="none" stroke="#990000" stroke-width="1.2">
+                    <path d="M230 108V138"/>
+                    <path d="M230 123H80Q74 123 74 129V138"/>
+                    <path d="M230 123H380Q386 123 386 129V138"/>
+                  </g>
+                  <g fill="#ffffff" stroke="#990000" stroke-width="1.25">
+                    <circle cx="230" cy="56" r="52"/>
+                    <circle cx="74" cy="192" r="54"/>
+                    <circle cx="230" cy="192" r="54"/>
+                    <circle cx="386" cy="192" r="54"/>
+                    <circle cx="230" cy="108" r="3"/>
+                    <circle cx="74" cy="138" r="3"/>
+                    <circle cx="230" cy="138" r="3"/>
+                    <circle cx="386" cy="138" r="3"/>
+                  </g>
+                  <g text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="0.8" fill="#990000">
+                    <text x="230" y="45">OUTCOME POOL</text>
+                    <text x="74" y="181">1 · PROMOTION</text>
+                    <text x="230" y="181">2 · WEIGHTING</text>
+                    <text x="386" y="181">3 · TARGETING</text>
+                  </g>
+                  <path d="M206 52h48 M50 188h48 M206 188h48 M362 188h48" stroke="#990000" stroke-opacity="0.4"/>
+                  <g text-anchor="middle" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" fill="#222">
+                    <text x="230" y="71" font-size="16.5">SWE-bench</text>
+                    <text x="74" y="209" font-size="16.5">Next stage</text>
+                    <text x="230" y="209" font-size="16">Parent draw</text>
+                    <text x="386" y="209" font-size="16.5">Failed task</text>
+                  </g>
+                </svg>
+                <figcaption class="pg-cap">Adapted from <a id="paper-fig1" href="https://openreview.net/forum?id=rPgWlvf9X7">Figure 1 (p. 3)</a> of the OpenReview workshop paper.</figcaption>
+              </figure>
+
+              <table class="rsi-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Decision</th>
+                    <th scope="col">Decision in DGM</th>
+                    <th scope="col">Evidence to retain</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="rsi-decision">Promotion</td>
+                    <td data-label="Decision">Which agents advance to more tasks?</td>
+                    <td data-label="Evidence">The score and rule used at each gate.</td>
+                  </tr>
+                  <tr>
+                    <td class="rsi-decision">Parent selection</td>
+                    <td data-label="Decision">Which agent will write the next revision?</td>
+                    <td data-label="Evidence">The outcomes used to weight the draw.</td>
+                  </tr>
+                  <tr>
+                    <td class="rsi-decision">Task selection</td>
+                    <td data-label="Decision">Which failed task will the revision target?</td>
+                    <td data-label="Evidence">The failure and the instructions for the edit.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p id="promotion-rule" data-passage="Audit finding" data-sources="paper-abs dgm-compute dgm-pass dgm-receive">The released DGM code computes a threshold for the widest evaluation and passes it to a function that never reads it. The code alone leaves open which rule actually advanced an agent to that stage.</p>
+            <p class="pg-cap"><a id="paper-abs" href="https://openreview.net/forum?id=rPgWlvf9X7">Workshop paper</a> &middot; DGM at a565fd2 &middot;
+              <a id="dgm-compute" href="https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/DGM_outer.py#L192-L219">Threshold calculation</a> &middot;
+              <a id="dgm-pass" href="https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/DGM_outer.py#L296">Function call</a> &middot;
+              <a id="dgm-receive" href="https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/self_improve_step.py#L234">Unused parameter</a></p>
+          </section>
+
+          <section aria-labelledby="selection-limit">
+            <h2 id="selection-limit">Why can selection mimic improvement without a real gain?</h2>
+            <p id="ref-model" data-passage="Reference model" data-sources="paper-fig3">Suppose an agent’s ability stays fixed. Only candidates that solve at least four of ten tasks advance. For true success probabilities between 20% and 50%, the selected agents’ expected score on those same ten tasks exceeds their true rate by <strong>5 to 23 percentage points</strong> in the paper’s reference model. <a id="paper-fig3" href="https://openreview.net/forum?id=rPgWlvf9X7">Figure 3, p. 5</a>.</p>
+            <dl class="rsi-contrast">
+              <div>
+                <dt><span class="rsi-kind">Scope</span>Reference model</dt>
+                <dd id="selection-scope" data-passage="Scope" data-sources="paper-fig3">The 5 to 23 percentage point difference comes from conditioning on selection in a model with no improvement. It does not measure inflation in DGM’s reported results.</dd>
+              </div>
+              <div>
+                <dt><span class="rsi-kind">Generalization</span>Audit boundary</dt>
+                <dd id="general-gains" data-passage="Limit">To test whether a revision generalizes, evaluate it on tasks that played no part in choosing the revision. The DGM decision audit alone cannot establish that gain.</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section aria-labelledby="logging">
+            <h2 id="logging">What records make an improvement curve auditable?</h2>
+            <p id="audit-records" data-passage="Logging guidance">To audit a self-improvement curve, preserve the scores available at each decision, the promotion rule as executed, the instructions behind each change and the workspace each task started from.</p>
+          </section>
+
+          <section aria-labelledby="citation">
+            <h2 id="citation">Citation</h2>
+            <p>Yue Zhao, Defu Cao, Mengyuan Li, Xiongye Xiao, Hua Wei, and Xiyang Hu. <cite>Auditing Recursive Self-Improvement from Its Own Records</cite>. AgenticSE and Trust4RSI-Agent Workshops at AAAI 2027.
+              <a href="files/papers/auditing-recursive-self-improvement.bib" download>Download .bib</a> &middot;
+              <a href="files/papers/auditing-recursive-self-improvement.json">JSON-LD</a></p>
+            <pre class="pg-code"><code id="bibtex">@inproceedings{zhao2027auditingrecursive,
+  title={{Auditing Recursive Self-Improvement from Its Own Records}},
+  author={Yue Zhao and Defu Cao and Mengyuan Li and Xiongye Xiao and Hua Wei and Xiyang Hu},
+  booktitle={AgenticSE and Trust4RSI-Agent Workshops at AAAI 2027},
+  year={2027},
+  url={https://openreview.net/forum?id=rPgWlvf9X7}
+}</code></pre>
+          </section>
+
+          <footer>
+            <p>Related work &middot; <a href="auditable-agents.html">Auditable Agents</a> defines what evidence an agent must preserve for accountability. <a href="grade.html">GRADE</a> separates the order of these decisions from the evidence each one used.</p>
+          </footer>
+        </article>
+      </main>
+    </div>
+  </div>
+  <div id="myFooter"></div>
+</body>
+</html>
