@@ -1,0 +1,24 @@
+name: Website sync (USC and GitHub Pages)
+
+on:
+  schedule:
+    - cron: "43 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    if: github.repository == 'yzhao062/yzhao062.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - name: Compare public files and USC deployment with main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: timeout -k 5 240 python3 scripts/check_website_sync.py

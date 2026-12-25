@@ -58,3 +58,11 @@ Use the following commands on the server only after deciding which action to tak
 - For a scheduler migration failure, inspect `~/.usc-site/legacy/` and run `python3 ~/.usc-site/bin/apply_robustness_layer12.py --restore-cron` to restore the backed-up script and schedule. The installer stops if the schedule or wrapper has drifted. This restores the old broad publication policy, including its deletion behavior on its next tick. It does not put Git metadata back online. Keep the backup and reconcile the installation before another migration.
 
 If storage is tight, check available space before activation. Keep room for the active, previous and incoming private editions and the retirement archive. Do not delete a release while it appears in `state.json`.
+
+## Hourly Public Monitor
+
+[Website sync](.github/workflows/website-sync.yml) runs at minute 43 each hour on GitHub Actions. It reads the USC revision marker and compares both hosts with GitHub main for the homepage, publications, sitemap, CV and the two tracker scripts. A healthy check makes seven serial public requests to USC. No campus login or deployment credentials are needed.
+
+The monitor accepts the main revision from 30 minutes ago and any newer revision, using [GitHub push times](https://docs.github.com/en/rest/repos/repos#list-repository-activities). An unrelated push cannot excuse an older missing change. After a mismatch or read failure it waits ten seconds and checks once more. A persistent mismatch or inability to verify fails the run. The log identifies the affected host and path when available. It never publishes or rolls back.
+
+Keep [Actions email notifications](https://github.com/settings/notifications) enabled for failed runs on the account that last edited the cron schedule. GitHub sends [scheduled workflow notifications](https://docs.github.com/en/actions/concepts/workflows-and-actions/notifications-for-workflow-runs) to that user. Expect an alert on the first check after the grace period, normally 30 to 90 minutes after a push. A continuing failure can trigger another email each hour. [GitHub may delay scheduled checks or suspend them after 60 days of repository inactivity](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
