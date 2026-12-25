@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T16:40:04Z",
+  "generated_at": "2026-12-25T16:27:44Z",
   "source": "meta-finder citation-tracker, Semantic Scholar Graph API",
   "paper_count": 154,
-  "total_citations": 10390,
+  "total_citations": 10433,
   "papers": [
     {
       "id": "workshop-final-state-sufficiency-gsrvlm",
@@ -73,7 +73,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citations": 0
     },
     {
@@ -91,7 +91,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citations": 0
     },
     {
@@ -190,7 +190,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citations": 0
     },
     {
@@ -199,7 +199,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citations": 0
     },
     {
@@ -289,7 +289,7 @@
       "year": 2026,
       "venue": "ACL, 2026",
       "section": "conference",
-      "citation_count": 19,
+      "citation_count": 20,
       "influential_citations": 0
     },
     {
@@ -308,7 +308,7 @@
       "venue": "AAAI, 2026",
       "section": "conference",
       "citation_count": 23,
-      "influential_citations": 2
+      "influential_citations": 3
     },
     {
       "id": "conference-someone-hid-it-query-agnostic-black-box-attacks-on-llm-based-retrieval",
@@ -325,7 +325,7 @@
       "year": 2026,
       "venue": "ACL (Findings), 2026",
       "section": "conference",
-      "citation_count": 17,
+      "citation_count": 18,
       "influential_citations": 3
     },
     {
@@ -361,7 +361,7 @@
       "year": 2025,
       "venue": "Findings of IJCNLP-AACL, 2025",
       "section": "conference",
-      "citation_count": 18,
+      "citation_count": 19,
       "influential_citations": 4
     },
     {
@@ -397,7 +397,7 @@
       "year": 2025,
       "venue": "NeurIPS, 2025",
       "section": "conference",
-      "citation_count": 39,
+      "citation_count": 40,
       "influential_citations": 3
     },
     {
@@ -406,7 +406,7 @@
       "year": 2025,
       "venue": "CVPR, 2025",
       "section": "conference",
-      "citation_count": 41,
+      "citation_count": 43,
       "influential_citations": 4
     },
     {
@@ -640,7 +640,7 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 589,
+      "citation_count": 592,
       "influential_citations": 91
     },
     {
@@ -649,7 +649,7 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 182,
+      "citation_count": 183,
       "influential_citations": 21
     },
     {
@@ -658,7 +658,7 @@
       "year": 2022,
       "venue": "PAKDD, 2022",
       "section": "conference",
-      "citation_count": 169,
+      "citation_count": 170,
       "influential_citations": 13
     },
     {
@@ -676,7 +676,7 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 116,
+      "citation_count": 117,
       "influential_citations": 18
     },
     {
@@ -685,7 +685,7 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 303,
+      "citation_count": 304,
       "influential_citations": 35
     },
     {
@@ -712,8 +712,8 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 628,
-      "influential_citations": 81
+      "citation_count": 633,
+      "influential_citations": 82
     },
     {
       "id": "conference-data-denoising-scrna",
@@ -739,8 +739,8 @@
       "year": 2020,
       "venue": "IEEE ICDM, 2020",
       "section": "conference",
-      "citation_count": 525,
-      "influential_citations": 49
+      "citation_count": 527,
+      "influential_citations": 50
     },
     {
       "id": "workshop-combo",
@@ -892,7 +892,7 @@
       "year": 2023,
       "venue": "ACM Computing Surveys, 2023",
       "section": "journal",
-      "citation_count": 2651,
+      "citation_count": 2656,
       "influential_citations": 85
     },
     {
@@ -910,7 +910,7 @@
       "year": 2022,
       "venue": "Nature Chemical Biology, 2022",
       "section": "journal",
-      "citation_count": 244,
+      "citation_count": 245,
       "influential_citations": 15
     },
     {
@@ -919,8 +919,8 @@
       "year": 2022,
       "venue": "TKDE, 2022",
       "section": "journal",
-      "citation_count": 635,
-      "influential_citations": 56
+      "citation_count": 639,
+      "influential_citations": 57
     },
     {
       "id": "journal-pyod-a-python-toolbox-for-scalable-outlier-detection",
@@ -946,7 +946,7 @@
       "year": 2026,
       "venue": "EMNLP Findings, 2026; earlier versions at SocialSim @ COLM 2025 (Spotlight) and ResponsibleFM @ NeurIPS 2025",
       "section": "conference",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citations": 0
     },
     {
@@ -1009,7 +1009,7 @@
       "year": 2027,
       "venue": "Trust4RSI-Agent Workshop at AAAI 2027",
       "section": "workshop",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citations": 2
     },
     {
@@ -1027,7 +1027,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 25,
+      "citation_count": 27,
       "influential_citations": 0
     },
     {
@@ -1054,7 +1054,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 15,
+      "citation_count": 16,
       "influential_citations": 0
     },
     {
@@ -1207,7 +1207,7 @@
       "year": 2026,
       "venue": "KDD D&B Track, 2026",
       "section": "conference",
-      "citation_count": 8,
+      "citation_count": 9,
       "influential_citations": 0
     },
     {
@@ -1216,7 +1216,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 10,
+      "citation_count": 11,
       "influential_citations": 0
     },
     {
@@ -1225,7 +1225,7 @@
       "year": 2026,
       "venue": "ACL Workshop on Towards Knowledgeable Foundation Models (KnowFM), 2026",
       "section": "workshop",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citations": 0
     },
     {
@@ -1243,7 +1243,7 @@
       "year": 2026,
       "venue": "NeurIPS, 2026",
       "section": "conference",
-      "citation_count": 13,
+      "citation_count": 14,
       "influential_citations": 1
     },
     {
