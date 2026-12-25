@@ -80,3 +80,59 @@ for (const base of ['https://yzhao062.github.io/', 'https://viterbi-web.usc.edu/
     assert.equal(transform({u: base + 'index.html?utm_source=test#section'}).u, base + '?utm_source=test');
     assert.equal(transform({u: base + 'lab'}).u, base + 'lab.html');
 }
+
+async function checkHistoricalViewer() {
+    const read = name => fs.readFileSync(path.join(__dirname, '..', name), 'utf8');
+    const {aliases} = JSON.parse(read('data/publication-aliases.json'));
+    const source = read('bib-viewer.html').split('<script>')[1].split('</script>')[0];
+    const viewer = {document: {addEventListener() {}}};
+    vm.runInNewContext(source, viewer);
+    const old = '@misc{preprint, title={Same Title}, year={2025}}';
+    const published = '@article{published, title={Same Title}, year=2026}';
+    const duplicate = '@article{another, title={{Same} Title}, year={2026}}';
+    assert.equal(viewer.findBibEntryByTitle([old, published], 'Same Title', 2026), published);
+    assert.equal(viewer.findBibEntryByTitle([old], 'Same Title', 2026), null);
+    assert.equal(viewer.findBibEntryByTitle([published, duplicate], 'Same Title', 2026), null);
+    assert.equal(viewer.findBibEntryByTitle([old, published], 'Same Title'), null);
+    assert.equal(viewer.findBibEntryByTitle([old], 'Same Title'), old);
+    const library = viewer.splitBibEntries(read('files/yue-zhao.bib'));
+    for (const record of JSON.parse(read('data/publications.json'))) {
+        const file = 'files/citations/' + record.id + '.bib';
+        if (fs.existsSync(path.join(__dirname, '..', file))) {
+            const actual = viewer.findBibEntryByTitle(library, record.title, record.year);
+            assert.equal(actual && actual.trim(), read(file).trim(), record.id);
+        }
+    }
+    assert.ok(aliases['preprint-catchbench']);
+    for (const [oldId, current] of Object.entries(aliases)) {
+        const elements = {}, events = [], requests = [];
+        const document = {
+            addEventListener(type, fn) { if (type === 'DOMContentLoaded') fn(); },
+            getElementById(id) {
+                return elements[id] ??= {style: {}, addEventListener(type, fn) { this[type] = fn; }};
+            },
+            dispatchEvent(event) { events.push([event.detail.name, event.detail.id]); }
+        };
+        const fetch = async name => {
+            requests.push(name);
+            return {ok: true, text: () => read(name), json: () => JSON.parse(read(name))};
+        };
+        vm.runInNewContext(source, {
+            document, fetch, URLSearchParams, window: {location: {search: '?id=' + oldId}},
+            CustomEvent: class { constructor(type, options) { this.detail = options.detail; } },
+            navigator: {clipboard: {writeText: async () => {}}}
+        });
+        await new Promise(setImmediate);
+        assert.deepEqual(requests.sort(), ['data/publications.json', 'files/yue-zhao.bib']);
+        const expected = read('files/citations/' + current + '.bib').trim();
+        assert.equal(elements['bib-content'].textContent.trim(), expected, oldId);
+        elements['copy-btn'].click();
+        await new Promise(setImmediate);
+        assert.deepEqual(events, [['bibtex_view', current], ['bibtex_copy', current]], oldId);
+    }
+}
+
+checkHistoricalViewer().catch(error => {
+    console.error(error);
+    process.exitCode = 1;
+});

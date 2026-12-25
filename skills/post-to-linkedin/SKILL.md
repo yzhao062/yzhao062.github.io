@@ -39,6 +39,8 @@ messages, connection requests, comments, or Company Page publishing.
 
 ## Workflow
 
+For a paper announcement, verify the current title, version and public link with [dual-update](../dual-update/SKILL.md). When linking to a site paper page, reuse its canonical slug across releases. Keep the original paper URL when the post calls for the paper itself. Direct links off site bypass homepage analytics.
+
 1. **Verify the source.** Read the current paper, project data, event record, or
    user-provided fact. Check venue, status, author names, URLs, and every number.
 2. **Choose one story.** Lead with the most concrete event, consequence, question, or

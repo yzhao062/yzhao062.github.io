@@ -153,7 +153,7 @@
       }
 
       var rawStart = i;
-      while (i < entry.length && entry[i] !== ',' && entry[i] !== '\n') i++;
+      while (i < entry.length && entry[i] !== ',' && entry[i] !== '}' && entry[i] !== '\n') i++;
       return entry.slice(rawStart, i).trim();
     }
 
@@ -161,45 +161,45 @@
       return extractBibField(entry, 'title');
     }
 
-    function findBibEntryByTitle(entries, title) {
+    function findBibEntryByTitle(entries, title, year) {
       var normalizedTitle = normalizeTitle(title);
       if (!normalizedTitle) return null;
 
-      var titleCandidates = [normalizedTitle];
-      if (title.indexOf(':') !== -1) {
-        var tail = normalizeTitle(title.split(':').slice(1).join(':'));
-        if (tail) titleCandidates.push(tail);
-      }
-
-      var exactMatch = null;
-      var fuzzyMatch = null;
-
-      entries.forEach(function(entry) {
-        var bibTitle = extractBibTitle(entry);
-        var normalizedBibTitle = normalizeTitle(bibTitle);
-
-        titleCandidates.forEach(function(candidate) {
-          if (!candidate) return;
-
-          if (!exactMatch && normalizedBibTitle === candidate) {
-            exactMatch = entry;
-          } else if (
-            !fuzzyMatch &&
-            normalizedBibTitle.indexOf(candidate.slice(0, 24)) !== -1
-          ) {
-            fuzzyMatch = entry;
-          }
-        });
-
-        if (!fuzzyMatch && !exactMatch) {
-          var shortTarget = normalizedTitle.slice(0, 12);
-          if (shortTarget && normalizedBibTitle.indexOf(shortTarget) !== -1) {
-            fuzzyMatch = entry;
-          }
-        }
+      var candidates = entries.map(function(entry) {
+        return { entry: entry, title: normalizeTitle(extractBibTitle(entry)) };
       });
 
-      return exactMatch || fuzzyMatch;
+      function unique(matches) {
+        if (year) {
+          matches = matches.filter(function(item) {
+            return extractBibField(item.entry, 'year') === String(year);
+          });
+        }
+        // The bibliography retains the ELECT preprint key alongside the conference entry.
+        if (matches.length === 2 &&
+            matches.some(function(item) { return /^@\w+\{zhao2022elect,/.test(item.entry); })) {
+          var conference = matches.find(function(item) { return /^@\w+\{zhao2022toward,/.test(item.entry); });
+          if (conference) return conference.entry;
+        }
+        return matches.length === 1 ? matches[0].entry : null;
+      }
+
+      var titles = [normalizedTitle];
+      var tail = normalizeTitle(title.split(':').slice(1).join(':'));
+      if (tail) titles.push(tail);
+      for (var target of titles) {
+        var exact = candidates.filter(function(item) { return item.title === target; });
+        if (exact.length) return unique(exact);
+      }
+
+      // Legacy title links may omit a prefix. Never choose by bibliography order.
+      for (var length of [24, 12]) {
+        var partial = candidates.filter(function(item) {
+          return titles.some(function(candidate) { return item.title.includes(candidate.slice(0, length)); });
+        });
+        if (partial.length) return unique(partial);
+      }
+      return null;
     }
 
     document.addEventListener('DOMContentLoaded', function() {
@@ -239,11 +239,36 @@
 
           var resolvedTitle = fallbackTitle;
           var matchedPublication = null;
-          // ids AAAI 2027 workshop papers had while they were preprints
-          var MOVED = { 'workshop-grid-bench-gsrvlm': 'preprint-grid-bench', 'preprint-cua-swe': 'workshop-cua-swe-gsrvlm',
-                        'preprint-climatellm': 'workshop-saed-net-gsrvlm',
-                        'preprint-what-llm-agents-see': 'workshop-what-llm-agents-see', 'preprint-catchbench': 'workshop-catchbench' };
-          if (id && MOVED[id]) id = MOVED[id];
+          // BEGIN generated publication aliases
+          var MOVED = {
+            "conference-socialmaze-a-benchmark-for-evaluating-social-reasoning-in-large-language-models": "conference-reasoning-of-llms-in-complex-social-environments",
+            "preprint-auditable-agents": "conference-auditable-agents-knowfm",
+            "preprint-autonomy-tax": "conference-the-autonomy-tax-defense-training-breaks-llm-agents",
+            "preprint-benchmarking-knowledge-extraction-rag": "conference-benchmarking-rag-extraction",
+            "preprint-cat-dpo": "conference-cat-dpo",
+            "preprint-catchbench": "workshop-catchbench",
+            "preprint-chi-bench": "conference-chi-bench",
+            "preprint-climatellm": "workshop-saed-net-gsrvlm",
+            "preprint-cua-swe": "workshop-cua-swe-gsrvlm",
+            "preprint-defenses-prompt-attacks-surface-heuristics": "conference-defenses-against-prompt-attacks-learn-surface-heuristics",
+            "preprint-dog-dpo": "conference-dog-dpo-dynamic-optimization-in-geometry-for-safety-alignment",
+            "preprint-maskforge": "conference-maskforge",
+            "preprint-medexagent": "conference-medexagent",
+            "preprint-memory-changing-preferences": "conference-memory-changing-preferences",
+            "preprint-multimodal-geo": "conference-mgeo-knowfm",
+            "preprint-someone-hid-it": "conference-someone-hid-it-query-agnostic-black-box-attacks-on-llm-based-retrieval",
+            "preprint-specalign": "conference-specalign-specification-grounded-alignment-via-synthetic-data",
+            "preprint-stealthrank": "workshop-stealthrank",
+            "preprint-topology-matters": "conference-topology-matters-measuring-memory-leakage-in-multi-agent-llms",
+            "preprint-tracing-moral-foundations": "conference-tracing-moral-foundations",
+            "preprint-ufcod": "conference-ufcod",
+            "preprint-weclawarena": "conference-weclawarena-auditable-sandbox-for-cross-user-agent-security",
+            "preprint-what-llm-agents-see": "workshop-what-llm-agents-see",
+            "workshop-autobench-v": "conference-autodavis-kdd",
+            "workshop-grid-bench-gsrvlm": "preprint-grid-bench"
+          };
+          // END generated publication aliases
+          if (id && Object.prototype.hasOwnProperty.call(MOVED, id)) id = MOVED[id];
           if (id) {
             matchedPublication = publications.find(function(item) {
               return item && item.id === id;
@@ -256,12 +281,13 @@
             queryTitleEl.textContent = 'Paper: ' + resolvedTitle + ' (id: ' + id + ')';
           } else if (fallbackTitle) {
             var normalizedFallback = normalizeTitle(fallbackTitle);
-            matchedPublication = publications.find(function(item) {
+            var byTitle = publications.filter(function(item) {
               return item && normalizeTitle(item.title) === normalizedFallback;
-            }) || null;
+            });
+            if (byTitle.length === 1) matchedPublication = byTitle[0];
           }
 
-          var matched = findBibEntryByTitle(entries, resolvedTitle);
+          var matched = findBibEntryByTitle(entries, resolvedTitle, matchedPublication && matchedPublication.year);
           if (matched) {
             function trackCitation(name) {
               if (matchedPublication) {

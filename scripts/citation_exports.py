@@ -7,12 +7,62 @@ from collections import Counter, defaultdict
 import json
 from pathlib import Path
 import re
+from urllib.parse import urlsplit
 
 from ci_check_site import _extract_bib_titles, _normalize_title
 
 
 ROOT = Path(__file__).resolve().parents[1]
 ELECT = "conference-elect-toward-unsupervised-outlier-model-selection"
+ID = re.compile(r"[a-z0-9][a-z0-9_-]*")
+START = "          // BEGIN generated publication aliases"
+END = "          // END generated publication aliases"
+
+
+def _unique(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate publication registry key: {key}")
+        result[key] = value
+    return result
+
+
+def load_aliases(root: Path, records: list[dict]) -> dict[str, str]:
+    """Every retired ID and paper URL points directly to a current publication."""
+    registry = json.loads((root / "data/publication-aliases.json").read_text(encoding="utf-8"),
+                          object_pairs_hook=_unique)
+    if not isinstance(registry, dict) or registry.keys() != {"aliases", "urls"} or not all(
+            isinstance(group, dict) for group in registry.values()):
+        raise ValueError("Expected aliases and urls objects in publication-aliases.json")
+    current = {record["id"] for record in records}
+    if len(current) != len(records) or not all(isinstance(k, str) and ID.fullmatch(k) for k in current):
+        raise ValueError("Unsafe or duplicate publication ID")
+    for old, target in registry["aliases"].items():
+        if not ID.fullmatch(old) or old in current or not isinstance(target, str) or target not in current:
+            raise ValueError(f"Invalid publication alias: {old} -> {target}")
+    owners = defaultdict(set)
+    for paper in records:
+        for link in [{"type": "paper", "url": paper.get("paper_url")}, *paper.get("links", [])]:
+            if link["type"] in {"paper", "arxiv", "pdf", "doi"} and link.get("url"):
+                owners[link["url"].split("?")[0].split("#")[0]].add(paper["id"])
+    for url, target in registry["urls"].items():
+        parts = urlsplit(url)
+        if (not url.startswith("https://") or not parts.hostname or parts.netloc.lower() != parts.hostname
+                or parts.hostname in {"github.com", "www.github.com"}
+                or "?" in url or "#" in url or re.search(r"\s", url)
+                or not isinstance(target, str) or target not in current):
+            raise ValueError(f"Invalid historical publication URL: {url}")
+        if owners[url] - {target}:
+            raise ValueError(f"Conflicting historical publication URL: {url}")
+    return registry["aliases"]
+
+
+def _viewer(source: str, aliases: dict[str, str]) -> str:
+    if source.count(START) != 1 or source.count(END) != 1 or source.index(START) >= source.index(END):
+        raise ValueError("Expected a single publication alias block in bib-viewer.html")
+    block = json.dumps(aliases, sort_keys=True, indent=2).replace("\n", "\n          ")
+    return source.partition(START)[0] + f"{START}\n          var MOVED = {block};\n{END}" + source.partition(END)[2]
 
 
 def citations(records, library):
@@ -38,7 +88,7 @@ def citations(records, library):
     ids = set()
     for record in records:
         pid = record["id"]
-        if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", pid) or pid in ids:
+        if not ID.fullmatch(pid) or pid in ids:
             raise ValueError(f"Unsafe or duplicate publication ID: {pid}")
         ids.add(pid)
         group = identity(record)
@@ -51,12 +101,14 @@ def citations(records, library):
             yield record, key, entry
 
 
-def sync_citations(root: Path, *, check: bool = False) -> set[str]:
-    """Write or verify the citation directory. Return IDs with both formats."""
+def sync_citations(root: Path, *, check: bool = False, report: bool = False) -> set[str]:
+    """Write or verify static exports and the viewer. Return IDs with both formats."""
     records = json.loads((root / "data/publications.json").read_text(encoding="utf-8"))
+    aliases = load_aliases(root, records)
+    viewer = root / "bib-viewer.html"
     library = (root / "files/yue-zhao.bib").read_text(encoding="utf-8")
     directory = root / "files/citations"
-    exports = {}
+    exports = {viewer: _viewer(viewer.read_text(encoding="utf-8"), aliases)}
     ids = set()
     for record, key, entry in citations(records, library):
         pid = record["id"]
@@ -68,23 +120,28 @@ def sync_citations(root: Path, *, check: bool = False) -> set[str]:
         metadata["authors_display"] = record["authors"]
         metadata["bibtex_key"] = key
         metadata["bibtex_url"] = f"https://viterbi-web.usc.edu/~yzhao010/files/citations/{pid}.bib"
-        exports[f"{pid}.bib"] = entry + "\n"
-        exports[f"{pid}.json"] = json.dumps(metadata, ensure_ascii=False, indent=2) + "\n"
+        exports[directory / f"{pid}.bib"] = entry + "\n"
+        exports[directory / f"{pid}.json"] = json.dumps(metadata, ensure_ascii=False, indent=2) + "\n"
 
     if directory.is_symlink():
         raise ValueError("Expected a regular files/citations directory")
+    for record in records:
+        pid = record["id"]
+        if pid not in ids and any((directory / f"{pid}.{ext}").exists() for ext in ("bib", "json")):
+            raise ValueError(f"Cannot refresh existing citation {pid}: check title, year and duplicate entries")
     # Preserve published URLs when a preprint moves to a new ID.
     if not check:
         directory.mkdir(exist_ok=True)
-    for name, content in exports.items():
-        path = directory / name
+    for path, content in exports.items():
         if path.is_symlink():
             raise ValueError(f"Unexpected symlink: {path}")
         if path.is_file() and path.read_text(encoding="utf-8") == content:
             continue
         if check:
-            raise ValueError(f"Missing or stale {name}. Run scripts/citation_exports.py")
+            raise ValueError(f"Missing or stale {path.relative_to(root)}. Run scripts/citation_exports.py")
         path.write_bytes(content.encode("utf-8"))
+        if report:
+            print(f"Updated {path.relative_to(root)}")
     return ids
 
 
@@ -92,4 +149,4 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Verify without writing")
     args = parser.parse_args()
-    print(f"{len(sync_citations(ROOT, check=args.check))} static citations")
+    print(f"{len(sync_citations(ROOT, check=args.check, report=True))} static citations")

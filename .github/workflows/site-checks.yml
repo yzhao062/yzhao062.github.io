@@ -32,6 +32,16 @@ jobs:
       - name: Verify committed citation exports
         run: python scripts/citation_exports.py --check
 
+      - name: Check publication history against the previous revision
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
+        run: |
+          if [ "$BASE" = "0000000000000000000000000000000000000000" ]; then BASE=HEAD^; fi
+          python scripts/check_publication_history.py --base "$BASE"
+
+      - name: Test paper page creation and updates
+        run: python -m unittest discover -s skills/paper-page/scripts
+
       - name: Regenerate prerendered pages
         run: python scripts/prerender_pages.py
 

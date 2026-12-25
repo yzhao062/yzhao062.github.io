@@ -34,6 +34,8 @@ If Gate 2 fails, stop and report **before posting**. Drafting and previewing may
 
 ## Workflow
 
+For a paper announcement, verify the current title, version and public link with [dual-update](../dual-update/SKILL.md). When linking to a site paper page, reuse its canonical slug across releases. Keep the original paper URL when the post calls for the paper itself. Direct links off site bypass homepage analytics.
+
 ```
 1. Identify source   →  open-source.json / publications.json / user-provided
 2. Draft to file     →  scripts/drafts/<slug>.md  (use references/draft-patterns.md)

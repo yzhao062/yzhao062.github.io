@@ -40,6 +40,16 @@ Not every change touches all of them. The table below maps the first two; the **
 Editing a `data/*.json` file is not the whole change. The section below is a required follow-up
 step for most rows of this table.
 
+## Paper Identity and Publication Changes
+
+Use this checklist for each paper, including a venue decision, title correction, new DOI or replacement URL.
+
+1. **Identify the work.** Check the current records and `data/publication-aliases.json` for earlier IDs and URLs. Verify the paper against author order, the original paper and persistent identifiers. A similar title alone cannot justify merging records. Give a distinct work its own unused ID. Keep the ID of an existing work, even when it starts with `preprint-`. The `section` field controls where it appears.
+2. **Update in place.** Move the CV entry, update the JSON section, title, venue, year, authors, links and sort date, and reconcile the entry in `files/yue-zhao.bib`. Retain the original BibTeX key when possible. Check the public paper and code destinations, existing announcements, lab references and the current project page. Keep its slug and passage anchors. For a curated page, run the [paper-page workflow](../paper-page/SKILL.md) on that page, including visible status and byline, before the checks below.
+3. **Preserve links.** If an ID must change, add the old ID under `aliases`, pointing directly to the current ID. Retarget every earlier alias and URL for the same work in that change. Keep the retired ID's published citation files intact. Preserve old local PDF paths. When a paper destination changes, keep the old link in the record or map its verified public HTTPS URL to the current ID under `urls`. Retain query-dependent destinations such as OpenReview forums in the publication links with their original parameters. A stripped URL cannot identify the work. Check the external citation tracker's ID mapping before its next sync. Leave generated citation counts to their owner.
+4. **Check discovery and reporting.** For a new work in a tracked line, update the applicable [news-search tables](../news-search/SKILL.md). When an ID, paper destination or project page changes, verify the old and new forms in the private `research-impact` checkout if available. Otherwise report the mapping for follow-up. Preserve the fixed weekly cohort unless Yue asks to revise it. Keep this site independently buildable.
+5. **Check the staged update.** Regenerate as below. Inspect `git status --short -uall` and stage only intended paths, including new files. Run `python scripts/check_publication_history.py` after staging and the site checks against a clean export of the index. Verify the old viewer URL, static links without JavaScript and the current viewer's copy result. After an authorized release, check the same URLs on GitHub Pages and USC. For a genuine withdrawal or incorrect alias, expect the history check to flag the lost identity. Report the affected links and confirm how to handle them with Yue before changing the policy. Never invent a successor.
+
 ## Regenerating Prerendered HTML
 
 `publications.html`, `lab.html`, and `index.html` carry static regions delimited by
@@ -50,15 +60,16 @@ so a stale region still looks right in a browser while serving old facts to ever
 `site-checks` workflow reruns the script and fails if those three pages differ, so the omission
 costs a red run after the push rather than a bad ship.
 
-After editing any of `data/publications.json`, `data/lab-current-phd.json`,
-`data/lab-phd-alumni.json`, `data/lab-members.json`, or `files/bio.txt`, run the script and stage every file it reports as
-updated:
+After editing `data/publications.json`, `data/publication-aliases.json`, `files/yue-zhao.bib`, `data/lab-current-phd.json`,
+`data/lab-phd-alumni.json`, `data/lab-members.json`, or `files/bio.txt`, run the following checks. Review each reported path before staging it.
 
 ```bash
 python scripts/prerender_pages.py
+python scripts/citation_exports.py --check
+python skills/paper-page/scripts/page.py check-all
 ```
 
-It rewrites the PRERENDER regions of the three pages and refreshes `sitemap.xml`. The script is
+Prerendering writes the HTML regions on three pages, `sitemap.xml`, the generated alias block in `bib-viewer.html` and matched `files/citations/<id>.bib` and `.json` pairs. A missing match needs a title and year check. The script is
 idempotent, so a second run on an unchanged tree reports `Unchanged` for every target; that is
 also how to confirm the first run landed.
 
@@ -277,7 +288,7 @@ AWARD_NAME & TYPE & DATE \\
 - When adding a preprint, add to **both** `data/publications.json` (with `section: "preprint"`) and `cv/cv-full.tex`.
 - Always preserve reverse chronological ordering in both places.
 - Run `python scripts/generate_cv_open_source.py` after any change to `data/open-source.json`.
-- Run `python scripts/prerender_pages.py` after any change to `data/publications.json`, `data/lab-current-phd.json`, `data/lab-phd-alumni.json`, `data/lab-members.json`, or `files/bio.txt`. Stage whatever it reports as updated, normally `publications.html`, `lab.html`, and `sitemap.xml`. A JSON-only change leaves the crawlable HTML serving the previous facts. See [Regenerating Prerendered HTML](#regenerating-prerendered-html).
+- For publication and bibliography changes, follow **Paper Identity and Publication Changes** and **Regenerating Prerendered HTML**. Also regenerate after lab or bio changes.
 - **Publication ↔ lab-members sync**: When adding a new published paper to `data/publications.json`, check if any non-PhD lab member (in `data/lab-members.json`) is a co-author. If so, add the paper to their `publications` array. Note that author names may differ between the two files (e.g., display name vs legal name), so match carefully. Only list published papers with a venue, not arXiv-only preprints.
 
 ## News Item Trigger (index.html)

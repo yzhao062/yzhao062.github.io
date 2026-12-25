@@ -13,6 +13,12 @@ Find the exact record in `data/publications.json`. For a batch, use Yue Zhao's f
 
 Read the paper and public artifacts. Check the author order, status, venue, year and version against the paper and `files/yue-zhao.bib`. Use the paper's DOI only after verifying it. A repository citation can identify software instead. Keep private notes, draft PDFs and local paths out of every published file.
 
+## Update an Existing Paper
+
+Follow [dual-update](../dual-update/SKILL.md) for the publication, bibliography and CV. Use the same publication ID and canonical slug after acceptance. Look up retired IDs in `data/publication-aliases.json`. Both `check` and `sync` resolve them to the current record. Check who owns the existing project URL before creating a page.
+
+For a venue change, update the visible title, author line, venue, status, summary and paper links before syncing. Preserve the preprint date in the version history. When the proceedings appear, set `data-published` to the verified publication date in the record year, or omit it if unknown. Recheck each claim against that version. Preserve passage IDs, public artifacts and links to previous versions. Run `sync` on the existing slug. It writes the embedded citation and JSON-LD and the two `files/papers/<slug>` exports. Prerendering separately writes the publication list's `files/citations/<id>` pair. Verify that both BibTeX files describe the same version. Their JSON files serve different readers and have different schemas.
+
 ## Start a Page
 
 Choose a stable lowercase slug that survives venue changes. For a new page, supply a short original description naming the research problem and contribution. This example shows how the Insurable Agents page began. Running it again leaves the existing page untouched.
@@ -34,7 +40,7 @@ Keep the title, answer, scope, attribution and important links readable without 
 
 ## Make Each Answer Citable
 
-Preserve verified publication details when upgrading a page. On the main `article`, use `data-published` for the original publication date (YYYY-MM-DD) and `data-version` for the version the page discusses. Omit unknown values. For proceedings papers, the export reads the venue and numeric page range from the BibTeX entry. If author lists differ across versions, link each citation separately and identify the version behind each result.
+Preserve verified publication details when upgrading a page. On the main `article`, use `data-published` for the publication date of the bibliographic record (YYYY-MM-DD) and `data-version` for the revision the page discusses. Keep a preprint’s first posting date and give later revision dates in the visible history. Omit unknown values. For proceedings papers, the export reads the venue and numeric page range from the BibTeX entry. If author lists differ across versions, link each citation separately and identify the version behind each result.
 
 Mark the relevant visible paragraphs and definitions (`p` and `dd`) with stable IDs and `data-passage` labels such as `Position`, `Experimental result` and `Scope`. Each paragraph should make sense in isolation. Include the paper name and measured population with a result. Name a nearby question the evidence cannot settle. Avoid generic FAQ padding or text intended only for bots.
 
@@ -52,10 +58,13 @@ Use relative filenames for navigation between site pages so links stay on the cu
 ```bash
 python skills/paper-page/scripts/page.py sync preprint-insurable-agents insurable-agents
 python scripts/prerender_pages.py
+python scripts/citation_exports.py --check
 python skills/paper-page/scripts/page.py check preprint-insurable-agents insurable-agents
+python skills/paper-page/scripts/page.py check-all
 python scripts/ci_check_site.py
 ```
 
-3. Test with a fresh reader or retrieval agent. Start from the public index with no title or ID. Ask for a paper addressing a specific problem, a numerical or technical claim with scope and its primary evidence, a plausible unsupported inference, and an exact citation. Record the answers, retrieved URLs, failure cases and corrections. Check whether the unsupported inference is rejected. Repeat with plain text and with the exports. Retrieving a known ID alone does not test discovery.
-4. Check the page at 1440, 1100 and 390 px. Test the project destination in static and live Publications, the original paper link, citation, artifacts and mobile layout. Confirm that the visible title, byline, status, description and JSON-LD agree. If the venue changes, run the checks with the current publication ID and recheck the citation.
-5. Deliver a local preview. Keep commit and publication separate until authorized. After deployment, verify the mirror and USC canonical. Compare non-title queries before and after indexing. Track whether the right work and scope appear, which source is cited and which URL receives visits. A crawlable page alone does not establish a ranking improvement.
+3. Run `python scripts/check_publication_history.py` against the staged update in the Git checkout. Check every previous publication ID in the viewer and each previously published citation URL. Keep the existing page stem in the weekly report.
+4. Test with a fresh reader or retrieval agent. Start from the public index with no title or ID. Ask for a paper addressing a specific problem, a numerical or technical claim with scope and its primary evidence, a plausible unsupported inference, and an exact citation. Record the answers, retrieved URLs, failure cases and corrections. Check whether the unsupported inference is rejected. Repeat with plain text and with the exports. Retrieving a known ID alone does not test discovery.
+5. Check the page at 1440, 1100 and 390 px. Test the project destination in static and live Publications, the original paper link, citation, artifacts and mobile layout. Confirm that the visible title, byline, status, description and JSON-LD agree. If the venue changes, run the checks with the current publication ID and recheck the citation.
+6. Deliver a local preview. Keep commit and publication separate until authorized. After deployment, verify the mirror and USC canonical. Compare non-title queries before and after indexing. Track whether the right work and scope appear, which source is cited and which URL receives visits. A crawlable page alone does not establish a ranking improvement.

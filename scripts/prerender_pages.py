@@ -671,7 +671,7 @@ def _atomic_write(page: Path, rendered: str) -> None:
 def main() -> None:
     from citation_exports import sync_citations
 
-    exported = sync_citations(ROOT)
+    exported = sync_citations(ROOT, report=True)
     publications = load_json_list(PUBLICATIONS_PATH)
     for item in publications:
         item["_citation"] = item.get("id") in exported

@@ -277,6 +277,8 @@ These works sit next to the auditing line, and Ledger 6 already counts external 
 | Topology Matters (memory leakage in multi-agent LLMs) | arXiv:2512.04668 |
 | Defenses Against Prompt Attacks Learn Surface Heuristics | arXiv:2601.07185 |
 
+Check earlier titles and verified destinations in prior records and `data/publication-aliases.json` when a paper moves. Search both versions and deduplicate coverage by source. A referral or click alone does not establish coverage or adoption.
+
 Keep both tables current. When a new work ships on either line, add it here in the same commit that adds it to `data/publications.json` or `data/open-source.json`. Before each round, also diff the tables against those two files, the Ledger 6 "Cites" column and the hub's weekly records (Inputs item 4). Works shipped between rounds have been missed twice: agentpile in October, and in November arXiv:2611.17639, the ACM version of Auditable Agents, Audit Commons and the companion site.
 
 ### Concept Vocabulary to Search Every Round

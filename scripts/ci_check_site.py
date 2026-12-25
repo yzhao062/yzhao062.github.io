@@ -87,7 +87,7 @@ def check_required_files(errors: list[str]) -> None:
 
 def check_json_files(errors: list[str], warnings: list[str]) -> None:
     data_dir = ROOT / "data"
-    object_json = {"citations.json"}
+    object_json = {"citations.json", "publication-aliases.json"}
 
     # Parse each file once; store results for per-file field checks below.
     parsed: dict[str, list | dict | None] = {}
@@ -819,28 +819,12 @@ def check_search_metadata(errors: list[str]) -> None:
 
 def check_paper_exports(errors: list[str]) -> None:
     """Catch stale citations when a publication changes venue or ID."""
-    folder = ROOT / "files/papers"
-    slugs = {p.stem for p in folder.glob("*") if p.suffix in {".json", ".bib"}}
-    if not slugs:
-        return
-    publications = load_json(ROOT / "data/publications.json", errors)
-    if not isinstance(publications, list):
-        return
-    for slug in sorted(slugs):
-        url = f"https://viterbi-web.usc.edu/~yzhao010/{slug}.html"
-        ids = [p["id"] for p in publications if isinstance(p, dict) and p.get("id")
-               and isinstance(p.get("links"), list) and any(
-                   isinstance(link, dict) and link.get("type") == "project" and link.get("url") == url
-                   for link in p["links"])]
-        if len(ids) != 1:
-            errors.append(f"{slug}: expected one publication with project URL {url}")
-            continue
-        result = subprocess.run(
-            [sys.executable, str(ROOT / "skills/paper-page/scripts/page.py"), "check", ids[0], slug],
-            capture_output=True, text=True,
-        )
-        if result.returncode:
-            errors.append(f"{ids[0]} ({slug}): {result.stderr.strip()}")
+    result = subprocess.run(
+        [sys.executable, str(ROOT / "skills/paper-page/scripts/page.py"), "check-all"],
+        capture_output=True, text=True,
+    )
+    if result.returncode:
+        errors.append(result.stderr.strip() or result.stdout.strip() or "Paper page check failed.")
 
 
 def main() -> None:

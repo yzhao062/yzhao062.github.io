@@ -16,7 +16,8 @@ from xml.etree import ElementTree
 SKILL = Path(__file__).resolve().parents[1]
 ROOT = SKILL.parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from ci_check_site import SearchMetadataParser, _extract_bib_titles, _normalize_title
+from ci_check_site import SearchMetadataParser
+from citation_exports import citations, load_aliases
 from prerender_pages import SITE_BASE
 
 LABELS = {"github": "Code", "arxiv": "arXiv", "huggingface": "Hugging Face",
@@ -49,17 +50,12 @@ def resources(record):
     yield "#citation", "BibTeX"
 
 
-def citation(record):
+def bibliography(records):
     library = (ROOT / "files/yue-zhao.bib").read_text(encoding="utf-8")
-    entries = re.findall(r"^@\w+\{.*?^[ \t]*\}[ \t]*$", library, re.M | re.S)
-    matches = [entry for entry in entries
-               if _extract_bib_titles(entry) == [_normalize_title(record["title"])]]
-    if len(matches) != 1:
-        raise SystemExit("Expected one exact paper title in files/yue-zhao.bib")
-    entry = matches[0]
-    if not re.search(r"\byear\s*=\s*\{?" + str(record["year"]) + r"\b", entry, re.I):
-        raise SystemExit("BibTeX year differs from publications.json")
-    return entry
+    try:
+        return {record["id"]: entry for record, _, entry in citations(records, library)}
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from exc
 
 
 def metadata(record, canonical, page, bib):
@@ -80,7 +76,9 @@ def metadata(record, canonical, page, bib):
     if page.published:
         published = date.fromisoformat(page.published)
         if str(published.year) != str(record["year"]):
-            raise SystemExit("Publication date differs from the publication year")
+            raise SystemExit("Publication date differs from the publication year. Keep the preprint date in "
+                             "the visible version history. Update data-published for the cited version "
+                             "or omit it when the exact date is unknown.")
         article["datePublished"] = published.isoformat()
     if page.version:
         article["version"] = page.version
@@ -184,14 +182,30 @@ class PaperParser(SearchMetadataParser):
             self.capture = None
 
 
-def sync(path, record, canonical, *, write=False):
+def sync(path, record, canonical, bib, *, write=False):
+    if not bib:
+        raise SystemExit(f'Expected one exact title and year match for {record["id"]}')
     source = path.read_text(encoding="utf-8")
     page = PaperParser()
     page.feed(source)
     if write and (page.visible["h1"].split() != record["title"].split()
                   or record["paper_url"] not in page.links):
         raise SystemExit("Check the page title and primary link before syncing this publication")
-    bib = citation(record)
+    errors = []
+    if page.canonicals != [canonical] or page.meta.get("og:url") != canonical:
+        errors.append("Canonical and og:url must match " + canonical)
+    projects = [x["url"] for x in record["links"] if x["type"] == "project"]
+    if (projects or not write) and projects != [canonical]:
+        errors.append("Missing or incorrect project link in publications.json")
+    for mime, ext in (("application/x-bibtex", "bib"), ("application/json", "json")):
+        target = f"files/papers/{path.stem}.{ext}"
+        if page.exports.get(mime) != target or target not in page.links:
+            errors.append("Missing alternate or direct link to " + target)
+    for href, label in resources(record):
+        if href not in page.links:
+            errors.append(f"Missing {label} link: {href}")
+    if write and errors:
+        raise SystemExit("\n".join(errors))
     schema = metadata(record, canonical, page, bib)
     raw = json.dumps(schema, indent=2, ensure_ascii=False)
     folder = ROOT / "files/papers"
@@ -213,7 +227,6 @@ def sync(path, record, canonical, *, write=False):
             dest.write_text(text, encoding="utf-8")
         path.write_text(updated, encoding="utf-8")
         return
-    errors = []
     if page.title.strip() != page_title(record) or page.meta.get("og:title") != record["title"]:
         errors.append("Stale HTML title or og:title")
     if not page.meta.get("description") or page.meta.get("og:description") != page.meta["description"]:
@@ -221,30 +234,19 @@ def sync(path, record, canonical, *, write=False):
     if source != updated or any(not dest.is_file() or dest.read_text(encoding="utf-8") != text
                                 for dest, text in exports.items()):
         errors.append("Stale BibTeX or JSON-LD. Run page.py sync with this ID and slug.")
-    for mime, ext in (("application/x-bibtex", "bib"), ("application/json", "json")):
-        target = f"files/papers/{path.stem}.{ext}"
-        if page.exports.get(mime) != target or target not in page.links:
-            errors.append("Missing alternate or direct link to " + target)
     if not page.passages or any(not part["text"] for part in schema["hasPart"]):
         errors.append("Add nonempty, independently understandable data-passage paragraphs")
     byline = record["authors"].rstrip(".") + " · " + venue_text(record)
     for key, expected in (("h1", record["title"]), ("byline", byline)):
         if page.visible[key].split() != expected.split():
             errors.append(f"Visible {key} differs from publications.json. Expected {expected}")
-    if page.canonicals != [canonical] or page.meta.get("og:url") != canonical:
-        errors.append("Canonical and og:url must match " + canonical)
     urls = ElementTree.parse(ROOT / "sitemap.xml").findall(".//{*}loc")
     if sum(loc.text == canonical for loc in urls) != 1:
         errors.append("Expected one sitemap entry for " + canonical)
-    if [x["url"] for x in record["links"] if x["type"] == "project"] != [canonical]:
-        errors.append("Missing or incorrect project link in publications.json")
     if sum(tag == "h1" for tag, _ in page.headings) != 1 or not any(
         tag == "h2" and anchor for tag, anchor in page.headings
     ):
         errors.append("Expected one h1 and an anchored section")
-    for href, label in resources(record):
-        if href not in page.links:
-            errors.append(f"Missing {label} link: {href}")
     for href in page.links:
         if href.startswith("#") and href[1:] not in page.ids:
             errors.append("Broken anchor: " + href)
@@ -253,23 +255,62 @@ def sync(path, record, canonical, *, write=False):
     print("Paper checks passed:", path.name)
 
 
+def check_all(records, entries):
+    slugs = {p.stem for p in (ROOT / "files/papers").glob("*") if p.suffix in {".bib", ".json"}}
+    slugs.update(p.stem for p in ROOT.glob("*.html") if 'id="paper-metadata"' in p.read_text(encoding="utf-8"))
+    index = (ROOT / "llms.txt").read_text(encoding="utf-8")
+    slugs.update(re.findall(r"files/papers/([a-z0-9-]+)\.(?:bib|json)\)", index))
+    errors = []
+    for slug in sorted(slugs):
+        path = ROOT / (slug + ".html")
+        canonical = SITE_BASE + path.name
+        records_here = [p for p in records if any(
+            link["type"] == "project" and link["url"] == canonical for link in p.get("links", []))]
+        if len(records_here) != 1 or not records_here[0].get("paper_url") or not path.is_file():
+            errors.append(f"{slug}: expected a page and one publication with a paper URL and this project link")
+            continue
+        record = records_here[0]
+        for url in (canonical, SITE_BASE + f"files/papers/{slug}.bib", SITE_BASE + f"files/papers/{slug}.json"):
+            if f"]({url})" not in index:
+                errors.append("Missing llms.txt link to " + url)
+        try:
+            sync(path, record, canonical, entries.get(record["id"]))
+        except SystemExit as exc:
+            errors.append(f"{slug}: {exc}")
+    if errors:
+        raise SystemExit("\n".join(errors))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("create", "sync", "check"))
-    parser.add_argument("publication_id")
-    parser.add_argument("slug")
+    parser.add_argument("action", choices=("create", "sync", "check", "check-all"))
+    parser.add_argument("publication_id", nargs="?")
+    parser.add_argument("slug", nargs="?")
     parser.add_argument("--description")
     args = parser.parse_args()
-    if not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", args.slug):
-        parser.error("Use a flat lowercase slug without .html")
     records = json.loads((ROOT / "data/publications.json").read_text(encoding="utf-8"))
-    record = next((p for p in records if p["id"] == args.publication_id), None)
+    try:
+        aliases = load_aliases(ROOT, records)
+    except ValueError as exc:
+        parser.error(str(exc))
+    entries = bibliography(records)
+    if args.action == "check-all":
+        if args.publication_id or args.slug or args.description:
+            parser.error("check-all takes no publication arguments")
+        return check_all(records, entries)
+    if not args.publication_id or not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", args.slug or ""):
+        parser.error("Supply a publication ID and a flat lowercase slug without .html")
+    pid = aliases.get(args.publication_id, args.publication_id)
+    record = next((p for p in records if p["id"] == pid), None)
     if not record or not record.get("paper_url"):
         parser.error("Choose a publication ID with a public paper URL")
     path = ROOT / (args.slug + ".html")
     canonical = SITE_BASE + path.name
+    bib = entries.get(pid)
+    if not bib:
+        parser.error(f"Expected one exact title and year match for {pid}")
     if args.action != "create":
-        return sync(path, record, canonical, write=args.action == "sync")
+        return sync(path, record, canonical, bib, write=args.action == "sync")
     if not args.description or not args.description.strip():
         parser.error("Supply an original problem-focused --description")
     for item in records:
@@ -280,11 +321,10 @@ def main():
         parser.error(f"{path.name} already exists. Edit it in place.")
     if any((ROOT / "files/papers" / (args.slug + ext)).exists() for ext in (".bib", ".json")):
         parser.error("Existing citation exports use this slug")
-    citation(record)
     html = render(record, canonical, args.description, args.slug)
     with path.open("x", encoding="utf-8") as output:
         output.write(html)
-    sync(path, record, canonical, write=True)
+    sync(path, record, canonical, bib, write=True)
     print("Created", path.name, "Add the body, sync and register", canonical)
 
 

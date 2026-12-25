@@ -1,0 +1,32 @@
+{
+  "aliases": {
+    "conference-socialmaze-a-benchmark-for-evaluating-social-reasoning-in-large-language-models": "conference-reasoning-of-llms-in-complex-social-environments",
+    "preprint-auditable-agents": "conference-auditable-agents-knowfm",
+    "preprint-autonomy-tax": "conference-the-autonomy-tax-defense-training-breaks-llm-agents",
+    "preprint-benchmarking-knowledge-extraction-rag": "conference-benchmarking-rag-extraction",
+    "preprint-cat-dpo": "conference-cat-dpo",
+    "preprint-catchbench": "workshop-catchbench",
+    "preprint-chi-bench": "conference-chi-bench",
+    "preprint-climatellm": "workshop-saed-net-gsrvlm",
+    "preprint-cua-swe": "workshop-cua-swe-gsrvlm",
+    "preprint-defenses-prompt-attacks-surface-heuristics": "conference-defenses-against-prompt-attacks-learn-surface-heuristics",
+    "preprint-dog-dpo": "conference-dog-dpo-dynamic-optimization-in-geometry-for-safety-alignment",
+    "preprint-maskforge": "conference-maskforge",
+    "preprint-medexagent": "conference-medexagent",
+    "preprint-memory-changing-preferences": "conference-memory-changing-preferences",
+    "preprint-multimodal-geo": "conference-mgeo-knowfm",
+    "preprint-someone-hid-it": "conference-someone-hid-it-query-agnostic-black-box-attacks-on-llm-based-retrieval",
+    "preprint-specalign": "conference-specalign-specification-grounded-alignment-via-synthetic-data",
+    "preprint-stealthrank": "workshop-stealthrank",
+    "preprint-topology-matters": "conference-topology-matters-measuring-memory-leakage-in-multi-agent-llms",
+    "preprint-tracing-moral-foundations": "conference-tracing-moral-foundations",
+    "preprint-ufcod": "conference-ufcod",
+    "preprint-weclawarena": "conference-weclawarena-auditable-sandbox-for-cross-user-agent-security",
+    "preprint-what-llm-agents-see": "workshop-what-llm-agents-see",
+    "workshop-autobench-v": "conference-autodavis-kdd",
+    "workshop-grid-bench-gsrvlm": "preprint-grid-bench"
+  },
+  "urls": {
+    "https://arxiv.org/abs/2410.21259": "conference-autodavis-kdd"
+  }
+}

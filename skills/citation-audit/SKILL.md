@@ -38,6 +38,8 @@ The orchestrator defaults to `--source openalex`. Use `--source both` for the st
 
 ## Pipeline
 
+Resolve historical IDs and paper URLs with `data/publication-aliases.json` when joining previous audits. Verify version identity against the papers. Count a citing work once per cited work across versions, retaining the version-specific evidence. Flag ambiguous cases for review.
+
 1. **Load ALL papers** from `data/publications.json` (not a hand-picked subset). Only surveys are excluded via title keywords (`comprehensive survey`, `a survey on`, `a survey of`).
 2. **Locate each paper on every enabled source** by arXiv ID, then DOI, then a strict title match. Title matching uses a two-pass strategy: exact normalized-title match first, then prefix-anchor (pre-colon acronym like `PyOD:`, `TrustGen:`) plus high word overlap (50%+ with prefix, 70%+ without).
 3. **Query citing papers per work**. OpenAlex uses `filter=cites:{work_id}`; Dimensions uses `where reference_ids = "<pub_id>"`. Per-work queries preserve the mapping from each citing paper back to which of your works it cites; aggregate batch queries would lose that attribution.

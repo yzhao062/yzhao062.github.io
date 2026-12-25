@@ -1,11 +1,13 @@
 """Build citation fixtures only under temporary directories."""
 
+from contextlib import redirect_stdout
+import io
 import json
 from pathlib import Path
 import tempfile
 import unittest
 
-from citation_exports import ELECT, citations, sync_citations
+from citation_exports import ELECT, END, START, citations, sync_citations
 
 
 RECORD = {"id": "example", "title": "Example: {Study}", "year": 2026,
@@ -26,7 +28,65 @@ class CitationTests(unittest.TestCase):
         (self.root / "data").mkdir()
         (self.root / "files/yue-zhao.bib").write_text(ENTRY)
         (self.root / "data/publications.json").write_text(json.dumps([RECORD]))
+        self.registry = self.root / "data/publication-aliases.json"
+        self.registry.write_text('{"aliases": {}, "urls": {}}')
+        self.viewer = self.root / "bib-viewer.html"
+        self.viewer.write_text(START + "\n          var MOVED = {};\n" + END + "\n")
         self.directory = self.root / "files/citations"
+
+    def test_migration_keeps_published_files_and_reports_changes(self):
+        sync_citations(self.root)
+        legacy = {p: p.read_bytes() for p in self.directory.iterdir()}
+        for current, aliases in [("accepted", {"example": "accepted"}),
+                                 ("final", {"example": "final", "accepted": "final"})]:
+            record = dict(RECORD, id=current, venue=current)
+            (self.root / "data/publications.json").write_text(json.dumps([record]))
+            self.registry.write_text(json.dumps({"aliases": aliases, "urls": {"https://example.org/v1": current}}))
+            before = self.viewer.read_bytes()
+            with self.assertRaisesRegex(ValueError, "bib-viewer.html"):
+                sync_citations(self.root, check=True)
+            self.assertEqual(self.viewer.read_bytes(), before)
+            with redirect_stdout(io.StringIO()) as log:
+                sync_citations(self.root, report=True)
+            self.assertEqual(log.getvalue().splitlines(), ["Updated bib-viewer.html",
+                             f"Updated files/citations/{current}.bib", f"Updated files/citations/{current}.json"])
+            embedded = self.viewer.read_text().split("var MOVED = ")[1].split(";")[0]
+            self.assertEqual(json.loads(embedded), aliases)
+            self.assertEqual(sync_citations(self.root, check=True), {current})
+            for path, data in legacy.items():
+                self.assertEqual(path.read_bytes(), data)
+            legacy = {p: p.read_bytes() for p in self.directory.iterdir()}
+
+    def test_bad_registry(self):
+        for aliases in [{"old": "missing"}, {"example": "example"}, {"a": "b", "b": "a"},
+                        {"old": "new", "new": "example"}, {"</script>": "example"}]:
+            self.registry.write_text(json.dumps({"aliases": aliases, "urls": {}}))
+            with self.assertRaisesRegex(ValueError, "Invalid publication alias"):
+                sync_citations(self.root)
+        self.registry.write_text('{"aliases": {"a":"example","a":"example"}, "urls": {}}')
+        with self.assertRaisesRegex(ValueError, "Duplicate publication registry key"):
+            sync_citations(self.root)
+        for url in ["file:///tmp/old", "https://example.org/?token=x", "https://example.org/#paper",
+                    "https://name:pass@example.org/", "https://github.com/user/project", "https://www.github.com/"]:
+            self.registry.write_text(json.dumps({"aliases": {}, "urls": {url: "example"}}))
+            with self.assertRaisesRegex(ValueError, "Invalid historical publication URL"):
+                sync_citations(self.root)
+        self.assertFalse(self.directory.exists())
+
+    def test_alias_url_owned_by_another_publication(self):
+        other = dict(RECORD, id="other", paper_url="https://example.org/v1")
+        (self.root / "data/publications.json").write_text(json.dumps([RECORD, other]))
+        self.registry.write_text('{"aliases": {}, "urls": {"https://example.org/v1": "example"}}')
+        with self.assertRaisesRegex(ValueError, "Conflicting historical publication URL"):
+            sync_citations(self.root)
+
+    def test_current_export_losing_its_match(self):
+        sync_citations(self.root)
+        for replacement in (dict(RECORD, year=2027), dict(RECORD, title="New title")):
+            (self.root / "data/publications.json").write_text(json.dumps([replacement]))
+            for check in (False, True):
+                with self.assertRaisesRegex(ValueError, "Cannot refresh existing citation example"):
+                    sync_citations(self.root, check=check)
 
     def test_export_and_check(self):
         with self.assertRaisesRegex(ValueError, "Missing or stale"):
