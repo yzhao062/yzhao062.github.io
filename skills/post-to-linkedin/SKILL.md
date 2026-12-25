@@ -61,9 +61,9 @@ messages, connection requests, comments, or Company Page publishing.
    attachment, and the differences between the preview and the user's final edits.
    Leave `scripts/drafts/<slug>.md` unchanged so it still matches the dry-run. Preserve
    the public copy verbatim, including incidental errors, but do not turn those errors
-   into future style rules. When the sibling `../research-impact` repository is
-   available, add or update the post record under `social/YYYY-MM-DD-<slug>/` and link
-   it from `social/README.md`; commit that repository separately.
+   into future style rules. When the private `research-impact` repository is
+   available, follow its instructions to update the dated post record and social
+   index there. Keep its changes separate from the website commit.
 
 ## Browser composer rules
 
