@@ -57,7 +57,6 @@ def check_required_files(errors: list[str]) -> None:
         "bib-viewer.html",
         "assets/js/layout-shell.js",
         "assets/js/webstat-tracker.js",
-        "assets/js/ga4.js",
         "assets/vendor/bootstrap/bootstrap.min.css",
         "assets/vendor/bootstrap/bootstrap.bundle.min.js",
         "assets/vendor/fontawesome/css/all.min.css",
