@@ -55,6 +55,9 @@ jobs:
           PUBLIC_URLS_SOFT: "https://viterbi-web.usc.edu/~yzhao010/"
         run: python scripts/ci_check_site.py
 
+      - name: Test USC publishing and build the public file set
+        run: python -m unittest discover -s scripts
+
       - name: Install post_to_x dependencies
         run: pip install -r scripts/requirements-post.txt
 

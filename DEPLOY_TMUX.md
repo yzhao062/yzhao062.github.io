@@ -1,131 +1,60 @@
-# Server Deploy Runbook
+# USC Homepage Deployment
 
-Deploys go to USC `viterbi-scf01.vlab.usc.edu`, served from `~/public_html` via Apache.
-The mechanism is **cron + flock + Healthchecks.io ping**, not tmux. The filename is
-kept for backwards compatibility; see "Migration History" at the bottom.
+USC serves `~/public_html` on `viterbi-scf01.vlab.usc.edu`. Its cron job pulls public GitHub main. A laptop, VPN and GitHub Actions runner are unnecessary for routine publication. Campus access is needed for installation, recovery and changes to the publisher itself. GitHub Pages keeps its own deployment process.
 
-## Architecture
+## Migration From the Half-Hour Job
 
-```
-laptop (this repo)
-  │  scripts/server_ssh.py            (daily ops)
-  │  scripts/apply_robustness_layer12.py  (one-time / re-apply / new machine)
-  ▼
-viterbi-scf01.vlab.usc.edu (behind USC VPN)
-  │
-  ├── crond runs */30 minute → /usr/bin/flock -n ~/.deploy_site.lock ~/deploy_site.sh
-  │     └── git fetch + reset --hard origin/main on ~/site_repo
-  │     └── rsync --delete ~/site_repo → ~/public_html (excluding .git, .github)
-  │     └── /start ping at begin, success ping at clean exit, /fail ping on error
-  │
-  └── ~/.deploy.env (chmod 600) holds HEALTHCHECK_URL
-```
+The 15-minute job starts only after server installation. Until then the old publisher still copies almost the entire repository. Keep the old publisher running during preparation. The installer targets this existing account and schedule, not a fresh host. It keeps the existing private `~/.deploy.env` and Healthchecks check. Do not pass credentials on the command line.
 
-Local credentials live in `.env` (gitignored): `DEPLOY_HOST`, `DEPLOY_USER`, and
-optional `DEPLOY_PASS`. The Python helpers connect via `paramiko`; they use
-`DEPLOY_PASS` when set and otherwise fall back to SSH key auth after
-`scripts/setup_usc_deploy_key.sh` has installed your key.
-
-## Daily Check
-
-From the laptop, check both sides at once:
+After approval and publication, wait for the old job to deploy the reviewed commit. On the server, compare `git -C ~/site_repo rev-parse HEAD` with that full commit ID. Stop on a difference, an existing `~/.usc-site` or a failed command. Run this block once in Bash, entering the reviewed ID when asked.
 
 ```bash
-python scripts/server_ssh.py 'crontab -l; echo ---; tail -10 ~/deploy_logs/deploy_$(date +%F).log'
+(
+  set -euo pipefail
+  read -r -p 'Reviewed commit: ' revision
+  test "$(git -C "$HOME/site_repo" rev-parse HEAD)" = "$revision"
+  mkdir -m 700 "$HOME/.usc-site"
+  mkdir -m 700 "$HOME/.usc-site/bin"
+  git -C "$HOME/site_repo" archive "$revision" -- scripts/{apply_robustness_layer12,usc_deploy,usc_release,usc_verify}.py |
+    tar -x -C "$HOME/.usc-site/bin" --strip-components=1
+  python3 "$HOME/.usc-site/bin/apply_robustness_layer12.py" --check
+)
 ```
 
-Or visit <https://healthchecks.io>. The check **USC viterbi-scf01 site deploy** should
-be green; "Last Duration" tells you how long the most recent deploy took (typically a
-few seconds in steady state, larger when many files changed).
+The check builds a private edition and prints the retirement list. Confirm that no shared public documents or external links would break. It retains public HTML, verification files, typed assets, CV and papers, the flyer, public audit ledgers and the evidence they link to. Source scripts, build inputs, unlinked research notes and the old web-root Git metadata go to the private archive on activation. The new job will never run code from the incoming revision. New pages and files under the supported paths ship automatically. A new asset type needs a reviewed change to the pinned publication rules.
 
-## Alerts
-
-Healthchecks.io sends email to your registered address when:
-
-- No successful ping arrives within 40 minutes (Period 30m + Grace 10m), OR
-- The deploy script exits non-zero (the `trap finalize EXIT` sends `/fail` immediately,
-  so you do not wait the full 40 minutes for known failures).
-
-If alerts stop arriving, check that the bell icon on the Healthchecks.io row is not
-"Snoozed", and that Email is enabled both at the account level and on the specific
-check (per-check integration is independent of the global toggle).
-
-## Manual Operations
-
-Force a deploy now (does not affect cron schedule):
+After reviewing that list and obtaining approval to change production, activate the exact revision. The installer repeats the checks, verifies live core files, saves the old script and crontab outside the web root, and replaces the one managed entry under the existing lock. If the lock is busy, wait for the current job to finish.
 
 ```bash
-python scripts/server_ssh.py 'bash ~/deploy_site.sh && tail -5 ~/deploy_logs/deploy_$(date +%F).log'
+python3 ~/.usc-site/bin/apply_robustness_layer12.py --activate REVIEWED_FULL_SHA
+crontab -l | grep deploy_site.sh
+bash ~/deploy_site.sh
 ```
 
-Read the current crontab:
+Expect one `7,22,37,52` line. The wrapper takes the lock, so the new cron line must omit an outer flock. Check the public URLs and Healthchecks after two ticks. Find the previous script and schedule in `~/.usc-site/legacy/` along with the retired files. Keep this backup outside the old installer's five-backup rotation.
+
+## Routine Operation
+
+The schedule avoids the top of the hour. Each tick checks the remote main revision at reduced CPU priority with a three-minute timeout. A release can contain up to 128 MiB, with a 32 MiB limit per file. The publisher checks for 320 MiB of free space before fetching and building. Low space pauses the update until a later tick finds enough room. These are local budgets for a shared server. An unchanged tip skips fetch, file traversal and HTTP verification except for a daily integrity check. A changed tip triggers a fetch and a private build. If validation rejects it, the publisher holds that revision without rebuilding. The publisher checks dependencies and refuses collisions with unmanaged files. It prepares each changed file outside the web root on the same filesystem and replaces it by rename, assets first and homepage last. Individual files stay readable. Concurrent requests can see different editions during a multi-file update.
+
+The publisher checks HTTPS responses for the homepage, publications, sitemap, CV, both tracker scripts and changed HTML. Only after verification does it prune obsolete managed files and record the new revision. If the next tick confirms a mismatch, the publisher rolls back. An interruption during writes restores the prior release on the next tick. A timeout or 5xx leaves verification pending. Pending and blocked states cannot send healthy heartbeats. Healthy pings run about every 30 minutes against the existing 40-minute alert window. A failure triggers a failure ping, with repeat notifications throttled.
+
+Check [USC deployment status](https://viterbi-web.usc.edu/~yzhao010/site-deploy.json) against [GitHub main](https://github.com/yzhao062/yzhao062.github.io/commits/main/) without VPN. The marker reports the last verified revision, deployment time and verification time in UTC. Confirm incoming traffic separately in the analytics dashboard. Private event logs record changed deployments, daily checks and failures. A missing heartbeat can indicate a stopped job even if every public file still matches.
 
 ```bash
-python scripts/server_ssh.py 'crontab -l'
+tail -20 ~/.usc-site/events.log
+cat ~/.usc-site/state.json
+bash ~/deploy_site.sh failures
 ```
 
-Inspect today's log:
+The event log shrinks to its latest 2,048 lines after crossing 128 KiB. Count only logged failures in the preceding seven days. Skipped ticks do not count. Expect incomplete coverage during the first week. No credentials or raw HTTP responses belong in the log.
 
-```bash
-python scripts/server_ssh.py 'cat ~/deploy_logs/deploy_$(date +%F).log'
-```
+## Recovery
 
-## Recovery and Fresh-Machine Setup
+Use the following commands on the server only after deciding which action to take. A normal tick needs no manual trigger.
 
-If the deploy server changes, your account is reset, or any of the wiring is lost,
-re-apply Layer 1 + Layer 2 in one shot. The script is idempotent:
+- `bash ~/deploy_site.sh rollback` restores the last verified release for a pending update, or the previous edition for a completed update. It holds the rejected revision and returns a nonzero status to keep the alert active. Check the public marker and private state.
+- A different main revision releases the hold automatically. To retry the same revision after resolving the cause, run `bash ~/deploy_site.sh retry`.
+- For a scheduler migration failure, inspect `~/.usc-site/legacy/` and run `python3 ~/.usc-site/bin/apply_robustness_layer12.py --restore-cron` to restore the backed-up script and schedule. The installer stops if the schedule or wrapper has drifted. This restores the old broad publication policy, including its deletion behavior on its next tick. It does not put Git metadata back online. Keep the backup and reconcile the installation before another migration.
 
-```bash
-# 1. Make sure DEPLOY_HOST / DEPLOY_USER are set in .env; set DEPLOY_PASS only if not using key auth
-# 2. Re-apply (replace the URL with your healthchecks.io ping URL):
-python scripts/apply_robustness_layer12.py 'https://hc-ping.com/<your-uuid>'
-```
-
-Optional, eliminates the password from `.env` permanently:
-
-```bash
-bash scripts/setup_usc_deploy_key.sh
-```
-
-`setup_usc_deploy_key.sh` pushes `~/.ssh/id_ed25519.pub` to the server's
-`authorized_keys` and adds an `usc-deploy` entry to `~/.ssh/config`. The Python
-helpers (`server_ssh.py`, `apply_robustness_layer12.py`) connect with
-`look_for_keys=True` and treat an empty `DEPLOY_PASS` as "use the SSH key in
-`~/.ssh/`", so after the bootstrap you can clear `DEPLOY_PASS=` in `.env` and
-rely on the key.
-
-## Backup and Rollback
-
-`apply_robustness_layer12.py` backs up `~/deploy_site.sh` to
-`~/deploy_site.sh.bak.<unix-timestamp>` before each patch. To roll back:
-
-```bash
-# 1. Find the most recent backup
-python scripts/server_ssh.py 'ls -t ~/deploy_site.sh.bak.* | head -3'
-
-# 2. Restore (substitute the timestamp you want)
-python scripts/server_ssh.py 'cp -p ~/deploy_site.sh.bak.<TS> ~/deploy_site.sh'
-
-# 3. Remove the cron entry
-python scripts/server_ssh.py "crontab -l | grep -v deploy_site.sh | crontab -"
-```
-
-If healthchecks.io itself is the problem (false alerts, account issues), comment
-out the `[ -f "$HOME/.deploy.env" ]` source line in `~/deploy_site.sh` to disable
-pings without removing the wiring.
-
-## Migration History
-
-Earlier versions of this file described a tmux session running
-`while true; do ~/deploy_site.sh; sleep 30m; done` inside a session named
-`deploy_loop`. That model had four silent failure modes:
-
-1. logout killed the session
-2. server reboot did not restart it
-3. accidental `kill` left no trace
-4. `deploy_site.sh` exit codes were ignored, so a broken deploy looked identical
-   to a healthy one until the site went stale
-
-The cron + Healthchecks.io approach above addresses all four. The tmux flow is
-preserved in git history before the commit that introduced this rewrite; check
-`git log -- DEPLOY_TMUX.md` if you ever want it back for debugging.
+If storage is tight, check available space before activation. Keep room for the active, previous and incoming private editions and the retirement archive. Do not delete a release while it appears in `state.json`.

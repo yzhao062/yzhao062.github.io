@@ -4,10 +4,9 @@
 #
 # After this runs successfully you can use:
 #   ssh usc-deploy 'crontab -l'
-#   ssh usc-deploy 'tail -20 ~/deploy_logs/deploy_$(date +%F).log'
-# without ever entering the USC password again. The Python helpers
-# (scripts/server_ssh.py, scripts/apply_robustness_layer12.py) also pick up
-# the installed key when DEPLOY_PASS is empty in .env.
+#   ssh usc-deploy 'tail -20 ~/.usc-site/events.log'  # after migration
+# scripts/server_ssh.py also uses the installed key when DEPLOY_PASS is empty.
+# The installer and publisher run on the server.
 #
 # Usage:
 #   bash scripts/setup_usc_deploy_key.sh
