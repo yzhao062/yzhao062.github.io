@@ -1,0 +1,10 @@
+{
+  "id": "preprint-enterprise-agents",
+  "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2612.27320",
+  "authors_display": "Yuchen Ma, Yue Huang, Xiaoda Wang, Shuhang Lin, Taicheng Guo, Hai Wang, Hang Hua, Fangxu Yu, Jiefeng Chen, Yixin Liu, Kai Zhang, Haitian Zheng, Wei Xiong, Defu Cao, Yuli Lin, Yuetai Li, Paulo Salem, Romain Froger, Liangliang Cao, Swadheen Shukla, Prakhar Mehrotra, Daksh Vasistha, Carl Yang, Yue Zhao, Jie Chen, Enze Xie, Xin Chen, Chien-Sheng (Jason) Wu, Silvio Savarese, Shafiq Rayhan Joty, Dan Roth, Xiangliang Zhang, Philip S. Yu, Kush Varshney, Stefan Feuerriegel, Michel Galley, Jianfeng Gao.",
+  "bibtex_key": "ma2026coworkers",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-enterprise-agents.bib"
+}

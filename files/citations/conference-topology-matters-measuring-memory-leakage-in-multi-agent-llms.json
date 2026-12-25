@@ -1,0 +1,10 @@
+{
+  "id": "conference-topology-matters-measuring-memory-leakage-in-multi-agent-llms",
+  "title": "Topology Matters: Measuring Memory Leakage in Multi-Agent LLMs",
+  "year": 2026,
+  "venue": "ACL (Findings), 2026",
+  "paper_url": "https://arxiv.org/abs/2512.04668",
+  "authors_display": "Jinbo Liu, Defu Cao, Yifei Wei, Tianyao Su, Yuan Liang, Yushun Dong, Yan Liu, Yue Zhao, Xiyang Hu.",
+  "bibtex_key": "liu2026topology",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-topology-matters-measuring-memory-leakage-in-multi-agent-llms.bib"
+}

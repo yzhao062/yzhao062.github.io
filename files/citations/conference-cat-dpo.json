@@ -1,0 +1,10 @@
+{
+  "id": "conference-cat-dpo",
+  "title": "Cat-DPO: Category-Adaptive Safety Alignment",
+  "year": 2026,
+  "venue": "NeurIPS, 2026",
+  "paper_url": "https://arxiv.org/abs/2604.17299",
+  "authors_display": "Tiankai Yang, Yi Nian, Xinyuan Li, Ruiyao Xu, Henry Peng Zou, Kaize Ding, Xiyang Hu, Yan Liu, Yue Zhao",
+  "bibtex_key": "yang2026catdpo",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-cat-dpo.bib"
+}

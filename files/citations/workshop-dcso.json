@@ -1,0 +1,10 @@
+{
+  "id": "workshop-dcso",
+  "title": "DCSO: Dynamic Combination of Detector Scores for Outlier Ensembles",
+  "year": 2018,
+  "venue": "KDD Workshop, 2018",
+  "paper_url": "https://arxiv.org/abs/1911.10418",
+  "authors_display": "Yue Zhao, Maciej K. Hryniewicki",
+  "bibtex_key": "zhao2019dcso",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-dcso.bib"
+}

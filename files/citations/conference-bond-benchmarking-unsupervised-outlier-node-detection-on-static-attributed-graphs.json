@@ -1,0 +1,10 @@
+{
+  "id": "conference-bond-benchmarking-unsupervised-outlier-node-detection-on-static-attributed-graphs",
+  "title": "BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs",
+  "year": 2022,
+  "venue": "NeurIPS, 2022",
+  "paper_url": "https://arxiv.org/abs/2206.10071",
+  "authors_display": "Kay Liu†, Yingtong Dou†, Yue Zhao†, Xueying Ding, Xiyang Hu, Ruitong Zhang, Kaize Ding, Canyu Chen, Hao Peng, Kai Shu, Lichao Sun, Jundong Li, George H. Chen, Zhihao Jia, Philip S. Yu.",
+  "bibtex_key": "liu2022bond",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-bond-benchmarking-unsupervised-outlier-node-detection-on-static-attributed-graphs.bib"
+}

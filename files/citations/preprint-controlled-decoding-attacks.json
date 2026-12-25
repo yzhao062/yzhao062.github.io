@@ -1,0 +1,10 @@
+{
+  "id": "preprint-controlled-decoding-attacks",
+  "title": "Controlled Decoding Attacks on Black-Box LLMs",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2609.36956",
+  "authors_display": "Jesson Wang†, Shawn Li†, Wei Yang, Franck Dernoncourt, Ryan A. Rossi, Charith Peris, Yue Zhao.",
+  "bibtex_key": "wang2026controlleddecoding",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-controlled-decoding-attacks.bib"
+}

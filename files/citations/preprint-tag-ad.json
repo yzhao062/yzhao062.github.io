@@ -1,0 +1,10 @@
+{
+  "id": "preprint-tag-ad",
+  "title": "LLM-Powered Text-Attributed Graph Anomaly Detection via Retrieval-Augmented Reasoning",
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2511.17584",
+  "authors_display": "Haoyan Xu, Ruizhi Qian, Zhengtao Yao, Ziyi Liu, Li Li, Yuqi Li, Yanshu Li, Wenqing Zheng, Daniele Rosa, Daniel Barcklow, Senthil Kumar, Jieyu Zhao, Yue Zhao",
+  "bibtex_key": "xu2025textattributed",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-tag-ad.bib"
+}

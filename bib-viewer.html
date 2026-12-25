@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Browse and copy BibTeX entries for Yue Zhao’s publications on AI auditing, anomaly detection, and AI for science.">
   <meta name="keywords" content="Yue Zhao BibTeX, publications, Auditable AI Systems, Agent Auditability, Agent Systems, AI Agent Auditing, AI Behavior Verification, Agentic AI, AI Risk Audit and Control, AI Risk, AI Risk Audit, AI Risk Control, AI Risk Management, AI Auditing, AI Defense, Adversarial Robustness, Anomaly Detection, Out-of-Distribution Detection, Trustworthiness Benchmarks, Runtime Guardrails, Foundation Models, AI Safety, AI Security, AI for Science, Computational Social Science, Climate AI, Healthcare AI">
+  <script defer src="assets/js/plausible.js"></script>
   <title>BibTeX Viewer | Yue Zhao, USC</title>
   <link rel="canonical" href="https://viterbi-web.usc.edu/~yzhao010/bib-viewer.html">
   <link rel="icon" type="image/x-icon" href="images/logo2.ico">
@@ -262,11 +263,20 @@
 
           var matched = findBibEntryByTitle(entries, resolvedTitle);
           if (matched) {
+            function trackCitation(name) {
+              if (matchedPublication) {
+                document.dispatchEvent(new CustomEvent('citation-use', {
+                  detail: { name: name, id: matchedPublication.id }
+                }));
+              }
+            }
             bibContentEl.textContent = matched;
+            trackCitation('bibtex_view');
             copyBtn.disabled = false;
             copyBtn.addEventListener('click', function() {
               navigator.clipboard.writeText(matched).then(function() {
                 copyBtn.textContent = 'Copied';
+                trackCitation('bibtex_copy');
               });
             });
           } else {

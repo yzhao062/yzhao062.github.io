@@ -1,0 +1,10 @@
+{
+  "id": "preprint-grid-bench",
+  "title": "Grid-Bench: Can LLMs Predict How Discrete Worlds Change?",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2610.22312",
+  "authors_display": "Zixiang Xu, Zirui Song, Wanrong Zheng, Chiyu Zhang, Yue Huang, Yuyang Peng, Kexin Zhang, Jinkun Chen, Xiuying Chen, Xiangliang Zhang, Yan Liu, Laurent Itti, Frank Shyu, Xiaoqiang Luo, Sandeep Pandey, Xi Liu, Luke Simon, Xiyang Hu, Yue Zhao.",
+  "bibtex_key": "xu2026gridbench",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-grid-bench.bib"
+}

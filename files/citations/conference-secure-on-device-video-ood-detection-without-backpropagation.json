@@ -1,0 +1,10 @@
+{
+  "id": "conference-secure-on-device-video-ood-detection-without-backpropagation",
+  "title": "Secure On-Device Video OOD Detection Without Backpropagation",
+  "year": 2025,
+  "venue": "ICCV, 2025",
+  "paper_url": "https://arxiv.org/abs/2503.06166",
+  "authors_display": "Shawn Li, Peilin Cai, Yuxiao Zhou, Zhiyu Ni, Renjie Liang, You Qin, Yi Nian, Zhengzhong Tu, Xiyang Hu, Yue Zhao.",
+  "bibtex_key": "li2025secureood",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-secure-on-device-video-ood-detection-without-backpropagation.bib"
+}

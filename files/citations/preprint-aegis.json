@@ -1,0 +1,10 @@
+{
+  "id": "preprint-aegis",
+  "title": "AEGIS: No Tool Call Left Unchecked -- A Pre-Execution Firewall and Audit Layer for AI Agents",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2603.12621",
+  "authors_display": "Aojie Yuan, Zhiyuan Su, Yue Zhao",
+  "bibtex_key": "yuan2026aegis",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-aegis.bib"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "conference-automatic-unsupervised-outlier-model-selection",
+  "title": "Automatic Unsupervised Outlier Model Selection",
+  "year": 2021,
+  "venue": "NeurIPS, 2021",
+  "paper_url": "https://openreview.net/forum?id=KCd-3Pz8VjM",
+  "authors_display": "Yue Zhao, Ryan Rossi, Leman Akoglu.",
+  "bibtex_key": "zhao2021automatic",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-automatic-unsupervised-outlier-model-selection.bib"
+}

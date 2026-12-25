@@ -202,6 +202,12 @@ def render_material_links(item: Mapping[str, Any]) -> list[str]:
             f'<a class="pub-impact" href="{escaped(str(impact["url"]))}">'
             '<i class="fas fa-chart-line" style="font-size:11px; margin-right:2px;" aria-hidden="true"></i>Impact</a>'
         )
+    if item.get("_citation"):
+        base = "files/citations/" + escaped(item["id"])
+        anchors.append(
+            f'<span class="citation-files"><a href="{base}.bib" download>BibTeX</a> '
+            f'<a href="{base}.json">JSON</a></span>'
+        )
     return ["    " + anchor for anchor in anchors]
 
 
@@ -663,7 +669,12 @@ def _atomic_write(page: Path, rendered: str) -> None:
 
 
 def main() -> None:
+    from citation_exports import sync_citations
+
+    exported = sync_citations(ROOT)
     publications = load_json_list(PUBLICATIONS_PATH)
+    for item in publications:
+        item["_citation"] = item.get("id") in exported
     lab_members = load_json_list(LAB_MEMBERS_PATH)
     lab_current_phd = load_json_list(LAB_CURRENT_PHD_PATH)
     lab_phd_alumni = load_json_list(LAB_PHD_ALUMNI_PATH)

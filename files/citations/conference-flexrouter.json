@@ -1,0 +1,10 @@
+{
+  "id": "conference-flexrouter",
+  "title": "FlexRouter: Learning Complementary Model Sets for Flexible LLM Routing",
+  "year": 2026,
+  "venue": "COLM, 2026",
+  "paper_url": "https://research.adobe.com/publication/flexrouter-learning-complementary-model-sets-for-flexible-llm-routing/",
+  "authors_display": "Wang Wei, Hongzheng Yang, Tiankai Yang, Samyadeep Basu, Hongjie Chen, Yue Zhao, Franck Dernoncourt, Ryan A. Rossi, Hoda Eldardiry",
+  "bibtex_key": "wei2026flexrouter",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-flexrouter.bib"
+}

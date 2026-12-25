@@ -1,0 +1,10 @@
+{
+  "id": "workshop-synco-ttcl",
+  "title": "SynCo: Data Synthesis Co-Training for Self-Evolving LLMs via Multi-Agent Reinforcement Learning",
+  "year": 2026,
+  "venue": "NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL), Poster",
+  "paper_url": "https://arxiv.org/abs/2610.11345",
+  "authors_display": "Wei Yang, Shawn Li, Yuehan Qin, Yawei Wang, Mingxi Wang, Shixuan Li, Tiankai Yang, Jiate Li, Jesse Thomason, Xuezhe Ma, Yue Zhao.",
+  "bibtex_key": "yang2026synco",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-synco-ttcl.bib"
+}

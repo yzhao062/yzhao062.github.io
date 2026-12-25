@@ -1,0 +1,10 @@
+{
+  "id": "journal-the-need-for-unsupervised-outlier-model-selection-a-review-and-evaluation-of-internal-evaluation-strategies",
+  "title": "The Need for Unsupervised Outlier Model Selection: A Review and Evaluation of Internal Evaluation Strategies",
+  "year": 2023,
+  "venue": "ACM SIGKDD Explorations Newsletter, 2023",
+  "paper_url": "https://dl.acm.org/doi/abs/10.1145/3606274.3606277",
+  "authors_display": "Martin Q. Ma†, Yue Zhao†, Xiaorong Zhang, Leman Akoglu.",
+  "bibtex_key": "ma2023the",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/journal-the-need-for-unsupervised-outlier-model-selection-a-review-and-evaluation-of-internal-evaluation-strategies.bib"
+}

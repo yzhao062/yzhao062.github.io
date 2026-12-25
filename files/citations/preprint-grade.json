@@ -1,0 +1,10 @@
+{
+  "id": "preprint-grade",
+  "title": "GRADE: Graph Representation of LLM Agent Dependency and Execution",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2606.22741",
+  "authors_display": "Yue Zhao",
+  "bibtex_key": "zhao2026grade",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-grade.bib"
+}

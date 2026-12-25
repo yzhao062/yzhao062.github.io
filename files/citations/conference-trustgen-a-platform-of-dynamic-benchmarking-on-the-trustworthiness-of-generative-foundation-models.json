@@ -1,0 +1,10 @@
+{
+  "id": "conference-trustgen-a-platform-of-dynamic-benchmarking-on-the-trustworthiness-of-generative-foundation-models",
+  "title": "TrustGen: A Platform of Dynamic Benchmarking on the Trustworthiness of Generative Foundation Models",
+  "year": 2026,
+  "venue": "ICLR, 2026",
+  "paper_url": "https://arxiv.org/abs/2502.14296",
+  "authors_display": "Yue Huang, Chujie Gao, Siyuan Wu, Haoran Wang, Xiangqi Wang, Jiayi Ye, Yujun Zhou, Yanbo Wang, Jiawen Shi, Qihui Zhang, Han Bao, Zhaoyi Liu, Yuan Li, Tianrui Guan, Peiran Wang, Haomin Zhuang, Dongping Chen, many other authors, Yue Zhao, many other authors, Xiangliang Zhang.",
+  "bibtex_key": "huang2026trustgen",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-trustgen-a-platform-of-dynamic-benchmarking-on-the-trustworthiness-of-generative-foundation-models.bib"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "preprint-interpreting-deepstack",
+  "title": "Interpreting DeepStack-Style Vision-Language Models: Do Input or Deeper-Layer Visual Tokens Drive Answers?",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2611.25713",
+  "authors_display": "Yucheng Du†, Yi Nian†, Ruixue Lian†, Yue Zhao, Xiyang Hu.",
+  "bibtex_key": "du2026deepstack",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-interpreting-deepstack.bib"
+}

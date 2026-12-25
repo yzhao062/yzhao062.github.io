@@ -1,0 +1,10 @@
+{
+  "id": "workshop-sync-icdmw",
+  "title": "SynC: A Copula based Framework for Generating Synthetic Data from Aggregated Sources",
+  "year": 2020,
+  "venue": "IEEE ICDMW, 2020",
+  "paper_url": "https://ieeexplore.ieee.org/document/9346329/",
+  "authors_display": "Zheng Li, Yue Zhao, Jialin Fu",
+  "bibtex_key": "li2020sync_icdmw",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-sync-icdmw.bib"
+}

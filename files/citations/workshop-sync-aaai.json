@@ -1,0 +1,10 @@
+{
+  "id": "workshop-sync-aaai",
+  "title": "SynC: A Unified Framework for Generating Synthetic Population with Gaussian Copula",
+  "year": 2020,
+  "venue": "AAAI Workshop, 2020",
+  "paper_url": "https://arxiv.org/abs/1904.07998",
+  "authors_display": "Colin Wan, Zheng Li, Alicia Guo, Yue Zhao",
+  "bibtex_key": "wan2019sync",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-sync-aaai.bib"
+}

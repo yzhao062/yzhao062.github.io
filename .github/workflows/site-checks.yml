@@ -26,6 +26,12 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Check analytics without network access
+        run: node scripts/test_analytics.cjs
+
+      - name: Verify committed citation exports
+        run: python scripts/citation_exports.py --check
+
       - name: Regenerate prerendered pages
         run: python scripts/prerender_pages.py
 

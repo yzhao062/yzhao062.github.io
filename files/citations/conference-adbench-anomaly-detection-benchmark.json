@@ -1,0 +1,10 @@
+{
+  "id": "conference-adbench-anomaly-detection-benchmark",
+  "title": "ADBench: Anomaly Detection Benchmark",
+  "year": 2022,
+  "venue": "NeurIPS, 2022",
+  "paper_url": "https://arxiv.org/abs/2206.09426",
+  "authors_display": "Songqiao Han†, Xiyang Hu†, Hailiang Huang†, Minqi Jiang†, Yue Zhao†.",
+  "bibtex_key": "han2022adbench",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-adbench-anomaly-detection-benchmark.bib"
+}

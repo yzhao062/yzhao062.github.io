@@ -1,0 +1,10 @@
+{
+  "id": "preprint-personacuabench",
+  "title": "PersonaCUABench: Benchmarking Computer-Use Agents Serving Diverse Personas",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2610.22990",
+  "authors_display": "Haoming Li†, Defu Cao†, Xu Hu†, Yingtao Luo, Yiyang Wang, Xianghe Xu, Jiashu He, Wanting Jiang, Yifan Zhang, Yunhan Zhao, Siyang Wu, Chen Yang, Haixin Wang, Zheyuan Deng, Taoran Li, Jingwen Zhang, Zhejian Peng, Shushu Liang, Yue Zhao, Bingzhe Li, Feng Chen, Yifan Wang, Jintao Huang, Yijun Wang, Yuexing Hao, Xiaomin Li.",
+  "bibtex_key": "li2026personacuabench",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-personacuabench.bib"
+}

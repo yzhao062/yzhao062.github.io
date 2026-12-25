@@ -1,0 +1,10 @@
+{
+  "id": "preprint-agent-banana",
+  "title": "Agent Banana: High-Fidelity Image Editing with Agentic Thinking and Tooling",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2602.09084",
+  "authors_display": "Ruijie Ye†, Jiayi Zhang†, Zhuoxin Liu†, Zihao Zhu, Siyuan Yang, Li Li, Tianfu Fu, Franck Dernoncourt, Yue Zhao, Jiacheng Zhu, Ryan Rossi, Wenhao Chai, Zhengzhong Tu",
+  "bibtex_key": "ye2026agentbanana",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-agent-banana.bib"
+}

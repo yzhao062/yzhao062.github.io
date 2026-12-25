@@ -1,0 +1,10 @@
+{
+  "id": "workshop-suod-aaai2020",
+  "title": "SUOD: Toward Scalable Unsupervised Outlier Detection",
+  "year": 2020,
+  "venue": "AAAI Workshop, 2020",
+  "paper_url": "https://arxiv.org/abs/2002.03222",
+  "authors_display": "Yue Zhao, Xueying Ding, Jianing Yang, Haoping Bai",
+  "bibtex_key": "zhao2020suod_workshop",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-suod-aaai2020.bib"
+}

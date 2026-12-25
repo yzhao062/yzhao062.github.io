@@ -1,0 +1,10 @@
+{
+  "id": "preprint-jigshape",
+  "title": "JigShape: Evaluating Visual-Geometric Reasoning in VLMs through Jigsaw Puzzles",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2607.27670",
+  "authors_display": "Shawn Li, Wei Yang, Jike Zhong, Jiate Li, Jiawei Yang, You Qin, Ryan Rossi, Franck Dernoncourt, Roger Zimmermann, Yue Wang, Zhengzhong Tu, Vicente Ordonez, Mohit Bansal, and Yue Zhao",
+  "bibtex_key": "li2026jigshape",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-jigshape.bib"
+}

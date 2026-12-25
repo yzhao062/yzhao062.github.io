@@ -1,0 +1,10 @@
+{
+  "id": "conference-someone-hid-it-query-agnostic-black-box-attacks-on-llm-based-retrieval",
+  "title": "\"Someone Hid It!\": Query-Agnostic Black-Box Attacks on LLM-Based Retrieval",
+  "year": 2026,
+  "venue": "ICML, 2026",
+  "paper_url": "https://arxiv.org/abs/2602.00364",
+  "authors_display": "Jiate Li, Defu Cao, Li Li, Wei Yang, Yuehan Qin, Chenxiao Yu, Tiannuo Yang, Ryan A. Rossi, Yan Liu, Xiyang Hu, Yue Zhao",
+  "bibtex_key": "li2026someonehidit",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-someone-hid-it-query-agnostic-black-box-attacks-on-llm-based-retrieval.bib"
+}

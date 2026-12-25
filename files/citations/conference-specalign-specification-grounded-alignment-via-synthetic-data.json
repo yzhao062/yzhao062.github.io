@@ -1,0 +1,10 @@
+{
+  "id": "conference-specalign-specification-grounded-alignment-via-synthetic-data",
+  "title": "SpecAlign: Efficient Specification-Grounded Alignment of Large Language Models via Synthetic Data",
+  "year": 2026,
+  "venue": "EMNLP, 2026",
+  "paper_url": "https://arxiv.org/abs/2606.16276",
+  "authors_display": "Wenjie Wang, Yue Huang, Zhengqing Yuan, Han Bao, Shiyi Du, Yuchen Ma, Yue Zhao, Yanfang Ye, Xiangliang Zhang",
+  "bibtex_key": "wang2026specalign",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-specalign-specification-grounded-alignment-via-synthetic-data.bib"
+}

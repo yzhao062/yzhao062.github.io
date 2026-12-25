@@ -1,0 +1,10 @@
+{
+  "id": "conference-multiood-scaling-out-of-distribution-detection-for-multiple-modalities",
+  "title": "MultiOOD: Scaling Out-of-Distribution Detection for Multiple Modalities",
+  "year": 2024,
+  "venue": "NeurIPS, 2024",
+  "paper_url": "https://arxiv.org/abs/2405.17419",
+  "authors_display": "Hao Dong, Yue Zhao, Eleni Chatzi, Olga Fink.",
+  "bibtex_key": "dong2024multiood",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-multiood-scaling-out-of-distribution-detection-for-multiple-modalities.bib"
+}

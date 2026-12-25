@@ -1,0 +1,10 @@
+{
+  "id": "workshop-good-papers",
+  "title": "Good Papers: Telling Which Research Papers Are Worth Reading",
+  "year": 2027,
+  "venue": "WSDM (Demo Track), 2027",
+  "paper_url": "https://arxiv.org/abs/2612.04552",
+  "authors_display": "Zhenyu Lei, Shangbin Feng, Zhaoxuan Tan, Binchi Zhang, Zihan Chen, Ruocheng Guo, Heng Wang, Chenyang Qiu, Song Wang, Yushun Dong, Yue Zhao, Jundong Li.",
+  "bibtex_key": "lei2027goodpapers",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-good-papers.bib"
+}

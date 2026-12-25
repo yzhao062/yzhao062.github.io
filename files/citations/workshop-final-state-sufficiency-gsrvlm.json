@@ -1,0 +1,10 @@
+{
+  "id": "workshop-final-state-sufficiency-gsrvlm",
+  "title": "Testing Final-State Sufficiency in Multimodal Graph Reasoning",
+  "year": 2027,
+  "venue": "ICLR, 2027; AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+  "paper_url": "https://openreview.net/forum?id=Dz5eZ0Kjjg",
+  "authors_display": "Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao.",
+  "bibtex_key": "xu2027finalstate",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-final-state-sufficiency-gsrvlm.bib"
+}

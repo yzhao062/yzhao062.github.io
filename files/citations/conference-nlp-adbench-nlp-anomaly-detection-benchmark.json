@@ -1,0 +1,10 @@
+{
+  "id": "conference-nlp-adbench-nlp-anomaly-detection-benchmark",
+  "title": "NLP-ADBench: NLP Anomaly Detection Benchmark",
+  "year": 2025,
+  "venue": "EMNLP Findings, 2025",
+  "paper_url": "https://arxiv.org/abs/2412.04784",
+  "authors_display": "Yuangang Li, Jiaqi Li, Zhuo Xiao, Tiankai Yang, Yi Nian, Xiyang Hu, Yue Zhao.",
+  "bibtex_key": "li2025nlp",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-nlp-adbench-nlp-anomaly-detection-benchmark.bib"
+}

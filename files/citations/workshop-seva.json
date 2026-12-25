@@ -1,0 +1,10 @@
+{
+  "id": "workshop-seva",
+  "title": "SEVA: Self-Evolving Verification Agent with Process Reward for Fact Attribution",
+  "year": 2026,
+  "venue": "ICML 2026 Workshops (AI4GOOD and FAGEN)",
+  "paper_url": "https://arxiv.org/abs/2606.29713",
+  "authors_display": "Aojie Yuan, Yi Nian, Haiyue Zhang, Zijian Su, Yue Zhao.",
+  "bibtex_key": "yuan2026seva",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-seva.bib"
+}

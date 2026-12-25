@@ -1,0 +1,10 @@
+{
+  "id": "preprint-goe-llm",
+  "title": "Graph Synthetic Out-of-Distribution Exposure with Large Language Models",
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2504.21198",
+  "authors_display": "Haoyan Xu, Zhengtao Yao, Ziyi Wang, Zhan Cheng, Xiyang Hu, Mengyuan Li, Yue Zhao",
+  "bibtex_key": "xu2025synthetic",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-goe-llm.bib"
+}

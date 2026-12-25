@@ -19,6 +19,47 @@
     }
     window.__fortisWebStatInitialized = true;
 
+    var path = location.pathname.replace(/^\/%7[eE]/, "/~");
+    var usc = host === "viterbi-web.usc.edu" && path.startsWith("/~yzhao010/");
+    var production = usc || host === "yzhao062.github.io";
+    var page = path.slice(usc ? "/~yzhao010/".length : 1);
+    if (!page || page === "index.html") page = "home";
+    if (page === "lab") page = "lab.html";
+    if (production && /^[a-z0-9-]+(?:[.]html)?$/.test(page)) {
+        window.wts7 = window.wts7 || {};
+        window.wts7.page_name = (usc ? "USC/" : "Pages/") + page;
+    }
+
+    function category(anchor, url, row) {
+        if (url.protocol === "mailto:") return "contact_click";
+        if (!["http:", "https:"].includes(url.protocol)) return "";
+        if (url.pathname.endsWith("/files/ZHAO_YUE_CV.pdf")) return "cv_click";
+        if (/^(www[.])?github[.]com$/.test(url.hostname)) return "github_click";
+        if (/[.]pdf$/i.test(url.pathname) ||
+            (url.hostname === "arxiv.org" && url.pathname.startsWith("/pdf/"))) return "pdf_click";
+        if (anchor.closest(".citation-files")) return url.pathname.endsWith(".bib") ? "bibtex_download" : "citation_json";
+        if (anchor.getAttribute("aria-label") === "Project page" || anchor.dataset.material === "project") return "project_click";
+        if (anchor.dataset.material === "paper" || (row && (anchor.closest("strong") || anchor.getAttribute("aria-label") === "Paper")) ||
+            (url.hostname === "arxiv.org" && url.pathname.startsWith("/abs/"))) return "paper_click";
+        return "";
+    }
+
+    if (production) document.addEventListener("click", function (event) {
+        if (event.defaultPrevented || typeof window.wtslog7 !== "function") return;
+        var anchor = event.target.closest && event.target.closest("a[href]");
+        if (!anchor) return;
+        try {
+            var row = anchor.closest("[data-publication-id]");
+            var action = category(anchor, new URL(anchor.href, document.baseURI), row);
+            if (!action) return;
+            var id = row && row.dataset.publicationId;
+            var label = id && /^[a-z0-9_-]+$/.test(id) ? action + "/" + id : action;
+            window.wtslog7(String(accountId), String(styleId), anchor, label, "", event);
+        } catch {
+            // No retries or navigation changes if the analytics provider fails.
+        }
+    }, {passive: true});
+
     if (!document.getElementById(spanId)) {
         var span = document.createElement("span");
         span.id = spanId;

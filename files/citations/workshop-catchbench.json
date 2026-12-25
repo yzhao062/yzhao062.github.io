@@ -1,0 +1,10 @@
+{
+  "id": "workshop-catchbench",
+  "title": "CatchBench: When Can an Agent Failure Be Caught?",
+  "year": 2027,
+  "venue": "Trust4RSI-Agent Workshop at AAAI 2027",
+  "paper_url": "https://openreview.net/forum?id=pFMULegOTI",
+  "authors_display": "Yue Zhao, Mengyuan Li, Ruolin Li, Prince Zizhuang Wang, Shuli Jiang, Linsey Pang, Xiongye Xiao, Xiyang Hu",
+  "bibtex_key": "zhao2027catchbench",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-catchbench.bib"
+}

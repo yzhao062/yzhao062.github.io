@@ -1,0 +1,10 @@
+{
+  "id": "conference-from-selection-to-generation-a-survey-of-llm-based-active-learning",
+  "title": "From Selection to Generation: A Survey of LLM-based Active Learning",
+  "year": 2025,
+  "venue": "ACL, 2025",
+  "paper_url": "https://arxiv.org/abs/2502.11767",
+  "authors_display": "Yu Xia, Subhojyoti Mukherjee, Zhouhang Xie, Junda Wu, Xintong Li, Ryan Aponte, Hanjia Lyu, Joe Barrow, Hongjie Chen, Franck Dernoncourt, Branislav Kveton, Tong Yu, Ruiyi Zhang, Jiuxiang Gu, Nesreen K. Ahmed, Yu Wang, Xiang Chen, Hanieh Deilamsalehy, Sungchul Kim, Zhengmian Hu, Yue Zhao, Nedim Lipka, Seunghyun Yoon, Ting-Hao Kenneth Huang, Zichao Wang, Puneet Mathur, Soumyabrata Pal, Koyel Mukherjee, Zhehao Zhang, Namyong Park, Thien Huu Nguyen, Jiebo Luo, Ryan A. Rossi, Julian McAuley.",
+  "bibtex_key": "xia2025active",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-from-selection-to-generation-a-survey-of-llm-based-active-learning.bib"
+}

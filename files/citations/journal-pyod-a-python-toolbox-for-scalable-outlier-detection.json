@@ -1,0 +1,10 @@
+{
+  "id": "journal-pyod-a-python-toolbox-for-scalable-outlier-detection",
+  "title": "PyOD: A Python Toolbox for Scalable Outlier Detection",
+  "year": 2019,
+  "venue": "JMLR, 2019.",
+  "paper_url": "https://www.jmlr.org/papers/v20/19-011.html",
+  "authors_display": "Yue Zhao, Zain Nasrullah, Zheng Li.",
+  "bibtex_key": "zhao2019pyod",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/journal-pyod-a-python-toolbox-for-scalable-outlier-detection.bib"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "conference-drugagent-automating-ai-aided-drug-discovery-programming-through-llm-multi-agent-collaboration",
+  "title": "DrugAgent: Automating AI-aided Drug Discovery Programming through LLM Multi-Agent Collaboration",
+  "year": 2025,
+  "venue": "AAAI Workshop on Foundation Models for Biological Discoveries (FMs4Bio), 2025",
+  "paper_url": "https://llms4science-community.github.io/aaai2025/papers/FMs4Bio25_paper_4.pdf",
+  "authors_display": "Sizhe Liu, Yizhou Lu, Siyu Chen, Xiyang Hu, Jieyu Zhao, Tianfan Fu, Yue Zhao.",
+  "bibtex_key": "liu2025drugagent",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-drugagent-automating-ai-aided-drug-discovery-programming-through-llm-multi-agent-collaboration.bib"
+}

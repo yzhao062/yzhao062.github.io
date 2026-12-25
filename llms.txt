@@ -64,7 +64,8 @@ The lab applies these methods to specific application domains: retrieval-augment
 - [Homepage](https://viterbi-web.usc.edu/~yzhao010/): bio, research summary, news, and openings
 - [FORTIS Lab](https://viterbi-web.usc.edu/~yzhao010/lab.html): current PhD students, lab members, and alumni
 - [Ph.D. applications](https://viterbi-web.usc.edu/~yzhao010/lab.html#phd-applicants): Yue Zhao is recruiting two Ph.D. students for Fall 2028.
-- [Publications](https://viterbi-web.usc.edu/~yzhao010/publications.html): publication list with links to papers, projects and BibTeX
+- [Publications](https://viterbi-web.usc.edu/~yzhao010/publications.html): publication list with original links and direct BibTeX and JSON downloads for matched records. Use the links in each article rather than guessing a filename.
+- [Complete bibliography](https://viterbi-web.usc.edu/~yzhao010/files/yue-zhao.bib)
 - [Open Source](https://viterbi-web.usc.edu/~yzhao010/opensource.html): open-source projects with GitHub stars, docs, and paper links
 - [Auditable AI Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#ecosystem): the homepage overview of position papers, theory, benchmarks, methods, software, and media
 - [Anomaly Detection Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection): the homepage overview of methods, benchmarks, selection, systems, software, and agents

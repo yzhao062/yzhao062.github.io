@@ -1,0 +1,10 @@
+{
+  "id": "conference-mitigating-hallucinations-in-large-language-models-via-causal-reasoning",
+  "title": "Mitigating Hallucinations in Large Language Models via Causal Reasoning",
+  "year": 2026,
+  "venue": "AAAI, 2026",
+  "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40454",
+  "authors_display": "Yuangang Li, Yiqing Shen, Yi Nian, Jiechao Gao, Ziyi Wang, Chenxiao Yu, Li Li, Jie Wang, Xiyang Hu, Yue Zhao.",
+  "bibtex_key": "li2026mitigating",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-mitigating-hallucinations-in-large-language-models-via-causal-reasoning.bib"
+}

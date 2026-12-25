@@ -1,0 +1,10 @@
+{
+  "id": "conference-ad-llm-benchmarking-large-language-models-for-anomaly-detection",
+  "title": "AD-LLM: Benchmarking Large Language Models for Anomaly Detection",
+  "year": 2025,
+  "venue": "ACL (Findings), 2025",
+  "paper_url": "https://arxiv.org/abs/2412.11142",
+  "authors_display": "Tiankai Yang†, Yi Nian†, Shawn Li, Ruiyao Xu, Yuangang Li, Jiaqi Li, Zhuo Xiao, Xiyang Hu, Ryan Rossi, Kaize Ding, Xia Hu, Yue Zhao.",
+  "bibtex_key": "yang2025adllm",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-ad-llm-benchmarking-large-language-models-for-anomaly-detection.bib"
+}

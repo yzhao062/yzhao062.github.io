@@ -1,0 +1,10 @@
+{
+  "id": "conference-revisiting-time-series-outlier-detection-definitions-and-benchmarks",
+  "title": "Revisiting Time Series Outlier Detection: Definitions and Benchmarks",
+  "year": 2021,
+  "venue": "NeurIPS, 2021",
+  "paper_url": "https://openreview.net/forum?id=r8IvOsnHchr",
+  "authors_display": "Kwei-Herng Lai, Daochen Zha, Junjie Xu, Yue Zhao, Guanchu Wang, Xia Hu.",
+  "bibtex_key": "lai2021revisiting",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-revisiting-time-series-outlier-detection-definitions-and-benchmarks.bib"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "conference-decalign-hierarchical-cross-modal-alignment-for-decoupled-multimodal-representation-learning",
+  "title": "DecAlign: Hierarchical Cross-Modal Alignment for Decoupled Multimodal Representation Learning",
+  "year": 2026,
+  "venue": "ICLR, 2026",
+  "paper_url": "https://arxiv.org/abs/2503.11892",
+  "authors_display": "Chengxuan Qian, Shuo Xing, Shawn Li, Yue Zhao, Zhengzhong Tu.",
+  "bibtex_key": "qian2026decalign",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-decalign-hierarchical-cross-modal-alignment-for-decoupled-multimodal-representation-learning.bib"
+}

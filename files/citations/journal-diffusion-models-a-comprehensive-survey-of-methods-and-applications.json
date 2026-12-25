@@ -1,0 +1,10 @@
+{
+  "id": "journal-diffusion-models-a-comprehensive-survey-of-methods-and-applications",
+  "title": "Diffusion Models: A Comprehensive Survey of Methods and Applications",
+  "year": 2023,
+  "venue": "ACM Computing Surveys, 2023",
+  "paper_url": "https://arxiv.org/abs/2209.00796",
+  "authors_display": "Ling Yang†, Zhilong Zhang†, Yang Song, Shenda Hong, Runsheng Xu, Yue Zhao, Wentao Zhang, Bin Cui, Ming-Hsuan Yang.",
+  "bibtex_key": "yang2022diffusion",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/journal-diffusion-models-a-comprehensive-survey-of-methods-and-applications.bib"
+}

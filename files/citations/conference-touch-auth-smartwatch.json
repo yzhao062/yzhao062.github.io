@@ -1,0 +1,10 @@
+{
+  "id": "conference-touch-auth-smartwatch",
+  "title": "An Empirical Study of Touch-based Authentication Methods on Smartwatches",
+  "year": 2017,
+  "venue": "ISWC, 2017",
+  "paper_url": "https://arxiv.org/abs/1710.04608",
+  "authors_display": "Yue Zhao†, Zhongtian Qiu†, Yiqing Yang†, Weiwei Li†, Mingming Fan",
+  "bibtex_key": "zhao2017touch",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-touch-auth-smartwatch.bib"
+}

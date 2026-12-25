@@ -1,0 +1,10 @@
+{
+  "id": "conference-financellm-survey-of-llms-in-finance",
+  "title": "FinanceLLM: A Survey of Large Language Models in Finance",
+  "year": 2026,
+  "venue": "EMNLP Findings, 2026",
+  "paper_url": "https://aclanthology.org/2026.findings-emnlp.2265/",
+  "authors_display": "Ojas Nimase, Zhengao Li, Xinyu Wei, Jinglin Hu, Luojia Liu, Kangyi Zhao, Yue Zhao, Yushun Dong",
+  "bibtex_key": "nimase2026financellm",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-financellm-survey-of-llms-in-finance.bib"
+}

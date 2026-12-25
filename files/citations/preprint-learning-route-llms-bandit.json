@@ -1,0 +1,10 @@
+{
+  "id": "preprint-learning-route-llms-bandit",
+  "title": "Learning to Route LLMs from Bandit Feedback: One Policy, Many Trade-offs",
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2510.07429",
+  "authors_display": "Wang Wei, Tiankai Yang, Hongjie Chen, Yue Zhao, Franck Dernoncourt, Ryan A. Rossi, Hoda Eldardiry",
+  "bibtex_key": "wang2025route",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-learning-route-llms-bandit.bib"
+}

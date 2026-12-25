@@ -1,0 +1,10 @@
+{
+  "id": "journal-don-t-let-it-hallucinate-premise-verification-via-retrieval-augmented-logical-reasoning",
+  "title": "Don’t Let It Hallucinate: Premise Verification via Retrieval-Augmented Logical Reasoning",
+  "year": 2026,
+  "venue": "Transactions on Machine Learning Research (TMLR), 2026",
+  "paper_url": "https://arxiv.org/abs/2504.06438",
+  "authors_display": "Yuehan Qin, Shawn Li, Yi Nian, Xinyan Velocity Yu, Yue Zhao, Xuezhe Ma.",
+  "bibtex_key": "qin2026premise",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/journal-don-t-let-it-hallucinate-premise-verification-via-retrieval-augmented-logical-reasoning.bib"
+}

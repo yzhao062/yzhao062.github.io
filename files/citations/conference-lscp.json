@@ -1,0 +1,10 @@
+{
+  "id": "conference-lscp",
+  "title": "LSCP: Locally Selective Combination in Parallel Outlier Ensembles",
+  "year": 2019,
+  "venue": "SDM, 2019",
+  "paper_url": "https://epubs.siam.org/doi/10.1137/1.9781611975673.66",
+  "authors_display": "Yue Zhao, Zain Nasrullah, Maciej K. Hryniewicki, Zheng Li",
+  "bibtex_key": "zhao2019lscp",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-lscp.bib"
+}

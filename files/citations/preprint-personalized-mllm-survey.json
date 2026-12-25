@@ -1,0 +1,10 @@
+{
+  "id": "preprint-personalized-mllm-survey",
+  "title": "Personalized Multimodal Large Language Models: A Survey",
+  "year": 2024,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2412.02142",
+  "authors_display": "Junda Wu, Hanjia Lyu, Yu Xia, and many others, Yue Zhao, Jiebo Luo, Julian McAuley",
+  "bibtex_key": "wu2024personalized",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-personalized-mllm-survey.bib"
+}

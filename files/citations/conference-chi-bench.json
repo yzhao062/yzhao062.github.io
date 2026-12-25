@@ -1,0 +1,10 @@
+{
+  "id": "conference-chi-bench",
+  "title": "CHI-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?",
+  "year": 2026,
+  "venue": "NeurIPS Evaluations and Datasets Track, 2026",
+  "paper_url": "https://arxiv.org/abs/2605.16679",
+  "authors_display": "Haolin Chen, Deon Metelski, Leon Qi, Tao Xia, Joonyul Lee, Steve Brown, Kevin Riley, Frank Wang, T. Y. Alvin Liu, Hank Capps MD, Zeyu Tang, Xiangchen Song, Lingjing Kong, Fan Feng, Tianyi Zeng, Zhiwei Liu, Zixian Ma, Hang Jiang, Fangli Geng, Yuan Yuan, Chenyu You, Qingsong Wen, Hua Wei, Yanjie Fu, Yue Zhao, Carl Yang, Biwei Huang, Kun Zhang, Caiming Xiong, Sanmi Koyejo, Eric P. Xing, Philip S. Yu, Weiran Yao",
+  "bibtex_key": "chen2026chibench",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-chi-bench.bib"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "conference-trusteval-a-dynamic-evaluation-toolkit-on-trustworthiness-of-generative-foundation-models",
+  "title": "TRUSTEVAL: A Dynamic Evaluation Toolkit on Trustworthiness of Generative Foundation Models",
+  "year": 2025,
+  "venue": "NAACL (Demo Track), 2025",
+  "paper_url": "https://aclanthology.org/2025.naacl-demo.8/",
+  "authors_display": "Yanbo Wang, Jiayi Ye, Siyuan Wu, Chujie Gao, Yue Huang, Xiuying Chen, Yue Zhao, Xiangliang Zhang.",
+  "bibtex_key": "wang2025trusteval",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-trusteval-a-dynamic-evaluation-toolkit-on-trustworthiness-of-generative-foundation-models.bib"
+}

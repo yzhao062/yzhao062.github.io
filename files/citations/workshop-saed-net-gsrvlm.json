@@ -1,0 +1,10 @@
+{
+  "id": "workshop-saed-net-gsrvlm",
+  "title": "SAED-Net: Learning Spatial Dynamics through Amplitude–Phase Factorization for Weather Forecasting",
+  "year": 2027,
+  "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+  "paper_url": "https://openreview.net/forum?id=ixU7x2HI1q",
+  "authors_display": "Shixuan Li, Wei Yang, Yuehan Qin, Peiyu Zhang, Xiongye Xiao, Defu Cao, Xiaole Zhang, Yue Zhao, Paul Bogdan",
+  "bibtex_key": "li2025climatellm",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-saed-net-gsrvlm.bib"
+}

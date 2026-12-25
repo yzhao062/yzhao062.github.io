@@ -1,0 +1,10 @@
+{
+  "id": "preprint-cross-user-contamination",
+  "title": "No Attacker Needed: Unintentional Cross-User Contamination in Shared-State LLM Agents",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2604.01350",
+  "authors_display": "Tiankai Yang, Jiate Li, Yi Nian, Shen Dong, Ruiyao Xu, Ryan Rossi, Kaize Ding, Yue Zhao",
+  "bibtex_key": "yang2026crossuser",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-cross-user-contamination.bib"
+}

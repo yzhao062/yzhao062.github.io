@@ -1,0 +1,10 @@
+{
+  "id": "conference-music-artist-crnn",
+  "title": "Music Artist Classification with Convolutional Recurrent Neural Networks",
+  "year": 2019,
+  "venue": "IJCNN, 2019",
+  "paper_url": "https://ieeexplore.ieee.org/document/8851988/",
+  "authors_display": "Zain Nasrullah, Yue Zhao",
+  "bibtex_key": "nasrullah2019music",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-music-artist-crnn.bib"
+}

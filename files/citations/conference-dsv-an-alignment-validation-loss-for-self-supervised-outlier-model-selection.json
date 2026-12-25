@@ -1,0 +1,10 @@
+{
+  "id": "conference-dsv-an-alignment-validation-loss-for-self-supervised-outlier-model-selection",
+  "title": "DSV: An Alignment Validation Loss for Self-supervised Outlier Model Selection",
+  "year": 2023,
+  "venue": "ECML/PKDD, 2023",
+  "paper_url": "https://arxiv.org/abs/2307.06534",
+  "authors_display": "Jaemin Yoo, Yue Zhao, Lingxiao Zhao, Leman Akoglu.",
+  "bibtex_key": "yoo2023dsv",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-dsv-an-alignment-validation-loss-for-self-supervised-outlier-model-selection.bib"
+}

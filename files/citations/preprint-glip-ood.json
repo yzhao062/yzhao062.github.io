@@ -1,0 +1,10 @@
+{
+  "id": "preprint-glip-ood",
+  "title": "GLIP-OOD: Zero-Shot Graph OOD Detection with Graph Foundation Model",
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2504.21186",
+  "authors_display": "Haoyan Xu†, Zhengtao Yao†, Xuzhi Zhang, Ziyi Wang, Langzhou He, Yushun Dong, Philip S. Yu, Mengyuan Li, Yue Zhao",
+  "bibtex_key": "xu2025glipood",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-glip-ood.bib"
+}

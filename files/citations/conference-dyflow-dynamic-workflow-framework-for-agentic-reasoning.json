@@ -1,0 +1,10 @@
+{
+  "id": "conference-dyflow-dynamic-workflow-framework-for-agentic-reasoning",
+  "title": "DyFlow: Dynamic Workflow Framework for Agentic Reasoning",
+  "year": 2025,
+  "venue": "NeurIPS, 2025",
+  "paper_url": "https://arxiv.org/abs/2509.26062",
+  "authors_display": "Yanbo Wang, Zixiang Xu, Yue Huang, Xiangqi Wang, Zirui Song, Lang Gao, Chenxi Wang, Xiangru Tang, Yue Zhao, Arman Cohan, Xiangliang Zhang, Xiuying Chen.",
+  "bibtex_key": "wang2025dyflow",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-dyflow-dynamic-workflow-framework-for-agentic-reasoning.bib"
+}

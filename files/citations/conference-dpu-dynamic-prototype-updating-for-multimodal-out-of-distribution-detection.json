@@ -1,0 +1,10 @@
+{
+  "id": "conference-dpu-dynamic-prototype-updating-for-multimodal-out-of-distribution-detection",
+  "title": "DPU: Dynamic Prototype Updating for Multimodal Out-of-Distribution Detection",
+  "year": 2025,
+  "venue": "CVPR, 2025",
+  "paper_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Li_DPU_Dynamic_Prototype_Updating_for_Multimodal_Out-of-Distribution_Detection_CVPR_2025_paper.html",
+  "authors_display": "Shawn Li, Huixian Gong, Hao Dong, Tiankai Yang, Zhengzhong Tu, Yue Zhao.",
+  "bibtex_key": "li2025dpu",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-dpu-dynamic-prototype-updating-for-multimodal-out-of-distribution-detection.bib"
+}

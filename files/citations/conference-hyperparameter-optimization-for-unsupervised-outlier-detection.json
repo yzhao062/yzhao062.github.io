@@ -1,0 +1,10 @@
+{
+  "id": "conference-hyperparameter-optimization-for-unsupervised-outlier-detection",
+  "title": "HPOD: Hyperparameter Optimization for Unsupervised Outlier Detection",
+  "year": 2024,
+  "venue": "AutoML, 2024",
+  "paper_url": "https://arxiv.org/abs/2208.11727",
+  "authors_display": "Yue Zhao, Leman Akoglu.",
+  "bibtex_key": "zhao2024hpod",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-hyperparameter-optimization-for-unsupervised-outlier-detection.bib"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "conference-benchmarking-rag-extraction",
+  "title": "Benchmarking Knowledge-Extraction Attack and Defense on Retrieval-Augmented Generation",
+  "year": 2026,
+  "venue": "KDD D&B Track, 2026",
+  "paper_url": "https://arxiv.org/abs/2602.09319",
+  "authors_display": "Zhisheng Qi, Utkarsh Sahu, Li Ma, Haoyu Han, Ryan Rossi, Franck Dernoncourt, Mahantesh Halappanavar, Nesreen Ahmed, Yushun Dong, Yue Zhao, Yu Zhang, Yu Wang",
+  "bibtex_key": "qi2026benchmarking",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-benchmarking-rag-extraction.bib"
+}

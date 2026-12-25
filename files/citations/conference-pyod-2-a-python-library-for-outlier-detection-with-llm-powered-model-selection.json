@@ -1,0 +1,10 @@
+{
+  "id": "conference-pyod-2-a-python-library-for-outlier-detection-with-llm-powered-model-selection",
+  "title": "PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection",
+  "year": 2025,
+  "venue": "The Web Conference (Demo Track), 2025",
+  "paper_url": "https://arxiv.org/abs/2412.12154",
+  "authors_display": "Sihan Chen, Zhuangzhuang Qian, Wingchun Siu, Xingcan Hu, Jiaqi Li, Shawn Li, Yuehan Qin, Tiankai Yang, Zhuo Xiao, Wanghao Ye, Yichi Zhang, Yushun Dong, Yue Zhao.",
+  "bibtex_key": "chen2025pyod",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-pyod-2-a-python-library-for-outlier-detection-with-llm-powered-model-selection.bib"
+}

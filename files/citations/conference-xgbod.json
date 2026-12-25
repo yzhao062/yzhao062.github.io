@@ -1,0 +1,10 @@
+{
+  "id": "conference-xgbod",
+  "title": "XGBOD: Improving Supervised Outlier Detection with Unsupervised Representation Learning",
+  "year": 2018,
+  "venue": "IJCNN, 2018",
+  "paper_url": "https://ieeexplore.ieee.org/document/8489605/",
+  "authors_display": "Yue Zhao, Maciej K. Hryniewicki",
+  "bibtex_key": "zhao2018xgbod",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-xgbod.bib"
+}

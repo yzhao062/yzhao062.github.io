@@ -1,0 +1,10 @@
+{
+  "id": "preprint-fairness-or-fluency",
+  "title": "Fairness or Fluency? An Investigation into Language Bias of Pairwise LLM-as-a-Judge",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2601.13649",
+  "authors_display": "Xiaolin Zhou, Zheng Luo, Yicheng Gao, Qixuan Chen, Xiyang Hu, Yue Zhao, Ruishan Liu",
+  "bibtex_key": "zhou2026fairness",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-fairness-or-fluency.bib"
+}

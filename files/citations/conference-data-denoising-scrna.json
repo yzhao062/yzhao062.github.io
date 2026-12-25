@@ -1,0 +1,10 @@
+{
+  "id": "conference-data-denoising-scrna",
+  "title": "A Data Denoising Approach to Optimize Functional Clustering of Single Cell RNA-sequencing Data",
+  "year": 2020,
+  "venue": "IEEE BIBM, 2020",
+  "paper_url": "https://ieeexplore.ieee.org/document/9313483/",
+  "authors_display": "Changlin Wan, Dongya Jia, Yue Zhao, Wennan Chang, Sha Cao, Xiao Wang, Chi Zhang",
+  "bibtex_key": "wan2020denoising",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-data-denoising-scrna.bib"
+}

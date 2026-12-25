@@ -1,0 +1,10 @@
+{
+  "id": "conference-copod",
+  "title": "COPOD: Copula-Based Outlier Detection",
+  "year": 2020,
+  "venue": "IEEE ICDM, 2020",
+  "paper_url": "https://ieeexplore.ieee.org/document/9338429/",
+  "authors_display": "Zheng Li, Yue Zhao, Nicola Botta, Cezar Ionescu, Xiyang Hu",
+  "bibtex_key": "li2020copod",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-copod.bib"
+}

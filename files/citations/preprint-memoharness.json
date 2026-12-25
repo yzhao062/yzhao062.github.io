@@ -1,0 +1,10 @@
+{
+  "id": "preprint-memoharness",
+  "title": "MemoHarness: Agent Harnesses That Learn from Experience",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2607.14159",
+  "authors_display": "Yue Huang, Wenjie Wang, Han Bao, Yuchen Ma, Xiaonan Luo, Yi Nian, Haomin Zhuang, Zheyuan Liu, Yue Zhao, Xiangliang Zhang",
+  "bibtex_key": "huang2026memoharness",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-memoharness.bib"
+}

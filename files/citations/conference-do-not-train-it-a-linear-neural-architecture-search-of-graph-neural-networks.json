@@ -1,0 +1,10 @@
+{
+  "id": "conference-do-not-train-it-a-linear-neural-architecture-search-of-graph-neural-networks",
+  "title": "Do Not Train It: A Linear Neural Architecture Search of Graph Neural Networks",
+  "year": 2023,
+  "venue": "ICML, 2023",
+  "paper_url": "https://proceedings.mlr.press/v202/xu23w",
+  "authors_display": "Peng Xu†, Lin Zhang†, Xuanzhou Liu, Jiaqi Sun, Yue Zhao, Haiqin Yang, Bei Yu.",
+  "bibtex_key": "xu2023not",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-do-not-train-it-a-linear-neural-architecture-search-of-graph-neural-networks.bib"
+}

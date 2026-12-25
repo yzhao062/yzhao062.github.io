@@ -1,0 +1,10 @@
+{
+  "id": "conference-reasoning-of-llms-in-complex-social-environments",
+  "title": "SocialMaze: A Benchmark for Evaluating and Enhancing Social Reasoning in Large Language Models in Complex Social Environments",
+  "year": 2026,
+  "venue": "EMNLP Findings, 2026; earlier versions at SocialSim @ COLM 2025 (Spotlight) and ResponsibleFM @ NeurIPS 2025",
+  "paper_url": "https://arxiv.org/abs/2505.23713",
+  "authors_display": "Zixiang Xu, Yanbo Wang, Yue Huang, Haomin Zhuang, Yujun Zhou, Jiayi Ye, Sixian Li, Zirui Song, Lang Gao, Chenxi Wang, Zhaorun Chen, Wang Pan, Yue Zhao, Jieyu Zhao, Xiangliang Zhang, Xiuying Chen",
+  "bibtex_key": "xu2026socialreasoning",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-reasoning-of-llms-in-complex-social-environments.bib"
+}

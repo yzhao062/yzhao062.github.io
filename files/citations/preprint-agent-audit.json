@@ -1,0 +1,10 @@
+{
+  "id": "preprint-agent-audit",
+  "title": "Agent Audit: A Security Analysis System for LLM Agent Applications",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2603.22853",
+  "authors_display": "Haiyue Zhang, Yi Nian, Yue Zhao",
+  "bibtex_key": "zhang2026agentaudit",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-agent-audit.bib"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "preprint-implicit-execution-tracing",
+  "title": "When Only the Final Text Survives: Implicit Execution Tracing for Multi-Agent Auditing",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2603.17445",
+  "authors_display": "Yi Nian, Haosen Cao, Shenzhe Zhu, Henry Peng Zou, Qingqing Luan, Yudi Zhang, Yue Zhao",
+  "bibtex_key": "nian2026implicit",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-implicit-execution-tracing.bib"
+}

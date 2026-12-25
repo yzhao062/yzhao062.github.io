@@ -1,0 +1,10 @@
+{
+  "id": "conference-ad-agent-a-multi-agent-framework-for-end-to-end-anomaly-detection",
+  "title": "AD-AGENT: A Multi-agent Framework for End-to-end Anomaly Detection",
+  "year": 2025,
+  "venue": "Findings of IJCNLP-AACL, 2025",
+  "paper_url": "https://arxiv.org/abs/2505.12594",
+  "authors_display": "Tiankai Yang, Junjun Liu, Wingchun Siu, Jiahang Wang, Zhuangzhuang Qian, Chanjuan Song, Cheng Cheng, Xiyang Hu, Yue Zhao.",
+  "bibtex_key": "yang2025ad",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-ad-agent-a-multi-agent-framework-for-end-to-end-anomaly-detection.bib"
+}

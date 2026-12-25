@@ -1,0 +1,10 @@
+{
+  "id": "workshop-combo",
+  "title": "Combining Machine Learning Models using combo Library",
+  "year": 2020,
+  "venue": "AAAI (Demo), 2020",
+  "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/7111",
+  "authors_display": "Yue Zhao, Xuejian Wang, Cheng Cheng, Xueying Ding",
+  "bibtex_key": "zhao2020combo",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-combo.bib"
+}

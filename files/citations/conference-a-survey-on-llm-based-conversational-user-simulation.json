@@ -1,0 +1,10 @@
+{
+  "id": "conference-a-survey-on-llm-based-conversational-user-simulation",
+  "title": "A Survey on LLM-based Conversational User Simulation",
+  "year": 2026,
+  "venue": "EACL, 2026",
+  "paper_url": "https://aclanthology.org/2026.eacl-long.200/",
+  "authors_display": "Bo Ni, Leyao Wang, Yu Wang, Branislav Kveton, Franck Dernoncourt, Yu Xia, Hongjie Chen, Reuben Leura, Samyadeep Basu, Subhojyoti Mukherjee, Puneet Mathur, Nesreen Ahmed, Junda Wu, Li Li, Huixin Zhang, Ruiyi Zhang, Tong Yu, Sungchul Kim, Jiuxiang Gu, Zhengzhong Tu, Alexa Siu, Zichao Wang, David Seunghyun Yoon, Nedim Lipka, Namyong Park, Zihao Lin, Trung Bui, Yue Zhao, Tyler Derr, Ryan A. Rossi.",
+  "bibtex_key": "ni2026survey",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-a-survey-on-llm-based-conversational-user-simulation.bib"
+}

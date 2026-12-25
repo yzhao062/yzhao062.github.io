@@ -1,0 +1,10 @@
+{
+  "id": "preprint-qemem",
+  "title": "From Relevant Memories to Sufficient Evidence: Rethinking Memory Utilization in LLM Agents",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2610.22668",
+  "authors_display": "Shixuan Li†, Wei Yang†, Peiyu Zhang, Anzhe Cheng, Heng Ping, Xiaole Zhang, Jesse Thomason, Xuezhe Ma, Yue Zhao, Paul Bogdan.",
+  "bibtex_key": "li2026qemem",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-qemem.bib"
+}

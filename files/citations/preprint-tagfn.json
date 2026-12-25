@@ -1,0 +1,10 @@
+{
+  "id": "preprint-tagfn",
+  "title": "TAGFN: A Text-Attributed Graph Dataset for Fake News Detection in the Age of LLMs",
+  "year": 2025,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2511.21624",
+  "authors_display": "Kay Liu, Yuwei Han, Haoyan Xu, Henry Peng Zou, Yue Zhao, Philip S. Yu",
+  "bibtex_key": "liu2025tagfn",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-tagfn.bib"
+}

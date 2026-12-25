@@ -1,0 +1,10 @@
+{
+  "id": "conference-treble-counterfactual-vlms-a-causal-approach-to-hallucination",
+  "title": "Treble Counterfactual VLMs: A Causal Approach to Hallucination",
+  "year": 2025,
+  "venue": "EMNLP Findings, 2025",
+  "paper_url": "https://aclanthology.org/2025.findings-emnlp.1000/",
+  "authors_display": "Shawn Li, Jiashu Qu, Linxin Song, Yuxiao Zhou, Yuehan Qin, Tiankai Yang, Yue Zhao.",
+  "bibtex_key": "li2025treble",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-treble-counterfactual-vlms-a-causal-approach-to-hallucination.bib"
+}

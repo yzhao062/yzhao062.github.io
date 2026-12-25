@@ -1,0 +1,10 @@
+{
+  "id": "preprint-probeagent",
+  "title": "ProbeAgent: Principled Diagnosis of Agent Failures in Verifiable Environments",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2611.26897",
+  "authors_display": "Yue Huang, Yuchen Ma, Shuhang Lin, Yuyang Wu, Zixuan Weng, Zixiang Xu, Xiangqi Wang, Yuexing Hao, Yujun Zhou, Yue Zhao, Olexandr Isayev, Stefan Feuerriegel, Xiangliang Zhang.",
+  "bibtex_key": "huang2026probeagent",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-probeagent.bib"
+}

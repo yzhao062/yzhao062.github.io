@@ -1,0 +1,10 @@
+{
+  "id": "journal-nng-mix-improving-semi-supervised-anomaly-detection-with-pseudo-anomaly-generation",
+  "title": "NNG-Mix: Improving Semi-supervised Anomaly Detection with Pseudo-anomaly Generation",
+  "year": 2024,
+  "venue": "IEEE Transactions on Neural Networks and Learning Systems, 2024",
+  "paper_url": "https://arxiv.org/abs/2311.11961",
+  "authors_display": "Hao Dong, Gaëtan Frusque, Yue Zhao, Eleni Chatzi, Olga Fink",
+  "bibtex_key": "dong2024nng",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/journal-nng-mix-improving-semi-supervised-anomaly-detection-with-pseudo-anomaly-generation.bib"
+}

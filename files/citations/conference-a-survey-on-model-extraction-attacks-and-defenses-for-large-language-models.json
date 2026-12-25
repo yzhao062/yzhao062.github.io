@@ -1,0 +1,10 @@
+{
+  "id": "conference-a-survey-on-model-extraction-attacks-and-defenses-for-large-language-models",
+  "title": "A Survey on Model Extraction Attacks and Defenses for Large Language Models",
+  "year": 2025,
+  "venue": "KDD (Lecture-Style Tutorial Track), 2025",
+  "paper_url": "https://arxiv.org/abs/2506.22521",
+  "authors_display": "Kaixiang Zhao, Lincan Li, Kaize Ding, Neil Zhenqiang Gong, Yue Zhao, Yushun Dong.",
+  "bibtex_key": "zhao2025extraction",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-a-survey-on-model-extraction-attacks-and-defenses-for-large-language-models.bib"
+}

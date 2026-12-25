@@ -1,0 +1,10 @@
+{
+  "id": "conference-metaood-automatic-selection-of-ood-detection-models",
+  "title": "MetaOOD: Automatic Selection of OOD Detection Models",
+  "year": 2025,
+  "venue": "ICLR, 2025",
+  "paper_url": "https://arxiv.org/abs/2410.03074",
+  "authors_display": "Yuehan Qin†, Yichi Zhang†, Yi Nian†, Xueying Ding, Yue Zhao.",
+  "bibtex_key": "qin2025metaood",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-metaood-automatic-selection-of-ood-detection-models.bib"
+}

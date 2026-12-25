@@ -1,0 +1,10 @@
+{
+  "id": "conference-few-shot-graph-out-of-distribution-detection-with-llms",
+  "title": "Few-Shot Graph Out-of-Distribution Detection with LLMs",
+  "year": 2025,
+  "venue": "ECML PKDD, 2025",
+  "paper_url": "https://arxiv.org/abs/2503.22097",
+  "authors_display": "Haoyan Xu†, Zhengtao Yao†, Yushun Dong, Ziyi Wang, Ryan A. Rossi, Mengyuan Li, Yue Zhao.",
+  "bibtex_key": "xu2025fewshot",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-few-shot-graph-out-of-distribution-detection-with-llms.bib"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "conference-autodavis-kdd",
+  "title": "AutoDavis: Automatic and Dynamic Evaluation Protocol of Large Vision-Language Models on Visual Question-Answering",
+  "year": 2026,
+  "venue": "KDD D&B Track, 2026",
+  "paper_url": "https://openreview.net/forum?id=efJnaeB3vo",
+  "authors_display": "Han Bao, Yue Huang, Yanbo Wang, Jiayi Ye, Xiangqi Wang, Xiuying Chen, Yue Zhao, Tianyi Zhou, Mohamed Elhoseiny, Xiangliang Zhang",
+  "bibtex_key": "bao2026autodavis",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-autodavis-kdd.bib"
+}

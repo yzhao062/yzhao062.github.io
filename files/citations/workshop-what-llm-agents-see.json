@@ -1,0 +1,10 @@
+{
+  "id": "workshop-what-llm-agents-see",
+  "title": "What LLM Agents See and What Users Say",
+  "year": 2027,
+  "venue": "LoyalAgents Workshop at AAAI 2027",
+  "paper_url": "https://arxiv.org/abs/2611.17639",
+  "authors_display": "Yue Zhao, Angela Huyue Zhang, S. Alex Yang, Hua Wei, Xiyang Hu",
+  "bibtex_key": "zhao2027agentssee",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-what-llm-agents-see.bib"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "workshop-stealthrank",
+  "title": "StealthRank: LLM Ranking Manipulation via Stealthy Prompt Optimization",
+  "year": 2026,
+  "venue": "ICML Workshop on Trustworthy AI for Good (AI4GOOD), 2026",
+  "paper_url": "https://arxiv.org/abs/2504.05804",
+  "authors_display": "Yiming Tang, Yi Fan, Chenxiao Yu, Tiankai Yang, Yue Zhao, Xiyang Hu",
+  "bibtex_key": "tang2026stealthrank",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-stealthrank.bib"
+}

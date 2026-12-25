@@ -1,0 +1,10 @@
+{
+  "id": "workshop-tods",
+  "title": "TODS: An Automated Time Series Outlier Detection System",
+  "year": 2021,
+  "venue": "AAAI (Demo), 2021",
+  "paper_url": "https://arxiv.org/abs/2009.09822",
+  "authors_display": "Kwei-Herng Lai†, Daochen Zha†, Guanchu Wang, Junjie Xu, Yue Zhao, Devesh Kumar, Yile Chen, Purav Zumkhawaka, Minyang Wan, Diego Martinez, Xia Hu",
+  "bibtex_key": "lai2021tods",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-tods.bib"
+}

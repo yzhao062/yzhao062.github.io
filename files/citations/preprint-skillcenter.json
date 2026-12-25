@@ -1,0 +1,10 @@
+{
+  "id": "preprint-skillcenter",
+  "title": "SkillCenter: A Large-Scale Source-Grounded Skill Library for Autonomous AI Agents",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2607.07676",
+  "authors_display": "Tianming Sha, Yue Zhao, Lichao Sun, Yushun Dong",
+  "bibtex_key": "sha2026skillcenter",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-skillcenter.bib"
+}

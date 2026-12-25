@@ -1,0 +1,10 @@
+{
+  "id": "conference-autoaudit",
+  "title": "AutoAudit: Mining Accounting and Time-Evolving Graphs",
+  "year": 2020,
+  "venue": "IEEE BigData, 2020",
+  "paper_url": "https://ieeexplore.ieee.org/document/9378346/",
+  "authors_display": "Meng-Chieh Lee, Yue Zhao, Aluna Wang, Pierre Jinghong Liang, Leman Akoglu, Vincent S. Tseng, Christos Faloutsos",
+  "bibtex_key": "lee2020autoaudit",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-autoaudit.bib"
+}

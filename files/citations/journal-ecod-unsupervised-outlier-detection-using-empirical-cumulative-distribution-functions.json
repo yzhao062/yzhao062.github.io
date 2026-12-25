@@ -1,0 +1,10 @@
+{
+  "id": "journal-ecod-unsupervised-outlier-detection-using-empirical-cumulative-distribution-functions",
+  "title": "ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions",
+  "year": 2022,
+  "venue": "TKDE, 2022",
+  "paper_url": "https://arxiv.org/abs/2201.00382",
+  "authors_display": "Zheng Li†, Yue Zhao†, Xiyang Hu, Nicola Botta, Cezar Ionescu, George H. Chen.",
+  "bibtex_key": "li2022ecod",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/journal-ecod-unsupervised-outlier-detection-using-empirical-cumulative-distribution-functions.bib"
+}

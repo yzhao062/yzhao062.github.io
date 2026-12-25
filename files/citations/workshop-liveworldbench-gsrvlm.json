@@ -1,0 +1,10 @@
+{
+  "id": "workshop-liveworldbench-gsrvlm",
+  "title": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?",
+  "year": 2027,
+  "venue": "AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)",
+  "paper_url": "https://arxiv.org/abs/2612.08593",
+  "authors_display": "Prince Zizhuang Wang, Yuding Wang, Yingtao Luo, Zelong Xu, Aojie Yuan, Xiaolin Zhou, Xueying Ding, Chenhao Liang, Haiyue Zhang, Chaorui Yao, Defu Cao, Yifu Lu, Yuhang Yao, Yiyue Qian, Yue Zhao, Xiyang Hu, Shuli Jiang.",
+  "bibtex_key": "wang2027liveworldbench",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/workshop-liveworldbench-gsrvlm.bib"
+}

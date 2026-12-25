@@ -1,0 +1,10 @@
+{
+  "id": "conference-ufcod",
+  "title": "Geometry over Density: Few-Shot Cross-Domain OOD Detection",
+  "year": 2026,
+  "venue": "NeurIPS, 2026",
+  "paper_url": "https://arxiv.org/abs/2605.03410",
+  "authors_display": "Shawn Li, You Qin, Jiate Li, Charith Peris, Lisa Bauer, Roger Zimmermann, Yue Zhao",
+  "bibtex_key": "li2026ufcod",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-ufcod.bib"
+}

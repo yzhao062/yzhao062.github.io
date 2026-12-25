@@ -1,0 +1,10 @@
+{
+  "id": "preprint-puzzling-bench",
+  "title": "Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2611.34331",
+  "authors_display": "Abhinav Sharma, Li Li, Chien Van Nguyen, Sai Karthik Navuluru, Bo Ni, Xiangbo Gao, Xiaolei Huang, Yue Zhao, Nesreen K. Ahmed, Tyler Derr, Yu Wang, Hongjie Chen, Zhengzhong Tu, Thien Huu Nguyen, Ryan A. Rossi, Franck Dernoncourt.",
+  "bibtex_key": "sharma2026puzzlingbench",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-puzzling-bench.bib"
+}

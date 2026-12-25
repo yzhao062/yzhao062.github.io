@@ -1,0 +1,10 @@
+{
+  "id": "conference-contrastive-attributed-network-ad",
+  "title": "Contrastive Attributed Network Anomaly Detection with Data Augmentation",
+  "year": 2022,
+  "venue": "PAKDD, 2022",
+  "paper_url": "https://link.springer.com/chapter/10.1007/978-3-031-05936-0_35",
+  "authors_display": "Zhiming Xu, Xiao Huang, Yue Zhao, Yushun Dong, Jundong Li",
+  "bibtex_key": "xu2022contrastive",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-contrastive-attributed-network-ad.bib"
+}

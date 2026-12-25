@@ -1,0 +1,10 @@
+{
+  "id": "preprint-masked-video-action",
+  "title": "Masked Video-Action Prediction",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2612.29977",
+  "authors_display": "Zihan Jin, Dongze Ye, Shawn Li, Yuehan Qin, Defu Cao, Yue Zhao.",
+  "bibtex_key": "jin2026maskedvideo",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-masked-video-action.bib"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "conference-tod-gpu-accelerated-outlier-detection-via-tensor-operations",
+  "title": "TOD: GPU-accelerated Outlier Detection via Tensor Operations",
+  "year": 2023,
+  "venue": "VLDB, 2023",
+  "paper_url": "http://vldb.org/pvldb/volumes/16/paper/TOD%3A%20GPU-accelerated%20Outlier%20Detection%20via%20Tensor%20Operations",
+  "authors_display": "Yue Zhao, George H. Chen, Zhihao Jia.",
+  "bibtex_key": "zhao2023tod",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-tod-gpu-accelerated-outlier-detection-via-tensor-operations.bib"
+}

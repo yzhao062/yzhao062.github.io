@@ -1,0 +1,10 @@
+{
+  "id": "conference-medexagent",
+  "title": "MedExAgent: Training LLM Agents to Ask, Examine, and Diagnose in Noisy Clinical Environments",
+  "year": 2026,
+  "venue": "NeurIPS, 2026",
+  "paper_url": "https://arxiv.org/abs/2605.07058",
+  "authors_display": "Yicheng Gao, Xiaolin Zhou, Yahan Li, Yue Zhao, Ruishan Liu",
+  "bibtex_key": "gao2026medexagent",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-medexagent.bib"
+}

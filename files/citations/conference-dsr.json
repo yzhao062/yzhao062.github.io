@@ -1,0 +1,10 @@
+{
+  "id": "conference-dsr",
+  "title": "DSR: An Accurate Single Image Super Resolution Approach for Various Degradations",
+  "year": 2020,
+  "venue": "IEEE ICME, 2020",
+  "paper_url": "https://ieeexplore.ieee.org/document/9102941/",
+  "authors_display": "Yiqun Mei, Yue Zhao, Wei Liang",
+  "bibtex_key": "mei2020dsr",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-dsr.bib"
+}

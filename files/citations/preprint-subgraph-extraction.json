@@ -1,0 +1,10 @@
+{
+  "id": "preprint-subgraph-extraction",
+  "title": "Can Subgraph Explanations Be Weaponized to Steal Graph Neural Networks?",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2605.30470",
+  "authors_display": "Ojas Nimase, Jiate Li, Yue Zhao, Yushun Dong",
+  "bibtex_key": "nimase2026subgraph",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-subgraph-extraction.bib"
+}

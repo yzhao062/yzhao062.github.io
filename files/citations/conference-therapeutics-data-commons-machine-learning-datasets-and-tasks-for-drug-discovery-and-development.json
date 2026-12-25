@@ -1,0 +1,10 @@
+{
+  "id": "conference-therapeutics-data-commons-machine-learning-datasets-and-tasks-for-drug-discovery-and-development",
+  "title": "Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development",
+  "year": 2021,
+  "venue": "NeurIPS, 2021",
+  "paper_url": "https://arxiv.org/abs/2102.09548",
+  "authors_display": "Kexin Huang†, Tianfan Fu†, Wenhao Gao†, Yue Zhao, Yusuf Roohani, Jure Leskovec, Connor W. Coley, Cao Xiao, Jimeng Sun, Marinka Zitnik.",
+  "bibtex_key": "huang2021therapeutics",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/conference-therapeutics-data-commons-machine-learning-datasets-and-tasks-for-drug-discovery-and-development.bib"
+}

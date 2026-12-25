@@ -1,0 +1,10 @@
+{
+  "id": "preprint-motion-aware-reward",
+  "title": "Motion-Aware Reward Modeling for Instruction-Guided Video Editing",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2611.22495",
+  "authors_display": "Li Li, Xiangbo Gao, Bo Ni, Samyadeep Basu, Viet Dac Lai, Jing Shi, Seunghyun Yoon, Gang Wu, Yu Wang, Thien Huu Nguyen, Tyler Derr, Franck Dernoncourt, Zhengzhong Tu, Yue Zhao.",
+  "bibtex_key": "li2026motionaware",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-motion-aware-reward.bib"
+}
