@@ -27,7 +27,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10140,
+    "stars": 10142,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -84,7 +84,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 169,
+    "stars": 170,
     "tags": [
       "Agent Auditability",
       "Agent Reliability",
@@ -195,7 +195,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 9474,
+    "stars": 9475,
     "tags": [
       "Awesome List",
       "Anomaly Detection",
@@ -360,7 +360,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/aegis.html",
     "paper_url": "https://arxiv.org/abs/2603.12621",
     "demo_url": "https://github.com/Justin0504/Aegis/blob/main/docs/images/readme_demo1.gif",
-    "stars": 500,
+    "stars": 499,
     "tags": [
       "AI Agent Security",
       "Policy Enforcement",
@@ -397,7 +397,7 @@
     "docs_url": "https://anywhere-agents.readthedocs.io",
     "paper_url": "",
     "demo_url": "",
-    "stars": 300,
+    "stars": 309,
     "tags": [
       "Claude Code",
       "Codex",
@@ -406,7 +406,7 @@
       "Configuration",
       "MCP"
     ],
-    "last_updated_at": "2026-12-23T03:11:35Z"
+    "last_updated_at": "2026-12-25T07:50:54Z"
   },
   {
     "name": "agent-style",
@@ -417,7 +417,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html",
     "paper_url": "",
     "demo_url": "https://pypi.org/project/agent-style/",
-    "stars": 766,
+    "stars": 768,
     "tags": [
       "AI Agents",
       "Agent Configuration",
