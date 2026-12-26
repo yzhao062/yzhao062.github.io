@@ -28,12 +28,12 @@ Not every change touches all of them. The table below maps the first two; the **
 | **Service role** (reviewer, AC, editor, organizer) | `services.html` | `cv/cv-full.tex` (Services section) | Match the sub-category (organizing, editorial, AC/reviewer, journal reviewer). |
 | **Institutional leadership appointment** (institute/center director, associate director, or similar named USC role) | `services.html` (Institutional Leadership); optionally `files/bio.txt` as a current-profile surface | `cv/cv-full.tex` (Services → Institutional Leadership) | Use the exact title from the offer letter, and a finite term (`2026-2027` in HTML, `2026--2027` in LaTeX). Never write `Present` and never infer months the letter does not state. The dated CV and services records stay accurate after the term. If `files/bio.txt` says the appointee currently serves in the role, revise or remove that clause after the term. Keep it out of Professional Experience, which holds employment and external advisory roles. Link the institute's home page, not its leadership page, which may not list the appointee yet. |
 | **Teaching course** | `teaching.html` | `cv/cv-full.tex` (Teaching section) | Include semester, course number, title, enrollment if known. |
-| **PhD student** | `data/lab-current-phd.json`; alumni in `data/lab-phd-alumni.json` | `cv/cv-full.tex` (PhD Students section; alumni subgroup) | JSON has structured fields; CV uses inline LaTeX. After a defense, move the record to the alumni file, which uses the same card renderer. |
+| **PhD student** | `data/lab-current-phd.json`; alumni in `data/lab-phd-alumni.json` | `cv/cv-full.tex` (PhD Students section; alumni subgroup) | Update the Ph.D. roster and links on the USC-FORTIS GitHub profile. After a defense, move the record to the alumni file, which uses the same card renderer. |
 | **Open-source project** | `data/open-source.json` | `cv/open-source.tex` (**auto-generated**) | Edit JSON only, then run `python scripts/generate_cv_open_source.py`. Do NOT edit `cv/open-source.tex` directly. |
 | **Research direction / keywords** | `index.html` (Research section), `includes/sidebar.html` (Research Interests), `files/bio.txt`, `llms.txt` | `cv/cv-full.tex` and `cv/cv-1page.tex` (Research Summary section) | Lead with AI agent auditing and risk modeling. The social development of AI agents is a new research direction. Anomaly detection is an established program. Only Auditable AI and Anomaly Detection are open-source ecosystems. Preserve AI for Science as an interest. Match the three directions in the full CV and in the personal and lab READMEs. Keep the bio concise and rerun scripts/prerender_pages.py after sidebar or bio edits. |
 | **Lab name, expansion, or lab-level description** | `lab.html` | `cv/cv-full.tex` (Professional Experience, FORTIS item) | Also the USC-FORTIS organization page (see that section). The expansion of FORTIS reads the same, word for word, on every surface. |
 | **News item** | `index.html` (News section) | — | Website only. |
-| **Lab member** (non-PhD) | `data/lab-members.json` | — | Website only. When adding a new member, check `data/publications.json` for their published papers and populate the `publications` field. |
+| **Lab member** (non-PhD) | `data/lab-members.json` | N/A | Check the student credits on the USC-FORTIS GitHub profile. When adding a new member, check `data/publications.json` for their published papers and populate the `publications` field. |
 | **Talks** | — | `cv/cv-full.tex` (Talks section) | CV only (not on website currently). |
 | **Student committee** | — | `cv/cv-full.tex` (Student Committee section) | CV only. |
 
@@ -96,45 +96,27 @@ repo, it survives every `git status` run here, which is exactly why it goes stal
 
 ### The README follows the website
 
-**The website is the source of truth and the README is downstream of it.** The README's
-GitHub and Pepy badges update from their source services. The Google Scholar
-badge and every figure in prose are hardcoded, so they go stale silently. On any change to
-the facts below, open both files and copy the site's version across. Do not restate a
-figure from memory, and do not treat a README number that disagrees with the site as the
-newer one.
-
-Work the table field by field rather than reading the README and deciding what looks
-out of date. Reading it is how the headline blocks get missed, because they are the parts
-that read fluently while being wrong.
+**Use the website for research, roles and project figures.** Check Google Scholar totals in meta-finder as described below. GitHub and Pepy badges update from their source services. Verify each static figure against its source before publishing.
 
 | README element | Authoritative source | Notes |
 |---|---|---|
-| Subtitle under the name | `index.html` Research section | Must present AI agent auditing as the primary current focus and anomaly detection as an independent, established line, as the site does. |
-| `> [!NOTE]` summary block | `files/bio.txt` | The single densest cluster of stale numbers. Check every figure in it against the bio, one at a time. |
+| Google Scholar badge | Latest observed total in meta-finder | See Verify the Google Scholar Badge below. |
+| Opening research statement | `index.html` Research section | Must present AI agent auditing as the primary current focus and anomaly detection as an independent, established line, as the site does. |
+| Profile summary and impact | `files/bio.txt` | The single densest cluster of stale numbers. Check every figure in it against the bio, one at a time. |
 | Aggregate stars and downloads | `files/bio.txt`, the sentence beginning "The open-source projects he leads or co-develops" | It gives the figures and their scope. Copy both; the same total under a different scope is a different claim. |
 | PyOD's own download figure | `data/open-source.json` | **Not the same number as the aggregate.** The site says PyOD alone has 65M+ downloads and all projects together reach 70 million. Mixing them misstates both. Both figures were last re-derived on 2026-12-17: PyOD alone is 69,155,987 lifetime on pepy.tech, and the aggregate is 75,896,883 across pyod, combo, suod, pygod and pytod (on 2026-09-12 they were 59,377,536 and 65,936,276). Download counts are additive across distinct packages; dependent-repository counts are not, because one repository appears under several siblings. |
-| PyOD adopters | `files/bio.txt` for the `> [!NOTE]` block; the "Who builds on it" callout in `opensource.html` for the `> [!TIP]` block | The bio says OpenAI **lists** PyOD among job qualifications and Genentech **integrated** ADBench; the callout separates **named by** OpenAI from **used by** the others. Keep each verb. Collapsing them into one verb claims endorsements nobody gave. |
+| PyOD adopters | `files/bio.txt`; the "Who builds on it" callout in `opensource.html` | The bio says OpenAI **lists** PyOD among job qualifications and Genentech **integrated** ADBench; the callout separates **named by** OpenAI from **used by** the others. Keep each verb. Collapsing them into one verb claims endorsements nobody gave. |
 | Per-project star counts | `data/open-source.json` | Prefer a shields.io badge, which stays current on its own. |
 | Research structure | the three numbered headings under Research in index.html | Use the site’s names and order. Keep all three headings at the same level. |
 | Venture and advisory roles | `index.html` About, the Advisory Role card | Copy the site's description of each role, and give it the same weight the site gives it. |
 | Paper count, appointments, policy citations | `files/bio.txt` | Count peer-reviewed workshop papers. Keep “over 100 peer-reviewed papers” in the bio unless Yue asks to change it. |
 | Open-source table rows | `data/open-source.json` | |
 
-A figure that appears in the README with **no counterpart anywhere on the site** is neither
-confirmed nor refuted by this repository. The Google Scholar citation count is the current
-example. Ask the user for the current value rather than guessing, and say plainly that the
-repository cannot check it. Never refresh it by inference, and never delete it just because
-the site is silent.
+### Verify the Google Scholar Badge
 
-The Scholar badge stays **static on purpose**, and the question of making it live has been
-settled once. Google Scholar publishes no API. It answers an automated request with a `200`
-carrying a bot-block page rather than the profile, verified from a residential address in
-August 2026. A datacenter address, such as a GitHub Actions runner, fares worse. Such a
-scraping workflow therefore fails, and it fails in the worst available way, by continuing
-to serve the last number it captured. That looks live while being stale, so nobody thinks
-to check it. Semantic Scholar does publish an API, but it rate-limits anonymous callers and
-counts differently. A badge built on it has to be labelled Semantic Scholar and will show a
-different number. Refresh the badge and the prose together when the user supplies a figure.
+Use the latest dated observation with a citation total in `meta-finder` at `citation-tracker/citations.csv`. Check the current upstream branch and any newer local observation. Confirm the date and total against the matching snapshot in `citation-tracker/report.md` and the profile ID against the Scholar link. Keep the badge static. Round down to the displayed precision for a lower bound and update any repeated figure. Report the source date to the user.
+
+The website's `data/citations.json` and the tracker's per-paper files measure Semantic Scholar citations. Do not substitute per-paper sums or forecasts for the observed Google Scholar total. Keep private repository links out of the public profile.
 
 ### Match the Site's Facts and Emphasis
 
@@ -147,9 +129,9 @@ position the site gives it, then give it comparable room and position in the REA
 
 | Site treatment | README treatment |
 |---|---|
-| The site hero or opening About summary | The single top-level `> [!NOTE]` summary |
+| The site hero or opening About summary | The opening profile summary |
 | A heading with its own section | A `##` section |
-| One card among peers, or one clause in the bio | One sentence inside the existing `> [!NOTE]` block; never a standalone alert |
+| One card among peers, or one clause in the bio | One sentence in the profile; never a standalone alert |
 | A line in a table or list | A row or bullet |
 | Absent | Absent |
 
@@ -163,8 +145,7 @@ Emphasis drifts silently, because nothing about a stale callout looks wrong when
 it. Check emphasis on every pass, including passes where the underlying facts stay the
 same.
 
-Publications, awards, grants, service roles, teaching, PhD students, and news items do
-**not** appear in the README. Do not add sections for them.
+Keep full publication, award, service, teaching, student and news lists on the website. The personal profile can link to selected work and the INFORMS award. Feature students on the lab profile.
 
 ### Rules
 
@@ -199,7 +180,9 @@ Publications, awards, grants, service roles, teaching, PhD students, and news it
 
 ## USC-FORTIS Organization Page
 
-The lab's GitHub organization, <https://github.com/USC-FORTIS>, shows a visitor two things first: the organization description under its name, and the profile README from `profile/README.md` in the repository `USC-FORTIS/.github`. Both carry lab-level content only: the lab name and its expansion, the research directions, the lab's public repositories, the lab page link, and the contact address. Papers, awards, people, and dated openings stay on the website.
+The description on <https://github.com/USC-FORTIS> gives the full lab name. Its profile README in `USC-FORTIS/.github` features students, their research, the lab's repositories and separate application routes.
+
+Check Ph.D. students and co-advising against `data/lab-current-phd.json`, Ph.D. alumni against `data/lab-phd-alumni.json` and other current and former researchers against `data/lab-members.json`. Match student profiles and photos to the public lab page. Confirm first authors and equal contributions in `data/publications.json`. Distinguish paper authorship from repository ownership. Recheck credits when membership changes. Link to the full roster and the separate Ph.D. and research assistant instructions in `lab.html`.
 
 1. **The website is the source of truth.** The expansion of FORTIS matches `lab.html` and `cv/cv-full.tex` word for word, and the research directions use the homepage's wording.
 2. **Edit the description through the API.** Read it with `gh api orgs/USC-FORTIS --jq .description` and change it with `gh api -X PATCH orgs/USC-FORTIS -f description='...'`. The change is public at once, so it needs explicit approval, like a push.

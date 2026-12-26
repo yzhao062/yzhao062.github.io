@@ -135,6 +135,7 @@
 .adm-wrap { container: adm / inline-size; margin-top: 17px; color: #222; font: 1rem/1.4 Roboto,Arial,sans-serif; }
 .adm-inner {
   --adm-accent: #7a2a2a;
+  --adm-wash: #faf6f6;
   --adm-accent-line: rgba(122, 42, 42, 0.34);
   --adm-rule: rgba(0, 0, 0, 0.12);
   --adm-rule-soft: rgba(0, 0, 0, 0.08);
@@ -146,8 +147,7 @@
   --adm-mute: #6b6b6b;
   width: 100%;
   border-top: 1px solid var(--adm-accent-line);
-  border-bottom: 1px solid var(--adm-rule);
-  padding: 9px 0 8px;
+  padding-top: 9px;
 }
 
 /* Links & venue tags */
@@ -256,16 +256,17 @@
   .adm-wrap .adm-grid .adm-entry+.adm-entry { border-top: 1px solid var(--adm-rule-soft); }
 }
 .adm-sw {
-  border-top: 1px solid var(--adm-rule);
-  padding: 11px 0 2px;
+  margin-top: 5px;
+  padding: 16px 18px;
+  background: var(--adm-wash);
   display: grid;
   grid-template-columns: 106px minmax(0, 1fr);
   column-gap: 14px;
   align-items: start;
 }
-.adm-projects { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); column-gap: 16px; }
+.adm-projects { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px 26px; }
 .adm-proj { min-width: 0; }
-.adm-proj+.adm-proj { padding-left: 16px; border-left: 1px solid var(--adm-rule-soft); }
+.adm-proj .adm-q { text-wrap: pretty; }
 .adm-proj .pg-impact { display: inline-block; margin-top: 5px; }
 .adm-proj-head {
   display: flex;
@@ -285,7 +286,7 @@
 }
 @container adm (max-width:820px) {
   .adm-mod { padding: 8px; }
-  .adm-sw { grid-template-columns: 1fr; row-gap: 6px; }
+  .adm-sw { grid-template-columns: 1fr; row-gap: 12px; padding: 14px; }
 }
 @container adm (max-width: 600px) {
   .adm-mods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -306,6 +307,5 @@
   }
   .adm-mod:last-child .adm-spark { grid-column: 2; grid-row: 1/3; max-width: 100%; width: 100%; flex-shrink: 0; }
   .adm-mod:last-child .study-cite { grid-column: 1; }
-  .adm-projects { grid-template-columns: 1fr; row-gap: 10px; }
-  .adm-proj+.adm-proj { border-left: none; border-top: 1px solid var(--adm-rule-soft); padding: 10px 0 0; }
+  .adm-projects { grid-template-columns: 1fr; }
 }

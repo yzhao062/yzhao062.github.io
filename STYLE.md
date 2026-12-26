@@ -7,7 +7,7 @@ The look in one line: a white page with hairlines, one cardinal accent, and circ
 ## Principles
 
 - **One accent.** USC cardinal `#990000` is the only accent color. Kinds of work, states, and categories are told apart by icons, labels, and position, never by extra hues. The Anomaly Detection Ecosystem takes the deep shade `#7a2a2a` of the same cardinal for its rules, labels, icons, and figure strokes.
-- **Hairlines over fills.** Structure comes from 1px rules and thin strokes. Text blocks have no background and no card border; a tinted or ruled box is kept for a callout.
+- **Hairlines over fills.** Structure comes from 1px rules and thin strokes. Text blocks have no background and no card border; reserve a tint for callouts and the anomaly detection software band.
 - **Circles as the motif.** The background, the heading mark, the bullets, and the diagrams all use circles. Do not add a second motif such as hexagons, waves, or gradients.
 - **Names before sentences.** A heading names the thing. The sentence that describes it sits underneath, smaller and gray.
 - **Composition over grids.** Parallel items are arranged around a figure or in a deliberate layout. Three identical columns or three identical rows of cards read as monotone.
@@ -24,6 +24,7 @@ The look in one line: a white page with hairlines, one cardinal accent, and circ
 | Accent soft | `rgba(153, 0, 0, 0.35)` to `0.55` | stacked text rules, bullets, chevrons |
 | Accent wash | `#fbf1f1` | hover fill of a diagram circle |
 | Deep accent | `#7a2a2a` | the Anomaly Detection Ecosystem's rules, labels, icons, and figure strokes; the About card labels |
+| Software background | `#faf6f6` | one band for the three anomaly detection projects |
 | Selection | `rgba(153, 0, 0, 0.14)` | selected text |
 | Ink | `#222`; titles `#1f1f1f` | body text, titles, names in diagrams |
 | Secondary text | `#555` | questions and lines inside blocks |
@@ -81,7 +82,7 @@ A component used on more than one page is a shared `pg-*` class in `css/page-sty
 
 - **Block heading** (`header.eco-head`). The block's name as a Poppins title, with one gray description line under it. Use the block's name as the heading, a noun phrase such as "The Auditable AI Ecosystem".
 - **Text block** (`.eco-note`). No fill and no border apart from a 1px top rule. Inside, in order: a head row with an 18px line icon and the kind label; each featured work on its own line as a bold link with the same weight; a gray line under the works, either the question they answer or a short description of what they do; and, where there are related links, a "Related work" label ("Related software" in the auditing Software block) followed by the links separated by `&nbsp;&middot;`. When a diagram connector joins the block, the script draws the top rule as part of the connector; otherwise the rule is CSS at 35% opacity of the ecosystem's accent.
-- **Anomaly detection software** (`.adm-projects`). Give PyOD, PyGOD, and TODS a 20px project mark and a description each.
+- **Anomaly detection software** (`.adm-sw`). Group PyOD, PyGOD, and TODS on one pale cardinal background (`#faf6f6`). Separate them with space and keep the same background when they stack on narrow screens. Each project has a 20px mark and a short description.
 - **Venue tag** (`.pg-venue`). A bracketed short venue after the link, such as `[EMNLP'26]`, in the venue color and never wrapped. Take venues from `data/publications.json` and shorten them the same way each time: `EMNLP'26`, `EMNLP Findings'26`, `ACL Findings'26`, `ACM AI Leadership Summit'26`. Preprints carry no tag except in the paired Position block, where `[SSRN]` identifies the preprint server beside the other paper's conference venue. For a sister project whose paper Yue did not co-author, link the citation in the description and name the first author, as in `[Liu et al., JMLR'24]` for PyGOD. Spell out conditional acceptance (`[Springer, cond. accepted]`).
 - **Impact link** (`.pg-venue.pg-impact`). In the homepage ecosystem overview, a single linked award, citation, or usage figure can follow or replace the venue. Use the same bracketed style, allow long labels to wrap, and link to the evidence. The Software entry uses this style for an unbracketed "Star on GitHub" link with the GitHub icon.
 - **Media row** (`.eco-mline`). A 24px square tile (the project logo, a dark `#232323` tile with a white brand icon, or an accent tile for press), a bold name, and one gray line.
