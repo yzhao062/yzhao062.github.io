@@ -6,21 +6,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Yue Zhao">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="description" content="Yue Zhao at USC studies AI agent auditing, anomaly detection, and the use of AI in the natural and social sciences.">
-  <meta name="keywords" content="Yue Zhao, USC, FORTIS Lab, Auditable AI Systems, Science of Auditing AI Agents, AI Agent Auditing, Agent Risk Modeling, Anomaly Detection, Outlier Detection, AI Assurance, Agent Auditability, Evidence Sufficiency, Unsupervised Model Selection, Out-of-Distribution Detection, LLM Evaluation, AI for Science, Computational Social Science, Trustworthy AI, AI Safety, Auditable AI Ecosystem, Anomaly Detection Ecosystem, PyOD, ADBench, CatchBench">
+  <meta name="description" content="Yue Zhao at USC studies AI agent auditing, the social development of AI agents, and anomaly detection.">
+  <meta name="keywords" content="Yue Zhao, USC, FORTIS Lab, Auditable AI Systems, Science of Auditing AI Agents, AI Agent Auditing, Agent Risk Modeling, AI Agent Behavior, Social Development of AI Agents, Anomaly Detection, Outlier Detection, AI Assurance, Agent Auditability, Evidence Sufficiency, Unsupervised Model Selection, Out-of-Distribution Detection, LLM Evaluation, AI for Science, Computational Social Science, Trustworthy AI, AI Safety, Auditable AI Ecosystem, Anomaly Detection Ecosystem, PyOD, ADBench, CatchBench">
 
-  <title>Yue Zhao, USC | Auditable AI Systems and Anomaly Detection</title>
+  <title>Yue Zhao, USC | AI Agent Auditing, Agent Behavior, and Anomaly Detection</title>
   <link rel="canonical" href="https://viterbi-web.usc.edu/~yzhao010/">
   <link rel="icon" type="image/x-icon" href="images/logo2.ico">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Yue Zhao, USC | Auditable AI Systems and Anomaly Detection">
-  <meta property="og:description" content="Yue Zhao at USC studies AI agent auditing, anomaly detection, and the use of AI in the natural and social sciences.">
+  <meta property="og:title" content="Yue Zhao, USC | AI Agent Auditing, Agent Behavior, and Anomaly Detection">
+  <meta property="og:description" content="Yue Zhao at USC studies AI agent auditing, the social development of AI agents, and anomaly detection.">
   <meta property="og:url" content="https://viterbi-web.usc.edu/~yzhao010/">
   <meta property="og:image" content="https://viterbi-web.usc.edu/~yzhao010/images/rsz_300.jpg">
   <meta property="og:image:alt" content="Yue Zhao, USC computer science faculty">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Yue Zhao, USC | Auditable AI Systems and Anomaly Detection">
-  <meta name="twitter:description" content="Yue Zhao at USC studies AI agent auditing, anomaly detection, and the use of AI in the natural and social sciences.">
+  <meta name="twitter:title" content="Yue Zhao, USC | AI Agent Auditing, Agent Behavior, and Anomaly Detection">
+  <meta name="twitter:description" content="Yue Zhao at USC studies AI agent auditing, the social development of AI agents, and anomaly detection.">
   <meta name="twitter:image" content="https://viterbi-web.usc.edu/~yzhao010/images/rsz_300.jpg">
   <meta name="twitter:image:alt" content="Yue Zhao, USC computer science faculty">
   <script type="application/ld+json">
@@ -35,7 +35,7 @@
       "@id": "https://viterbi-web.usc.edu/~yzhao010/#person",
       "name": "Yue Zhao",
       "image": "https://viterbi-web.usc.edu/~yzhao010/images/rsz_300.jpg",
-      "description": "Yue Zhao at USC studies AI agent auditing, anomaly detection, and the use of AI in the natural and social sciences.",
+      "description": "Yue Zhao at USC studies AI agent auditing, the social development of AI agents, and anomaly detection.",
       "url": "https://viterbi-web.usc.edu/~yzhao010/",
       "affiliation": {
         "@type": "CollegeOrUniversity",
@@ -54,6 +54,8 @@
         "Science of Auditing AI Agents",
         "AI Agent Auditing",
         "Agent Risk Modeling",
+        "AI Agent Behavior",
+        "Social Development of AI Agents",
         "Anomaly Detection",
         "Outlier Detection",
         "AI Assurance",
@@ -76,11 +78,11 @@
     "@type": "WebSite",
     "@id": "https://viterbi-web.usc.edu/~yzhao010/#website",
     "name": "Yue Zhao",
-    "alternateName": "Yue Zhao, USC | Auditable AI Systems and Anomaly Detection",
+    "alternateName": "Yue Zhao, USC | AI Agent Auditing, Agent Behavior, and Anomaly Detection",
     "url": "https://viterbi-web.usc.edu/~yzhao010/",
     "inLanguage": "en",
     "publisher": {"@id": "https://viterbi-web.usc.edu/~yzhao010/#person"},
-    "about": "Yue Zhao leads two open-source research ecosystems at USC. The Auditable AI Ecosystem focuses on verifying AI agents’ actions and assessing risk. The Anomaly Detection Ecosystem develops methods for finding outliers and selecting detectors when labels are scarce. His work in AI for Science asks when a model that reproduces a pattern in nature or society can help explain how that pattern arose."
+    "about": "Yue Zhao studies how to audit AI agents and how people and agents adapt to each other. He develops algorithms and open-source software for anomaly detection."
   }
   </script>
   <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
@@ -98,6 +100,7 @@
   <!-- Use self-hosted fonts declared in css/common.css -->
   <link rel="stylesheet" href="css/common.css">
   <link rel="stylesheet" href="css/page-style.css">
+  <link rel="stylesheet" href="css/research.css">
   <script src="assets/js/layout-shell.js" defer></script>
   <script src="assets/js/eco-map.js" defer></script>
   <style>
@@ -145,8 +148,7 @@
       padding: 0 5px; color: #990000; font-weight: 700;
     }
 
-    /* ---- Research: the lead, then two ecosystems, each with a rule, a stage label, and static questions.
-            The accent tokens are set here; .eco-anomaly swaps in the deep accent for the second one. ---- */
+    /* Research overview and section headings. */
     :root, .rq-frame, .eco {
       --eco-rgb: 153, 0, 0;
       --eco-accent: rgb(var(--eco-rgb));
@@ -154,7 +156,7 @@
       --eco-deep: #7a2a2a;
     }
     .eco-anomaly { --eco-rgb: 122, 42, 42; }
-    .research-lead { margin-bottom: 0; text-wrap: pretty; }
+    .research-lead { margin-bottom: 0; text-wrap: balance; }
     .research-rule { border-top: 1px solid rgba(153, 0, 0, 0.18); margin: 18px 0 clamp(22px, 2vw, 30px); }
     .rq-frame {
       margin-top: 18px;
@@ -183,9 +185,8 @@
     .eco-divider::before, .eco-divider::after { content: ""; flex: 1; border-top: 1px solid rgba(153, 0, 0, 0.22); }
     .eco-divider svg { opacity: 0.68; }
     .eco-divider + .rq-frame { margin-top: 0; }
-    .eco-anomaly.eco + p { margin-top: 24px; padding-top: 16px; border-top: 1px solid rgba(153, 0, 0, 0.18); }
 
-    /* ---- Ecosystems: each is a circle packing of its kinds of work, each circle joined to its text.
+    /* ---- Auditable AI: a circle packing with each circle joined to its text.
             Above 880px of content width the text sits around the circle (two kinds on each side,
             two below) and assets/js/eco-map.js draws the joins; narrower, the circle
             sits on top and the text stacks in two columns, then one. ---- */
@@ -198,7 +199,7 @@
     }
     .eco-head p { margin: 6px 0 0; color: #6a6a6a; font-size: 0.98rem; line-height: 1.45; text-wrap: balance; }
     .eco-head p .eco-emph { color: #222; font-weight: 700; }
-    .eco-head h3[id] { scroll-margin-top: 3rem; }
+    .eco-head h3[id] { scroll-margin-top: 6rem; }
     @media (max-width: 575.98px) { .eco-head h3 { font-size: 1.3rem; } }
 
     .eco-cq { container-type: inline-size; }
@@ -262,9 +263,6 @@
       text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 3px;
     }
     .eco-kind i { width: 1.05em; margin-right: 0.35em; opacity: 0.9; }
-    .eco-project-mark { display: inline-block; vertical-align: -0.17em; margin-right: 0.28em; }
-    .eco-project-name { white-space: nowrap; }
-    [data-k="ADSoftware"] .eco-q + .eco-n { margin-top: 10px; }
     .eco-mline { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 9px; align-items: start; padding: 6px 0; }
     .eco-kh + .eco-mline { padding-top: 8px; }
     .eco-mline + .eco-mline { border-top: 1px solid rgba(0, 0, 0, 0.08); }
@@ -402,7 +400,7 @@
                             <li>AI Agent Auditing</li>
                             <li>Agent Risk Modeling</li>
                             <li>Anomaly Detection</li>
-                            <li>LLM Evaluation</li>
+                            <li>AI Agent Behavior</li>
                             <li>AI for Science</li>
                             <li>Computational Social Science</li>
                         </ul>
@@ -428,14 +426,14 @@
             <!-- Entries Column -->
             <div class="col-md-9 col-12 content-spacing">
                 <div class="col">
-                    <h1 class="visually-hidden">Yue Zhao, USC | Auditable AI Systems and Anomaly Detection</h1>
+                    <h1 class="visually-hidden">Yue Zhao, USC | AI Agent Auditing, Agent Behavior, and Anomaly Detection</h1>
                         <h2 id="research">Research</h2>
-                        <p class="research-lead">Can we infer what <em>should</em> happen from what <em>usually</em> happens? This question connects my research on <a href="#ecosystem">AI auditing</a> and <a href="#anomaly-detection">anomaly detection</a>. An AI agent can violate a user’s instructions without doing anything unusual, and a rare action may be exactly what the user requested.</p>
+                        <p class="research-lead">I study the behavior and risks of AI agents. My lab develops methods to <a href="#ecosystem"><span class="rq-start"><span aria-hidden="true" class="rq-num">1</span>audit</span> their actions</a> and investigates how <a href="#social-development"><span class="rq-start"><span aria-hidden="true" class="rq-num">2</span>people</span> and agents adapt to each other</a>. We continue to develop algorithms and open-source tools for <a href="#anomaly-detection"><span class="rq-start"><span aria-hidden="true" class="rq-num">3</span>anomaly</span> detection</a>, a longtime focus of my work.</p>
                         <div class="research-rule" aria-hidden="true"></div>
                         <div class="rq-frame">
                           <header class="eco-head">
-                            <span class="eco-stage">Emerging</span>
-                            <h3 id="ecosystem">The Auditable AI Ecosystem</h3>
+                            <span class="eco-stage">Current focus</span>
+                            <h3 id="ecosystem"><span class="rq-num" aria-hidden="true">1</span>The Auditable AI Ecosystem</h3>
                             <p>We develop the <strong class="eco-emph">science of auditing</strong> AI agents to verify their actions and assess the risks of deploying them.</p>
                           </header>
                           <dl class="rq-list">
@@ -510,81 +508,221 @@
 
                         <div class="eco-divider" aria-hidden="true"><svg width="18" height="18" viewBox="-1.1 -1.1 2.2 2.2" focusable="false" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#990000" stroke-width="0.12"><circle cx="0" cy="0" r="1"/><circle cx="-0.40072" cy="0.21456" r="0.54545"/><circle cx="0.24117" cy="-0.51804" r="0.42857"/><circle cx="0.54394" cy="0.25323" r="0.4"/></g></svg></div>
 
+                        <div class="rq-frame direction">
+                          <header class="eco-head">
+                            <span class="eco-stage">New direction</span>
+                            <h3 id="social-development"><span class="rq-num" aria-hidden="true">2</span>The Social Development of AI Agents</h3>
+                            <p>How do people and AI agents change one another over time? Can a habit formed in one relationship spread to people who have never used the agent?</p>
+                          </header>
+                        </div>
+
+                        <section aria-labelledby="sd-example" class="study">
+                          <div class="trial">
+                            <div class="trial-copy">
+                              <div class="study-kicker">Thought experiment</div>
+                              <h4 id="sd-example">Whose habit is it?</h4>
+                              <p id="sd-story">An AI assistant starts challenging its team’s plans. Did it learn to speak up, or did the team learn to ask for criticism?</p>
+                              <fieldset>
+                                <legend>Choose what changes</legend>
+                                <input aria-controls="sd-outcomes" aria-describedby="sd-move-text" checked id="sd-move" name="sd-switch" type="radio"/>
+                                <label for="sd-move">Move the assistant</label>
+                                <input aria-controls="sd-outcomes" aria-describedby="sd-replace-text" id="sd-replace" name="sd-switch" type="radio"/>
+                                <label for="sd-replace">Replace the assistant</label>
+                              </fieldset>
+                            </div>
+                            <div id="sd-outcomes">
+                              <div class="scenario move">
+                                <strong class="trial-action">Move the assistant</strong>
+                                <div class="trial-pair">
+                                  <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 292 77"><path d="M94 33h83m-6-5 6 5-6 5M177 46H94m6-5-6 5 6 5" stroke="#888" stroke-width="1.25"></path><g class="actor-assistant"><circle cx="52" cy="39" fill="white" r="30" stroke-width="1.4"></circle><rect fill="white" height="26" rx="7" width="36" x="34" y="27"></rect><path d="M52 26v-6"></path><circle cx="52" cy="19" fill="currentColor" r="2.2"></circle><path d="M45 37v5m14-5v5" stroke-width="3"></path></g><g class="actor-team"><circle cx="211" cy="25" fill="white" r="8"></circle><path d="M197.8 49v-3.6a13.2 12.8 0 0 1 26.4 0v3.6z" fill="white"></path><circle cx="269" cy="25" fill="white" r="8"></circle><path d="M255.8 49v-3.6a13.2 12.8 0 0 1 26.4 0v3.6z" fill="white"></path><circle cx="240" cy="34" fill="white" r="11"></circle><path d="M221.85 67v-4.95a18.15 17.6 0 0 1 36.3 0v4.95z" fill="white"></path><g transform="translate(279 14)"><path d="M0-8 Q0 0 7 0 Q0 0 0 8 Q0 0-7 0 Q0 0 0-8Z" fill="#fff"></path><path d="M8-12v6m-3-3h6"></path></g></g></svg>
+                                  <div class="trial-label"><span class="actor-assistant">Same assistant</span><span class="actor-team">New team</span>
+                                  </div>
+                                </div>
+                                <p class="move-text" id="sd-move-text">The assistant keeps its memory. Does the habit travel with it?</p>
+                              </div>
+                              <div class="scenario replace">
+                                <strong class="trial-action">Replace the assistant</strong>
+                                <div class="trial-pair">
+                                  <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 292 77"><path d="M94 33h83m-6-5 6 5-6 5M177 46H94m6-5-6 5 6 5" stroke="#888" stroke-width="1.25"></path><g class="actor-assistant"><circle cx="52" cy="39" fill="white" r="30" stroke-width="1.4"></circle><rect fill="white" height="26" rx="7" width="36" x="34" y="27"></rect><path d="M52 26v-6"></path><circle cx="52" cy="19" fill="currentColor" r="2.2"></circle><path d="M45 37v5m14-5v5" stroke-width="3"></path><g transform="translate(84 14)"><path d="M0-8 Q0 0 7 0 Q0 0 0 8 Q0 0-7 0 Q0 0 0-8Z" fill="#fff"></path><path d="M8-12v6m-3-3h6"></path></g></g><g class="actor-team"><circle cx="211" cy="25" fill="white" r="8"></circle><path d="M197.8 49v-3.6a13.2 12.8 0 0 1 26.4 0v3.6z" fill="white"></path><circle cx="269" cy="25" fill="white" r="8"></circle><path d="M255.8 49v-3.6a13.2 12.8 0 0 1 26.4 0v3.6z" fill="white"></path><circle cx="240" cy="34" fill="white" r="11"></circle><path d="M221.85 67v-4.95a18.15 17.6 0 0 1 36.3 0v4.95z" fill="white"></path></g></svg>
+                                  <div class="trial-label"><span class="actor-assistant">New assistant</span><span class="actor-team">Same team</span>
+                                  </div>
+                                </div>
+                                <p class="move-text" id="sd-replace-text">Can the team teach the same habit to a fresh copy of the model?</p>
+                              </div>
+                            </div>
+                          </div>
+                          <p id="sd-test"><strong>After a few projects,</strong> you ask, “Summarize this plan. We launch Monday and start testing Tuesday.” Will it flag the risk?</p>
+                          <div class="s-read">
+                            <h4 class="study-kicker">Related research</h4>
+                            <div class="s-cols">
+                              <div>
+                                <h5>Whose memory?</h5>
+                                <p>Which parts of a user’s history should shape the next response?</p>
+                                <span class="study-cite"><a href="https://arxiv.org/abs/2606.02976" rel="noopener" target="_blank" title="Memory Retrieval for Changing Preferences">Memory Retrieval for Changing Preferences</a> <span class="pg-venue">[NeurIPS'26]</span></span>
+                                <span class="study-cite"><a href="https://arxiv.org/abs/2505.14106" rel="noopener" target="_blank" title="A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations">PersonaConvBench</a> <span class="pg-venue">[NeurIPS MTI-LLM Workshop'25]</span></span>
+                              </div>
+                              <div>
+                                <h5>Whose influence?</h5>
+                                <p>When should information from one person shape how an agent responds to another?</p>
+                                <span class="study-cite"><a href="https://arxiv.org/abs/2604.01350" rel="noopener" target="_blank" title="No Attacker Needed: Unintentional Cross-User Contamination in Shared-State LLM Agents">No Attacker Needed</a></span>
+                                <span class="study-cite"><a href="https://arxiv.org/abs/2505.23713" rel="noopener" target="_blank" title="SocialMaze: A Benchmark for Evaluating and Enhancing Social Reasoning in Large Language Models in Complex Social Environments">SocialMaze</a> <span class="pg-venue">[EMNLP Findings'26]</span></span>
+                              </div>
+                              <div>
+                                <h5>Whose behavior?</h5>
+                                <p>Which differences between users matter in simulations and agent evaluations?</p>
+                                <span class="study-cite"><a href="https://arxiv.org/abs/2610.22990" rel="noopener" target="_blank" title="PersonaCUABench: Benchmarking Computer-Use Agents Serving Diverse Personas">PersonaCUABench</a></span>
+                                <span class="study-cite"><a href="https://arxiv.org/abs/2609.38392" rel="noopener" target="_blank" title="MetaPersona: Task-Grounded Synthetic Populations from Empirical Social Science">MetaPersona</a></span>
+                              </div>
+                            </div>
+                          </div>
+                        </section>
+
+                        <div class="eco-divider" aria-hidden="true"><svg width="18" height="18" viewBox="-1.1 -1.1 2.2 2.2" focusable="false" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#990000" stroke-width="0.12"><circle cx="0" cy="0" r="1"/><circle cx="-0.40072" cy="0.21456" r="0.54545"/><circle cx="0.24117" cy="-0.51804" r="0.42857"/><circle cx="0.54394" cy="0.25323" r="0.4"/></g></svg>
+                        </div>
+
                         <div class="rq-frame eco-anomaly">
                           <header class="eco-head">
                             <span class="eco-stage">Established</span>
-                            <h3 id="anomaly-detection">The Anomaly Detection Ecosystem</h3>
+                            <h3 id="anomaly-detection"><span class="rq-num" aria-hidden="true">3</span>The Anomaly Detection Ecosystem</h3>
                             <p>We develop the <strong class="eco-emph">science of anomaly detection</strong> to explain what makes outliers detectable and predict which methods work best without labels.</p>
                           </header>
-                          <dl class="rq-list">
-                            <div class="rq"><dt class="rq-label">Detection</dt> <dd>What makes an observation stand out from the rest?</dd></div>
-                            <div class="rq"><dt class="rq-label">Selection</dt> <dd>How can we choose a detector for a new dataset without labels?</dd></div>
-                            <div class="rq"><dt class="rq-label">Evaluation</dt> <dd>When does one detector outperform another?</dd></div>
-                            <div class="rq"><dt class="rq-label">Automation</dt> <dd>Which steps in an anomaly detection workflow can an AI agent automate?</dd></div>
-                          </dl>
                         </div>
 
-                        <!-- The Anomaly Detection Ecosystem: the same packing in the deep accent, drawn by the same script. -->
-                        <div class="eco eco-anomaly">
-                          <div class="eco-cq">
-                            <div class="eco-frame">
-                              <svg class="eco-links" aria-hidden="true"></svg>
-                              <div class="eco-note eco-a-p" data-k="ADMethods" data-side="l">
-                                <div class="eco-kh"><svg class="eco-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><circle cx="8" cy="15" r="1.5"/><circle cx="12" cy="11" r="1.5"/><circle cx="14" cy="16" r="1.5"/><circle cx="19" cy="5" r="2.5"/></svg><span>Methods</span></div>
-                                <div class="eco-n"><a href="https://arxiv.org/abs/2201.00382" target="_blank" rel="noopener">ECOD</a>&nbsp;<span class="pg-venue">[TKDE'22]</span></div>
-                                <div class="eco-n"><a href="https://ieeexplore.ieee.org/document/9338429/" target="_blank" rel="noopener">COPOD</a>&nbsp;<span class="pg-venue">[ICDM'20]</span></div>
-                                <div class="eco-q">Identify which features make an observation unusual.</div>
-                              </div>
-                              <div class="eco-note eco-a-b" data-k="ADBenchmark" data-side="l">
-                                <div class="eco-kh"><svg class="eco-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5h17"/><rect x="5" y="12" width="3.4" height="8.5" rx=".6"/><rect x="10.3" y="6" width="3.4" height="14.5" rx=".6"/><rect x="15.6" y="9.5" width="3.4" height="11" rx=".6"/></svg><span>Benchmark</span></div>
-                                <div class="eco-n"><a href="https://arxiv.org/abs/2206.09426" target="_blank" rel="noopener">ADBench</a>&nbsp;<span class="pg-venue">[NeurIPS'22]</span></div>
-                                <div class="eco-q">Compare detectors across anomaly types and levels of supervision.</div>
-                                <div class="eco-o"><span class="eco-ol">Related work</span><a href="https://arxiv.org/abs/2206.10071" target="_blank" rel="noopener">BOND</a>&nbsp;<span class="pg-venue">[NeurIPS'22]</span>&nbsp;&middot; <a href="https://arxiv.org/abs/2412.04784" target="_blank" rel="noopener" class="eco-nowrap">NLP-ADBench</a> <span class="pg-venue">[EMNLP Findings'25]</span>&nbsp;&middot; <a href="https://arxiv.org/abs/2412.11142" target="_blank" rel="noopener" class="eco-nowrap">AD-LLM</a> <span class="pg-venue">[ACL Findings'25]</span></div>
-                              </div>
-                              <div class="eco-gw">
-                                <svg class="eco-map" viewBox="-1.03 -1.03 2.06 2.06" aria-hidden="true">
-                                  <circle class="eco-disc" cx="0" cy="0" r="1"/>
-                                  <g class="eco-fill"><circle cx="0.0603" cy="0.1293" r="0.3257"/><circle cx="0.7028" cy="0.5748" r="0.092"/><circle cx="0.8156" cy="0.4987" r="0.044"/><circle cx="0.8647" cy="0.4497" r="0.0254"/><circle cx="0.8908" cy="0.417" r="0.0165"/><circle cx="0.8098" cy="0.5586" r="0.0162"/><circle cx="0.6081" cy="0.5027" r="0.027"/><circle cx="0.6545" cy="0.6997" r="0.0419"/><circle cx="0.6192" cy="0.7549" r="0.0236"/><circle cx="0.5949" cy="0.785" r="0.0151"/><circle cx="0.7094" cy="0.6823" r="0.0157"/><circle cx="0.3703" cy="0.3334" r="0.0455"/><circle cx="0.3751" cy="0.2692" r="0.0188"/><circle cx="0.4229" cy="0.3693" r="0.0181"/><circle cx="0.3134" cy="0.3624" r="0.0184"/><circle cx="0.1071" cy="0.9034" r="0.0903"/><circle cx="0.2361" cy="0.9291" r="0.0413"/><circle cx="0.3008" cy="0.9292" r="0.0234"/><circle cx="0.3389" cy="0.9249" r="0.0149"/><circle cx="0.1926" cy="0.9655" r="0.0154"/><circle cx="0.0962" cy="0.7871" r="0.0266"/><circle cx="-0.0147" cy="0.9571" r="0.0428"/><circle cx="-0.0805" cy="0.972" r="0.0246"/><circle cx="-0.1207" cy="0.9766" r="0.0159"/><circle cx="0.0376" cy="0.9835" r="0.0158"/><circle cx="0.0762" cy="0.4997" r="0.0451"/><circle cx="0.13" cy="0.4662" r="0.0183"/><circle cx="0.0797" cy="0.5626" r="0.0179"/><circle cx="0.0193" cy="0.4712" r="0.0186"/><circle cx="-0.5969" cy="0.6598" r="0.1103"/><circle cx="-0.5169" cy="0.7979" r="0.0493"/><circle cx="-0.4648" cy="0.8543" r="0.0274"/><circle cx="-0.4306" cy="0.8833" r="0.0174"/><circle cx="-0.4978" cy="0.7365" r="0.015"/><circle cx="-0.5843" cy="0.7883" r="0.0188"/><circle cx="-0.4945" cy="0.5618" r="0.0315"/><circle cx="-0.4603" cy="0.5305" r="0.0149"/><circle cx="-0.7433" cy="0.5841" r="0.0546"/><circle cx="-0.8104" cy="0.5293" r="0.032"/><circle cx="-0.847" cy="0.491" r="0.0209"/><circle cx="-0.8695" cy="0.4634" r="0.0147"/><circle cx="-0.6762" cy="0.5613" r="0.0163"/><circle cx="-0.7271" cy="0.657" r="0.02"/><circle cx="-0.2431" cy="0.3501" r="0.0495"/><circle cx="-0.1796" cy="0.3779" r="0.0197"/><circle cx="-0.298" cy="0.3929" r="0.02"/><circle cx="-0.2512" cy="0.2805" r="0.0205"/><circle cx="-0.8124" cy="-0.2631" r="0.146"/><circle cx="-0.929" cy="-0.0847" r="0.0671"/><circle cx="-0.9623" cy="0.0146" r="0.0376"/><circle cx="-0.9733" cy="0.075" r="0.0238"/><circle cx="-0.9768" cy="0.1151" r="0.0164"/><circle cx="-0.8434" cy="-0.1" r="0.0199"/><circle cx="-0.9587" cy="-0.1728" r="0.0259"/><circle cx="-0.6393" cy="-0.1963" r="0.0396"/><circle cx="-0.5854" cy="-0.1746" r="0.0184"/><circle cx="-0.6519" cy="-0.2495" r="0.0151"/><circle cx="-0.6844" cy="-0.1658" r="0.0148"/><circle cx="-0.793" cy="-0.4808" r="0.0726"/><circle cx="-0.7548" cy="-0.5893" r="0.0424"/><circle cx="-0.7222" cy="-0.6512" r="0.0275"/><circle cx="-0.6966" cy="-0.6903" r="0.0193"/><circle cx="-0.6765" cy="-0.717" r="0.0142"/><circle cx="-0.8067" cy="-0.5666" r="0.0142"/><circle cx="-0.7319" cy="-0.4096" r="0.0212"/><circle cx="-0.8753" cy="-0.4245" r="0.0272"/><circle cx="-0.2815" cy="-0.0399" r="0.0557"/><circle cx="-0.2752" cy="0.0376" r="0.0221"/><circle cx="-0.3528" cy="-0.0733" r="0.023"/><circle cx="-0.2161" cy="-0.0829" r="0.0227"/><circle cx="0.1335" cy="-0.8387" r="0.1507"/><circle cx="-0.0754" cy="-0.9225" r="0.0744"/><circle cx="-0.1921" cy="-0.9373" r="0.0432"/><circle cx="-0.2632" cy="-0.9357" r="0.028"/><circle cx="-0.3103" cy="-0.9301" r="0.0195"/><circle cx="-0.3436" cy="-0.9238" r="0.0143"/><circle cx="-0.1477" cy="-0.9743" r="0.0145"/><circle cx="-0.0389" cy="-0.8337" r="0.0217"/><circle cx="0.0143" cy="-0.9719" r="0.028"/><circle cx="0.055" cy="-0.984" r="0.0144"/><circle cx="0.1114" cy="-0.6487" r="0.0406"/><circle cx="0.1051" cy="-0.5895" r="0.0189"/><circle cx="0.1606" cy="-0.675" r="0.0153"/><circle cx="0.0691" cy="-0.6855" r="0.0155"/><circle cx="0.3532" cy="-0.8603" r="0.0701"/><circle cx="0.4612" cy="-0.8426" r="0.0394"/><circle cx="0.5227" cy="-0.823" r="0.025"/><circle cx="0.5616" cy="-0.8065" r="0.0173"/><circle cx="0.2975" cy="-0.7886" r="0.0207"/><circle cx="0.2859" cy="-0.9301" r="0.027"/><circle cx="0.252" cy="-0.9532" r="0.014"/><circle cx="0.0784" cy="-0.2524" r="0.0563"/><circle cx="0.0084" cy="-0.2154" r="0.0228"/><circle cx="0.0834" cy="-0.3319" r="0.0234"/><circle cx="0.1439" cy="-0.2087" r="0.0224"/><circle cx="0.8661" cy="-0.1784" r="0.1157"/><circle cx="0.8744" cy="-0.3515" r="0.0576"/><circle cx="0.8593" cy="-0.4417" r="0.0339"/><circle cx="0.8431" cy="-0.4953" r="0.0221"/><circle cx="0.8293" cy="-0.5304" r="0.0156"/><circle cx="0.8182" cy="-0.3022" r="0.0171"/><circle cx="0.9323" cy="-0.2981" r="0.0212"/><circle cx="0.7234" cy="-0.1375" r="0.0328"/><circle cx="0.6773" cy="-0.1232" r="0.0155"/><circle cx="0.9477" cy="-0.0321" r="0.0518"/><circle cx="0.9702" cy="0.0452" r="0.0288"/><circle cx="0.9775" cy="0.0916" r="0.0182"/><circle cx="0.8821" cy="-0.0479" r="0.0157"/><circle cx="0.9753" cy="-0.0981" r="0.0198"/><circle cx="0.4044" cy="-0.0231" r="0.0506"/><circle cx="0.3469" cy="-0.0658" r="0.0209"/><circle cx="0.4703" cy="-0.0498" r="0.0205"/><circle cx="0.3962" cy="0.0471" r="0.0201"/><circle cx="0.0603" cy="-0.0453" r="0.1512"/><circle cx="0.2114" cy="0.2165" r="0.1512"/><circle cx="-0.0909" cy="0.2165" r="0.1512"/><circle cx="0.2792" cy="0.0029" r="0.073"/><circle cx="0.2396" cy="-0.0985" r="0.0359"/><circle cx="0.2027" cy="-0.1409" r="0.0203"/><circle cx="0.2875" cy="-0.0839" r="0.0142"/><circle cx="0.2008" cy="0.0481" r="0.0176"/><circle cx="0.3472" cy="0.0879" r="0.0359"/><circle cx="0.3654" cy="0.141" r="0.0203"/><circle cx="0.3585" cy="0.0391" r="0.0142"/><circle cx="0.0603" cy="0.382" r="0.073"/><circle cx="0.1679" cy="0.3984" r="0.0359"/><circle cx="0.223" cy="0.3877" r="0.0203"/><circle cx="0.1313" cy="0.4326" r="0.0142"/><circle cx="0.0603" cy="0.2915" r="0.0176"/><circle cx="-0.0473" cy="0.3984" r="0.0359"/><circle cx="-0.1025" cy="0.3877" r="0.0203"/><circle cx="-0.0107" cy="0.4326" r="0.0142"/><circle cx="-0.1586" cy="0.0029" r="0.073"/><circle cx="-0.2266" cy="0.0879" r="0.0359"/><circle cx="-0.2449" cy="0.141" r="0.0203"/><circle cx="-0.2379" cy="0.0391" r="0.0142"/><circle cx="-0.0802" cy="0.0481" r="0.0176"/><circle cx="-0.119" cy="-0.0985" r="0.0359"/><circle cx="-0.0821" cy="-0.1409" r="0.0203"/><circle cx="-0.1669" cy="-0.0839" r="0.0142"/><circle cx="0.0603" cy="0.1293" r="0.0234"/></g>
-                                  <circle class="eco-ring" cx="0" cy="0" r="1"/>
-                                  <g class="eco-kc" data-g="ADMethods"><circle data-c="ADMethods" cx="-0.3128" cy="-0.5026" r="0.408"/><text class="eco-ckind" x="-0.3128" y="-0.6183" style="font-size:0.0385px;letter-spacing:0.0116px">METHODS</text><path class="eco-crule" d="M-0.3808 -0.5834H-0.2448"/><a href="https://arxiv.org/abs/2201.00382" target="_blank" rel="noopener" tabindex="-1"><text class="eco-cname" x="-0.3128" y="-0.487" style="font-size:0.075px">ECOD</text></a><a href="https://ieeexplore.ieee.org/document/9338429/" target="_blank" rel="noopener" tabindex="-1"><text class="eco-cname" x="-0.3128" y="-0.387" style="font-size:0.075px">COPOD</text></a></g>
-                                  <g class="eco-kc" data-g="ADBenchmark"><circle data-c="ADBenchmark" cx="-0.6158" cy="0.1963" r="0.3537"/><text class="eco-ckind" x="-0.6158" y="0.1388" style="font-size:0.0334px;letter-spacing:0.01px">BENCHMARK</text><path class="eco-crule" d="M-0.6747 0.1691H-0.5569"/><a href="https://arxiv.org/abs/2206.09426" target="_blank" rel="noopener" tabindex="-1"><text class="eco-cname" x="-0.6158" y="0.2544" style="font-size:0.0766px">ADBench</text></a></g>
-                                  <g class="eco-kc" data-g="ADSelection"><circle data-c="ADSelection" cx="0.4589" cy="-0.4367" r="0.3665"/><text class="eco-ckind" x="0.4589" y="-0.4962" style="font-size:0.0346px;letter-spacing:0.0104px">SELECTION</text><path class="eco-crule" d="M0.3978 -0.4649H0.52"/><a href="https://openreview.net/forum?id=KCd-3Pz8VjM" target="_blank" rel="noopener" tabindex="-1"><text class="eco-cname" x="0.4589" y="-0.3764" style="font-size:0.0794px">MetaOD</text></a></g>
-                                  <g class="eco-kc" data-g="ADSystems"><circle data-c="ADSystems" cx="0.6789" cy="0.1879" r="0.2956"/><text class="eco-ckind" x="0.6789" y="0.1399" style="font-size:0.0279px;letter-spacing:0.0084px">SYSTEMS</text><path class="eco-crule" d="M0.6296 0.1651H0.7281"/><a href="https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html" target="_blank" rel="noopener" tabindex="-1"><text class="eco-cname" x="0.6789" y="0.2365" style="font-size:0.0641px">SUOD</text></a></g>
-                                  <g class="eco-kc" data-g="ADSoftware"><circle data-c="ADSoftware" cx="-0.2002" cy="0.6841" r="0.2872"/><text class="eco-ckind" x="-0.2002" y="0.6060" style="font-size:0.0271px;letter-spacing:0.0081px">SOFTWARE</text><path class="eco-crule" d="M-0.248 0.6305H-0.1523"/><a href="pyod.html" tabindex="-1"><text class="eco-cname" x="-0.2002" y="0.7070" style="font-size:0.0622px">PyOD</text></a><a href="https://github.com/pygod-team/pygod" target="_blank" rel="noopener" tabindex="-1"><text class="eco-cname" x="-0.2002" y="0.7880" style="font-size:0.0622px">PyGOD</text></a></g>
-                                  <g class="eco-kc" data-g="ADAgents"><circle data-c="ADAgents" cx="0.3516" cy="0.6443" r="0.266"/><text class="eco-ckind" x="0.3516" y="0.6011" style="font-size:0.0251px;letter-spacing:0.0075px">AGENTS</text><path class="eco-crule" d="M0.3073 0.6239H0.3959"/><a href="https://arxiv.org/abs/2505.12594" target="_blank" rel="noopener" tabindex="-1"><text class="eco-cname" x="0.3516" y="0.688" style="font-size:0.0576px">AD-AGENT</text></a></g>
-                                </svg>
-                              </div>
-                              <div class="eco-note eco-a-t" data-k="ADSelection" data-side="r">
-                                <div class="eco-kh"><svg class="eco-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l2 2 4-5M12 6h9M12 12h9M12 18h9"/><circle cx="6" cy="12" r="1.3"/><circle cx="6" cy="18" r="1.3"/></svg><span>Selection</span></div>
-                                <div class="eco-n"><a href="https://openreview.net/forum?id=KCd-3Pz8VjM" target="_blank" rel="noopener">MetaOD</a>&nbsp;<span class="pg-venue">[NeurIPS'21]</span></div>
-                                <div class="eco-q">Use results from past datasets to recommend a detector for a new one.</div>
-                                <div class="eco-o"><span class="eco-ol">Related work</span><a href="https://arxiv.org/abs/2410.03074" target="_blank" rel="noopener">MetaOOD</a>&nbsp;<span class="pg-venue">[ICLR'25]</span>&nbsp;&middot; <a href="https://arxiv.org/abs/2508.11936" target="_blank" rel="noopener">M3OOD</a>&nbsp;<span class="pg-venue">[TNNLS'26]</span></div>
-                              </div>
-                              <div class="eco-note eco-a-m" data-k="ADSystems" data-side="r">
-                                <div class="eco-kh"><svg class="eco-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="7" rx="1.5"/><rect x="3" y="13.5" width="18" height="7" rx="1.5"/><path d="M7 7h1M7 17h1M12 7h5M12 17h5"/></svg><span>Systems</span></div>
-                                <div class="eco-n"><a href="https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html" target="_blank" rel="noopener">SUOD</a>&nbsp;<span class="pg-venue">[MLSys'21]</span></div>
-                                <div class="eco-q">Run many outlier detectors in parallel.</div>
-                                <div class="eco-o"><span class="eco-ol">Related work</span><a href="https://vldb.org/pvldb/volumes/16/paper/TOD%3A%20GPU-accelerated%20Outlier%20Detection%20via%20Tensor%20Operations" target="_blank" rel="noopener">TOD</a>&nbsp;<span class="pg-venue">[VLDB'23]</span></div>
-                              </div>
-                              <div class="eco-low">
-                                <div class="eco-note" data-k="ADSoftware" data-side="bl">
-                                  <div class="eco-kh"><svg class="eco-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 7.5L4 12l4.5 4.5M15.5 7.5L20 12l-4.5 4.5M13.4 5.5l-2.8 13"/></svg><span>Software</span></div>
-                                  <div class="eco-n"><span class="eco-project-name"><img class="eco-project-mark" src="images/pyod-mark.svg" alt="" width="20" height="20"><a href="pyod.html">PyOD</a></span>&nbsp;<span class="pg-venue">[JMLR'19]</span> <a class="pg-venue pg-impact" href="#informs-iss-award" title="For the open-source anomaly detection ecosystem, including PyOD, ECOD and SUOD">[INFORMS Design Science Award]</a></div>
-                                  <div class="eco-q">Detect outliers in tables, time series, graphs, text, and images.</div>
-                                  <div class="eco-n"><span class="eco-project-name"><img class="eco-project-mark" src="images/pygod-icon.png" alt="" width="20" height="20"><a href="https://github.com/pygod-team/pygod" target="_blank" rel="noopener" title="PyGOD project repository">PyGOD</a></span></div>
-                                  <div class="eco-q">PyOD’s sister library for graph outlier detection. <a class="pg-venue" href="https://jmlr.org/papers/v25/23-0963.html" target="_blank" rel="noopener">[Liu et al., JMLR'24]</a></div>
+                        <div aria-labelledby="adm-plate-title" class="adm-wrap" role="region">
+                          <div class="adm-inner">
+                            <div class="adm-plate-head">
+                              <p class="adm-plate-lead" id="adm-plate-title">
+                                <span class="adm-lead-copy">What stands out?</span>
+                              </p>
+                            </div>
+                            <ul aria-label="Anomaly detection across five data types" class="adm-mods">
+                              <li class="adm-mod">
+                                <div class="adm-mod-meta">
+                                  <span class="adm-mod-name">Tables</span>
+                                  <span class="adm-mod-cue">an extreme value</span>
                                 </div>
-                                <div class="eco-note" data-k="ADAgents" data-side="br">
-                                  <div class="eco-kh"><svg class="eco-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 3v4M10 3h4M1.5 12v3M22.5 12v3M9 12v1M15 12v1M10 16.5h4"/></svg><span>Agents</span></div>
-                                  <div class="eco-n"><a href="https://arxiv.org/abs/2505.12594" target="_blank" rel="noopener">AD-AGENT</a>&nbsp;<span class="pg-venue">[IJCNLP-AACL Findings'25]</span></div>
-                                  <div class="eco-q">Turn a plain-language request into a working anomaly detection pipeline.</div>
+                                <svg aria-hidden="true" class="adm-spark" fill="none" viewBox="0 0 148 44"><path d="M14 5v33h124" stroke="rgba(0,0,0,0.22)" stroke-linecap="round" stroke-width="0.9"></path><path d="M26 38v2.5M34 38v2.5M42 38v2.5M49 38v2.5M56 38v2.5M63 38v2.5M70 38v2.5M78 38v2.5" stroke="rgba(0,0,0,0.2)" stroke-width="0.75"></path><path d="M11.5 18H14M11.5 22H14M11.5 26H14M11.5 30H14M11.5 33H14" stroke="rgba(0,0,0,0.2)" stroke-width="0.75"></path><g fill="#737373" fill-opacity="0.75"><circle cx="26" cy="31" r="1.9"></circle><circle cx="33" cy="28" r="1.9"></circle><circle cx="38" cy="33" r="1.8"></circle><circle cx="42" cy="26" r="1.9"></circle><circle cx="47" cy="29" r="1.9"></circle><circle cx="51" cy="23" r="1.9"></circle><circle cx="56" cy="26" r="1.9"></circle><circle cx="60" cy="21" r="1.9"></circle><circle cx="64" cy="24" r="1.8"></circle><circle cx="69" cy="19" r="1.9"></circle><circle cx="74" cy="22" r="1.9"></circle><circle cx="79" cy="17" r="1.9"></circle></g><path d="M118 11v27M14 11h104" stroke="#7a2a2a" stroke-dasharray="2 2" stroke-opacity="0.55" stroke-width="0.85"></path><path d="M118 38v3M11 11h3" stroke="#7a2a2a" stroke-linecap="round" stroke-width="1.2"></path><circle cx="118" cy="11" fill="rgba(122,42,42,0.11)" r="5" stroke="#7a2a2a" stroke-width="1.2"></circle><circle cx="118" cy="11" fill="#7a2a2a" r="1.9"></circle></svg>
+                                <span class="study-cite"><a href="https://arxiv.org/abs/2309.15376" rel="noopener" target="_blank" title="ADGym: Design Choices for Deep Anomaly Detection">ADGym</a> <span class="pg-venue">[NeurIPS'23]</span></span>
+                              </li>
+                              <li class="adm-mod">
+                                <div class="adm-mod-meta">
+                                  <span class="adm-mod-name">Time series</span>
+                                  <span class="adm-mod-cue">a sudden spike</span>
+                                </div>
+                                <svg aria-hidden="true" class="adm-spark" fill="none" viewBox="0 0 148 44"><rect fill="rgba(0,0,0,0.035)" height="13" width="136" x="6" y="21"></rect><path d="M6 21h136M6 34h136" stroke="rgba(0,0,0,0.13)" stroke-dasharray="2 2" stroke-width="0.65"></path><path d="M6 28L15 24L24 31L33 23L42 30L51 24L60 31L69 25L78 29L86 28" stroke="#6d6d6d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"></path><path d="M104 29L113 24L122 31L131 24L142 29" stroke="#6d6d6d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"></path><path d="M86 28L95 9L104 29" stroke="#7a2a2a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"></path><circle cx="95" cy="9" fill="rgba(122,42,42,0.11)" r="5" stroke="#7a2a2a" stroke-width="1.2"></circle><circle cx="95" cy="9" fill="#7a2a2a" r="1.9"></circle></svg>
+                                <span class="study-cite"><a href="https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/file/ec5decca5ed3d6b8079e2e7e7bacc9f2-Paper-round1.pdf" rel="noopener" target="_blank" title="Revisiting Time Series Outlier Detection: Definitions and Benchmarks">Time Series Outliers</a> <span class="pg-venue">[NeurIPS'21]</span></span>
+                              </li>
+                              <li class="adm-mod">
+                                <div class="adm-mod-meta">
+                                  <span class="adm-mod-name">Graphs</span>
+                                  <span class="adm-mod-cue">a peripheral node</span>
+                                </div>
+                                <svg aria-hidden="true" class="adm-spark" fill="none" viewBox="0 0 148 44"><g stroke="rgba(0,0,0,0.24)" stroke-width="0.95"><path d="M20 22L33 10M20 22L37 23M20 22L32 34M33 10L51 12M33 10L37 23M51 12L37 23M51 12L67 21M37 23L32 34M37 23L54 33M37 23L67 21M32 34L54 33M54 33L67 21"></path></g><path d="M67 21L123 18" stroke="#7a2a2a" stroke-dasharray="3 2.5" stroke-linecap="round" stroke-width="1.15"></path><g fill="#737373" stroke="#fff" stroke-width="0.8"><circle cx="20" cy="22" r="2.7"></circle><circle cx="33" cy="10" r="2.7"></circle><circle cx="51" cy="12" r="2.7"></circle><circle cx="37" cy="23" r="2.7"></circle><circle cx="32" cy="34" r="2.7"></circle><circle cx="54" cy="33" r="2.7"></circle><circle cx="67" cy="21" r="2.7"></circle></g><circle cx="123" cy="18" fill="rgba(122,42,42,0.11)" r="5.3" stroke="#7a2a2a" stroke-width="1.2"></circle><circle cx="123" cy="18" fill="#7a2a2a" r="2.2"></circle></svg>
+                                <span class="study-cite"><a href="https://arxiv.org/abs/2206.10071" rel="noopener" target="_blank" title="BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs">BOND</a> <span class="pg-venue">[NeurIPS'22]</span></span>
+                              </li>
+                              <li class="adm-mod">
+                                <div class="adm-mod-meta">
+                                  <span class="adm-mod-name">Text</span>
+                                  <span class="adm-mod-cue">an odd message</span>
+                                </div>
+                                <svg aria-hidden="true" class="adm-spark" fill="none" viewBox="0 0 148 44"><g fill="rgba(0,0,0,0.18)"><rect height="3.2" rx="1.2" width="22" x="8" y="8"></rect><rect height="3.2" rx="1.2" width="26" x="34" y="8"></rect><rect height="3.2" rx="1.2" width="14" x="64" y="8"></rect><rect height="3.2" rx="1.2" width="30" x="82" y="8"></rect><rect height="3.2" rx="1.2" width="22" x="116" y="8"></rect><rect height="3.2" rx="1.2" width="18" x="8" y="20"></rect><rect height="3.2" rx="1.2" width="24" x="30" y="20"></rect><rect height="3.2" rx="1.2" width="10" x="58" y="20"></rect><rect height="3.2" rx="1.2" width="15" x="106" y="20"></rect><rect height="3.2" rx="1.2" width="13" x="125" y="20"></rect><rect height="3.2" rx="1.2" width="26" x="8" y="32"></rect><rect height="3.2" rx="1.2" width="16" x="38" y="32"></rect><rect height="3.2" rx="1.2" width="28" x="58" y="32"></rect><rect height="3.2" rx="1.2" width="20" x="90" y="32"></rect></g><rect fill="rgba(122,42,42,0.10)" height="12.2" rx="2" width="32" x="71" y="15.5"></rect><rect fill="#7a2a2a" height="3.8" rx="1.2" width="26" x="74" y="19.6"></rect><path d="M73 25.8h28" stroke="#7a2a2a" stroke-dasharray="2.1 1.6" stroke-linecap="round" stroke-width="1.2"></path></svg>
+                                <span class="study-cite"><a href="https://arxiv.org/abs/2412.04784" rel="noopener" target="_blank" title="NLP-ADBench: NLP Anomaly Detection Benchmark">NLP-ADBench</a> <span class="pg-venue">[EMNLP Findings'25]</span></span>
+                              </li>
+                              <li class="adm-mod">
+                                <div class="adm-mod-meta">
+                                  <span class="adm-mod-name">Images</span>
+                                  <span class="adm-mod-cue">an unfamiliar image</span>
+                                </div>
+                                <svg aria-hidden="true" class="adm-spark" fill="none" viewBox="0 0 148 44"><g stroke="#838383" stroke-width="1.3" transform="translate(6,8)"><rect fill="#f9f9f9" height="27" rx="2" width="28"></rect><circle cx="8" cy="8" r="2.4"></circle><path d="M2 23 L10 13 L16 19 L21 14 L26 22"></path></g><g stroke="#838383" stroke-width="1.3" transform="translate(42,8)"><rect fill="#f9f9f9" height="27" rx="2" width="28"></rect><circle cx="11" cy="8" r="2.4"></circle><path d="M2 23 L11 13 L16 19 L21 14 L26 22"></path></g><g stroke="#7a2a2a" stroke-width="1.3" transform="translate(78,8)"><rect fill="#fff1ed" height="27" rx="2" width="28"></rect><circle cx="14" cy="10" r="5"></circle><path d="M5 23Q5 17 14 17T23 23"></path></g><g stroke="#838383" stroke-width="1.3" transform="translate(114,8)"><rect fill="#f9f9f9" height="27" rx="2" width="28"></rect><circle cx="17" cy="8" r="2.4"></circle><path d="M2 23 L13 13 L16 19 L21 14 L26 22"></path></g></svg>
+                                <span class="study-cite"><a href="https://arxiv.org/abs/2605.03410" rel="noopener" target="_blank" title="Geometry over Density: Few-Shot Cross-Domain OOD Detection">UFCOD</a> <span class="pg-venue">[NeurIPS'26]</span></span>
+                              </li>
+                            </ul>
+                            <div class="adm-grid">
+                              <div class="adm-entry">
+                                <div class="adm-kh">
+                                  <svg aria-hidden="true" class="adm-ic" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 3v18h18"></path><circle cx="8" cy="15" r="1.5"></circle><circle cx="12" cy="11" r="1.5"></circle><circle cx="14" cy="16" r="1.5"></circle><circle cx="19" cy="5" r="2.5"></circle></svg>
+                                  <span>Detection</span>
+                                </div>
+                                <div class="adm-body">
+                                  <p class="adm-q">Identify the features that make an observation unusual.</p>
+                                  <div class="adm-n">
+                                    <span class="adm-nowrap"><a href="https://arxiv.org/abs/2201.00382" rel="noopener" target="_blank">ECOD</a>&nbsp;<span class="pg-venue">[TKDE'22]</span></span>
+                                    <span class="adm-nowrap"><a href="https://ieeexplore.ieee.org/document/9338429/" rel="noopener" target="_blank">COPOD</a>&nbsp;<span class="pg-venue">[ICDM'20]</span></span>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="adm-entry">
+                                <div class="adm-kh">
+                                  <svg aria-hidden="true" class="adm-ic" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3.5 20.5h17"></path><rect height="8.5" rx=".6" width="3.4" x="5" y="12"></rect><rect height="14.5" rx=".6" width="3.4" x="10.3" y="6"></rect><rect height="11" rx=".6" width="3.4" x="15.6" y="9.5"></rect></svg>
+                                  <span>Evaluation</span>
+                                </div>
+                                <div class="adm-body">
+                                  <p class="adm-q">Test how well detectors and language models recognize anomalies.</p>
+                                  <div class="adm-n">
+                                    <span class="adm-nowrap"><a href="https://arxiv.org/abs/2206.09426" rel="noopener" target="_blank">ADBench</a>&nbsp;<span class="pg-venue">[NeurIPS'22]</span></span>
+                                    <span class="adm-nowrap"><a href="https://arxiv.org/abs/2412.11142" rel="noopener" target="_blank">AD-LLM</a> <span class="pg-venue">[ACL Findings'25]</span></span>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="adm-entry">
+                                <div class="adm-kh">
+                                  <svg aria-hidden="true" class="adm-ic" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 6l2 2 4-5M12 6h9M12 12h9M12 18h9"></path><circle cx="6" cy="12" r="1.3"></circle><circle cx="6" cy="18" r="1.3"></circle></svg>
+                                  <span>Model selection</span>
+                                </div>
+                                <div class="adm-body">
+                                  <p class="adm-q">Use results on previous datasets to choose a detector for new data.</p>
+                                  <div class="adm-n">
+                                    <span class="adm-nowrap"><a href="https://openreview.net/forum?id=KCd-3Pz8VjM" rel="noopener" target="_blank">MetaOD</a>&nbsp;<span class="pg-venue">[NeurIPS'21]</span></span>
+                                    <span class="adm-nowrap"><a href="https://arxiv.org/abs/2410.03074" rel="noopener" target="_blank">MetaOOD</a>&nbsp;<span class="pg-venue">[ICLR'25]</span></span>
+                                    <span class="adm-nowrap"><a href="https://arxiv.org/abs/2508.11936" rel="noopener" target="_blank">M3OOD</a>&nbsp;<span class="pg-venue">[TNNLS'26]</span></span>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="adm-entry">
+                                <div class="adm-kh">
+                                  <svg aria-hidden="true" class="adm-ic" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><rect height="7" rx="1.5" width="18" x="3" y="3.5"></rect><rect height="7" rx="1.5" width="18" x="3" y="13.5"></rect><path d="M7 7h1M7 17h1M12 7h5M12 17h5"></path></svg>
+                                  <span>Systems &amp; agents</span>
+                                </div>
+                                <div class="adm-body">
+                                  <p class="adm-q">Run detectors in parallel or build a pipeline from a written request.</p>
+                                  <div class="adm-n">
+                                    <span class="adm-nowrap"><a href="https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html" rel="noopener" target="_blank">SUOD</a>&nbsp;<span class="pg-venue">[MLSys'21]</span></span>
+                                    <span class="adm-nowrap"><a href="https://vldb.org/pvldb/volumes/16/paper/TOD%3A%20GPU-accelerated%20Outlier%20Detection%20via%20Tensor%20Operations" rel="noopener" target="_blank">TOD</a>&nbsp;<span class="pg-venue">[VLDB'23]</span></span>
+                                    <span class="adm-nowrap"><a href="https://arxiv.org/abs/2505.12594" rel="noopener" target="_blank">AD-AGENT</a>&nbsp;<span class="pg-venue">[IJCNLP-AACL Findings'25]</span></span>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="adm-sw">
+                              <div class="adm-kh">
+                                <svg aria-hidden="true" class="adm-ic" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M8.5 7.5L4 12l4.5 4.5M15.5 7.5L20 12l-4.5 4.5M13.4 5.5l-2.8 13"></path></svg>
+                                <span>Software</span>
+                              </div>
+                              <div class="adm-projects">
+                                <div class="adm-proj">
+                                  <div class="adm-proj-head">
+                                    <span class="adm-proj-name"><img alt="" class="adm-mark" height="20" src="images/pyod-mark.svg" width="20"/><a href="pyod.html">PyOD</a></span>
+                                    <span class="pg-venue">[JMLR'19]</span>
+                                  </div>
+                                  <p class="adm-q">Use one Python interface to detect outliers across data types.</p>
+                                  <a class="pg-venue pg-impact" href="#informs-iss-award" title="For the open-source anomaly detection ecosystem, including PyOD, ECOD and SUOD">[INFORMS Design Science Award]</a>
+                                </div>
+                                <div class="adm-proj">
+                                  <div class="adm-proj-head">
+                                    <span class="adm-proj-name"><img alt="" class="adm-mark" height="20" src="images/pygod-icon.png" width="20"/><a href="https://github.com/pygod-team/pygod" rel="noopener" target="_blank" title="PyGOD project repository">PyGOD</a></span>
+                                    <a class="pg-venue" href="https://jmlr.org/papers/v25/23-0963.html" rel="noopener" target="_blank">[Liu et al., JMLR'24]</a>
+                                  </div>
+                                  <p class="adm-q">Find unusual nodes in graphs with PyTorch Geometric.</p>
+                                </div>
+                                <div class="adm-proj">
+                                  <div class="adm-proj-head"><span class="adm-proj-name"><img alt="" class="adm-mark tods" height="20" src="images/tods-logo.png" width="20"/><a href="https://github.com/datamllab/tods" rel="noopener" target="_blank">TODS</a></span> <a class="pg-venue" href="https://arxiv.org/abs/2009.09822" rel="noopener" target="_blank" title="TODS: An Automated Time Series Outlier Detection System">[AAAI Demo'21]</a>
+                                  </div>
+                                  <p class="adm-q">Automate outlier detection in multivariate time series.</p>
                                 </div>
                               </div>
                             </div>
                           </div>
                         </div>
-
-                        <p>Our work in AI for Science spans the <a href="https://arxiv.org/abs/2506.17609" target="_blank" rel="noopener" title="TyphoFormer: Language-Augmented Transformer for Accurate Typhoon Track Forecasting">natural sciences</a> and the <a href="https://arxiv.org/abs/2601.05437" target="_blank" rel="noopener" title="Tracing Moral Foundations in Large Language Models">social sciences</a>. When a model reproduces an observed pattern, what can we infer about the process that produced it? <a href="publications.html">All publications</a></p>
 
                         <h2 id="about">About</h2>
 
@@ -592,10 +730,10 @@
                         <details class="about-bio" id="biography">
                           <summary>
                             <span class="eco-kh"><svg class="eco-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#990000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"/><path d="M5 20.5c0-3.7 3.1-6.3 7-6.3s7 2.6 7 6.3"/></svg><span>Biography</span></span>
-                            <span class="about-bio-teaser">Dr. Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California, where he leads the FORTIS Lab. His research spans AI auditing, anomaly detection, and the use of AI in the natural and social sciences.</span>
+                            <span class="about-bio-teaser">Dr. Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California, where he leads the FORTIS Lab. His research focuses on auditing AI agents and detecting anomalies in data. He is now exploring how people and agents shape one another’s behavior over time.</span>
                             <span class="about-bio-more"><span class="about-bio-open">Read the full biography</span><span class="about-bio-close">Show less</span></span>
                           </summary>
-                          <p>Dr. Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California, where he leads the FORTIS Lab. His research spans AI auditing, anomaly detection, and the use of AI in the natural and social sciences.</p>
+                          <p>Dr. Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California, where he leads the FORTIS Lab. His research focuses on auditing AI agents and detecting anomalies in data. He is now exploring how people and agents shape one another’s behavior over time.</p>
                           <p>Dr. Zhao has authored over 100 peer-reviewed papers and is the creator of PyOD. The open-source projects he leads or co-develops have attracted over 30,000 GitHub stars and 70 million downloads. Applications range from anomaly detection in telemetry from the European Space Agency’s OPS-SAT satellite to outlier detection in official statistics at Germany’s central bank and scientific research at Oak Ridge National Laboratory. In industry, Genentech has integrated ADBench into its open-source data validation framework, while OpenAI has listed PyOD among the technical qualifications in its job postings. His anomaly detection tools are named or cited in 259 patents. A U.S. Senate committee, NIST, and two consecutive editions of the International AI Safety Report have cited his collaborative work on TrustLLM.</p>
                           <p>Dr. Zhao received the 2026 INFORMS Design Science Award for his work on the open-source anomaly detection ecosystem. His research has earned the Best Short Paper Award at ACM SIGSPATIAL, a CCC Second Prize at IEEE ICDM’s BlueSky Track, and research awards from Amazon (twice), NVIDIA, and Capital One. He was selected for AAAI New Faculty Highlights and Google Cloud Research Innovators. His lab holds a Survival and Flourishing Fund Speculation Grant and counts the Foresight Institute, AMD, and Meta among its supporters.</p>
                           <p>Dr. Zhao serves as Associate Co-Director of the USC Institute on Ethics and Trust in Computing. He has served as an Area Chair for ICML, ICLR, and NeurIPS, where he was named a Top Area Chair in 2026. He is on the editorial boards of four journals, including TMLR and IEEE TNNLS.</p>
@@ -651,6 +789,8 @@
 
                         <p><strong>[Dec 2026]</strong> <a href="https://xzx34.github.io/">Zixiang Xu</a> and our lab are inviting mathematicians to try <a href="https://insight-arena.org/"><b>MathInsight Arena</b></a>. Bring a problem from your own research, compare the questions two anonymous models propose, and refine the one you would like to pursue. <a href="https://insight-arena.org/#apply">Apply to participate</a> (Ph.D. students and beyond, all areas of mathematics).</p>
 
+                        <details class="smart-details" style="margin: 6px 0 10px 0;">
+                            <summary style="cursor: pointer;">Show more news</summary>
                         <p><strong>[Dec 2026]</strong> FORTIS was at <i>NeurIPS 2026</i> in Atlanta, December 9&ndash;13, where six of our Ph.D. students presented their papers. In the main track: <a href="https://aihemaotai.github.io/">Chenxiao Yu</a> with <a href="https://arxiv.org/abs/2601.05437"><b>Tracing Moral Foundations in Large Language Models</b></a>, <a href="https://lili0415.github.io/">Shawn Li</a> with <a href="https://arxiv.org/abs/2605.03410"><b>Geometry over Density: Few-Shot Cross-Domain OOD Detection</b></a>, <a href="https://raymondy.github.io/">Tiankai Yang</a> with <a href="https://arxiv.org/abs/2604.17299"><b>Cat-DPO: Category-Adaptive Safety Alignment</b></a>, and <a href="https://yqin43.github.io/">Yuehan Qin</a> with <a href="https://arxiv.org/abs/2606.02976"><b>Memory Retrieval for Changing Preferences</b></a>. At the workshops: <a href="https://weiyang930.github.io/">Wei Yang</a> with <a href="https://arxiv.org/abs/2610.11345"><b>SynCo</b></a> (TTCL) and <a href="https://xzx34.github.io/">Zixiang Xu</a> with <a href="https://arxiv.org/abs/2609.30243"><b>JevOut</b></a> (Agenthon). To connect with them for research conversations and collaborations, see <a href="lab.html">our lab page</a>.</p>
 
                         <p><strong>[Nov 2026]</strong> <a href="https://www.servicenow.com/workflow/ai/5-rules-ai-agent-delegation.html"><b>ServiceNow Workflow</b></a> quoted me on how recording approvals, retries, fallbacks, and delegation handoffs makes AI agents auditable.</p>
@@ -673,8 +813,6 @@
 
                         <p><strong>[Oct 2026]</strong> Birthday cheers at FORTIS! We celebrated with Korean BBQ, cake, and good company. <a href="lab.html#birthday-dinner-photos">Photos from our lab dinner</a>.</p>
 
-                        <details class="smart-details" style="margin: 6px 0 10px 0;">
-                            <summary style="cursor: pointer;">Show more news</summary>
                         <p><strong>[Sep 2026]</strong> Our paper <a href="https://arxiv.org/abs/2610.11345"><b>SynCo: Data Synthesis Co-Training for Self-Evolving LLMs via Multi-Agent Reinforcement Learning</b></a>, led by Ph.D. student <a href="https://weiyang930.github.io/">Wei Yang</a>, was accepted as a poster at the <i>NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)</i>.</p>
 
                         <p><strong>[Sep 2026]</strong> Our workshop proposal, <b>Geometric and Spatial Reasoning in Vision-Language Models (GSR-VLM)</b>, has been accepted to the <i>AAAI 2027</i> workshop program in Montr&eacute;al, Canada. I will serve as a co-organizer. See <a href="services.html#conference-workshop-organizing-roles">professional service</a>.</p>

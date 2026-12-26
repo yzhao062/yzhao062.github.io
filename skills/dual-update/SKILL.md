@@ -30,7 +30,7 @@ Not every change touches all of them. The table below maps the first two; the **
 | **Teaching course** | `teaching.html` | `cv/cv-full.tex` (Teaching section) | Include semester, course number, title, enrollment if known. |
 | **PhD student** | `data/lab-current-phd.json`; alumni in `data/lab-phd-alumni.json` | `cv/cv-full.tex` (PhD Students section; alumni subgroup) | JSON has structured fields; CV uses inline LaTeX. After a defense, move the record to the alumni file, which uses the same card renderer. |
 | **Open-source project** | `data/open-source.json` | `cv/open-source.tex` (**auto-generated**) | Edit JSON only, then run `python scripts/generate_cv_open_source.py`. Do NOT edit `cv/open-source.tex` directly. |
-| **Research direction / keywords** | `index.html` (Research section), `includes/sidebar.html` (Research Interests), `files/bio.txt`, `llms.txt` | `cv/cv-full.tex` and `cv/cv-1page.tex` (Research Summary section) | One primary current focus, the science of auditing AI agents with risk modeling, stands beside anomaly detection as an independent, established line. There are two open-source ecosystems, Auditable AI (Emerging) and Anomaly Detection (Established). AI for Science spans the natural and social sciences and is not a third. Keep these relations on every surface, `../yzhao062/README.md` included, and keep the bio concise. The four-direction umbrella (Input, Output, Action, Risk) is retired. After editing `includes/sidebar.html`, rerun `scripts/prerender_pages.py`. |
+| **Research direction / keywords** | `index.html` (Research section), `includes/sidebar.html` (Research Interests), `files/bio.txt`, `llms.txt` | `cv/cv-full.tex` and `cv/cv-1page.tex` (Research Summary section) | Lead with AI agent auditing and risk modeling. The social development of AI agents is a new research direction. Anomaly detection is an established program. Only Auditable AI and Anomaly Detection are open-source ecosystems. Preserve AI for Science as an interest. Match the three directions in the full CV and in the personal and lab READMEs. Keep the bio concise and rerun scripts/prerender_pages.py after sidebar or bio edits. |
 | **Lab name, expansion, or lab-level description** | `lab.html` | `cv/cv-full.tex` (Professional Experience, FORTIS item) | Also the USC-FORTIS organization page (see that section). The expansion of FORTIS reads the same, word for word, on every surface. |
 | **News item** | `index.html` (News section) | — | Website only. |
 | **Lab member** (non-PhD) | `data/lab-members.json` | — | Website only. When adding a new member, check `data/publications.json` for their published papers and populate the `publications` field. |
@@ -115,7 +115,7 @@ that read fluently while being wrong.
 | PyOD's own download figure | `data/open-source.json` | **Not the same number as the aggregate.** The site says PyOD alone has 65M+ downloads and all projects together reach 70 million. Mixing them misstates both. Both figures were last re-derived on 2026-12-17: PyOD alone is 69,155,987 lifetime on pepy.tech, and the aggregate is 75,896,883 across pyod, combo, suod, pygod and pytod (on 2026-09-12 they were 59,377,536 and 65,936,276). Download counts are additive across distinct packages; dependent-repository counts are not, because one repository appears under several siblings. |
 | PyOD adopters | `files/bio.txt` for the `> [!NOTE]` block; the "Who builds on it" callout in `opensource.html` for the `> [!TIP]` block | The bio says OpenAI **lists** PyOD among job qualifications and Genentech **integrated** ADBench; the callout separates **named by** OpenAI from **used by** the others. Keep each verb. Collapsing them into one verb claims endorsements nobody gave. |
 | Per-project star counts | `data/open-source.json` | Prefer a shields.io badge, which stays current on its own. |
-| Research structure | the two ecosystem headings under Research in `index.html` | Use the site's names verbatim, lead with the auditing ecosystem, and give the two headings the same level. |
+| Research structure | the three numbered headings under Research in index.html | Use the site’s names and order. Keep all three headings at the same level. |
 | Venture and advisory roles | `index.html` About, the Advisory Role card | Copy the site's description of each role, and give it the same weight the site gives it. |
 | Paper count, appointments, policy citations | `files/bio.txt` | Count peer-reviewed workshop papers. Keep “over 100 peer-reviewed papers” in the bio unless Yue asks to change it. |
 | Open-source table rows | `data/open-source.json` | |
@@ -308,29 +308,9 @@ Match the tone and length of nearby items. For paper acceptance, a one-sentence 
 
 If the user already has a relevant news item drafted or asks you to skip the news, do not add one.
 
-### Rolling Three-Month News Window (Do This Every Time a News Item Is Added)
+### News and Travel
 
-The News section in `index.html` keeps **only the current month and the two before it** visible. Everything older lives inside the collapsed `<details class="smart-details">` block whose summary reads "Show more news". Whenever you add a news item, fold anything that has fallen outside the window in the same edit, so the window maintains itself instead of drifting. (Confirmed by Yue 2026-08-01, when the visible list had grown to five months.)
-
-Worked example: adding an item in August 2026 leaves August, July, and June visible, and pushes May and everything older into the collapsed block.
-
-**How to fold, and what not to do.** The visible items sit directly above the `<details>` opener and the collapsed ones directly below its `<summary>`. To fold, **move the `<details>` and `<summary>` lines upward** so the now-outdated paragraphs fall inside the block. Do not cut and re-paste the paragraph text, and do not rewrite any wording. A correct fold produces a diff of two added lines and two removed lines, touching no news prose. If the diff is larger than that, something was rewritten and should be redone.
-
-Newly folded items land immediately after the `<summary>`, which puts them ahead of the items already collapsed and preserves reverse-chronological order throughout.
-
-**Verify after folding.** Count the news paragraphs before and after; the total must be unchanged, because folding hides items and never deletes them. Confirm the visible set covers exactly the intended three months, and confirm the `<details>` and `<p>` tags are still balanced inside the News section. A quick check:
-
-```python
-import re, collections, pathlib
-t = pathlib.Path("index.html").read_text()
-news = t.split('<h2 id="news">')[1].split('<h2 id="awards">')[0]
-head, tail = news.split("Show more news")
-print("visible:", dict(collections.Counter(re.findall(r"\[([A-Za-z]{3}) \d{4}\]", head))))
-print("folded :", dict(collections.Counter(re.findall(r"\[([A-Za-z]{3}) \d{4}\]", tail))))
-print("details balanced:", news.count("<details") == news.count("</details>"))
-```
-
-The window is about display only. Never delete a news item to satisfy it, and never reorder items to make the boundary land more neatly.
+Keep entries in reverse chronological order in `index.html`, with one paragraph per item. After adding an item at the top, run `python scripts/prerender_pages.py`. It keeps the six newest entries visible and folds the rest under “Show more news”. Verify that all previous entries remain in their original order and that the Awards section is unchanged.
 
 ## CV Paper Count Check
 

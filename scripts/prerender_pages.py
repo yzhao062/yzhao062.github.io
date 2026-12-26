@@ -534,9 +534,35 @@ def inject_region(source: str, marker_name: str, rendered: str, page: Path) -> s
     return source[:content_start] + replacement + source[end:]
 
 
+def fold_news(source: str) -> str:
+    """Keep the six newest News and Travel paragraphs above the disclosure."""
+    start = source.index('<h2 id="news">')
+    end = source.index('<h2 ', start + 1)
+    news = source[start:end]
+    news = re.sub(
+        r'(?m)^[ \t]*<details class="smart-details"[^>]*>\s*'
+        r'<summary[^>]*>Show more news</summary>\n(.*?)^[ \t]*</details>\n',
+        r'\1', news, flags=re.DOTALL,
+    )
+    items = list(re.finditer(r'(?m)^([ \t]*)<p\b', news))
+    if len(items) > 6:
+        boundary = items[6].start()
+        indent = items[6][1]
+        last = news.rindex('</p>') + len('</p>')
+        news = (
+            news[:boundary]
+            + f'{indent}<details class="smart-details" style="margin: 6px 0 10px 0;">\n'
+            + f'{indent}    <summary style="cursor: pointer;">Show more news</summary>\n'
+            + news[boundary:last]
+            + f'\n{indent}</details>'
+            + news[last:]
+        )
+    return source[:start] + news + source[end:]
+
+
 def render_page(page: Path, regions: Mapping[str, str]) -> tuple[str, bool]:
     source = page.read_text(encoding="utf-8")
-    rendered = source
+    rendered = fold_news(source) if page == INDEX_PAGE else source
     for marker_name, content in regions.items():
         rendered = inject_region(rendered, marker_name, content, page)
     return rendered, rendered != source

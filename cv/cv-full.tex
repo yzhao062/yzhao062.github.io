@@ -103,35 +103,25 @@
 
 \section{\sc Research Summary}
 
-Can we infer what \textit{should} happen from what \textit{usually} happens? An AI agent can carry out a routine action without permission, and a rare action may be exactly what the user requested. This distinction connects the two open-source research ecosystems I lead at USC.
+\textcolor{uscred}{\textbf{01}}\enspace \href{https://viterbi-web.usc.edu/~yzhao010/\#ecosystem}{\textbf{The Auditable AI Ecosystem}}\hfill{\small\textcolor{uscred}{\textsc{Current focus}}}\\
+How can we verify what an agent did and whether it had permission to act?\\
+\href{https://viterbi-web.usc.edu/~yzhao010/grade.html}{\textit{GRADE}} traces dependencies between actions. \href{https://viterbi-web.usc.edu/~yzhao010/catchbench.html}{\textit{CatchBench}} tests when failures become detectable.\\
+We study when an agent's past runs suffice to assess the \href{https://viterbi-web.usc.edu/~yzhao010/agent-risk.html}{risk of a new capability}.
 
-{\color{uscred}\textbf{\href{https://viterbi-web.usc.edu/~yzhao010/\#ecosystem}{The Auditable AI Ecosystem}}}\\
-My lab develops the \textbf{science of auditing AI agents}. We study what an agent must record so an auditor can reconstruct its actions and verify that it had permission to act. Our work on \textit{GRADE} traces how an agent's decisions depend on earlier steps. With \textit{CatchBench}, we test whether a failure can be identified before a run, while it unfolds, or only after it ends.
+\textcolor{uscred}{\textbf{02}}\enspace \href{https://viterbi-web.usc.edu/~yzhao010/\#social-development}{\textbf{The Social Development of AI Agents}}\hfill{\small\textcolor{uscred}{\textsc{New direction}}}\\
+Which habits follow an agent to a new team, and which stay with its original team?\\
+We study \href{https://arxiv.org/abs/2606.02976}{what to recall as users' preferences change} and \href{https://arxiv.org/abs/2604.01350}{errors from reusing another user's data}.
 
-Giving an agent new capabilities can change its risk. We study when records of past runs suffice to assess a proposed change and when we need new tests. This evidence could inform decisions about deployment and insurance coverage.
+\textcolor{uscred}{\textbf{03}}\enspace \href{https://viterbi-web.usc.edu/~yzhao010/\#anomaly-detection}{\textbf{The Anomaly Detection Ecosystem}}\hfill{\small\textcolor{uscred}{\textsc{Established}}}\\
+How can we choose an outlier detector when labels are scarce or unavailable?\\
+I created \href{https://viterbi-web.usc.edu/~yzhao010/pyod.html}{\textit{PyOD}} to run detectors. We built \href{https://arxiv.org/abs/2206.09426}{\textit{ADBench}} to compare them and \href{https://openreview.net/forum?id=KCd-3Pz8VjM}{\textit{MetaOD}} to select one.
 
-{\color{uscred}\textbf{\href{https://viterbi-web.usc.edu/~yzhao010/\#anomaly-detection}{The Anomaly Detection Ecosystem}}}\\
-How can we detect outliers when few or no examples are labeled? We develop interpretable detectors such as \textit{ECOD} and \textit{COPOD}. Our benchmark \textit{ADBench} compares methods across anomaly types and levels of supervision. \textit{MetaOD} uses performance on previous datasets to select a detector for an unlabeled dataset.
+\textbf{AI for Science}\quad Typhoon track forecasting and simulations of human behavior.
 
-I created \textit{PyOD} to make anomaly detection methods available in a common Python library. Our systems \textit{SUOD} and \textit{TOD} reduce the cost of running many detectors, and \textit{AD-AGENT} turns plain-language requests into anomaly detection workflows.
+\section{\sc Selected Impact}
+\href{https://github.com/HowieHwong/TrustLLM}{\textbf{TrustLLM}} is a benchmark in all five editions of the \href{https://futureoflife.org/ai-safety-index-winter-2025/}{Future of Life Institute AI Safety Index} through \href{https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf}{Winter 2026}. A \href{https://www.hsgac.senate.gov/wp-content/uploads/2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf}{U.S. Senate committee} and \href{https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf}{NIST} cite it. The \href{https://www.ai.mil/Portals/137/Documents/Resources\%20Page/2024-12GenAI-Responsible-AI-Toolkit.pdf}{U.S. Department of Defense} lists it in its generative AI toolkit.
 
-\textbf{AI for Science.} When a model reproduces an observed pattern, what can it tell us about the process that produced it? We study this question in the natural and social sciences, from typhoon track forecasting to simulations of human behavior.
-
-\vspace{0.05in}
-\Needspace{6\baselineskip}
-{\small
-Tools from this group have been cited in a
-\href{https://www.hsgac.senate.gov/wp-content/uploads/2024.06.11-Hedge-Fund-Use-of-AI-Report.pdf}{U.S.\ Senate committee report},
-\href{https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf}{NIST AI 100-2e2025},
-and the \href{https://www.ai.mil/Portals/137/Documents/Resources\%20Page/2024-12GenAI-Responsible-AI-Toolkit.pdf}{U.S.\ Department of Defense Generative AI Toolkit}.
-Researchers used \href{https://github.com/yzhao062/pyod}{PyOD} in a
-\href{https://www.nature.com/articles/s41597-025-05035-3}{benchmark of anomaly detection algorithms on European Space Agency OPS-SAT telemetry},
-and it is featured in
-\href{https://www.manning.com/books/outlier-detection-in-python}{five published books}.
-\href{https://github.com/HowieHwong/TrustLLM}{TrustLLM} serves as an official benchmark in all five editions of the
-\href{https://futureoflife.org/ai-safety-index-winter-2025/}{Future of Life Institute AI Safety Index}
-through \href{https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf}{Winter 2026}.
-}
+Researchers used \href{https://github.com/yzhao062/pyod}{\textbf{PyOD}} to compare detectors on \href{https://www.nature.com/articles/s41597-025-05035-3}{telemetry from the European Space Agency's OPS-SAT satellite}. It also appears in \href{https://www.manning.com/books/outlier-detection-in-python}{five books}.
 
 \section{\sc Professional Experience}
 
@@ -161,6 +151,7 @@ Consultant (Data Scientist)                                   \hfill Feb. 2017 -
 Research Associate (Intern)                            \hfill May. 2016 - Jan. 2017
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Education %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\Needspace{9\baselineskip}
 \section{\sc Education}
 
 \textbf{Carnegie Mellon University} \hfill Pittsburgh, PA \\
@@ -258,6 +249,7 @@ Engineer of the Month & \textit{Recognition} & \hfill Jun. 2014 \\
 
 \small\textit{Note: Monetary values are omitted for awards and recognitions received prior to PI role.}
 
+\Needspace{10\baselineskip}
 \input{open-source.tex}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Publications %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
