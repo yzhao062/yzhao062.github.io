@@ -33,6 +33,18 @@
     "abstract": "Publishers often revise and reissue images, yet valid watermarks may persist on superseded releases or unapproved edits. Even a current release can contain regions last authorized at different revisions. We introduce and formalize reissuable provenance: determining an image's current, superseded, or unissued status and recovering each region's last authorized revision (its generation), with abstention when evidence is insufficient. Generational Stratigraphy Fields (GSF) combine watermark evidence with an authenticated live reference to the current release, enabling replacement or retirement without rewriting circulated copies. Each reissue freshly embeds new generation labels in approved regions and inherited labels elsewhere, preserving history without requiring old watermarks to survive successive edits. Our complete-output reissuance evaluation follows 480 histories through four releases, retaining each AI editor's entire output. GSF achieves 99.67% accuracy in classifying issued images as current or superseded and 94.09% recall of unissued edits. After three reissues, one generation map provides time and location: it recovers regional labels with 93.13% median accuracy and localizes the latest approved revision with 92.86% IoU. Regional labels remain readable under tested delivery transformations that impair issued-state recognition. Watermarks can thus express who issued an image, which release is authoritative now, and when each region was last authorized."
   },
   {
+    "id": "wacv-generative-event-retiming",
+    "section": "conference",
+    "title": "Generative Event Retiming: Context-Preserving Event-Time Control in Video",
+    "paper_url": "https://arxiv.org/abs/2612.32385",
+    "authors": "Xiangbo Gao, Li Li, Yidong Huang, Bo Ni, Samyadeep Basu, Seunghyun Yoon, Tyler Derr, Xiaolei Huang, Yu Wang, Thien Huu Nguyen, Yue Zhao, Zhengzhong Tu, Franck Dernoncourt.",
+    "venue": "WACV, 2027",
+    "year": 2027,
+    "sort_date": "2027-01-06",
+    "links": [],
+    "abstract": "A generated or captured video can contain the right event at the wrong time: a reaction comes too early, or a punch lands off the beat. Existing editors offer rich semantic and spatial control, but global retiming changes the entire shot and track-based motion editing requires specifying a target trajectory. We formulate generative event retiming: given a source video, a Participant mask, and a target interval, move or locally rescale the selected event along its observed spatial path while keeping unrelated Context on the source timeline and coherently adapting unselected Dependents and event-induced Effects. We introduce EventRetime, a correspondence-conditioned source-video editor. Because natural video collections lack matched timing counterfactuals, our camera-aware data engine constructs 1,051 human-screened training pairs; bidirectional supervision and Dependent-mask dropout teach the model to infer coupled content from Participant-only control. EventRetime injects a compact output-to-source Residual Positional Encoding into a pretrained VACE editor. We also introduce EventRetime-Syn and EventRetime-Real. Relative to the strongest competing baseline, EventRetime reduces Warp MAE from 5.8 to 2.1 frames on the paired track and from 6.2 to 2.4 frames on the real track. Compared with direct composition, annotators prefer EventRetime for locality in 92.5% and overall quality in 88.8% of judgments. These results establish explicit event-time correspondence as an accurate and measurable control primitive for source-video editing. Code and datasets will be released."
+  },
+  {
     "id": "workshop-good-papers",
     "section": "workshop",
     "title": "Good Papers: Telling Which Research Papers Are Worth Reading",
@@ -94,6 +106,44 @@
     "abstract": "This study traces how a self-modifying coding agent uses SWE-bench outcomes to promote agents, select parents, and choose tasks for the next round."
   },
   {
+    "id": "preprint-decision-model-bias",
+    "section": "preprint",
+    "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+    "paper_url": "https://arxiv.org/abs/2612.41429",
+    "authors": "Wanqiong Deng, Zixiang Xu, Yue Zhao.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-12-24",
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/DECIBEL-Audit/DECIBEL"
+      },
+      {
+        "type": "project",
+        "url": "https://decibel-audit.github.io/"
+      }
+    ],
+    "abstract": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; on financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%. Training shrinks every cue's effect, with open-ended answer order and authority keeping the largest share; the more a backbone prefers its own answers, the more its models do. Models from one backbone vary widely, so each needs its own audit, especially for answer order and authority, before its probabilities drive decisions."
+  },
+  {
+    "id": "preprint-financial-compute",
+    "section": "preprint",
+    "title": "Where Should a Financial Language Model Spend Its Compute?",
+    "paper_url": "https://arxiv.org/abs/2612.38272",
+    "authors": "Ojas Nimase, Xinyan Xie, Yue Zhao, Yushun Dong.",
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "sort_date": "2026-12-23",
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/LabRAI/Financial-AI-Benchmarking"
+      }
+    ],
+    "abstract": "Large language models (LLMs) are increasingly deployed to classify financial text. Two method types adapt an LLM to this task: prompting, which optimizes the query, and fine-tuning, which updates the model's weights on labeled data. Practitioners choose between them, yet most methods were evaluated on their own model, data, and metric, without reported cost. We present FinCompute, a benchmark that re-implements twelve financial sentiment methods on one corpus. It measures accuracy alongside per-query and training cost while varying the model (family, size, precision) and its adaptation (training data, data size, prompting effort). We report three findings. First, neither a larger model nor heavier prompting substitutes for fine-tuning: a smaller fine-tuned model beats a larger prompted one at a fraction of the per-query cost. Second, the gap lies at the neutral boundary: most errors confuse neutral with positive or negative rather than positive with negative, and prompted models misjudge both how many sentences are neutral and which ones. Third, fine-tuning gains carry over to text similar to the training data but not to different text (news, but not tweets), so a new kind of text needs its own labels."
+  },
+  {
     "id": "preprint-masked-video-action",
     "section": "preprint",
     "title": "Masked Video-Action Prediction",
@@ -128,6 +178,10 @@
     "year": 2026,
     "sort_date": "2026-12-17",
     "links": [
+      {
+        "type": "pdf",
+        "url": "https://viterbi-web.usc.edu/~yzhao010/files/papers/insurable-agents.pdf"
+      },
       {
         "type": "github",
         "url": "https://github.com/yzhao062/insurable-agents"

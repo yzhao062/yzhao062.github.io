@@ -1,0 +1,10 @@
+{
+  "id": "wacv-generative-event-retiming",
+  "title": "Generative Event Retiming: Context-Preserving Event-Time Control in Video",
+  "year": 2027,
+  "venue": "WACV, 2027",
+  "paper_url": "https://arxiv.org/abs/2612.32385",
+  "authors_display": "Xiangbo Gao, Li Li, Yidong Huang, Bo Ni, Samyadeep Basu, Seunghyun Yoon, Tyler Derr, Xiaolei Huang, Yu Wang, Thien Huu Nguyen, Yue Zhao, Zhengzhong Tu, Franck Dernoncourt.",
+  "bibtex_key": "gao2027retiming",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/wacv-generative-event-retiming.bib"
+}

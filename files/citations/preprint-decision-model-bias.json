@@ -1,0 +1,10 @@
+{
+  "id": "preprint-decision-model-bias",
+  "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2612.41429",
+  "authors_display": "Wanqiong Deng, Zixiang Xu, Yue Zhao.",
+  "bibtex_key": "deng2026auditing",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-decision-model-bias.bib"
+}

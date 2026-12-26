@@ -170,12 +170,13 @@ def format_venue_and_year(venue: str, year: int | None) -> str:
 
 
 LINK_ICONS = {
+    "pdf": '<i class="fas fa-file-pdf" style="font-size:18px" aria-hidden="true"></i>',
     "bib": '<i class="fas fa-quote-left" aria-hidden="true"></i>',
     "github": '<i class="fab fa-github" style="font-size:18px" aria-hidden="true"></i>',
     "project": '<i class="fas fa-globe" style="font-size:18px" aria-hidden="true"></i>',
     "huggingface": '<span class="pub-hf" aria-hidden="true">&#129303;</span>',
 }
-LINK_LABELS = {"bib": "BibTeX", "github": "Code", "project": "Project page", "huggingface": "Hugging Face", "arxiv": "arXiv", "paper": "Paper"}
+LINK_LABELS = {"bib": "BibTeX", "github": "Code", "project": "Project page", "huggingface": "Hugging Face", "arxiv": "arXiv", "paper": "Paper", "pdf": "PDF"}
 DEFAULT_ICON = '<i class="fas fa-link" style="font-size:18px" aria-hidden="true"></i>'
 
 
@@ -190,7 +191,7 @@ def render_material_links(item: Mapping[str, Any]) -> list[str]:
             continue
         label = LINK_LABELS.get(kind, "Link")
         href = str(link["url"])
-        if kind == "project":
+        if kind in {"project", "pdf"}:
             href = href.removeprefix(SITE_BASE)
         anchors.append(
             f'<a href="{escaped(href)}" aria-label="{label}" title="{label}">'
