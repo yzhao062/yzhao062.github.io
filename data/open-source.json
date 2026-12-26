@@ -84,7 +84,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 170,
+    "stars": 171,
     "tags": [
       "Agent Auditability",
       "Agent Reliability",
@@ -203,7 +203,7 @@
       "Benchmarks",
       "Tutorials"
     ],
-    "last_updated_at": "2026-03-02T04:42:20Z"
+    "last_updated_at": "2026-12-26T06:42:52Z"
   },
   {
     "name": "CS-Paper-Checklist",
@@ -232,7 +232,7 @@
     "docs_url": "https://suod.readthedocs.io",
     "paper_url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/37385144cac01dff38247ab11c119e3c-Abstract.html",
     "demo_url": "",
-    "stars": 396,
+    "stars": 397,
     "tags": [
       "Anomaly Detection",
       "Acceleration",
@@ -406,7 +406,7 @@
       "Configuration",
       "MCP"
     ],
-    "last_updated_at": "2026-12-25T07:50:54Z"
+    "last_updated_at": "2026-12-25T19:29:40Z"
   },
   {
     "name": "agent-style",
@@ -417,7 +417,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html",
     "paper_url": "",
     "demo_url": "https://pypi.org/project/agent-style/",
-    "stars": 768,
+    "stars": 770,
     "tags": [
       "AI Agents",
       "Agent Configuration",
