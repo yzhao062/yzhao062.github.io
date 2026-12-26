@@ -5,26 +5,26 @@
   <script defer src="assets/js/plausible.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Yue Zhao">
-  <meta name="description" content="PyOD 3 offers 60+ anomaly detectors for tables, time series, graphs, text, and images. Users can select and run detectors in plain English.">
-  <meta name="keywords" content="PyOD, PyOD 3, anomaly detection, outlier detection, Python, ADEngine, agentic anomaly detection, od-expert, MCP, multi-modal, tabular, time series, graph, text, image, Yue Zhao, USC, FORTIS Lab">
+  <meta name="description" content="PyOD 3 offers 60+ anomaly detectors for tables, time series, graphs, text, images, and audio. Users can select and run detectors in plain English.">
+  <meta name="keywords" content="PyOD, PyOD 3, anomaly detection, outlier detection, Python, ADEngine, agentic anomaly detection, od-expert, MCP, multi-modal, tabular, time series, graph, text, image, audio, Yue Zhao, USC, FORTIS Lab">
   <title>PyOD 3 | Agentic Anomaly Detection at Scale</title>
   <link rel="canonical" href="https://viterbi-web.usc.edu/~yzhao010/pyod.html">
   <link rel="icon" type="image/x-icon" href="images/logo2.ico">
   <meta property="og:type" content="website">
   <meta property="og:title" content="PyOD 3 | Agentic Anomaly Detection at Scale">
-  <meta property="og:description" content="PyOD 3 offers 60+ anomaly detectors for tables, time series, graphs, text, and images. Users can select and run detectors in plain English.">
+  <meta property="og:description" content="PyOD 3 offers 60+ anomaly detectors for tables, time series, graphs, text, images, and audio. Users can select and run detectors in plain English.">
   <meta property="og:url" content="https://viterbi-web.usc.edu/~yzhao010/pyod.html">
   <meta property="og:image" content="https://viterbi-web.usc.edu/~yzhao010/images/logo.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="PyOD 3 | Agentic Anomaly Detection at Scale">
-  <meta name="twitter:description" content="PyOD 3 offers 60+ anomaly detectors for tables, time series, graphs, text, and images. Users can select and run detectors in plain English.">
+  <meta name="twitter:description" content="PyOD 3 offers 60+ anomaly detectors for tables, time series, graphs, text, images, and audio. Users can select and run detectors in plain English.">
   <meta name="twitter:image" content="https://viterbi-web.usc.edu/~yzhao010/images/logo.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareSourceCode",
     "name": "PyOD",
-    "description": "PyOD 3 offers 60+ anomaly detectors for tables, time series, graphs, text, and images. Users can select and run detectors in plain English.",
+    "description": "PyOD 3 offers 60+ anomaly detectors for tables, time series, graphs, text, images, and audio. Users can select and run detectors in plain English.",
     "url": "https://viterbi-web.usc.edu/~yzhao010/pyod.html",
     "codeRepository": "https://github.com/yzhao062/pyod",
     "programmingLanguage": "Python",
@@ -77,6 +77,13 @@
       color: #990000;
       white-space: nowrap;
     }
+    @media (max-width: 375px) {
+      .pyod-layer-table th, .pyod-layer-table td, .pyod-impact-table td {
+        padding-inline: 6px;
+        overflow-wrap: anywhere;
+      }
+      .pyod-layer-table td:first-child, .pyod-impact-table td:first-child { white-space: normal; }
+    }
     pre.pyod-code-block {
       background: #1e1e1e;
       color: #e6e6e6;
@@ -115,7 +122,7 @@
         </p>
         <p>
           <strong>PyOD 3</strong> extends the library along two dimensions at once. It spans 60+ detectors across
-          <strong>tabular, time series, graph, text, and image</strong> data, and it adds an intelligent
+          <strong>tabular, time series, graph, text, image, and audio</strong> data, and it adds an intelligent
           orchestration core (<code>ADEngine</code>) and an <strong>agentic investigation layer</strong> so AI
           agents can drive an expert-level anomaly detection workflow on your data in plain English. The classic
           <code>fit</code>/<code>predict</code> API stays unchanged; nothing existing breaks.
@@ -258,6 +265,10 @@ y_test_scores  = clf.<span class="fn">decision_function</span>(X_test)  <span cl
             <tr>
               <td>Graph</td>
               <td>DOMINANT, CoLA, CONAD, AnomalyDAE, GUIDE, Radar, ANOMALOUS, SCAN (PyTorch Geometric input).</td>
+            </tr>
+            <tr>
+              <td>Audio</td>
+              <td>EmbeddingOD scores individual audio clips from files or waveform arrays. Install <code>pyod[audio]</code>.</td>
             </tr>
             <tr>
               <td>Text / Image</td>

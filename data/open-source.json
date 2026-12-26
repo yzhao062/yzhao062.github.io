@@ -22,7 +22,7 @@
     "name": "PyOD",
     "category": "Library",
     "role": "Primary",
-    "description": "PyOD 3 provides 60+ anomaly detectors for tables, time series, graphs, text, and images. It supports detector selection and analysis through natural language. 65M+ downloads.",
+    "description": "PyOD 3 provides 60+ anomaly detectors for tables, time series, graphs, text, images, and audio. It supports detector selection and analysis through natural language. 65M+ downloads.",
     "repo_url": "https://github.com/yzhao062/pyod",
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
@@ -41,18 +41,18 @@
     "name": "auditable",
     "category": "Agent Auditability",
     "role": "Primary",
-    "description": "An open-source system of record for AI-agent decisions: it captures what each decision relied on, replays it against live state and rolls back the committed action when it no longer holds, and ranks the steps of a finished run by structural blast share, on one typed graph across an agent's plan, run, and review.",
+    "description": "A Python library for auditing AI agents. Check permissions before a run, monitor for failures during execution, and locate errors in a completed trace. Compare methods on CatchBench.",
     "repo_url": "https://github.com/yzhao062/auditable",
     "docs_url": "https://auditable-ai.readthedocs.io/",
-    "paper_url": "https://arxiv.org/abs/2606.22741",
+    "paper_url": "https://doi.org/10.1145/3806096.3844816",
     "demo_url": "https://pypi.org/project/auditable/",
     "stars": 32,
     "tags": [
       "Agent Auditability",
-      "Decision Replay",
-      "Runtime Governance",
-      "Recovery",
-      "Python SDK"
+      "Failure Detection",
+      "Fault Localization",
+      "Permission Checks",
+      "Python"
     ],
     "last_updated_at": "2026-12-20T19:10:52Z"
   },

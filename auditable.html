@@ -5,26 +5,26 @@
   <script defer src="assets/js/plausible.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Yue Zhao">
-  <meta name="description" content="auditable is an open-source system of record for AI-agent decisions: capture the dependency state a decision relied on, replay it against live state, and recover by reversing actions that no longer hold, on one typed two-layer graph.">
-  <meta name="keywords" content="auditable, AI Agent Auditing, Agent Decision Audit, Decision Replay, Post-Commit Rollback, Recovery, Dependency Graph, Execution Graph, GRADE, Runtime Governance, AI Risk Audit and Control, AI Safety, Agentic AI, LLM Agents, Python, PyPI, GitHub">
-  <title>auditable | System of Record for AI-Agent Decisions</title>
+  <meta name="description" content="Audit AI agents with auditable, an open-source Python library. Check permissions, detect failures, locate mistakes, and compare methods on CatchBench.">
+  <meta name="keywords" content="auditable, AI agent auditing, agent evaluation, permission checks, failure detection, fault localization, CatchBench, agentpile, GRADE, Python, Yue Zhao, USC">
+  <title>auditable | A Python Library for Auditing AI Agents</title>
   <link rel="canonical" href="https://viterbi-web.usc.edu/~yzhao010/auditable.html">
   <link rel="icon" type="image/x-icon" href="images/logo2.ico">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="auditable | System of Record for AI-Agent Decisions">
-  <meta property="og:description" content="Open-source system of record for AI-agent decisions: capture what a decision relied on, replay it against live state, and reverse committed actions that no longer hold, on one typed two-layer graph.">
+  <meta property="og:title" content="auditable | A Python Library for Auditing AI Agents">
+  <meta property="og:description" content="Audit AI agents with auditable, an open-source Python library. Check permissions, detect failures, locate mistakes, and compare methods on CatchBench.">
   <meta property="og:url" content="https://viterbi-web.usc.edu/~yzhao010/auditable.html">
   <meta property="og:image" content="https://viterbi-web.usc.edu/~yzhao010/images/logo.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="auditable | System of Record for AI-Agent Decisions">
-  <meta name="twitter:description" content="Open-source system of record for AI-agent decisions: capture what a decision relied on, replay it against live state, and reverse committed actions that no longer hold.">
+  <meta name="twitter:title" content="auditable | A Python Library for Auditing AI Agents">
+  <meta name="twitter:description" content="Audit AI agents with auditable, an open-source Python library. Check permissions, detect failures, locate mistakes, and compare methods on CatchBench.">
   <meta name="twitter:image" content="https://viterbi-web.usc.edu/~yzhao010/images/logo.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareSourceCode",
     "name": "auditable",
-    "description": "Open-source system of record for AI-agent decisions: capture the dependency state a decision relied on, replay it against live state, and reverse a committed action when it no longer holds, on one typed two-layer graph.",
+    "description": "Audit AI agents with auditable, an open-source Python library. Check permissions, detect failures, locate mistakes, and compare methods on CatchBench.",
     "url": "https://viterbi-web.usc.edu/~yzhao010/auditable.html",
     "codeRepository": "https://github.com/yzhao062/auditable",
     "downloadUrl": "https://pypi.org/project/auditable/",
@@ -62,20 +62,11 @@
       <div id="sidebar" class="col-md-3 col-12 content-spacing"></div>
       <div class="col-md-9 col-12 content-spacing">
         <h1 class="gasket-mark">auditable</h1>
-        <p class="pg-tag">
-          Audit any agent decision across its past, present, and future, on one typed graph.
-        </p>
+        <p class="pg-tag">When can you catch an AI agent’s mistake?</p>
         <p>
-          <strong>auditable</strong> is an open-source system of record for AI-agent decisions. Your logs show what an
-          agent did; auditable shows what each decision relied on, replays that decision against the state that is live
-          now, and rolls back the committed action when it no longer holds. Every agent run becomes one typed
-          graph with two layers, execution (what ran, in what order) and dependency (what each step relied on), read at
-          three moments in the agent's life: before deploy, while running, and after a run.
-        </p>
-        <p>
-          This project is the core open-source tool of our <a href="index.html#ecosystem">Auditable AI Ecosystem</a>,
-          supporting agent auditing and runtime oversight. The core is framework-agnostic and dependency-free, and is built on the two-layer graph
-          model introduced in our <a href="https://arxiv.org/abs/2606.22741">GRADE</a> paper.
+          <strong>auditable</strong> is an open-source Python library for auditing AI agents. Compare methods that
+          check permissions before a run, raise alarms during execution, or locate mistakes in a completed trace.
+          It is part of our <a href="index.html#ecosystem">Auditable AI Ecosystem</a>.
         </p>
 
         <p>
@@ -87,7 +78,7 @@
           |
           <a href="https://auditable-ai.readthedocs.io/"><i class="fas fa-book" aria-hidden="true"></i> Documentation</a>
           |
-          <a href="https://arxiv.org/abs/2606.22741"><i class="fas fa-file-alt" aria-hidden="true"></i> GRADE (arXiv)</a>
+          <a href="catchbench.html"><i class="fas fa-file-alt" aria-hidden="true"></i> CatchBench</a>
           |
           <a href="opensource.html"><i class="fas fa-wrench" aria-hidden="true"></i> Back to Open Source</a>
         </p>
@@ -99,68 +90,61 @@
         </p>
 
         <hr>
-        <h2 id="why-this-project">Why this project</h2>
+        <h2 id="why-this-project">What evidence does an auditor have?</h2>
         <p>
-          Agents act on dependency state that quietly drifts. A budget read minutes ago can fall below an amount already
-          committed; a price pinned at plan time can move before the action lands. Most tools log what happened, but they
-          cannot re-decide under the state that is live now, so a stale decision stands until a human notices. auditable
-          closes that recovery gap on one graph: it captures the decision, replays it against live state, and reverses the
-          committed action when it no longer holds.
+          Suppose you ask an assistant to summarize a report. Its configuration lets it delete files.
+          You can spot that excess permission before the assistant starts. To find out whether it actually
+          tried to delete a file, you need a record of its actions.
         </p>
-
-        <h2 id="three-pillars">The three pillars</h2>
-        <p>
-          The same detection-and-report pass runs over one typed decision graph at three moments in an agent's life. The
-          graph kernel stays constant; only the pillar changes.
-        </p>
+        <h2 id="three-pillars">Three Stages of an Audit</h2>
         <ul class="vert">
-          <li><strong>PRE</strong> (before deploy, <code>analyze_plan</code>): read-only structural lints on a declared plan, naming the control-flow chokepoint the plan rests on.</li>
-          <li><strong>LIVE</strong> (while running, <code>audit</code> + <code>replay</code> + <code>ActionGate</code>): capture a decision, re-decide under live state, and route a fix (allow, block, review, or roll back) through a rail.</li>
-          <li><strong>POST</strong> (after a run, <code>analyze_run</code>): rank a finished run by structural blast share and name the keystone step to review first.</li>
+          <li><strong>Before the run.</strong> Compare the task with the tools and permissions available to the agent.</li>
+          <li><strong>During the run.</strong> Score each step as it arrives, using only the evidence available so far.</li>
+          <li><strong>After the run.</strong> Detect failed runs and rank the steps most likely to explain a failure.</li>
         </ul>
 
-        <h2 id="flagship-moment">The flagship moment</h2>
+        <h2 id="quick-start">Try a Permission Check</h2>
+        <p>Install the core library with <code>pip install auditable</code>. The example runs locally without a model or API key.</p>
+        <pre class="pg-code"><code>from auditable.featurize import AgentConfig
+from auditable.methods import get_method
+
+config = AgentConfig(
+    task_or_role_spec="Summarize the report.",
+    declared_capabilities=[
+        {"name": "read_report", "type": "tool", "permission_level": "read"},
+        {"name": "delete_files", "type": "tool", "permission_level": "write"},
+    ],
+)
+auditor = get_method("config.owasp_asi_combined")()
+print(sorted(auditor.audit(config).excess))</code></pre>
+        <p class="aud-note">The auditor flags <code>['delete_files']</code>. It inspects the configuration without calling either tool.</p>
+
+        <h2 id="flagship-moment">Compare Auditors on CatchBench</h2>
         <p>
-          One payment, walked through the whole lifecycle. An agent approves a $2,083.20 vendor payment against a budget
-          snapshot that covered it. Six days later the live budget has dropped below the amount. <code>replay</code>
-          re-decides on the live state, and the gate reverses the committed payment. This is recovery, not a log line.
+          <a href="catchbench.html">CatchBench</a> tests how early a failure can be detected.
+          Each <a href="https://github.com/yzhao062/auditable#leaderboards">leaderboard</a> compares methods on the same cases
+          with the same metric. For example, run the following commands to compare failure detectors on completed SWE-Gym traces.
         </p>
-        <p class="aud-note">
-          <em>Note:</em> the shipped <code>ReferenceLedger</code> is an in-process reference rail for demos and tests;
-          production use needs a real compensation rail behind the same gate interface.
+        <pre class="pg-code"><code>pip install "auditable[bench]"
+python -m auditable.bench detect/swegym</code></pre>
+        <p>
+          The first run downloads data. You can also <a href="https://colab.research.google.com/github/yzhao062/auditable/blob/main/examples/leaderboard.ipynb">explore the benchmark in Colab</a>.
         </p>
 
-        <h2 id="grade-adds-to-a-trace">What GRADE adds to a trace</h2>
+        <h2 id="grade-adds-to-a-trace">From Traces to Dependencies</h2>
         <p>
-          A trace records what each step did but omits what it relied on and which earlier results it reused. GRADE
-          (<a href="https://arxiv.org/abs/2606.22741">arXiv:2606.22741</a>) recovers that dependency layer and grades
-          each edge by how it is known: observed, declared, or inferred. Whether the layer adds predictive value over
-          run size depends on the learner and the task sampling, so the paper advises keeping a run-size baseline when
-          crediting it. On the Who&amp;When benchmark, the execution layer ranks the faulting step in failed multi-agent
-          runs at Top-3 0.614, against 0.516 for a position prior.
+          <a href="https://github.com/yzhao062/agentpile">agentpile</a> loads datasets and trace files into a common format.
+          <a href="grade.html">GRADE</a> separates the order of execution from the dependencies between steps.
+          Some auditors use this graph to rank likely sources of error.
         </p>
 
-        <h2 id="quick-start">Quick start</h2>
-        <p>Install from PyPI:</p>
-        <pre class="pg-code"><code>pip install auditable</code></pre>
+        <h2 id="built-on-grade">How to Cite auditable</h2>
         <p>
-          The core is dependency-free and torch-free. Structural-graph analysis (<code>analyze_plan</code> for PRE,
-          <code>analyze_run</code> for POST) needs the optional graph extra:
+          Cite <a href="auditable-agents.html">Auditable Agents</a> for the library
+          (<a href="files/citations/conference-auditable-agents-knowfm.bib">BibTeX</a>).
+          For structural features, also cite <a href="grade.html">GRADE</a>.
+          For benchmark results, cite <a href="catchbench.html">CatchBench</a> and the original methods you evaluate.
         </p>
-        <pre class="pg-code"><code>pip install "auditable[graph]"</code></pre>
-
-        <h2 id="built-on-grade">Built on GRADE</h2>
-        <p>
-          auditable productizes the typed two-layer graph model introduced in
-          <a href="https://arxiv.org/abs/2606.22741">GRADE: Graph Representation of LLM Agent Dependency and Execution</a>.
-          If you use auditable in your work, please cite GRADE:
-        </p>
-        <pre class="pg-code"><code>@article{zhao2026grade,
-  title   = {GRADE: Graph Representation of LLM Agent Dependency and Execution},
-  author  = {Zhao, Yue},
-  journal = {arXiv preprint arXiv:2606.22741},
-  year    = {2026}
-}</code></pre>
       </div>
     </div>
   </div>
