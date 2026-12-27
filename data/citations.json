@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T16:27:44Z",
+  "generated_at": "2026-12-27T15:59:13Z",
   "source": "meta-finder citation-tracker, Semantic Scholar Graph API",
-  "paper_count": 154,
-  "total_citations": 10433,
+  "paper_count": 160,
+  "total_citations": 10461,
   "papers": [
     {
       "id": "workshop-final-state-sufficiency-gsrvlm",
@@ -20,6 +20,15 @@
       "venue": "ICLR, 2027",
       "section": "conference",
       "citation_count": 1,
+      "influential_citations": 0
+    },
+    {
+      "id": "wacv-generative-event-retiming",
+      "title": "Generative Event Retiming: Context-Preserving Event-Time Control in Video",
+      "year": 2027,
+      "venue": "WACV, 2027",
+      "section": "conference",
+      "citation_count": 0,
       "influential_citations": 0
     },
     {
@@ -59,10 +68,55 @@
       "influential_citations": 0
     },
     {
+      "id": "preprint-decision-model-bias",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "section": "preprint",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
+      "id": "preprint-financial-compute",
+      "title": "Where Should a Financial Language Model Spend Its Compute?",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "section": "preprint",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
+      "id": "preprint-masked-video-action",
+      "title": "Masked Video-Action Prediction",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "section": "preprint",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
       "id": "preprint-insurable-agents",
       "title": "Insurable Agents",
       "year": 2026,
       "venue": "SSRN preprint",
+      "section": "preprint",
+      "citation_count": 0,
+      "influential_citations": 0
+    },
+    {
+      "id": "preprint-enterprise-agents",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "section": "preprint",
+      "citation_count": 1,
+      "influential_citations": 0
+    },
+    {
+      "id": "preprint-spike-sorting",
+      "title": "Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting",
+      "year": 2026,
+      "venue": "arXiv preprint",
       "section": "preprint",
       "citation_count": 0,
       "influential_citations": 0
@@ -244,7 +298,7 @@
       "year": 2026,
       "venue": "EACL, 2026",
       "section": "conference",
-      "citation_count": 39,
+      "citation_count": 40,
       "influential_citations": 0
     },
     {
@@ -253,7 +307,7 @@
       "year": 2026,
       "venue": "WWW, 2026",
       "section": "conference",
-      "citation_count": 35,
+      "citation_count": 36,
       "influential_citations": 6
     },
     {
@@ -262,7 +316,7 @@
       "year": 2026,
       "venue": "ICLR, 2026",
       "section": "conference",
-      "citation_count": 18,
+      "citation_count": 19,
       "influential_citations": 1
     },
     {
@@ -280,7 +334,7 @@
       "year": 2026,
       "venue": "ICLR, 2026",
       "section": "conference",
-      "citation_count": 69,
+      "citation_count": 70,
       "influential_citations": 4
     },
     {
@@ -289,7 +343,7 @@
       "year": 2026,
       "venue": "ACL, 2026",
       "section": "conference",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citations": 0
     },
     {
@@ -298,7 +352,7 @@
       "year": 2026,
       "venue": "ICLR, 2026",
       "section": "conference",
-      "citation_count": 22,
+      "citation_count": 23,
       "influential_citations": 5
     },
     {
@@ -334,7 +388,7 @@
       "year": 2026,
       "venue": "ICLR, 2026",
       "section": "conference",
-      "citation_count": 63,
+      "citation_count": 64,
       "influential_citations": 1
     },
     {
@@ -343,7 +397,7 @@
       "year": 2025,
       "venue": "NeurIPS Workshop on Multi-Turn Interactions in Large Language Models (MTI-LLM), 2025",
       "section": "workshop",
-      "citation_count": 29,
+      "citation_count": 30,
       "influential_citations": 0
     },
     {
@@ -586,8 +640,8 @@
       "year": 2024,
       "venue": "ICML, 2024",
       "section": "conference",
-      "citation_count": 405,
-      "influential_citations": 35
+      "citation_count": 407,
+      "influential_citations": 36
     },
     {
       "id": "conference-adgym-design-choices-for-deep-anomaly-detection",
@@ -640,7 +694,7 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 592,
+      "citation_count": 594,
       "influential_citations": 91
     },
     {
@@ -685,8 +739,8 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 304,
-      "influential_citations": 35
+      "citation_count": 305,
+      "influential_citations": 36
     },
     {
       "id": "conference-suod-accelerating-large-scale-unsupervised-heterogeneous-outlier-detection",
@@ -712,8 +766,8 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 633,
-      "influential_citations": 82
+      "citation_count": 634,
+      "influential_citations": 83
     },
     {
       "id": "conference-data-denoising-scrna",
@@ -892,7 +946,7 @@
       "year": 2023,
       "venue": "ACM Computing Surveys, 2023",
       "section": "journal",
-      "citation_count": 2656,
+      "citation_count": 2663,
       "influential_citations": 85
     },
     {
@@ -910,7 +964,7 @@
       "year": 2022,
       "venue": "Nature Chemical Biology, 2022",
       "section": "journal",
-      "citation_count": 245,
+      "citation_count": 246,
       "influential_citations": 15
     },
     {
@@ -919,8 +973,8 @@
       "year": 2022,
       "venue": "TKDE, 2022",
       "section": "journal",
-      "citation_count": 639,
-      "influential_citations": 57
+      "citation_count": 640,
+      "influential_citations": 58
     },
     {
       "id": "journal-pyod-a-python-toolbox-for-scalable-outlier-detection",
@@ -928,7 +982,7 @@
       "year": 2019,
       "venue": "JMLR, 2019.",
       "section": "journal",
-      "citation_count": 1022,
+      "citation_count": 1023,
       "influential_citations": 69
     },
     {
@@ -964,7 +1018,7 @@
       "year": 2026,
       "venue": "Book chapter in Safe, Secure and Sovereign Agents (Springer), conditionally accepted pending revisions",
       "section": "book-chapter",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citations": 1
     },
     {
@@ -1162,7 +1216,7 @@
       "year": 2026,
       "venue": "ACM AI Leadership Summit, 2026, pp. 1–5; earlier version at ACL 2026 KnowFM Workshop",
       "section": "conference",
-      "citation_count": 25,
+      "citation_count": 26,
       "influential_citations": 1
     },
     {
@@ -1207,7 +1261,7 @@
       "year": 2026,
       "venue": "KDD D&B Track, 2026",
       "section": "conference",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citations": 0
     },
     {
