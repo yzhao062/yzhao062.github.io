@@ -1,6 +1,8 @@
 # Base Query Bank
 
-Curated base queries for the news-search skill. This bank covers high-priority outlets and tools but is not exhaustive. For triage rules on when to add queries at runtime, see the "Query Bank Triage Rules" section in `SKILL.md`. For Dimension 3, any outlet in `outlet-registry.md` without a query here should be searched at runtime using the generation rule in `SKILL.md`.
+This bank covers high-priority outlets and tools. Follow the query triage rules in `SKILL.md`. In Dimension 3 generate a query for each eligible outlet in `outlet-registry.md` that lacks one here.
+
+Skip automatic paper digests, generated summaries, bare listings and automatic reposts across this bank and generated searches. Use catalogues as routes to the original work. Keep editorial translations, employer feeds and independently selected benchmarks.
 
 Replace `{YEAR}` with the current year and `{YEAR-1}` with the previous year. Queries are grouped by dimension.
 
@@ -107,7 +109,7 @@ AEGIS "pre-execution firewall" OR "tool call" agent USC OR arXiv 2603.12621
 GRADE "agent execution" OR "dependency graph" arXiv 2606.22741 OR yzhao062/grade
 FORTIS benchmark "over-privilege" agent skills arXiv 2605.09163
 "auditable" SDK "system of record" agent decisions yzhao062 OR pypi
-"awesome-auditable-ai" OR "auditable AI" curated list github
+"agent-audit" syllabus OR assignment OR lab site:edu
 "Auditability Card" agent disclosure
 ```
 
@@ -377,8 +379,8 @@ university syllabus PyOD "anomaly detection" course materials
 ### Code ecosystem & package dependents
 
 ```
-site:paperswithcode.com PyOD OR ADBench OR "anomaly detection"
-site:paperswithcode.com TrustLLM OR TrustGen OR DoxBench
+site:edu "from pyod" assignment OR notebook
+site:edu "TrustLLM" lecture OR syllabus
 GitHub "import pyod" OR "from pyod" language:python stars:>10
 site:libraries.io PyOD dependents downstream
 PyPI PyOD dependents downstream packages
@@ -547,13 +549,11 @@ site:cmu.edu "Yue Zhao" anomaly detection
 USC Viterbi news "computer science" AI security safety {YEAR-1} {YEAR}
 ```
 
-### Developer community
+### Enterprise Engineering
 
 ```
-site:news.ycombinator.com PyOD anomaly detection
-site:news.ycombinator.com "agent-audit" OR "Aegis" AI agent security
-site:reddit.com/r/MachineLearning PyOD OR TrustLLM "Yue Zhao"
-site:stackoverflow.com PyOD anomaly detection
+"PyOD" anomaly detection "production" engineering
+"agent-audit" integration workflow documentation
 ```
 
 ## § Dimension 4: Topic Proximity

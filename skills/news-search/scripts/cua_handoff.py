@@ -1,11 +1,12 @@
 """Write a round's browser download handoff, or scan the documents that came back.
 
-  python cua_handoff.py make <archive>
+  python cua_handoff.py make <archive> [--pending-only]
   python -I cua_handoff.py intake <archive> <folder>
 
 <archive> is the round's run folder, external-research/news-search-<date>. `make` writes
-CUA-HANDOFF.md there from three sources: references/cua-handoff.md, the documents listed in
-download-queue.tsv (url, why), and the candidates whose page was refused. An address stays on
+CUA-HANDOFF.md there from pending-sites.tsv (url, scope), download-queue.tsv (url, why),
+blocked candidates and the standard queries and sites in references/cua-handoff.md.
+Use --pending-only to limit work to this round's gaps. A download stays on
 the list in later rounds until documents-scanned.tsv says it was saved or skipped, or a later
 round resolves the candidate. `intake` reads <folder>/log.tsv, scans every file it names, and updates
 documents-scanned.tsv. Documents that a script fetched go through the same intake, with the
@@ -45,10 +46,11 @@ def document_url(row):
     return urljoin(url, unquote(inner[1])) if inner else url
 
 
-def pending(archive):
+def pending(archive, current_only=False):
     """Addresses still to fetch, from every round up to this one that kept a queue."""
     todo = {}
-    for folder in sorted(archive.parent.glob("news-search-*")):
+    folders = [archive] if current_only else sorted(archive.parent.glob("news-search-*"))
+    for folder in folders:
         if folder.name > archive.name or not (folder / "download-queue.tsv").exists():
             continue
         todo.update((row["url"], row["why"]) for row in read_tsv(folder / "download-queue.tsv"))
@@ -64,7 +66,7 @@ def pending(archive):
     return todo
 
 
-def make(archive):
+def make(archive, pending_only=False):
     if any(row["item"] for row in read_tsv(archive / "documents-scanned.tsv")):
         raise SystemExit("This list has already been worked on, and rewriting it would renumber the items "
                          "that log.tsv refers to. The next round carries over what is left.")
@@ -77,20 +79,27 @@ def make(archive):
         queries.append(" OR ".join(f'"{i}"' for i in ids[start:start + 10])
                        + f" {SITES} -site:osti.gov -site:nih.gov -site:par.nsf.gov")
     sites = re.findall(r"^\| (https\S+) \| (.+) \|$", part["Site Searches"], re.M)
-    downloads = pending(archive)
+    priority = [(row["url"], row["scope"]) for row in read_tsv(archive / "pending-sites.tsv")]
+    downloads = pending(archive, current_only=pending_only)
+    if pending_only:
+        queries, sites = [], []
     out = [f"# Browser Download Handoff, {archive.name.removeprefix('news-search-')}", "",
            "Work through the numbered items below and save the documents for a later full-text search. "
-           "The Google queries matter most, then the downloads, then the site searches.", "",
+           "Start with unfinished priority sites, then direct downloads, Google and standard site searches.", "",
            f"**Save folder:** `~/Downloads/{archive.name}/`", "",
            "## Rules", "", part["Rules"], "", "## Return Log", "", part["Return Log"], "",
-           "## Google Queries", ""]
-    out += [f"- **G{n}** `{q}`" for n, q in enumerate(queries, 1)]
+           "## Priority Sites", ""]
+    out += [f"- **S{n}** <{url}> ({scope})" for n, (url, scope) in enumerate(priority, 1)]
     out += ["", "## Direct Downloads", ""]
     out += [f"- **D{n}** <{url}> ({why})" for n, (url, why) in enumerate(downloads.items(), 1)]
-    out += ["", "## Site Searches", "", f"Search each site for {SITE_TERMS}.", ""]
-    out += [f"- **S{n}** <{url}> ({holder})" for n, (url, holder) in enumerate(sites, 1)]
+    if queries:
+        out += ["", "## Google Queries", ""]
+        out += [f"- **G{n}** `{q}`" for n, q in enumerate(queries, 1)]
+    if sites:
+        out += ["", "## Standard Site Searches", "", f"Search each site for {SITE_TERMS}.", ""]
+        out += [f"- **S{n}** <{url}> ({holder})" for n, (url, holder) in enumerate(sites, len(priority) + 1)]
     (archive / "CUA-HANDOFF.md").write_text("\n".join(out) + "\n", encoding="utf-8")
-    return len(queries), len(downloads), len(sites)
+    return len(queries), len(downloads), len(priority) + len(sites)
 
 
 def read_document(path):
@@ -120,7 +129,8 @@ def intake(archive, folder):
     on_disk = {p.name for p in folder.iterdir() if p.is_file() and p.name != "log.tsv" and not p.name.startswith(".")}
     logged = {row["file"] for row in log if row["file"]}
     items = {row["item"] for row in log} - {""}  # empty when a script fetched the documents
-    problems = [f"no log line for item {item}" for item in listed if items and item not in items]
+    problems = [f"no log line for item {item}" for item in listed if (items or not log) and item not in items]
+    problems += [f"unfinished item {row['item']}: {row['note']}" for row in log if row["outcome"] == "not-run"]
     problems += [f"no log line, so no address: {name}" for name in sorted(on_disk - logged)]
     problems += [f"logged but missing from the folder: {name}" for name in sorted(logged - on_disk)]
     problems += [f"saved without an address: {row['file']}" for row in log if row["file"] and not row["url"]]
@@ -131,6 +141,8 @@ def intake(archive, folder):
 
     old = read_tsv(archive / "documents-scanned.tsv")
     rows = {(row["item"], row["url"], row["file"]): row for row in old}
+    # A resumed session replaces its not-run marker while keeping prior downloads.
+    rows = {key: row for key, row in rows.items() if row["outcome"] != "not-run" or row["item"] not in items}
     for row in log:
         if row["item"].startswith("D") and row["item"] in listed and row["url"] != listed[row["item"]]:
             row["note"] = f"{row['note']} final address {row['url']}".strip() if row["url"] else row["note"]
@@ -148,10 +160,11 @@ if __name__ == "__main__":
     parser.add_argument("action", choices=["make", "intake"])
     parser.add_argument("archive", type=Path)
     parser.add_argument("folder", type=Path, nargs="?")
+    parser.add_argument("--pending-only", action="store_true", help="Only this run's unfinished sites and downloads")
     args = parser.parse_args()
     if args.action == "make":
         print("Wrote {}: {} queries, {} downloads, {} site searches".format(
-            args.archive / "CUA-HANDOFF.md", *make(args.archive)))
+            args.archive / "CUA-HANDOFF.md", *make(args.archive, pending_only=args.pending_only)))
         raise SystemExit
     if not args.folder:
         parser.error("intake needs the folder of returned files")

@@ -44,6 +44,12 @@ class ScannerTests(unittest.TestCase):
         self.assertIn((1, COPOD), self.terms(("COPOD - Copula Based Outlier De-\ntection", "")))
         self.assertIn((1, COPOD), self.terms(("COPOD: Copula-Based", ""), ("Outlier Detection", "")))
 
+    def test_benchmark_names_in_tables(self):
+        names = {"CUA-SWE", "M3OOD", "DOG-DPO", "GLIP-OOD", "TAGFN"}
+        hits = self.terms(("CUA-SWE M3OOD DOG-DPO GLIP-OOD TAGFN", ""),
+                          ("CUA-SWEX XM3OOD dog-dpo GLIP-OOD2 TAGFNs GRADE", ""))
+        self.assertEqual(hits, {(1, name) for name in names})
+
 
 class HandoffTests(unittest.TestCase):
     def setUp(self):
@@ -61,6 +67,50 @@ class HandoffTests(unittest.TestCase):
     def test_bot_check_redirect(self):
         self.assertEqual(document_url({"url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DGV6yjHJ2W5"}),
                          "https://openreview.net/forum?id=GV6yjHJ2W5")
+
+    def test_early_browser_files_and_unfinished_search(self):
+        archive = self.archive("2030-01-01", "https://x.gov/r.pdf\treport\n")
+        returned = self.root / "early"
+        returned.mkdir()
+        (returned / "lecture.html").write_text("<h1>Week 4</h1><p>PyOD " + "course exercise " * 20 + "</p>")
+        pdf(returned / "r.pdf", ("FrontierPhysics is a component of the reported index.\n" * 6, ""))
+        header = "item\toutcome\tfile\turl\tnote\n"
+        (returned / "log.tsv").write_text(header + "\tsaved\tlecture.html\thttps://x.edu/course\tWeek 4\n"
+                                          "\tsaved\tr.pdf\thttps://x.gov/r.pdf\tcard\n")
+        problems, results = intake(archive, returned)
+        self.assertEqual(problems, [])
+        for name, term in [("lecture.html", "PyOD"), ("r.pdf", "FrontierPhysics")]:
+            self.assertIn(term, [hit[1] for hit in results[name][1]])
+        (archive / "pending-sites.tsv").write_text("url\tscope\nhttps://x.org/jobs\tCheck role descriptions\n")
+        self.assertEqual(make(archive, pending_only=True), (0, 0, 1))
+        text = (archive / "CUA-HANDOFF.md").read_text()
+        self.assertIn("**S1** <https://x.org/jobs> (Check role descriptions)", text)
+        self.assertNotIn("**G1**", text)
+        later = self.root / "later"
+        later.mkdir()
+        (later / "log.tsv").write_text(header + "S1\tnot-run\t\t\tpage 2\n")
+        self.assertEqual(intake(archive, later)[0], ["unfinished item S1: page 2"])
+        (later / "log.tsv").write_text(header + "S1\tnone\t\thttps://x.org/jobs\tchecked page 2\n")
+        self.assertEqual(intake(archive, later)[0], [])
+        self.assertEqual([r["outcome"] for r in read_tsv(archive / "documents-scanned.tsv")],
+                         ["saved", "saved", "none"])
+
+    def test_priority_order_and_verified_exclusions(self):
+        self.archive("2030-01-01", "https://x.gov/old.pdf\tprevious\n")
+        rows = [dict(url="https://x.org/0", status="dropped", flags=["aggregator"]),
+                dict(url="https://x.org/1", status="paywall_or_blocked", flags=["ai_generated"],
+                     title="System card on AI-generated text"),
+                dict(url="https://x.org/2", status="paywall_or_blocked", title="Lecture notes")]
+        archive = self.archive("2030-02-01", "https://x.org/0\tdigest\nhttps://x.org/1\tcard\n", rows)
+        self.assertEqual(list(pending(archive, current_only=True)), ["https://x.org/1", "https://x.org/2"])
+        (archive / "pending-sites.tsv").write_text("url\tscope\nhttps://x.org/cards\tRead supplements\n")
+        queries, downloads, sites = make(archive)
+        self.assertGreater(queries, 0)
+        self.assertEqual(downloads, 3)
+        text = (archive / "CUA-HANDOFF.md").read_text()
+        self.assertLess(text.index("**S1** <https://x.org/cards>"), text.index("**G1**"))
+        for i in range(1, sites + 1):
+            self.assertEqual(text.count(f"**S{i}**"), 1)
 
     def test_addresses_wait_until_fetched_or_resolved(self):
         blocked = [dict(url=f"https://x.org/{n}", title=n, status="paywall_or_blocked") for n in "abc"]

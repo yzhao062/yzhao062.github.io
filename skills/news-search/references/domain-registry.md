@@ -1,8 +1,34 @@
 # Domain Registry
 
-Seed domains by source class. Phase A queries fan out to seeded domains in addition to the open dragnet, never instead of it. The registry is a recall floor, not a filter.
+Use these sources alongside open searches. Exclude automated summaries and bare listings as targets, including historical examples below. Keep catalogues, hiring feeds and archives as routes to originals.
 
 The registry is grown from each round's confirmed hits (see "Post-Round Harvest" in `SKILL.md`). Once a quarter, run a registry-disabled pass to surface outlet classes the registry has not seen yet.
+
+## Priority Sources for Computer Use and Document Scans
+
+Work down the table in Phase A. The target column orders discovery. Classify each document from its contents. For each index follow redirects, detail pages and appendices. In site searches combine the named topics with the public inventory and local-language variants.
+
+| Target | Starting URL | Route and scope | Last complete |
+|---|---|---|---|
+| T0 | https://www.anthropic.com/system-cards | Index. All system cards, including links without a PDF extension | |
+| T0 | https://deploymentsafety.openai.com/ | Index. System cards and updates | |
+| T0 | https://deepmind.google/models/model-cards/ | Index. Model cards and linked technical reports | |
+| T0 | https://developers.google.com/health-ai-developer-foundations/ | Index. Health model cards, data sources and evaluation tables | |
+| T0 | https://openai.com/careers/search/ | Ashby feed and browser. Search full descriptions for tool names, then open official postings | |
+| T0 | https://www.anthropic.com/careers/jobs | Greenhouse feed and browser. Check requirements and responsibilities across roles | |
+| T0 | https://www.nist.gov/publications/search | Browser. AI evaluation, agent security, auditability, anomaly detection and draft standards | |
+| T0 | https://www.everycrsreport.com/reports.csv | Catalogue. AI oversight, security and risk reports, including revisions | |
+| T0 | https://publications.jrc.ec.europa.eu/repository/ | Browser. AI assurance, evaluation and monitoring reports | |
+| T0 | https://www.ey.com/ | Browser. National editions of AI and cybersecurity studies, including French reports | |
+| T1 | https://www.osti.gov/ | Browser. National lab reports on AI evaluation and anomaly detection | |
+| T1 | https://futureoflife.org/ | Index. AI Safety Index editions, methods and benchmark tables | |
+| T1 | https://www.microsoft.com/en-us/research/blog/ | Browser. Research articles about benchmarks and tools | |
+| T1 | https://www.technologyreview.com/topic/artificial-intelligence/ | Browser. AI reporting, expert quotes and incident coverage. Search names and research questions separately | |
+| Course | https://cse6040.gatech.edu/ | Browser. Course environment, lectures, assignments and notebooks. Follow D7 leads at other schools too | |
+
+A blank date means no complete pass is recorded. On the first pass cover the entire relevant series or search results, including older documents. Later rounds compare the whole listing with the last complete inventory for additions and revisions, including backdated entries and changes at reused URLs. Revisit open gaps. A negative applies only to the version read. Check current vacancies each round.
+
+Save the list of public document URLs and versions in the run folder. Record source URL, date, query or series, route, documents read, last page reached, unresolved links and outcome in the round notes. Advance **Last complete** to the run date only after covering that row's whole scope and verifying its candidates. Leave it unchanged for narrower or incomplete checks. Add recurring primary indexes discovered in D3 or D8 here.
 
 ## Class to outlet_class Field Value
 
@@ -104,7 +130,7 @@ Vendor and independent security research blogs that publish original analyses na
 
 ## AI-Generated and Aggregator Sites (`ai-aggregator`)
 
-Sites that auto-generate or auto-aggregate content about arXiv papers. Hard cap at Tier 3 by Phase B. See `references/disclaimer-patterns.md` for detection patterns.
+Detection only. Exclude these automatic summaries from queries, verification queues and new ledger counts. This applies to the same class in the harvest history. See `references/disclaimer-patterns.md` for detection patterns.
 
 | Domain | Notes |
 |---|---|
@@ -187,9 +213,7 @@ did not.
 
 ## MCP Registries and Agent-Skill Marketplaces (`mcp-registry`)
 
-New class, 2026-09-22. Agent tooling now has its own distribution surfaces, and the FORTIS
-over-privilege benchmark targets agent skills directly, so a listing here is on-topic rather than
-incidental. The first sweep found PyOD on two of them and clean zeros everywhere else.
+Historical listings only. Skip directory searches. Continue checking official specifications, revisions and independently implemented integrations.
 
 | Domain | Notes |
 |---|---|

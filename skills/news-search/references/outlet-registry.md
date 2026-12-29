@@ -191,8 +191,6 @@ Patents are a separate source class from government documents. Phase A should ta
 | MarkTechPost | marktechpost.com | AI research news |
 | AI:PRODUCTIVITY | aiproductivity.ai | AI tools news |
 | DEV Community | dev.to | Developer community |
-| Hacker News | news.ycombinator.com | Tech community |
-| Reddit r/MachineLearning | reddit.com/r/MachineLearning | ML community |
 | USC Viterbi News | viterbischool.usc.edu | University PR |
 | Harvard Medical School News | hms.harvard.edu | University PR |
 | Amazon Science | amazon.science | Industry research |

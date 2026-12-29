@@ -38,7 +38,7 @@ SEED_TERMS = {
 }
 
 
-SHORT_NAMES = set()  # filled by load_terms; matched as whole words in their own case
+SHORT_NAMES = {"CUA-SWE", "M3OOD", "DOG-DPO", "GLIP-OOD", "TAGFN"}  # case-sensitive whole words
 IDENTIFIERS = set()  # filled by load_terms; a longer DOI or repository name is another work
 TITLE_KEYS = {}  # filled by load_terms; start of a title, letters and digits only -> title
 AUTHOR_NAMES = {"Yue Zhao", "Zhao Y.", "Zhao et al"}  # a lead at most, never evidence alone
@@ -107,7 +107,7 @@ def load_terms(repo_root=REPO_ROOT):
                 if arxiv:
                     terms.add(arxiv)
     SHORT_NAMES.update(short - terms)
-    terms |= short | IDENTIFIERS
+    terms |= SHORT_NAMES | IDENTIFIERS
     terms.difference_update({"auditable", "GRADE", "Topology Matters", "No Attacker Needed"})
     # Sort by length desc so multi-word titles match before substrings; tie-break by name.
     return sorted(terms, key=lambda t: (-len(t), t.lower()))

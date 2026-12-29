@@ -1,11 +1,11 @@
 ---
 name: news-search
-description: Systematic web search for news, media, policy, and industry coverage of FORTIS Lab publications, tools, and research. Use when the user asks for a news audit, media coverage check, broader impact evidence, or visibility search for their work.
+description: Search for verified external impact of FORTIS Lab research. Use web search, Computer Use and document scans for T0/T1 reports, press, teaching, ecosystem adoption and academic use.
 ---
 
 # News & Media Coverage Search
 
-Systematically search for external coverage of Yue Zhao / FORTIS Lab work across all outlet types: tech press, security press, business press, government/policy, industry analysts, science press, AI newsletters, and universities.
+Systematically search for external coverage of Yue Zhao / FORTIS Lab work across all outlet types: tech press, security press, business press, government/policy, industry analysts, science press, editorial newsletters, and universities.
 
 ## When to Use
 
@@ -30,6 +30,8 @@ Read these files before starting:
 If parallel workers and web search are available, run dimensions in parallel; otherwise process dimensions sequentially. Batch queries conservatively to stay within tool rate limits.
 
 **Before building any launcher, read `references/fan-out-reliability.md` and use `scripts/dispatch_lanes.sh`.** A full round dispatches thirty to forty lanes. The 2026-08-30 round lost lanes four separate times, and the dispatcher reported success on every one. A CRLF in a unit list silently no-opped twelve lanes at exit 0. Editing a launcher mid-flight killed three supervising shells. `setsid` is absent from Git Bash, so a fire-and-forget rewrite launched nothing while printing success. Truncated stdout from a killed shell was then read as a complete record of what it had dispatched. The one rule that covers all four: an exit code is not evidence that work happened, a result file is. Reconcile every dispatched unit against a complete result before reporting a wave finished or integrating anything from it. Complete means present, non-empty, not headed by a dispatcher's `FALLBACK` header, and, where the launcher recorded the lane's dispatcher exit, an exit of 0. Non-empty alone reports a timed-out lane as a success.
+
+Read [Computer Use and document scans](#computer-use-and-document-scans) and the [browser rules](references/cua-handoff.md) before assigning discovery work. The coordinator operates the browser.
 
 Read these reference files before starting:
 
@@ -60,7 +62,9 @@ Run the two-phase pipeline described below. Phase A gathers candidates into `new
 
 ### High-Value Evidence Only
 
-From the 2026-11-17 round on, lanes search for and verify only evidence that can reach Tier 0 to Tier 2, Ledger 6, Ledger 7, or the high-value Ledger 3 types: patents, theses, books, university courses, enterprise documents, organization-owned code and framework integrations, specifications, datasets, and any document that benchmarks or compares against a lab work. The long tail is neither searched for nor verified. That covers individual blog posts and tutorials, aggregator and machine-written pages, newsletter digests that only list a link, personal repositories, curated lists, videos other than interviews with the PI, forum and social posts, and platform listings. Yue judged their value limited (2026-11-16). Verification only moves a Phase A tier down (110 of 420 candidates moved down and none moved up), so dropping the long tail costs little at the top. Existing Ledger 3 cluster rows stay as recorded and stop growing, and held long-tail records stay held. Every paper and tool is still searched; only what a lane reports narrows.
+A full audit covers every work. Search and verify T0 and T1 first. Keep T2, the agent-auditing and scientific-use ledgers, awards, and evidence of adoption in courses, books, theses, patents, enterprise documents, code, specifications, datasets and comparisons. A single named entry in a system card or a course environment qualifies for review. Describe exactly what the source shows, distinguishing preinstallation from a classroom exercise and an index component from a direct evaluation.
+
+**Apply this exclusion to every worker prompt, open search, browser task, registry sweep and D10 request.** Skip automated digests, generated paper summaries, unedited machine translations, automatic reposts and bare directory entries. Ignore incidental hits and drop any that reach verification. Retain editorial coverage, independently selected benchmarks and implementations. Search thesis catalogues, employer feeds, report repositories and archives to locate original evidence. Count the underlying document once. Keep historical counts intact. Continue to skip generic tutorials, link dumps, personal posts and forum chatter.
 
 One exception applies to the auditing line. Lanes also report a public personal repository, owned by someone outside the lab and its co-authors, that imports, runs, configures, benchmarks or cites a lab tool. Record its owner, path and commit in the round notes. It gets no ledger row and enters no count, so a later `[notes]` match on it is not an unwritten promotion. Forks and link lists do not qualify.
 
@@ -85,15 +89,23 @@ Each audit runs in two phases. Phase A discovers candidates without classifying 
 
 ### Phase A: Candidate Gathering
 
-Build the [Standing Lane plan](#standing-lane-query-plan) before dispatch and check its log before closing Phase A.
+Start the priority sources below and build the [Standing Lane plan](#standing-lane-query-plan) before dispatch. Check both for gaps before closing Phase A.
 
-Run news-search dimensions D1-D8 plus D10 and emit candidates as JSON-Lines records to `news-search-candidates.jsonl` at the project root. Handle citation-affiliation evidence through the freshness-gated [[citation-audit]] hook (see "Cross-skill: citation-audit integration" below), not as a Phase A candidate dimension. Do not assign tiers yet. Do not write to `news-coverage-audit.md` yet.
+Run the dimensions selected by [Run Modes](#run-modes) and emit candidates as JSON-Lines records to `news-search-candidates.jsonl` at the project root. Handle citation-affiliation evidence through the freshness-gated [[citation-audit]] hook (see "Cross-skill: citation-audit integration" below), not as a Phase A candidate dimension. Leave tier decisions and edits to `news-coverage-audit.md` for Phase B.
 
 Each candidate carries the schema in `references/candidate-schema.md`: URL, title, snippet, surfacing query, outlet class, fetch timestamp, plus empty placeholders for the Phase B fields (flags, direct-mention, tier, notes).
 
 When Phase A completes, present the candidate count grouped by dimension and outlet class to the user. The user (or a reviewer such as Codex) can scan the candidate list and flag wrong query routing or wrong outlet-class tagging before Phase B starts. This is the cheap, parallelizable stage; treat it as re-runnable.
 
 Add `news-search-candidates.jsonl` to `.git/info/exclude` (local, untracked) before the first run so `git add -A` does not stage scratch output.
+
+### Computer Use and Document Scans
+
+1. **Start with the [priority sources](references/domain-registry.md#priority-sources-for-computer-use-and-document-scans).** Full and Quick cover the table in order. Targeted, Topic, Ecosystem and PDF modes use the rows relevant to their scope. Download intake, standalone affiliation audits and D10-only prompts skip this pass. Keep the selected dimensions and Standing Lane. In a bounded run report unfinished sources.
+2. **Enumerate releases even when search finds nothing.** Scan every in-scope report and supplement on the first pass, then new, changed and unresolved documents. Use scripts for public indexes, full employer feeds and bulk text scans. Search all inventory terms inside documents. Follow benchmark suites to their components and check the exact edition. A source may link to a PDF through a redirect or a detail page.
+3. **Search with Computer Use.** Open the built-in browser for the interactive rows, including site search, filters, pagination, expanded tables, lecture materials and official job pages. Inspect the visible results after each action. Use the [browser rules](references/cua-handoff.md#rules) for access and privacy. If a script returns a shell, open the original in the browser. When PDF export fails, try the public PDF address shown by the browser. For example, following a [system card link](https://www.anthropic.com/system-cards) to its final PDF recovers FrontierPhysics on page 221 of the Opus 5.6 and Sonnet 5.6 card (Ledger 1 row 43).
+4. **Bring the evidence back in this round.** Save public PDFs or rendered HTML in a dedicated local folder. Run [intake](#browser-download-handoff) on these files with an empty `item` in each log row, before generating the numbered handoff. Keep a public URL for the original and its version. Record the discovery route in `lane` and the actual query or index path in `surfacing_query`. Send hits through the same candidate and verification steps as web results.
+5. **Account for gaps.** Mark each source complete, partial, blocked or not run in the round notes. If the browser is unavailable or a search remains unfinished, queue its starting URL and remaining scope (including the search terms, page and public identifiers needed without a checkout) in the run folder’s `pending-sites.tsv` (tab-separated header `url`, `scope`) for a separate computer-use agent. Queue individual documents in `download-queue.tsv`. An unfinished source cannot support a negative result. Revisit gaps on the next pass.
 
 ### Phase B: Verify and Classify
 
@@ -104,8 +116,8 @@ reached by a new URL, and a later sweep of the same round put the rate at 5 of 1
 Verification that checks a candidate against its source but never against the ledger cannot tell new
 coverage from a new URL. The check is local and cheap, so it runs first, over every candidate.
 
-    python scripts/build_identity_index.py build --out scratch/<date>/identity-index.jsonl
-    python scripts/build_identity_index.py check --index scratch/<date>/identity-index.jsonl --stdin
+    python skills/news-search/scripts/build_identity_index.py build --out "$ROUND/identity-index.jsonl"
+    python skills/news-search/scripts/build_identity_index.py check --index "$ROUND/identity-index.jsonl" --stdin
 
 With no `--audit`, the index reads the audit, the citation-affiliation audit and the round notes; every run archive's `candidates.jsonl` is always added.
 
@@ -187,15 +199,12 @@ For each candidate in `news-search-candidates.jsonl`, fetch the page and apply f
 1. **Pre-tier filter: first-party / already-tracked / disambiguation drops**. Before running the citation rule, drop the candidate if it falls into any of these patterns (each was stepped into during the 2026-05-07 round):
    - First-party hosting on the PI's current or prior institution (e.g., the PI's CMU PhD-era profile, an NSF PAR record of the PI's own grant output, a journal mirror of the PI's own paper).
    - Already-tracked award URL — the canonical landing page for an award already recorded in Ledger 5.
-   - Coauthor-institution publication listing — a bare research-listing page on a coauthor institution's site (Microsoft Research, Adobe Research, etc.) that is not editorial; demote to Ledger 3.
+   - A bare research-listing page on a coauthor institution's site (Microsoft Research, Adobe Research, etc.) with no independent editorial material.
    - Name-collision drop — the match is on a different person ("Yue Zhao" → Yuchen / Siyan / Qingyue / W. / D. Zhao) or a different project ("Aegis" → Forrester AEGIS / NVIDIA Aegis / RedHat aegis-ai; "TrustLLM" → trustllm.eu; "TDC" → TDCJ / J&J Therapeutics Discovery). Consult `references/disambiguation-registry.md`.
 2. **Direct-mention / topic-validation routing** (the citation verification rule in the Output section). If the page names the work, person, lab, co-author, institution, or direct URL per one of clauses 1 to 6, fill `direct_mention` and continue as coverage. If it does not pass direct mention but clearly covers the same topic area, set `tier: "topic-validation"` and keep it for the Topic Validation appendix, not a coverage ledger. If it is neither direct coverage nor topic validation, set `tier: "dropped"` and record the drop reason in `notes`.
 
-   **Neither a snippet nor a summarizing fetch is verified evidence** for Tier 0 / Tier 1 candidates, and reference-list checks are grepped from raw PDF text and raw HTML at every tier. A summarizing fetch on 2026-09-12 reported a bibliography entry absent from a 557 KB page where it exists, and on another paper re-rendered an author-year bibliography as a numbered list and returned a printed reference number that the document does not contain. Record the format with every locator, and expect author-year bibliographies carrying no printed numbers at all. WebSearch summaries can synthesize content that does not appear in the source (the 2026-05-07 round caught this with GAO-26-108695: snippet claimed TrustLLM citation; manual PDF extraction confirmed the PDF says nothing of the sort). Tier 0 / Tier 1 promotion requires direct fetch of the source — `pdf_term_scan.py` for PDFs, real-UA HTTP for web pages. If the source is gated and cannot be re-fetched, set `tier_guess: phase_b_priority` and leave as a candidate; do not count.
-3. **Disclaimer / aggregator detection** (`references/disclaimer-patterns.md`). Run the regex sweep on fetched content. Set entries in the candidate's `flags[]` field. Hard caps:
-   - `ai_generated` and `aggregator` are capped at Tier 3 regardless of outlet domain.
-   - `machine_translated` is capped at Tier 3 unless `editorial_translation` is also set.
-   - `paywall_or_blocked` is held for manual verification, not classified from snippet alone.
+   **Neither a snippet nor a summarizing fetch is verified evidence** for Tier 0 / Tier 1 candidates, and reference-list checks are grepped from raw PDF text and raw HTML at every tier. A summarizing fetch on 2026-09-12 reported a bibliography entry absent from a 557 KB page where it exists, and on another paper re-rendered an author-year bibliography as a numbered list and returned a printed reference number that the document does not contain. Record the format with every locator, and expect author-year bibliographies carrying no printed numbers at all. WebSearch summaries can synthesize content that does not appear in the source (the 2026-05-07 round caught this with GAO-26-108695: snippet claimed TrustLLM citation; manual PDF extraction confirmed the PDF says nothing of the sort). For T0 and T1, verify the original PDF with `pdf_term_scan.py` or read the original HTML directly. A rendered page saved through Computer Use and scanned by intake also qualifies. Check the passage in the original. Include the quote and the PDF page or HTML heading. Hold unreadable sources for follow-up.
+3. **Check the source** against [disclaimer patterns](references/disclaimer-patterns.md). Confirm that any disclaimer describes the page itself. Flags alone cannot exclude a source. Drop automated summaries, catalog listings and translations without editorial review with `status: dropped` and the reason. Retain original curated data and editorial translations. Hold blocked originals with `status: paywall_or_blocked`.
 4. **Tier assignment** per the tier structure in the Output section. Assign coverage tiers (Tier 0 through Tier 5) only to candidates that pass direct mention; topic-only candidates keep `tier: topic-validation` from step 1.
 5. **Registry harvest status**. For each kept coverage row, set `registry_status` to `existing` or `new` after checking the page's registered domain against `references/domain-registry.md`. Leave `registry_status` empty on dropped and topic-validation rows.
 
@@ -203,7 +212,7 @@ Phase B writes direct-coverage rows (Tier 0 through Tier 5) to the coverage ledg
 
 ### Domain Registry and Post-Round Harvest
 
-`references/domain-registry.md` lists known high-value source classes (gov / policy PDFs, EU research projects, patents, China tech media, security research blogs, AI-newsletter aggregators, and others) with seed domains. Phase A queries fan out to seeded domains in addition to the open dragnet, never instead of it. The registry is a recall floor, not a filter.
+`references/domain-registry.md` lists known high-value source classes (gov / policy PDFs, EU research projects, patents, China tech media, security research blogs, editorial research publications and others) with seed domains. Search eligible domains alongside open searches. Use the automatic aggregator list only to identify exclusions.
 
 After each audit, harvest the domains of every confirmed Phase B hit and append new ones to the registry under the appropriate class. If no class fits, create one (lowercase-hyphenated name). This is the only way the registry stays current as new outlet types appear; without it, the registry freezes and re-discovery cost recurs.
 
@@ -317,9 +326,9 @@ See `references/search-queries.md` § Dimension 2 for the full query list.
 
 Systematically check each outlet category using `site:` filters. This is the most important dimension for finding coverage the other dimensions miss.
 
-**Categories:** security press, business press, top tech press, AI newsletters, science press, government/policy, industry analysts, university/institutional press, developer community.
+**Categories:** security press, business press, top tech press, editorial AI newsletters, science press, government/policy, industry analysts, university/institutional press and original engineering articles.
 
-**Generation rule:** `references/search-queries.md` § Dimension 3 provides base queries for the highest-priority outlets. For any outlet domain listed in `references/outlet-registry.md` that does not have an explicit query in the query bank, generate one at runtime using this template: `site:{domain} "anomaly detection" OR "AI auditing" OR "AI agent security" OR PyOD OR TrustLLM`. This ensures every registered outlet is checked without requiring the query bank to enumerate all 70+ domains.
+**Generation rule:** `references/search-queries.md` § Dimension 3 provides base queries for the highest-priority outlets. For any eligible outlet domain listed in `references/outlet-registry.md` that does not have an explicit query in the query bank, generate one at runtime using this template: `site:{domain} "anomaly detection" OR "AI auditing" OR "AI agent security" OR PyOD OR TrustLLM`. This ensures every eligible outlet is checked without requiring the query bank to enumerate all 70+ domains.
 
 ## Dimension 4: Topic Proximity
 
@@ -348,7 +357,7 @@ See `references/search-queries.md` § Dimension 6 for the full query list.
 Search the surfaces where widely-adopted tools spread beyond academic papers and news: education platforms, code ecosystems, non-English press, and developer communities.
 
 **Education & courses:** Kaggle notebooks, Google Colab examples, Coursera/edX/Udemy course materials, university syllabi, YouTube/Bilibili tutorials, O'Reilly/Manning learning paths
-**Code ecosystem:** GitHub code dependents (repos that import PyOD), PyPI/conda-forge download stats pages, Papers with Code tool listings, Hugging Face Spaces built on your tools
+**Code ecosystem:** GitHub code dependents (repos that import PyOD), PyPI/conda-forge download stats pages, Hugging Face Spaces built on your tools
 **Dissertations & theses:** ProQuest, Google Scholar thesis search, university repository searches
 **Non-English coverage:** Chinese tech press (InfoQ CN, CSDN, Zhihu, WeChat public accounts), Japanese (Qiita, Zenn), Korean (Tistory, Velog), European (Heise, Le Monde Informatique, etc.)
 
@@ -361,7 +370,7 @@ See `references/search-queries.md` § Dimension 7 Education/Ecosystem for querie
 ### Strategy
 
 1. **Identify candidate PDFs** — search for government/think tank reports on topics your work addresses (AI agent security, anomaly detection, LLM trustworthiness, AI auditing). Collect the PDF URLs.
-2. **Fetch and search inside each PDF** — download the PDFs into one folder, write its `log.tsv`, and run the intake command in "Last Output: Browser Download Handoff" below. It searches the text and the addresses behind link text for every tool name, paper title, arXiv ID, DOI, OpenReview ID, and repository. Do not search by author name: the author position varies, so most citations of a lab paper never print "Zhao". When a host refuses the script, add the address to the round's `download-queue.tsv` and move on. GAO, NSA, `media.defense.gov`, the Transportation and NOAA repositories, McKinsey, BCG, and PwC refused scripts on 2026-12-21. Congressional Research Service reports are open to scripts through the catalogue at `https://www.everycrsreport.com/reports.csv`.
+2. **Fetch and search inside each PDF.** Download the PDFs into one folder, write its `log.tsv`, and run the intake command in "Browser Download Handoff" below. It searches the text and the addresses behind link text for every tool name, paper title, arXiv ID, DOI, OpenReview ID, and repository. Do not search by author name: the author position varies, so most citations of a lab paper never print "Zhao". When a host refuses the script, try Computer Use and queue unresolved addresses. GAO, NSA, `media.defense.gov`, the Transportation and NOAA repositories, McKinsey, BCG, and PwC refused scripts on 2026-12-21. Congressional Research Service reports are open to scripts through the catalogue at `https://www.everycrsreport.com/reports.csv`.
 3. **Verify and classify** — if found, note the exact page, footnote number, and surrounding context.
 
 ### High-priority PDF sources to search
@@ -419,7 +428,7 @@ These companies publish system cards and safety evaluations as PDFs or long-form
 
 ### Why web search misses these
 
-Government PDFs are hosted as static files (e.g., `.senate.gov/wp-content/uploads/...pdf`), and the search tools available to scripts rarely reach the text inside them. Google in a browser does better. On 2026-12-21 the first results page for ten arXiv IDs held six government or European Commission documents that cite a lab work, among them a NIST special publication; five were already on file and the sixth, on `gear.doe.gov`, was a new lead. Use both routes: collect candidate documents by topic and search inside them, and send the identifier queries to the browser session (see "Last Output: Browser Download Handoff").
+Government PDFs are hosted as static files (e.g., `.senate.gov/wp-content/uploads/...pdf`), and the search tools available to scripts rarely reach the text inside them. Google in a browser does better. On 2026-12-21 the first results page for ten arXiv IDs held six government or European Commission documents that cite a lab work, among them a NIST special publication; five were already on file and the sixth, on `gear.doe.gov`, was a new lead. Use both routes: collect candidate documents by topic and search inside them, and send the identifier queries to the browser session (see "Browser Download Handoff").
 
 ---
 
@@ -464,7 +473,7 @@ A first-party foundation-model-company job posting that names a FORTIS tool as e
 
 1. **First-party host.** The canonical URL is the company's own careers domain (`openai.com/careers/...`, `anthropic.com/jobs/...`, `deepmind.google/careers/...`, `ai.meta.com/careers/...`, etc.), not a Greenhouse / Lever / Ashby / DFJ Growth / Glassdoor / LinkedIn / Indeed mirror. ATS mirrors are kept under `mirrors[]` in the candidate record but never count as the load-bearing citation.
 2. **Tool named as operational tooling, not background literature.** The mention sits in Qualifications, Responsibilities, or Tech Stack as a tool the hire is expected to use, not in a "see also" or "related work" footnote.
-3. **Durable snapshot exists.** A Wayback Machine archive URL OR a committed local sidecar pair (HTML + PDF in `news-snapshots/<slug>-<YYYY-MM-DD>.{html,pdf}`) is in the repo, with a Markdown index file documenting the live URL, capture date, verification method, and verbatim quote. Sidecars must be captured from a logged-in browser session when the live URL is behind Cloudflare; PDF must be re-verified with `python -I skills/news-search/scripts/pdf_term_scan.py <pdf_path>`.
+3. **Durable snapshot exists.** A Wayback Machine archive URL OR a committed local sidecar pair (HTML + PDF in `news-snapshots/<slug>-<YYYY-MM-DD>.{html,pdf}`) is in the repo, with a Markdown index file documenting the live URL, capture date, verification method, and verbatim quote. Save public sidecars from the browser. A public posting needs no login. Verify the PDF with `python -I skills/news-search/scripts/pdf_term_scan.py <pdf_path>`.
 
 When all three hold, the candidate goes into Ledger 1 (Government/Policy citations) under Tier 0(b) with a Source URLs row that includes the live URL, mirror URLs, and the snapshot index path. The #8g precedent (`news-snapshots/openai-careers-technical-intelligence-analyst-2026-05-07.md`) is the reference shape; new entries follow that index format.
 
@@ -481,7 +490,7 @@ Non-FM-co careers pages (Wells Fargo, Capital One, JPMC, Pfizer, Goldman, etc.) 
 3. **Coverage ledgers**, each ending in a count line computed from its own table:
    - **Ledger 1, Government/Policy citations** (Tier 0) and **Ledger 1b, Government technical reports**
    - **Ledger 2, External media** (Tier 1-2)
-   - **Ledger 3, Ecosystem adoption** (Tier 3). High-value types get one row each: patents, theses, courses, preprints with in-body use, enterprise documents, organization-owned code, framework integrations, documentation, specifications, podcasts and datasets. The long tail (aggregator pages, platform listings, tutorials and blog posts, individual code, curated lists, videos, forum threads) goes into one counted cluster row per type per round. The cluster row shows a few examples and points to the run archive's `candidates.jsonl`, where every item keeps its quote and locator.
+   - **Ledger 3, Ecosystem adoption** (Tier 3). High-value types get one row each: patents, theses, courses, preprints with in-body use, enterprise documents, organization-owned code, framework integrations, documentation, specifications, podcasts and datasets. Retain older cluster rows and their archived examples without adding automated listings.
    - **Ledger 4, First-party/community** (not external coverage)
    - **Ledger 5, Awards and recognitions** (Tier 4)
    - **Ledger 6, Agent-auditing line, external academic citations**, and **Ledger 7, Scientific uptake**
@@ -525,28 +534,32 @@ Run this step after the audit file is written, never before, so that only verifi
 
 The reverse direction also holds: when a public claim on the site cannot be traced to a row in the audit, treat that as a defect in the site, not as evidence the audit is incomplete.
 
-### Last Output: Browser Download Handoff
+### Browser Download Handoff
 
-Many agency, consulting, and publisher sites refuse scripts and open normally in a browser. Every full audit, quick check, and PDF deep search therefore ends with a download list that a separate browser session (a computer-use agent, or CUA) works through. Without the list a refused document is lost: a University of Sydney submission to the Australian Senate that cites TrustLLM was found and refused on 2026-10-14, then dropped on 2026-10-21 as already recorded.
+Full, Quick and PDF runs use the numbered handoff once for the remaining downloads, Google queries and site searches. Other modes with outstanding sites or files use `make --pending-only`. The coordinator runs the list with Computer Use in this session when available. Limit the browser task to reading and saving files. Handle repository edits separately. Leave only unresolved work for a separate browser session. Keep the numbered log and saved files together so the next session resumes them.
 
 Run these commands from the repository root. The run folder is `external-research/news-search-<date>/`.
 
-1. **During the round**, add each public document that refused a script to `download-queue.tsv` in the run folder (tab-separated, header `url` and `why`), and create the file even when it holds only the header. Candidates with `status: paywall_or_blocked` join the list on their own. Queue reports, papers, theses, and news articles; leave out aggregator pages and mirrors.
-2. **After the site handoff**, write the list and give the user its path as the last line of the final report:
+1. **During the round**, add each unresolved public document to `download-queue.tsv` in the run folder (tab-separated, header `url` and `why`), and create the file even when it holds only the header. Candidates with `status: paywall_or_blocked` join the list on their own. Queue reports, papers, theses, and news articles; exclude automatic summaries and duplicate links.
+2. **After the first verification pass**, write the list once. Save the round's candidates as `candidates.jsonl` in the run folder first. Use the live browser before the site handoff and include the path to any unfinished list in the final report:
 
    ```
    python skills/news-search/scripts/cua_handoff.py make external-research/news-search-<date>
    ```
 
-   Do not rerun `make` once a browser session has the list, because `log.tsv` refers to its item numbers. The resulting `CUA-HANDOFF.md` stands alone, so the browser session needs no other context. It holds the rules, the log format, the Google queries (including one per ten arXiv IDs, so new papers join without an edit), the downloads, and the site searches. The fixed parts live in `references/cua-handoff.md`. Commit the file with the run folder.
-3. **When the browser session has finished**, scan what it saved:
+   Keep item numbers stable once the session starts. Reuse the existing `CUA-HANDOFF.md` and `log.tsv` on resume. Archive the list with the run. See `references/cua-handoff.md` for the fixed rules and searches.
+3. **For early captures and again when the numbered session finishes**, scan what it saved:
 
    ```
    python -I skills/news-search/scripts/cua_handoff.py intake external-research/news-search-<date> ~/Downloads/news-search-<date>
    ```
 
-   The command prints each hit with its page and context, and names every item without a log line, file without an address, and file without readable text. It records all documents in `documents-scanned.tsv`. Treat a hit as a candidate: open the document, apply the citation verification rule and the author-overlap check, and file it as a separate batch with its own Run History row. Short names such as BOND also match ordinary words.
-4. **The next round** carries over every address that was neither saved nor skipped. A script that fetched documents itself uses the same intake, with the `item` column of `log.tsv` left empty, so later rounds can see what was already read.
+   For early captures, substitute the separate capture folder for the Downloads path. Use the [same log header](references/cua-handoff.md#return-log) with a leading tab for the empty item. The command prints each hit with its page and context, and names every item without a log line, file without an address, and file without readable text. It records all documents in `documents-scanned.tsv`. Treat a hit as a candidate: open the document, apply the citation verification rule and the author-overlap check, and merge verified rows before updating the site. If the round has closed, file later returns as a separate batch with their own Run History row. Short names such as BOND also match ordinary words.
+4. **The next full handoff** carries forward unresolved downloads except those explicitly skipped. Log early browser captures and scripted files with a blank `item`. Carry unfinished site scopes forward from the round notes.
+
+**File each return in its own round.** While a round is active, merge browser results into its working candidate file and update resolved blocks. At filing, set `status: counted`, `ledger` and the verified `final_tier` for each counted row. Leave the tier empty for untiered ledgers. Save the full set of final records to the run folder's `candidates.jsonl`. For late returns after closure, update matching records or append new ones directly in the original run folder's `candidates.jsonl`. Preserve all other records and leave the current round's working file alone.
+
+**Report verified gains first.** Report new T0 and T1 documents separately, then new courses. Name each new high-tier source, work, quote locator, ledger row and discovery route. Deduplicate by document identity across routes, including T0(b) in T0. Use the filed `final_tier` for these totals. Exclude previously counted documents, provisional labels, held candidates and uncounted rows. If either tier has no new evidence, specify the completed searches and any gaps. Report the other ledgers as usual.
 
 ---
 
@@ -554,13 +567,13 @@ Run these commands from the repository root. The run folder is `external-researc
 
 | Mode | When | Dimensions to run |
 |------|------|-------------------|
-| **Full audit** | Once per semester, before portfolio updates | All 9 news-coverage dimensions (D1-D8 + D10) plus a freshness-gated hook into the standalone [[citation-audit]] skill (see "Cross-skill: citation-audit integration" below). Ends with the browser download handoff |
+| **Full audit** | Once per semester, before portfolio updates | Priority sources, D1-D8 and D10, the [[citation-audit]] freshness check and browser handoff |
 | **Targeted** | After a specific paper acceptance or tool release | Dims 1, 3, 4, 5 scoped to that item, plus D8 when policy or PDF evidence is plausible |
-| **Quick check** | Before grant submissions | Dims 1, 6, 8, 10 (citations, impact, government PDFs, external deep research) |
+| **Quick check** | Before grant submissions | Priority sources and dimensions 1, 6, 8, 10 (citations, impact, government PDFs, external deep research) |
 | **Topic monitor** | When a trending topic connects to your work | Dim 4 only, focused on that topic |
 | **Ecosystem check** | Before broader-impact statements | Dim 7 (education, code ecosystem, global) |
 | **PDF deep search** | Before tenure materials or when a specific gov report is suspected | Dim 8 only, with candidate PDF list |
-| **Download intake** | When the browser session has filled the save folder | No search: step 3 of "Last Output: Browser Download Handoff" |
+| **Download intake** | When the browser session has filled the save folder | No search: step 3 of "Browser Download Handoff" |
 | **Affiliation audit** | Before tenure / promotion, after major citation milestones | Invoke the standalone `/citation-audit` skill (was D9 here before; split out as its own skill at `skills/citation-audit/SKILL.md`) |
 | **External deep research** | After automated audit, as a complement pass | Dim 10 (external LLM deep research) |
 
@@ -576,7 +589,7 @@ Run these commands from the repository root. The run folder is `external-researc
 
 ### How to run
 
-1. After completing Dimensions 1-8 and reading the freshness state of the standalone citation-audit hook, generate a self-contained prompt for external deep research tools. The prompt should include the full tool/paper inventory, what to search for, and the citation verification rule. See `references/search-queries.md` for the base query bank, but the prompt should be open-ended ("search broadly and creatively — I do not know where the coverage is").
+1. After completing Dimensions 1-8 and reading the freshness state of the standalone citation-audit hook, generate a self-contained prompt for external deep research tools. Include the automatic aggregation exclusions. The prompt should include the full tool/paper inventory, what to search for, and the citation verification rule. See `references/search-queries.md` for the base query bank, and allow searches beyond it.
 2. Run the prompt in 1-3 external tools. Different tools have different search indices and browsing capabilities; running multiple increases coverage.
 3. Save the raw output to `external-research/` in the project root. Name each file by source and date: `{source}-{YYYY-MM}.md` (e.g., `chatgpt-deep-research-2026-04.md`, `gemini-2026-04.md`, `claude-2026-04.md`). Date the files so future runs know what was already searched and when. Running once per quarter is sufficient; monthly if a major release or conference just happened.
 4. Diff the external findings against the existing audit. Use an agent to extract only genuinely new items (not already in `news-coverage-audit.md`).
