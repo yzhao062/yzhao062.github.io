@@ -1,0 +1,89 @@
+{"query": "site:publications.jrc.ec.europa.eu \"PyOD\" OR \"COPOD\" OR \"ECOD\" OR \"XGBOD\" OR \"ADBench\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:publications.jrc.ec.europa.eu \"Yue Zhao\" OR \"FORTIS\"", "engine": "search_web", "n_results": 6, "status": "ok_irrelevant_only", "unit": "press"}
+{"query": "site:publications.jrc.ec.europa.eu \"TrustLLM\" OR \"2401.05561\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:publications.jrc.ec.europa.eu \"Therapeutics Data Commons\" OR \"TDC\" \"drug discovery\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:publications.jrc.ec.europa.eu \"FrontierPhysics\" OR \"Auditable Agents\" OR \"agent-audit\" OR \"CatchBench\" OR \"AuditTraceBench\" OR \"CHI-Bench\"", "engine": "search_web", "n_results": null, "status": "error", "unit": "press"}
+{"query": "site:publications.jrc.ec.europa.eu PyOD", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:publications.jrc.ec.europa.eu \"Auditable Agents\" OR \"agent-audit\" OR \"FrontierPhysics\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:technologyreview.com \"PyOD\" OR \"COPOD\" OR \"ECOD\" OR \"ADBench\" OR \"XGBOD\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:technologyreview.com \"Yue Zhao\" OR \"FORTIS\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:technologyreview.com \"TrustLLM\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:technologyreview.com \"Therapeutics Data Commons\" OR \"TDC\" \"drug discovery\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:technologyreview.com \"FrontierPhysics\" OR \"Auditable Agents\" OR \"agent-audit\" OR \"CatchBench\" OR \"AuditTraceBench\" OR \"CHI-Bench\"", "engine": "search_web", "n_results": null, "status": "error", "unit": "press"}
+{"query": "site:technologyreview.com \"Therapeutics Data Commons\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:technologyreview.com \"anomaly detection\" \"USC\"", "engine": "search_web", "n_results": null, "status": "error", "unit": "press"}
+{"query": "site:ey.com \"PyOD\" OR \"COPOD\" OR \"ECOD\" OR \"XGBOD\" OR \"ADBench\"", "engine": "search_web", "n_results": 1, "status": "ok", "unit": "press"}
+{"query": "site:ey.com \"Yue Zhao\" OR \"FORTIS\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:ey.com \"TrustLLM\"", "engine": "search_web", "n_results": 0, "status": "no_match", "unit": "press"}
+{"query": "site:ey.com filetype:pdf \"PyOD\" OR \"détection d'anomalies\" OR \"TrustLLM\" OR \"ADBench\" OR \"COPOD\" OR \"ECOD\"", "engine": "search_web", "n_results": null, "status": "error", "unit": "press"}
+{"query": "site:ey.com \"Therapeutics Data Commons\" OR \"FrontierPhysics\" OR \"Auditable Agents\" OR \"agent-audit\" OR \"CatchBench\" OR \"AuditTraceBench\" OR \"CHI-Bench\"", "engine": "search_web", "n_results": null, "status": "error", "unit": "press"}
+{"query": "site:ey.com \"Cybersécurité de l'IA\" \"PyOD\"", "engine": "search_web", "n_results": 1, "status": "ok", "unit": "press"}
+{"query": "site:ey.com filetype:pdf \"PyOD\"", "engine": "search_web", "n_results": 1, "status": "ok", "unit": "press"}
+{"url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/fr-fr/insights/cybersecurity/documents/ey-etude-cybersecurity-for-ai.pdf", "title": "Cybersécurité de l'IA : risques, menaces et mesures de protection", "work": "PyOD", "quote": "Détection d'entrées adversariales et d'anomalies comportementales via des modèles spécialisés : — PyOD, PySAD, dtaianomaly...", "locator": "search_web snippet only (PDF not downloaded); section on adversarial attacks / behavioral anomaly detection (exploitation/inference phase)", "query": "site:ey.com \"PyOD\" OR \"COPOD\" OR \"ECOD\" OR \"XGBOD\" OR \"ADBench\"", "unit": "press"}
+{"query": "https://www.microsoft.com/en-us/research/sitemap_index.xml (+ post-sitemap[1-3].xml, msr-blog-post-sitemap[1-2].xml)", "engine": "msr_sitemap", "n_results": 3059, "status": "ok; 1786 /blog/ URLs (1785 posts + index) and 1046 /articles/ URLs reconciled with WP REST", "unit": "msr"}
+{"query": "fulltext_regex: PyOD|COPOD|ECOD|XGBOD|ADBench|TrustLLM|2401.05561|Therapeutics Data Commons|tdcommons|TDC(drug_ctx)|FrontierPhysics|Auditable Agents|2604.05485|agent-audit|CatchBench|AuditTraceBench|CHI-Bench|Yue Zhao|FORTIS|SUOD|yzhao062|pyod.readthedocs", "engine": "msr_wp_rest_fulltext:posts+msr-blog-post+msr-story", "n_results": 0, "status": "ok; scanned 2608/2608 English records (1981 pre-2023, 627 2023-present), 0 errors, 0 empty bodies", "unit": "msr"}
+{"query": "fulltext_regex: PyOD|COPOD|ECOD|XGBOD|ADBench|TrustLLM|2401.05561|Therapeutics Data Commons|tdcommons|TDC(drug_zh_ctx)|FrontierPhysics|Auditable Agents|2604.05485|agent-audit|CatchBench|AuditTraceBench|CHI-Bench|Yue Zhao|FORTIS|yzhao062|赵越", "engine": "msr_wp_rest_fulltext:msr-blog-post-zh_cn", "n_results": 0, "status": "ok; scanned 483/483 zh_cn articles (161 pre-2023, 322 2023-present)", "unit": "msr"}
+{"query": "fulltext_regex: PyOD|COPOD|ECOD|XGBOD|ADBench|TrustLLM|2401.05561|Therapeutics Data Commons|tdcommons|TDC(drug_zh_ctx)|FrontierPhysics|Auditable Agents|2604.05485|agent-audit|CatchBench|AuditTraceBench|CHI-Bench|Yue Zhao|FORTIS|yzhao062|赵越", "engine": "msr_wp_rest_fulltext:msr-news-award", "n_results": 0, "status": "ok; scanned 2278/2278 news/award items", "unit": "msr"}
+{"query": "PyOD", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "COPOD", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "ECOD", "engine": "msr_wp_rest_search:global+posts", "n_results": 8, "status": "ok; posts=0; global=8 false-positive tag/taxonomy substrings (Bytecode, decoder, Decoding, Encoder decoder, Viterbi)", "unit": "msr"}
+{"query": "XGBOD", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "ADBench", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "TrustLLM", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "2401.05561", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "Therapeutics Data Commons", "engine": "msr_wp_rest_search:global+posts", "n_results": 11, "status": "ok; global=0; posts=11 bag-of-words false positives (0 exact TDC/Commons matches; top post introducing-quine verified 0 matches)", "unit": "msr"}
+{"query": "tdcommons", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "FrontierPhysics", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "Auditable Agents", "engine": "msr_wp_rest_search:global+posts", "n_results": 18, "status": "ok; global=0; posts=18 bag-of-words false positives (generic English 'audit'/'auditable'+'agent', 0 paper/benchmark matches)", "unit": "msr"}
+{"query": "2604.05485", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "agent-audit", "engine": "msr_wp_rest_search:global+posts", "n_results": 18, "status": "ok; global=0; posts=18 bag-of-words false positives (same 18 generic English audit+agent posts, 0 agent-audit matches)", "unit": "msr"}
+{"query": "CatchBench", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "AuditTraceBench", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "CHI-Bench", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "Yue Zhao", "engine": "msr_wp_rest_search:global+posts", "n_results": 4, "status": "ok; global=0; posts=4 false positives (verified different authors: Yue Gao, De-bin Zhao, Yue Cao, Yuexian Zou, Zhaoyun Jiang, Li Zhao, Yue Wang, Zhaoyun Chen)", "unit": "msr"}
+{"query": "FORTIS", "engine": "msr_wp_rest_search:global+posts", "n_results": 19, "status": "ok; global=0; posts=19 false positives (0 exact substring matches in body; top post echoverse verified 0 occurrences in raw JSON)", "unit": "msr"}
+{"query": "yzhao062", "engine": "msr_wp_rest_search:global+posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "pyod.readthedocs", "engine": "msr_wp_rest_search:posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "github.com/yzhao062", "engine": "msr_wp_rest_search:posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "trustllm.github", "engine": "msr_wp_rest_search:posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "tdcommons.ai", "engine": "msr_wp_rest_search:posts", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "outlier detection", "engine": "msr_wp_rest_search:posts", "n_results": 6, "status": "ok; sanity control confirming WP REST search indexes full post content", "unit": "msr"}
+{"query": "anomaly detection", "engine": "msr_wp_rest_search:posts", "n_results": 14, "status": "ok; sanity control confirming WP REST search indexes full post content", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog \"PyOD\" OR \"COPOD\" OR \"ECOD\" OR \"XGBOD\" OR \"ADBench\"", "engine": "search_web", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog \"TrustLLM\" OR \"2401.05561\"", "engine": "search_web", "n_results": 0, "status": "ok; 0 blog hits (returned out-of-scope /publication/ entry for TrustLLM)", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog \"Therapeutics Data Commons\" OR \"tdcommons\" OR \"TDC\" \"drug discovery\"", "engine": "search_web", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog \"Yue Zhao\" OR \"FORTIS\" OR \"FrontierPhysics\" OR \"Auditable Agents\" OR \"agent-audit\" OR \"CatchBench\" OR \"AuditTraceBench\" OR \"CHI-Bench\" OR \"2604.05485\"", "engine": "search_web", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research \"PyOD\" OR \"ADBench\" OR \"COPOD\" OR \"ECOD\" OR \"XGBOD\"", "engine": "search_web", "n_results": null, "status": "ok; broader scope note: surfaced publication-database references (e.g., AIOpsLab citing ADBench), 0 blog posts", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog \"anomaly detection\" \"PyOD\"", "engine": "search_web", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog \"drug discovery\" \"TDC\"", "engine": "search_web", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog \"trustworthiness\" \"TrustLLM\"", "engine": "search_web", "n_results": 0, "status": "ok; 0 blog hits (returned out-of-scope /publication/ entry)", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/articles \"PyOD\" OR \"COPOD\" OR \"ECOD\" OR \"XGBOD\" OR \"ADBench\" OR \"TrustLLM\" OR \"Therapeutics Data Commons\"", "engine": "search_web", "n_results": null, "status": "error: no summary returned from GenerateContent (covered via full-text WP REST msr-blog-post scan above)", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/articles \"Yue Zhao\" OR \"FORTIS\" OR \"FrontierPhysics\" OR \"Auditable Agents\" OR \"agent-audit\" OR \"CatchBench\" OR \"AuditTraceBench\" OR \"CHI-Bench\"", "engine": "search_web", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/podcast \"PyOD\" OR \"COPOD\" OR \"ECOD\" OR \"ADBench\" OR \"TrustLLM\" OR \"Therapeutics Data Commons\" OR \"Yue Zhao\"", "engine": "search_web", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog \"outlier detection\" OR \"anomaly detection\" \"benchmark\"", "engine": "search_web", "n_results": null, "status": "ok; general MSR anomaly detection posts (Azure Anomaly Detector, Fabric, NetVigil, DeepTraLog, ImDiffusion); 0 mentions of target works", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog \"Yue Zhao\"", "engine": "search_web", "n_results": 0, "status": "ok; 0 blog hits (noted publication records such as ADMoE outside /blog/)", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog (\"anomaly\" OR \"outlier\" OR \"PyOD\" OR \"COPOD\" OR \"ECOD\" OR \"XGBOD\" OR \"ADBench\") before:2023-01-01", "engine": "search_web", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/blog \"TrustLLM\" OR \"Therapeutics Data Commons\" OR \"tdcommons\" OR \"2401.05561\"", "engine": "search_web", "n_results": 0, "status": "ok", "unit": "msr"}
+{"query": "site:microsoft.com/en-us/research/news \"PyOD\" OR \"ADBench\" OR \"TrustLLM\" OR \"Therapeutics Data Commons\" OR \"Yue Zhao\" OR \"FORTIS\"", "engine": "search_web", "n_results": 0, "status": "ok; 0 news hits (noted out-of-scope /publication/ entries for TrustLLM and ADBench)", "unit": "msr"}
+{"query": "site:rosap.ntl.bts.gov PyOD", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:rosap.ntl.bts.gov TrustLLM", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:rosap.ntl.bts.gov \"outlier detection\" python", "engine": "search_web", "n_results": null, "status": "ok_no_target_match", "unit": "agency"}
+{"query": "site:repository.library.noaa.gov PyOD", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:repository.library.noaa.gov TrustLLM", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:repository.library.noaa.gov \"outlier detection\" python", "engine": "search_web", "n_results": null, "status": "ok_no_target_match", "unit": "agency"}
+{"query": "site:calhoun.nps.edu PyOD", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:calhoun.nps.edu TrustLLM", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:calhoun.nps.edu \"outlier detection\" python", "engine": "search_web", "n_results": null, "status": "ok_adjacent_lead", "unit": "agency"}
+{"query": "site:scholar.afit.edu PyOD", "engine": "search_web", "n_results": null, "status": "ok_lead_found", "unit": "agency"}
+{"query": "site:scholar.afit.edu TrustLLM", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:scholar.afit.edu \"outlier detection\" python", "engine": "search_web", "n_results": null, "status": "ok_lead_found", "unit": "agency"}
+{"query": "site:gao.gov PyOD", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:gao.gov TrustLLM", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:gao.gov \"outlier detection\" python", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:congress.gov PyOD", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:congress.gov TrustLLM", "engine": "search_web", "n_results": 0, "status": "no_results", "unit": "agency"}
+{"query": "site:congress.gov \"outlier detection\" python", "engine": "search_web", "n_results": null, "status": "ok_no_target_match", "unit": "agency"}
+{"query": "site:calhoun.nps.edu \"PyGOD\"", "engine": "search_web_metadata_followup", "n_results": null, "status": "ok_title_lookup", "unit": "agency"}
+{"query": "site:scholar.afit.edu \"Effect of Connection State & Transport/Application Protocol on the Machine Learning Outlier Detection of Network Intrusions\"", "engine": "search_web_metadata_followup", "n_results": null, "status": "ok_title_lookup", "unit": "agency"}
+{"url": "https://scholar.afit.edu/cgi/viewcontent.cgi?article=2430&context=facpub", "title": "Effect of Connection State & Transport/Application Protocol on the Machine Learning Outlier Detection of Network Intrusions", "work": "PyOD", "quote": null, "locator": null, "query": "site:scholar.afit.edu PyOD", "unit": "agency"}
+{"url": "https://calhoun.nps.edu/server/api/core/bitstreams/ca96df1a-9a38-4d77-b68e-ce2536058571/content", "title": "Knowledge Graph Construction and Machine Learning for Improved Threat Identification", "work": "PyGOD (adjacent; not in primary S12-S17 query list)", "quote": null, "locator": null, "query": "site:calhoun.nps.edu \"outlier detection\" python", "unit": "agency"}

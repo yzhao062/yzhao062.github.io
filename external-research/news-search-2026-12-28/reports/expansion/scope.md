@@ -1,0 +1,13 @@
+# Research and Policy Expansion, December 28 PT
+
+One new T1 model evaluation is verified. The Allen Institute for AI report Olmo 3 (arXiv 2512.13961v2, April 14, 2026) reports TrustLLM-JailbreakTrigger results in Tables 52 through 55, pp. 115 through 117. The earlier PDF and this revision count once. The 68 and 70 author entries on the arXiv abstracts for Olmo 3 and TrustLLM have no matching full name. The only shared surname and first initial is J. Liu, Jiacheng and Jian respectively. Olmicro explicitly excludes that evaluation.
+
+Cisco's May 27 security research report is a new primary source on TrustLLM. It critiques single-turn safety benchmarks and gives no evidence of running TrustLLM. SC World coverage was already in Ledger 2 #76. The corporate research team's report is a provisional T1 classification for review. Two scientific use candidates concern AWS and UC San Diego's REACT and IBM Research's analysis of datasets from Therapeutics Data Commons.
+
+## Coverage and Limits
+
+The inventory contains 965 checks across 964 URLs. It includes 51 PDFs, 121 HTML pages, 521 Microsoft Research posts and 255 CSET documents read from public WordPress HTML fields, plus 17 failed requests. Search results, abstracts and reports were screened separately. PDF pages were extracted with PyMuPDF, with benchmark names, author names and title fragments searched in body, references and appendices. Named candidates were checked against the original text, prior coverage ledger and base identity index. This worker used no browser session.
+
+Targeted surfaces included Ai2, Microsoft, Amazon, IBM, Cisco, CSET, the UK AISI, CAIS, Ada Lovelace, METR, the International AI Safety Report and some of its linked sources, RAND, BIS, central banks, financial and industry associations, UK policy and Canadian government publications. The source column records the discovery route. For instance, a link out from IASR may be a report by a different publisher.
+
+Coverage is partial. Microsoft Research returned the first of four pages for the broad AI evaluation search and timed out on page two on repeated attempts. Other named search terms were queried separately. RAND's AI page, one linked IASR reference, and the Royal Society of Chemistry PDF and HTML returned HTTP 403. The IBM-hosted abstract was accessible. Several older BIS PDF URLs resolved to HTML, and the full IFC Bulletin 66 request did not finish. Amazon Science asset URLs returned 404, with the same paths recovered at cdn.amazon.science. The inventory lists individual access outcomes. No negative inference is drawn from missing full text.

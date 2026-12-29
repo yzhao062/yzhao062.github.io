@@ -1,0 +1,131 @@
+item	outcome	url	file	pages	hits	note
+	saved	https://arxiv.org/pdf/2609.00111	794c8e2fd8b8f89c.pdf	40	ADBench (p. 14, 40)	HTTP
+	saved	https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf	a439842ff60aa66b.pdf	28		HTTP
+	saved	https://arxiv.org/pdf/2309.00071	e70b63425fbb9029.pdf	20		HTTP
+	saved	https://arxiv.org/pdf/2505.09388	c08fa7046aa3f474.pdf	35		HTTP
+	saved	https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/resolve/main/DeepSeek_V41_Tech_Report.pdf	802b1a68e3a6afff.pdf	51		HTTP
+	saved	https://arxiv.org/pdf/2606.19348	24fa4feb8cf9e59a.pdf	58		HTTP
+	saved	https://huggingface.co/deepseek-ai/DeepSeek-V3.2/resolve/main/assets/paper.pdf	f24f9ecd4a18087f.pdf	23		HTTP
+	saved	https://raw.githubusercontent.com/deepseek-ai/DeepSeek-R1/main/DeepSeek_R1.pdf	fa577a0628054a84.pdf	22		HTTP
+	saved	https://arxiv.org/pdf/2501.12948	d0ece4102f0cdb6b.pdf	86		HTTP
+	saved	https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR/main/DeepSeek_OCR_paper.pdf	eec70a6da6bc3f05.pdf	22		HTTP
+	saved	https://arxiv.org/pdf/2510.18234	bbf7dca4549ca68e.pdf	22		HTTP
+	saved	https://arxiv.org/pdf/2412.19437	aa6fdbecbe5053bb.pdf	53		HTTP
+	saved	https://arxiv.org/pdf/2405.04434	5175a77604cd16ff.pdf	52		HTTP
+	saved	https://arxiv.org/pdf/2606.13392	fcaebc99fb3b5a75.pdf	30		HTTP
+	saved	https://arxiv.org/pdf/2509.06501	aad232f5ebed5fa1.pdf	23		HTTP
+	saved	https://arxiv.org/pdf/2504.07164	7aade05e3b39691a.pdf	27	combo (p. 16)	HTTP
+	saved	https://arxiv.org/pdf/2506.13585	8b290c01e0459e22.pdf	22		HTTP
+	saved	https://arxiv.org/pdf/2501.08313	12b5269f9db2f7fd.pdf	68	ADBench (p. 38, 39, 43)	HTTP
+	saved	https://arxiv.org/pdf/2512.13687	c10f7e0881b4e71d.pdf	16		HTTP
+	saved	https://arxiv.org/pdf/2505.19641	4a3fd5325a73f951.pdf	18		HTTP
+	saved	https://arxiv.org/pdf/2602.15763	698c7f1fed8ba7ed.pdf	40		HTTP
+	saved	https://arxiv.org/pdf/2603.12201	40a574b656b9d332.pdf	18		HTTP
+	saved	https://arxiv.org/pdf/2606.10804	5ed085a085e6c436.pdf	20		HTTP
+	saved	https://arxiv.org/pdf/2603.10910	a94d54643ff1de72.pdf	17		HTTP
+	saved	https://arxiv.org/pdf/2508.06471	843d01e9ed670faa.pdf	26		HTTP
+	saved	https://arxiv.org/pdf/2507.01006	5b979d96a830238d.pdf	42		HTTP
+	saved	https://raw.githubusercontent.com/MoonshotAI/Kimi-K3/main/k3_tech_report.pdf	ccbfc8d99a618b63.pdf	47		HTTP
+	saved	https://cdn.sanity.io/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf	e05b98eb9c5930b4.pdf	232		HTTP
+	saved	https://arxiv.org/pdf/2602.02276	688de3c066949301.pdf	31		HTTP
+	saved	https://aclanthology.org/2025.emnlp-main.1794.pdf	b9f622731f8d170b.pdf	25	ADBench (p. 10)	HTTP
+	saved	https://arxiv.org/pdf/2412.06464	08a250392c327c07.pdf	22		HTTP
+	saved	https://raw.githubusercontent.com/MoonshotAI/Kimi-K2/main/tech_report.pdf	842bf36f38c5ca3c.pdf	32		HTTP
+	saved	https://arxiv.org/pdf/2504.07491	d16401e6acf5763a.pdf	24		HTTP
+	saved	https://raw.githubusercontent.com/MoonshotAI/Moonlight/master/Moonlight.pdf	0663713d1bd96e97.pdf	19		HTTP
+	saved	https://arxiv.org/pdf/2502.16982	2abc387082032ecc.pdf	19		HTTP
+	saved	https://raw.githubusercontent.com/MoonshotAI/Kimi-Audio/master/assets/kimia_report.pdf	4df39db20baab493.pdf	26		HTTP
+	saved	https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-Technical-Report.pdf	1d1bb9d73676c535.pdf	18		HTTP
+	saved	https://arxiv.org/pdf/2402.03300	dd0de0096b51ee9b.pdf	30		HTTP
+	saved	https://www.biorxiv.org/content/early/2026/03/20/2026.03.19.712954.full.pdf	973999140b6be68e.pdf	110		HTTP
+	saved	https://nvlabs.github.io/SoloSpec/downloads/SoloSpec.pdf	9ebc84a3a25d9c1e.pdf	27		HTTP
+	saved	https://arxiv.org/pdf/2312.17279	9fc6da027a3f7593.pdf	8		HTTP
+	saved	https://arxiv.org/pdf/2305.05084	cde77c12afe49993.pdf	8		HTTP
+	saved	https://arxiv.org/pdf/2405.17428	8d05b4c123b839a2.pdf	24		HTTP
+	saved	https://arxiv.org/pdf/2509.04292	c579eb7da1eee09d.pdf	24		HTTP
+	saved	https://d1qx31qr3h6wln.cloudfront.net/publications/Nemotron_Diffusion_Tech_Report.pdf?VersionId=1tm4XZATEzGV7cs51XAf.xmWupU20vYW	69f63f7370951297.pdf	21		HTTP
+	saved	https://arxiv.org/pdf/2611.12246	024ec50d4af0ff82.pdf	5		HTTP
+	saved	https://arxiv.org/pdf/2409.06656	7d2b7403d993f314.pdf	17		HTTP
+	saved	https://arxiv.org/pdf/2402.16819	051fc9fed6481d30.pdf	16		HTTP
+	saved	https://arxiv.org/pdf/2407.14679	1485aea2e8edba84.pdf	21		HTTP
+	saved	https://arxiv.org/pdf/2512.14692	02a074bdab2b66ea.pdf	24		HTTP
+	saved	https://arxiv.org/pdf/2412.08905	a0b4fa22aff851d5.pdf	36		HTTP
+	saved	https://arxiv.org/pdf/2611.40240	f6ab540d39e77bde.pdf	56		HTTP
+	saved	https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/main/assets/technical_report.pdf	16fd108731bd31dc.pdf	30		HTTP
+	saved	https://arxiv.org/pdf/2510.15821	3123c3619a302dab.pdf	31		HTTP
+	saved	https://arxiv.org/pdf/2403.07815	adc90de10aa16d34.pdf	43		HTTP
+	saved	https://arxiv.org/pdf/2602.10604	c500bd281a53a462.pdf	67		HTTP
+	saved	https://arxiv.org/pdf/2601.05593	2d3207714dfbe7f8.pdf	22		HTTP
+	saved	https://arxiv.org/pdf/2508.10711	30a9d03ae7b681d3.pdf	25		HTTP
+	saved	https://arxiv.org/pdf/2409.01704	758e984332410c2c.pdf	19		HTTP
+	saved	https://arxiv.org/pdf/2507.19427	29dd8e19044c5e29.pdf	18		HTTP
+	saved	https://arxiv.org/pdf/2601.09668	90fb30effeeb62d8.pdf	50		HTTP
+	saved	https://arxiv.org/pdf/2511.03601	955cc1e5fbef7212.pdf	13		HTTP
+	saved	https://arxiv.org/pdf/2612.24780	c35a8eb1338247e0.pdf	17		HTTP
+	saved	https://arxiv.org/pdf/2610.24766	023f3461ccd88569.pdf	26		HTTP
+	saved	https://arxiv.org/pdf/2610.17959	4b3fd2622213e7cb.pdf	21		HTTP
+	saved	https://arxiv.org/pdf/2610.39308	24d3e32b953e11a9.pdf	15		HTTP
+	saved	https://arxiv.org/pdf/2610.40577	61e1a7a63703e0bd.pdf	20		HTTP
+	saved	https://arxiv.org/pdf/2606.23050	f567f4363d65e91d.pdf	14		HTTP
+	saved	https://ernie.baidu.com/blog/publication/ERNIE_Technical_Report.pdf	5580105b249b759d.pdf	72		HTTP
+	saved	https://arxiv.org/pdf/2603.13398	bcd33f5ed105a1e5.pdf	17		HTTP
+	saved	https://arxiv.org/pdf/2509.18189	96dab962accb1196.pdf	28		HTTP
+	saved	https://raw.githubusercontent.com/Tencent/DSpine/main/asset/dspine2.pdf	ad5fd2fdd154ecb1.pdf	23		HTTP
+	saved	https://arxiv.org/pdf/2612.15097	ce1ae62a89c52d47.pdf	19		HTTP
+	saved	https://raw.githubusercontent.com/Tencent/Hunyuan3D-2/main/assets/report/Tencent_Hunyuan3D_2_0.pdf	4d5cbcca473521f0.pdf	28		HTTP
+	saved	https://arxiv.org/pdf/2607.04884	4aefc38c6f2504e0.pdf	41		HTTP
+	saved	https://arxiv.org/pdf/2506.15442	c66424114f15e020.pdf	14		HTTP
+	saved	https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/report/Hunyuan_A13B_Technical_Report.pdf	14a3dc955f0cefcb.pdf	14	ADBench (p. 8, 9, 12)	HTTP
+	saved	https://arxiv.org/pdf/2612.38977	89c187c5be2ee6a4.pdf	32		HTTP
+	saved	https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.3-flash_TDS-Summary.pdf	e8233d0edfac7926.pdf	6		HTTP
+	saved	https://arxiv.org/pdf/2611.22925	4e05cb234821bcd3.pdf	20		HTTP
+	saved	https://arxiv.org/pdf/2506.09344	7099a95bd7775a6e.pdf	28		HTTP
+	saved	https://arxiv.org/pdf/2606.22873	95e9ead3201db95b.pdf	31	Aegis (p. 13, 16, 19, 22)	HTTP
+	saved	https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/resolve/main/MiMo_V2_6_technical_report.pdf	e1802ccc97986c7a.pdf	44		HTTP
+	saved	https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/resolve/main/MiMo_V2_6_technical_report.pdf	22bfb662e9022539.pdf	44		HTTP
+	saved	https://raw.githubusercontent.com/XiaomiMiMo/MiMo-VL/main/MiMo-VL-Technical-Report.pdf	a939872cc68444d8.pdf	32	ADBench (p. 1, 5, 14, 15, 16, 21, 28)	HTTP
+	saved	https://arxiv.org/pdf/2506.03569	f568478206d0dae2.pdf	32	ADBench (p. 1, 5, 14, 15, 16, 21, 28)	HTTP
+	saved	https://arxiv.org/pdf/2505.07608	55507828c5e8f4c9.pdf	28		HTTP
+	saved	https://raw.githubusercontent.com/XiaomiMiMo/MiMo-Audio/main/MiMo-Audio-Technical-Report.pdf	8d29d66cbe1a21ac.pdf	31		HTTP
+	saved	https://arxiv.org/pdf/2611.37727	21c00b2acd5baa78.pdf	24		HTTP
+	saved	https://arxiv.org/pdf/2305.03393	1eeaa7250ff60e8a.pdf	14		HTTP
+	saved	https://arxiv.org/pdf/2611.35217	1f9b54f441d6c692.pdf	21		HTTP
+	saved	https://arxiv.org/pdf/2603.11243	6165fe04e681d748.pdf	6		HTTP
+	saved	https://arxiv.org/pdf/2502.09927	b548a5e1602f8d6e.pdf	26		HTTP
+	saved	https://arxiv.org/pdf/2508.21085	4aa1e9989273342a.pdf	24		HTTP
+	saved	https://arxiv.org/pdf/2508.02879	54058175652b0a43.pdf	30		HTTP
+	saved	https://arxiv.org/pdf/2501.17887	57923b8de26e7598.pdf	8		HTTP
+	saved	https://arxiv.org/pdf/2401.03955	580a4ba7e38f42d7.pdf	32		HTTP
+	saved	https://docs.aws.amazon.com/pdfs/ai/responsible-ai/nova-2-sonic/nova-2-sonic.pdf	b1057a360ecd7b5e.pdf	20		HTTP
+	saved	https://docs.aws.amazon.com/pdfs/ai/responsible-ai/nova-2-lite/nova-2-lite.pdf	2deb4abc6ed0379d.pdf	20		HTTP
+	saved	https://docs.aws.amazon.com/pdfs/ai/responsible-ai/nova-canvas/nova-canvas.pdf	501683e86bc62477.pdf	22		HTTP
+	saved	https://docs.aws.amazon.com/pdfs/ai/responsible-ai/nova-act/nova-act.pdf	db0c37de4311b898.pdf	16		HTTP
+	saved	https://docs.aws.amazon.com/pdfs/ai/responsible-ai/nova-2-5-sonic/nova-2-5-sonic.pdf	0f68175c32f0494b.pdf	20		HTTP
+	saved	https://docs.aws.amazon.com/pdfs/ai/responsible-ai/nova-reel/nova-reel.pdf	c475c8132f0be85c.pdf	18		HTTP
+	saved	https://docs.aws.amazon.com/pdfs/ai/responsible-ai/nova-sonic/nova-sonic.pdf	70f501f6caeb2634.pdf	17		HTTP
+	saved	https://arxiv.org/pdf/2309.16609	55cc0546e6a599b5.pdf	59		HTTP
+	saved	https://arxiv.org/pdf/2604.15804	45c4029d9b5e9c69.pdf	28		HTTP
+	saved	https://arxiv.org/pdf/2412.15115	2c4a9c4be2cfe4a5.pdf	26		HTTP
+	saved	https://arxiv.org/pdf/2601.15621	c7a39832de3fec4c.pdf	14		HTTP
+	saved	https://arxiv.org/pdf/2406.11704	3399068c2dd74b1b.pdf	34	Aegis (p. 17, 18, 21)	HTTP
+	saved	https://arxiv.org/pdf/2512.20856	bdb0459ec250227b.pdf	13		HTTP
+	saved	https://cdn.amazon.science/96/7d/0d3e59514abf8fdcfafcdc574300/nova-tech-report-20250317-0810.pdf	20f6ef98994509dc.pdf	48		HTTP
+	saved	https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf	aa76ce48c05e7bd9.pdf	8		HTTP
+	saved	https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Ultra-Technical-Report.pdf	1e31be6807c57cf0.pdf	65		HTTP
+	saved	https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Nano-Technical-Report.pdf	25258e9bbe36c26e.pdf	40	Aegis (p. 30)	HTTP
+	saved	https://arxiv.org/pdf/2507.20534	0a2b1a0d2bc7686f.pdf	32		HTTP
+	saved	https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-White-Paper.pdf	ec9cc89dc34523aa.pdf	13		HTTP
+	saved	https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Super-Technical-Report.pdf	626d80751270922e.pdf	51	Aegis (p. 42)	HTTP
+	saved	https://cdn.amazon.science/c5/3d/84514a224666b5be6de4b43ef4aa/nova-2-0-technical-report2.pdf	00a8477f1717277f.pdf	26	Aegis (p. 14, 16)	HTTP
+	saved	https://arxiv.org/pdf/2509.12033	27483cba4a552639.pdf	24		HTTP
+	saved	https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Transcribe-Technical-Report.pdf	35c7e5ac935749e8.pdf	67		HTTP
+	saved	https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-Technical-Report.pdf	ca9f74c6dd34a300.pdf	19		HTTP
+	saved	https://arxiv.org/pdf/2605.07182	be4298b15a6674eb.pdf	23		HTTP
+	saved	https://arxiv.org/pdf/2601.20088	f48060f6b6e472ca.pdf	17		HTTP
+	saved	https://arxiv.org/pdf/2608.20530	8d9d48ec710263c7.pdf	21		HTTP
+	saved	https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Super-and-Lightning-Technical-Report.pdf	b221a072db217b27.pdf	79		HTTP
+	saved	https://docs.cohere.com/_fern-files/cohere.docs.buildwithfern.com/465ad10da2a73b55ca4291e34e665bf843f8f918fd8a0c4e8f0092a8d60f93ef/assets/documents/eu-ai-public-summary_command-a-plus-family_20260910.pdf	6f5ebe891e2bf24e.pdf	7		HTTP
+	saved	https://aclanthology.org/2023.findings-eacl.66.pdf	e9976dd613f1ab04.pdf	16		HTTP
+	saved	https://media.githubusercontent.com/media/inclusionAI/Duo/main/assets/Duo_Technical_Report.pdf	d00c8f8f0950b8eb.pdf	27		HTTP
+	saved	https://research.nvidia.com/labs/nemotron/files/Nemotron-Cascade-2.pdf	13a490edce515022.pdf	63	Aegis (p. 58)	HTTP
+	saved	https://research.nvidia.com/labs/nemotron/files/Nemotron-Cascade.pdf	bc5456fb315b6656.pdf	60		HTTP

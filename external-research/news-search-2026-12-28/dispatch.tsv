@@ -1,0 +1,53 @@
+unit	result	queries	comment
+press1	stopped	0	Stalled after searching. Replaced with press1retry.
+focus0	complete	62	Web search
+focus1	complete	44	Web search
+focus2	complete	44	Web search
+focus3	complete	37	Web search
+focus4	complete	26	Web search
+focus5	complete	28	Web search
+focus6	complete	72	Web search
+focus7	complete	24	Web search
+focus8	complete	26	Web search
+focus9	complete	22	Web search
+focus10	complete	19	Web search
+focus11	complete	22	Web search
+works0	complete	48	Web search
+works1	complete	69	Web search
+works2	complete	64	Web search
+works3	complete	66	Web search
+works4	complete	48	Web search
+works5	complete	54	Web search
+works6	complete	62	Web search
+works7	complete	42	Web search
+works8	complete	57	Web search
+works9	complete	46	Web search
+works10	complete	70	Web search
+works11	complete	48	Web search
+works12	complete	52	Web search
+works13	complete	48	Web search
+works14	complete	51	Web search
+works15	complete	56	Web search
+press0	complete	63	Web search
+press1retry	complete	56	Replacement for stalled press1. Same 15 domains.
+press2	complete	46	Web search
+press3	complete	70	Web search
+press4	complete	59	Web search
+press5	complete	75	Web search
+press6	complete	53	Web search
+press7	complete	38	Web search
+govasia	complete	41	Web search
+govjp	complete	15	Web search
+goveu	complete	22	Web search
+international	complete	23	Web search
+analyst	complete	16	Web search
+media	complete	18	Web search
+teaching	complete	17	Web search
+patents	complete	18	Web search
+industry	complete	22	Web search
+science	complete	58	Web search
+modelsplus	complete	17	Web search
+uspolicy	complete	15	Web search
+claude-t0	timeout	0	No final report. Excluded after 45 minutes.
+claude-t1	complete	86	Web search
+claude-gov	complete	4	Four targeted queries after timeout.

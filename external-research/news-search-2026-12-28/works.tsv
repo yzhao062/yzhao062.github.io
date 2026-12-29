@@ -1,0 +1,185 @@
+unit	work	attempts	completed
+works0	Testing Final-State Sufficiency in Multimodal Graph Reasoning	3	3
+works0	Image Watermarking with Memory across Reissuance	5	5
+works0	Generative Event Retiming: Context-Preserving Event-Time Control in Video	3	3
+works0	Good Papers: Telling Which Research Papers Are Worth Reading	4	4
+works0	FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across Digital and Physical Worlds	5	5
+works0	LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?	4	4
+works0	Auditing Recursive Self-Improvement from Its Own Records	5	5
+works0	Auditing LLM-as-a-Judge Biases in Decision Models	4	4
+works0	Where Should a Financial Language Model Spend Its Compute?	3	3
+works0	Masked Video-Action Prediction	3	3
+works0	Insurable Agents	4	4
+works0	From Assistants to Coworkers: AI Agents in the Enterprise	5	5
+works1	Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting	4	4
+works1	Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models	5	4
+works1	Foundation Modeling for Payment Intelligence	6	5
+works1	Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers	5	5
+works1	Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall	6	5
+works1	Explicit Style Extraction for Personalized Long-Form Text Generation	4	4
+works1	ProbeAgent: Principled Diagnosis of Agent Failures in Verifiable Environments	8	7
+works1	Interpreting DeepStack-Style Vision-Language Models: Do Input or Deeper-Layer Visual Tokens Drive Answers?	4	4
+works1	Motion-Aware Reward Modeling for Instruction-Guided Video Editing	4	4
+works1	What LLM Agents See and What Users Say	5	4
+works1	FrontierPhysics: Evaluating Agents for End-to-End Physics Research	13	11
+works1	Is Your Long-Horizon Benchmark Really Deep? Measuring and Synthesizing Depth in Terminal Tasks	4	4
+works2	PersonaCUABench: Benchmarking Computer-Use Agents Serving Diverse Personas	7	6
+works2	From Relevant Memories to Sufficient Evidence: Rethinking Memory Utilization in LLM Agents	5	4
+works2	Grid-Bench: Can LLMs Predict How Discrete Worlds Change?	4	3
+works2	agent-risk: Risk Assessment for Changes to AI Agents	5	5
+works2	SynCo: Data Synthesis Co-Training for Self-Evolving LLMs via Multi-Agent Reinforcement Learning	5	4
+works2	AI4Fire: Evaluating Large Language Models on Wildfire Tasks	5	4
+works2	JevOut: Natural Context Can Flip Decision Models	7	5
+works2	SEVA: Self-Evolving Verification Agent with Process Reward for Fact Attribution	5	4
+works2	A Survey on LLM-based Conversational User Simulation	4	4
+works2	Can Multimodal LLMs Perform Time Series Anomaly Detection?	6	5
+works2	Charts Are Not Images: On the Challenges of Scientific Chart Editing	7	5
+works2	CoAct: Co-Active LLM Preference Learning with Human-AI Synergy	4	3
+works3	DecAlign: Hierarchical Cross-Modal Alignment for Decoupled Multimodal Representation Learning	4	2
+works3	Defenses Against Prompt Attacks Learn Surface Heuristics	7	4
+works3	Doxing via the Lens: Revealing Location-related Privacy Leakage on Multi-modal Large Reasoning Models	5	4
+works3	Mitigating Hallucinations in Large Language Models via Causal Reasoning	3	3
+works3	"Someone Hid It!": Query-Agnostic Black-Box Attacks on LLM-Based Retrieval	6	4
+works3	Topology Matters: Measuring Memory Leakage in Multi-Agent LLMs	4	4
+works3	TrustGen: A Platform of Dynamic Benchmarking on the Trustworthiness of Generative Foundation Models	11	10
+works3	A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations	4	3
+works3	A Survey on Model Extraction Attacks and Defenses for Large Language Models	7	6
+works3	AD-AGENT: A Multi-agent Framework for End-to-end Anomaly Detection	5	4
+works3	AD-LLM: Benchmarking Large Language Models for Anomaly Detection	5	4
+works3	DPU: Dynamic Prototype Updating for Multimodal Out-of-Distribution Detection	2	2
+works4	DrugAgent: Automating AI-aided Drug Discovery Programming through LLM Multi-Agent Collaboration	4	2
+works4	DyFlow: Dynamic Workflow Framework for Agentic Reasoning	4	2
+works4	Edit Away and My Face Will Not Stay: Personal Biometric Defense against Malicious Generative Editing	6	3
+works4	Few-Shot Graph Out-of-Distribution Detection with LLMs	4	2
+works4	From Selection to Generation: A Survey of LLM-based Active Learning	4	2
+works4	JailDAM: Jailbreak Detection with Adaptive Memory for Vision-Language Model	4	3
+works4	LLM-Empowered Patient-Provider Communication: A Data-Centric Survey From a Clinical Perspective	3	2
+works4	Learning from the Storm: A Multivariate Machine Learning Approach to Predicting Hurricane-Induced Economic Losses	3	2
+works4	MetaOOD: Automatic Selection of OOD Detection Models	3	2
+works4	NLP-ADBench: NLP Anomaly Detection Benchmark	3	2
+works4	Navigating Between Explainability and Extractability in Machine Learning as a Service	4	2
+works4	PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection	6	5
+works5	Retrieval-Reasoning Large Language Model-based Synthetic Clinical Trial Generation	2	2
+works5	Secure On-Device Video OOD Detection Without Backpropagation	3	3
+works5	TRUSTEVAL: A Dynamic Evaluation Toolkit on Trustworthiness of Generative Foundation Models	6	6
+works5	Treble Counterfactual VLMs: A Causal Approach to Hallucination	3	3
+works5	TyphoFormer: Language-Augmented Transformer for Accurate Typhoon Track Forecasting	2	2
+works5	AutoDavis: Automatic and Dynamic Evaluation Protocol of Large Vision-Language Models on Visual Question-Answering	2	2
+works5	Fast Unsupervised Deep Outlier Model Selection with Hypernetworks	2	2
+works5	HPOD: Hyperparameter Optimization for Unsupervised Outlier Detection	3	3
+works5	MultiOOD: Scaling Out-of-Distribution Detection for Multiple Modalities	5	5
+works5	Towards Reproducible, Automated, and Scalable Anomaly Detection	2	2
+works5	TrustLLM: Trustworthiness in Large Language Models	17	17
+works5	ADGym: Design Choices for Deep Anomaly Detection	5	5
+works6	ADMoE: Anomaly Detection with Mixture-of-Experts from Noisy Labels	4	3
+works6	DSV: An Alignment Validation Loss for Self-supervised Outlier Model Selection	3	3
+works6	Do Not Train It: A Linear Neural Architecture Search of Graph Neural Networks	3	3
+works6	TOD: GPU-accelerated Outlier Detection via Tensor Operations	3	3
+works6	ADBench: Anomaly Detection Benchmark	17	12
+works6	BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs	6	4
+works6	Contrastive Attributed Network Anomaly Detection with Data Augmentation	4	3
+works6	Toward Unsupervised Outlier Model Selection	3	3
+works6	Automatic Unsupervised Outlier Model Selection	4	4
+works6	Revisiting Time Series Outlier Detection: Definitions and Benchmarks	4	3
+works6	SUOD: Accelerating Large-scale Unsupervised Heterogeneous Outlier Detection	5	4
+works6	TODS: An Automated Time Series Outlier Detection System	5	5
+works7	Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development	6	6
+works7	A Data Denoising Approach to Optimize Functional Clustering of Single Cell RNA-sequencing Data	3	3
+works7	AutoAudit: Mining Accounting and Time-Evolving Graphs	4	3
+works7	COPOD: Copula-Based Outlier Detection	5	5
+works7	Combining Machine Learning Models using combo Library	3	3
+works7	DSR: An Accurate Single Image Super Resolution Approach for Various Degradations	3	3
+works7	SUOD: Toward Scalable Unsupervised Outlier Detection	4	4
+works7	SynC: A Copula based Framework for Generating Synthetic Data from Aggregated Sources	3	2
+works7	SynC: A Unified Framework for Generating Synthetic Population with Gaussian Copula	2	1
+works7	LSCP: Locally Selective Combination in Parallel Outlier Ensembles	3	3
+works7	Music Artist Classification with Convolutional Recurrent Neural Networks	3	2
+works7	DCSO: Dynamic Combination of Detector Scores for Outlier Ensembles	3	3
+works8	Employee Turnover Prediction with Machine Learning: A Reliable Approach	4	4
+works8	XGBOD: Improving Supervised Outlier Detection with Unsupervised Representation Learning	5	5
+works8	An Empirical Study of Touch-based Authentication Methods on Smartwatches	4	4
+works8	M3OOD: Automatic Selection of Multimodal OOD Detectors	3	2
+works8	H-FedSN: Personalized Sparse Networks for Efficient and Accurate Hierarchical Federated Learning for IoT Applications	3	2
+works8	Don’t Let It Hallucinate: Premise Verification via Retrieval-Augmented Logical Reasoning	3	2
+works8	LEGO-Learn: Label-Efficient Graph Open-Set Learning	3	2
+works8	NNG-Mix: Improving Semi-supervised Anomaly Detection with Pseudo-anomaly Generation	3	3
+works8	Diffusion Models: A Comprehensive Survey of Methods and Applications	9	7
+works8	The Need for Unsupervised Outlier Model Selection: A Review and Evaluation of Internal Evaluation Strategies	3	3
+works8	Artificial Intelligence Foundation for Therapeutic Science	6	6
+works8	ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions	11	10
+works9	PyOD: A Python Toolbox for Scalable Outlier Detection	13	13
+works9	WeClawArena: An Auditable Sandbox and Benchmark for Cross-User Agents Collaboration and Security in Human-Centered Agent Networks	3	3
+works9	SocialMaze: A Benchmark for Evaluating and Enhancing Social Reasoning in Large Language Models in Complex Social Environments	4	3
+works9	FinanceLLM: A Survey of Large Language Models in Finance	4	3
+works9	Auditable Claims about AI Agents	3	3
+works9	MetaPersona: Task-Grounded Synthetic Populations from Empirical Social Science	3	3
+works9	Controlled Decoding Attacks on Black-Box LLMs	3	2
+works9	CUA-SWE: When Computer-Use Agents Meet Visual Software Engineering	2	2
+works9	QEMScore: How Much Does the Measurement Add to Learned Quantum Error Mitigation?	4	2
+works9	CatchBench: When Can an Agent Failure Be Caught?	2	2
+works9	JigShape: Evaluating Visual-Geometric Reasoning in VLMs through Jigsaw Puzzles	3	2
+works9	MemoHarness: Agent Harnesses That Learn from Experience	2	2
+works10	SkillCenter: A Large-Scale Source-Grounded Skill Library for Autonomous AI Agents	5	4
+works10	Agent Safety Is Action Alignment	7	5
+works10	GRADE: Graph Representation of LLM Agent Dependency and Execution	4	4
+works10	SpecAlign: Efficient Specification-Grounded Alignment of Large Language Models via Synthetic Data	4	4
+works10	DOG-DPO: Dynamic Optimization in Geometry for Safety Alignment	4	4
+works10	MaskForge: Structure-Aware Adaptive Attacks for Jailbreaking Diffusion Large Language Models	4	4
+works10	Memory Retrieval for Changing Preferences	4	4
+works10	Can Subgraph Explanations Be Weaponized to Steal Graph Neural Networks?	4	4
+works10	GEO-Bench: Benchmarking Ranking Manipulation in Generative Engine Optimization	6	4
+works10	CHI-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?	11	6
+works10	FORTIS: Benchmarking Over-Privilege in Agent Skills	4	4
+works10	MedExAgent: Training LLM Agents to Ask, Examine, and Diagnose in Noisy Clinical Environments	8	4
+works11	Geometry over Density: Few-Shot Cross-Domain OOD Detection	3	3
+works11	Cat-DPO: Category-Adaptive Safety Alignment	4	4
+works11	Auditable Agents	4	4
+works11	No Attacker Needed: Unintentional Cross-User Contamination in Shared-State LLM Agents	4	4
+works11	AEGIS: No Tool Call Left Unchecked -- A Pre-Execution Firewall and Audit Layer for AI Agents	4	4
+works11	Agent Audit: A Security Analysis System for LLM Agent Applications	4	4
+works11	Agent Banana: High-Fidelity Image Editing with Agentic Thinking and Tooling	5	4
+works11	Benchmarking Knowledge-Extraction Attack and Defense on Retrieval-Augmented Generation	4	4
+works11	Fairness or Fluency? An Investigation into Language Bias of Pairwise LLM-as-a-Judge	4	4
+works11	Multimodal Generative Engine Optimization: Rank Manipulation for Vision-Language Model Rankers	4	4
+works11	The Autonomy Tax: Defense Training Breaks LLM Agents	4	4
+works11	Tracing Moral Foundations in Large Language Models	4	4
+works12	When Only the Final Text Survives: Implicit Execution Tracing for Multi-Agent Auditing	6	4
+works12	A Survey of Model Extraction Attacks and Defenses in Distributed Computing Environments	3	3
+works12	A Systematic Study of Model Extraction Attacks on Graph Foundation Models	6	4
+works12	Can Molecular Foundation Models Know What They Don't Know? A Simple Remedy with Preference Optimization	3	3
+works12	SAED-Net: Learning Spatial Dynamics through Amplitude–Phase Factorization for Weather Forecasting	3	3
+works12	GLIP-OOD: Zero-Shot Graph OOD Detection with Graph Foundation Model	4	3
+works12	Graph Synthetic Out-of-Distribution Exposure with Large Language Models	3	3
+works12	LLM-Powered Text-Attributed Graph Anomaly Detection via Retrieval-Augmented Reasoning	4	3
+works12	Learning to Route LLMs from Bandit Feedback: One Policy, Many Trade-offs	4	3
+works12	StealthRank: LLM Ranking Manipulation via Stealthy Prompt Optimization	9	7
+works12	FlexRouter: Learning Complementary Model Sets for Flexible LLM Routing	3	2
+works12	TAGFN: A Text-Attributed Graph Dataset for Fake News Detection in the Age of LLMs	4	2
+works13	The Role of Computing Resources in Publishing Foundation Model Research	5	4
+works13	A Large-Scale Simulation on Large Language Models for Decision-Making in Political Science	3	2
+works13	Personalized Multimodal Large Language Models: A Survey	3	2
+works13	Political-LLM: Large Language Models in Political Science	4	3
+works13	CatchBench	4	3
+works13	PyOD	7	6
+works13	auditable	3	2
+works13	agentpile	3	2
+works13	awesome-auditable-ai	3	2
+works13	AD-AGENT	3	2
+works13	TrustLLM	6	5
+works13	TrustEval-toolkit	4	3
+works14	NLP-ADBench	3	2
+works14	ADBench	6	3
+works14	Anomaly-Detection-Resources	4	3
+works14	CS-Paper-Checklist	5	3
+works14	SUOD	4	2
+works14	PyGOD	5	2
+works14	TODS	5	2
+works14	TDC	4	3
+works14	AD-LLM	3	2
+works14	LangSkills	4	3
+works14	agent-audit	4	3
+works14	Aegis	3	3
+works15	combo	25	21
+works15	anywhere-agents	9	8
+works15	agent-style	13	10
+works15	AuditTraceBench (arXiv:2612.32716)	9	7

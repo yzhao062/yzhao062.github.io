@@ -1,0 +1,104 @@
+item	query	page	route	url	status	n_records	hits	note
+S12	PyOD	1	native keyword search	https://rosap.ntl.bts.gov/gsearch?terms=PyOD	403			Access Denied
+S12	PyOD	2	native keyword search	https://rosap.ntl.bts.gov	not-run			First page inaccessible. Browser needed.
+S12	PyOD	1	public repository metadata	https://rosap.ntl.bts.gov/fedora/oai?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S12	PyOD	2	public repository metadata	https://rosap.ntl.bts.gov/fedora/oai?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S12	PyOD	1	BTS datasets	https://data.bts.gov/api/catalog/v1?search_context=data.bts.gov&q=PyOD	read	0	0	Dataset catalogue only. No second page.
+S12	TrustLLM	1	native keyword search	https://rosap.ntl.bts.gov/gsearch?terms=TrustLLM	403			Access Denied
+S12	TrustLLM	2	native keyword search	https://rosap.ntl.bts.gov	not-run			First page inaccessible. Browser needed.
+S12	TrustLLM	1	public repository metadata	https://rosap.ntl.bts.gov/fedora/oai?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S12	TrustLLM	2	public repository metadata	https://rosap.ntl.bts.gov/fedora/oai?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S12	TrustLLM	1	BTS datasets	https://data.bts.gov/api/catalog/v1?search_context=data.bts.gov&q=TrustLLM	read	0	0	Dataset catalogue only. No second page.
+S12	"outlier detection" python	1	native keyword search	https://rosap.ntl.bts.gov/gsearch?terms=%22outlier+detection%22+python	403			Access Denied
+S12	"outlier detection" python	2	native keyword search	https://rosap.ntl.bts.gov	not-run			First page inaccessible. Browser needed.
+S12	"outlier detection" python	1	public repository metadata	https://rosap.ntl.bts.gov/fedora/oai?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S12	"outlier detection" python	2	public repository metadata	https://rosap.ntl.bts.gov/fedora/oai?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S12	"outlier detection" python	1	BTS datasets	https://data.bts.gov/api/catalog/v1?search_context=data.bts.gov&q=%22outlier+detection%22+python	read	0	0	Dataset catalogue only. No second page.
+S13	PyOD	1	native keyword search	https://repository.library.noaa.gov/gsearch?terms=PyOD	403			Access Denied
+S13	PyOD	2	native keyword search	https://repository.library.noaa.gov	not-run			First page inaccessible. Browser needed.
+S13	PyOD	1	public repository metadata	https://repository.library.noaa.gov/fedora/export/download	read	5000	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S13	PyOD	2	public repository metadata	https://repository.library.noaa.gov/fedora/export/download	read	5000	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S13	TrustLLM	1	native keyword search	https://repository.library.noaa.gov/gsearch?terms=TrustLLM	403			Access Denied
+S13	TrustLLM	2	native keyword search	https://repository.library.noaa.gov	not-run			First page inaccessible. Browser needed.
+S13	TrustLLM	1	public repository metadata	https://repository.library.noaa.gov/fedora/export/download	read	5000	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S13	TrustLLM	2	public repository metadata	https://repository.library.noaa.gov/fedora/export/download	read	5000	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S13	"outlier detection" python	1	native keyword search	https://repository.library.noaa.gov/gsearch?terms=%22outlier+detection%22+python	403			Access Denied
+S13	"outlier detection" python	2	native keyword search	https://repository.library.noaa.gov	not-run			First page inaccessible. Browser needed.
+S13	"outlier detection" python	1	public repository metadata	https://repository.library.noaa.gov/fedora/export/download	read	5000	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S13	"outlier detection" python	2	public repository metadata	https://repository.library.noaa.gov/fedora/export/download	read	5000	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S14	PyOD	1	DSpace search API	https://calhoun.nps.edu/server/api/discover/search/objects?query=PyOD&page=0&size=10	error			HTTPSConnectionPool(host='calhoun.nps.edu', port=443): Read timed out. (read timeout=5)
+S14	PyOD	2	native keyword search	https://calhoun.nps.edu	not-run			First page inaccessible. Browser needed.
+S14	TrustLLM	1	DSpace search API	https://calhoun.nps.edu/server/api/discover/search/objects?query=TrustLLM&page=0&size=10	error			HTTPSConnectionPool(host='calhoun.nps.edu', port=443): Read timed out. (read timeout=5)
+S14	TrustLLM	2	native keyword search	https://calhoun.nps.edu	not-run			First page inaccessible. Browser needed.
+S14	"outlier detection" python	1	DSpace search API	https://calhoun.nps.edu/server/api/discover/search/objects?query=%22outlier+detection%22+python&page=0&size=10	error			HTTPSConnectionPool(host='calhoun.nps.edu', port=443): Read timed out. (read timeout=5)
+S14	"outlier detection" python	2	native keyword search	https://calhoun.nps.edu	not-run			First page inaccessible. Browser needed.
+S15	PyOD	1	native keyword search	https://scholar.afit.edu/do/search/?q=PyOD	403			Just a moment...
+S15	PyOD	2	native keyword search	https://scholar.afit.edu	not-run			First page inaccessible. Browser needed.
+S15	PyOD	1	public repository metadata	https://scholar.afit.edu/do/oai/?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S15	PyOD	2	public repository metadata	https://scholar.afit.edu/do/oai/?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S15	TrustLLM	1	native keyword search	https://scholar.afit.edu/do/search/?q=TrustLLM	403			Just a moment...
+S15	TrustLLM	2	native keyword search	https://scholar.afit.edu	not-run			First page inaccessible. Browser needed.
+S15	TrustLLM	1	public repository metadata	https://scholar.afit.edu/do/oai/?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S15	TrustLLM	2	public repository metadata	https://scholar.afit.edu/do/oai/?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S15	"outlier detection" python	1	native keyword search	https://scholar.afit.edu/do/search/?q=%22outlier+detection%22+python	403			Just a moment...
+S15	"outlier detection" python	2	native keyword search	https://scholar.afit.edu	not-run			First page inaccessible. Browser needed.
+S15	"outlier detection" python	1	public repository metadata	https://scholar.afit.edu/do/oai/?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S15	"outlier detection" python	2	public repository metadata	https://scholar.afit.edu/do/oai/?verb=ListRecords&metadataPrefix=oai_dc	read	100	0	Local metadata text search. Continuation token omitted. These are catalogue pages, not keyword result pages.
+S16	PyOD	1	native search entry	https://www.gao.gov/search	not-run			Entry HTTP 403. No query submitted.
+S16	PyOD	2	native keyword search	https://www.gao.gov/search	not-run			First page inaccessible. Browser needed.
+S16	TrustLLM	1	native search entry	https://www.gao.gov/search	not-run			Entry HTTP 403. No query submitted.
+S16	TrustLLM	2	native keyword search	https://www.gao.gov/search	not-run			First page inaccessible. Browser needed.
+S16	"outlier detection" python	1	native search entry	https://www.gao.gov/search	not-run			Entry HTTP 403. No query submitted.
+S16	"outlier detection" python	2	native keyword search	https://www.gao.gov/search	not-run			First page inaccessible. Browser needed.
+S17	PyOD	1	native search entry	https://www.congress.gov	not-run			Entry HTTP 403. No query submitted.
+S17	PyOD	2	native keyword search	https://www.congress.gov	not-run			First page inaccessible. Browser needed.
+S17	TrustLLM	1	native search entry	https://www.congress.gov	not-run			Entry HTTP 403. No query submitted.
+S17	TrustLLM	2	native keyword search	https://www.congress.gov	not-run			First page inaccessible. Browser needed.
+S17	"outlier detection" python	1	native search entry	https://www.congress.gov	not-run			Entry HTTP 403. No query submitted.
+S17	"outlier detection" python	2	native keyword search	https://www.congress.gov	not-run			First page inaccessible. Browser needed.
+S16		0	official alternative index	https://api.govinfo.gov/search	401 API_KEY_MISSING			
+S17		0	official alternative index	https://api.congress.gov/v3/committee-report	403 API_KEY_MISSING			
+S17		0	official alternative index	https://api.govinfo.gov/search	401 API_KEY_MISSING			
+S14		0	official alternative index	https://calhoun.nps.edu/server/oai/request?verb=Identify	timeout			
+S14		0	official alternative index	https://calhoun.nps.edu/server/api	TLS error			
+S16		0	official alternative index	https://www.govinfo.gov/sitemap/GAOREPORTS_2008_sitemap.xml	200 most recent GAOREPORTS catalogue year was 2008			
+S17	all three	1	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64479/html/CHRG-119hhrg64479.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64486/html/CHRG-119hhrg64486.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64485/html/CHRG-119hhrg64485.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64471/html/CHRG-119hhrg64471.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64481/html/CHRG-119hhrg64481.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg66309/html/CHRG-119hhrg66309.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119shrg66081/html/CHRG-119shrg66081.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg65792/html/CHRG-119hhrg65792.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64467/html/CHRG-119hhrg64467.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg62785/html/CHRG-119hhrg62785.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64624/html/CHRG-119hhrg64624.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64625/html/CHRG-119hhrg64625.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64595/html/CHRG-119hhrg64595.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119shrg65732/html/CHRG-119shrg65732.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119jhrg66088/pdf/CHRG-119jhrg66088.pdf	PDF	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64106/html/CHRG-119hhrg64106.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64109/html/CHRG-119hhrg64109.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64155/html/CHRG-119hhrg64155.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64509/html/CHRG-119hhrg64509.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CHRG public documents	https://www.govinfo.gov/content/pkg/CHRG-119hhrg64153/html/CHRG-119hhrg64153.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt896/html/CRPT-119hrpt896.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt899/html/CRPT-119hrpt899.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt902/html/CRPT-119hrpt902.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt898/html/CRPT-119hrpt898.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt933/html/CRPT-119hrpt933.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt932/html/CRPT-119hrpt932.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt931/html/CRPT-119hrpt931.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt888/html/CRPT-119hrpt888.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119srpt179/html/CRPT-119srpt179.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	1	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt928/html/CRPT-119hrpt928.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt927/html/CRPT-119hrpt927.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt926/html/CRPT-119hrpt926.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119srpt147/html/CRPT-119srpt147.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt889/html/CRPT-119hrpt889.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt890/html/CRPT-119hrpt890.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119hrpt892/html/CRPT-119hrpt892.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119srpt168/html/CRPT-119srpt168.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119srpt178/html/CRPT-119srpt178.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119srpt180/html/CRPT-119srpt180.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.
+S17	all three	2	GovInfo 2026 CRPT public documents	https://www.govinfo.gov/content/pkg/CRPT-119srpt176/html/CRPT-119srpt176.htm	text	1	0	Last 20 entries per sitemap in reverse order, two local groups of ten. Not a native query result.

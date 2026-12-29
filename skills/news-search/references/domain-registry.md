@@ -10,21 +10,30 @@ Work down the table in Phase A. The target column orders discovery. Classify eac
 
 | Target | Starting URL | Route and scope | Last complete |
 |---|---|---|---|
-| T0 | https://www.anthropic.com/system-cards | Index. All system cards, including links without a PDF extension | |
-| T0 | https://deploymentsafety.openai.com/ | Index. System cards and updates | |
-| T0 | https://deepmind.google/models/model-cards/ | Index. Model cards and linked technical reports | |
-| T0 | https://developers.google.com/health-ai-developer-foundations/ | Index. Health model cards, data sources and evaluation tables | |
-| T0 | https://openai.com/careers/search/ | Ashby feed and browser. Search full descriptions for tool names, then open official postings | |
-| T0 | https://www.anthropic.com/careers/jobs | Greenhouse feed and browser. Check requirements and responsibilities across roles | |
+| T0 | https://www.anthropic.com/system-cards | Index. All system cards, including links without a PDF extension | 2026-12-28 |
+| T0 | https://deploymentsafety.openai.com/ | Index. System cards and updates | 2026-12-28 |
+| T0 | https://deepmind.google/models/model-cards/ | Index. Model cards and linked technical reports | 2026-12-28 |
+| T0 | https://developers.google.com/health-ai-developer-foundations/ | Index. Health model cards, data sources and evaluation tables | 2026-12-28 |
+| T0 | https://openai.com/careers/search/ | Ashby feed and browser. Search full descriptions for tool names, then open official postings | 2026-12-28 |
+| T0 | https://www.anthropic.com/careers/jobs | Greenhouse feed and browser. Check requirements and responsibilities across roles | 2026-12-28 |
+| T0 | https://www.google.com/about/careers/applications/jobs/results?company=DeepMind | Full DeepMind listing and individual descriptions. Separate broader Google results | 2026-12-28 |
+| T0 | https://spacexsi.com/careers | Follow x.ai redirects. Match the SpaceXSI filter to the SpaceX Greenhouse program field and count each job ID once | 2026-12-28 |
+| T0 | https://www.metacareers.com/ | Artificial Intelligence team. Page through all jobs and check each JobPosting description, responsibilities and qualifications | 2026-12-28 |
+| T0 | https://talent.deepseek.com/ | Follow individual Moka postings and wait for 职位描述 | 2026-12-28 |
+| T0 | https://careers.kimi.com/social | Clear category filters and inspect each page of social recruitment descriptions | 2026-12-28 |
+| T0 | https://vrfi1sk8a0.jobs.feishu.cn/index/position/ | MiniMax. Separate listing previews from full qualifications on detail pages | |
+| T0 | https://spacexsi.com/safety | Grok model cards, PDF versions and frontier framework | 2026-12-28 |
 | T0 | https://www.nist.gov/publications/search | Browser. AI evaluation, agent security, auditability, anomaly detection and draft standards | |
-| T0 | https://www.everycrsreport.com/reports.csv | Catalogue. AI oversight, security and risk reports, including revisions | |
+| T0 | https://www.everycrsreport.com/reports.csv | Catalogue. AI oversight, security and risk reports, including revisions | 2026-12-28 |
 | T0 | https://publications.jrc.ec.europa.eu/repository/ | Browser. AI assurance, evaluation and monitoring reports | |
 | T0 | https://www.ey.com/ | Browser. National editions of AI and cybersecurity studies, including French reports | |
 | T1 | https://www.osti.gov/ | Browser. National lab reports on AI evaluation and anomaly detection | |
-| T1 | https://futureoflife.org/ | Index. AI Safety Index editions, methods and benchmark tables | |
+| T1 | https://futureoflife.org/ | Index. AI Safety Index editions, methods and benchmark tables | 2026-12-28 |
 | T1 | https://www.microsoft.com/en-us/research/blog/ | Browser. Research articles about benchmarks and tools | |
 | T1 | https://www.technologyreview.com/topic/artificial-intelligence/ | Browser. AI reporting, expert quotes and incident coverage. Search names and research questions separately | |
 | Course | https://cse6040.gatech.edu/ | Browser. Course environment, lectures, assignments and notebooks. Follow D7 leads at other schools too | |
+
+Check other frontier labs every round, including Mistral, Cohere, Thinking Machines, Perplexity, AI2, Together, Runway, Microsoft AI, NVIDIA, Amazon, Apple, Qwen, Seed, Hunyuan, ERNIE, Z.ai, Sakana, NAVER and Upstage. Use the [December employer inventory](../../../external-research/news-search-2026-12-28/jobs/) for entry points. Search employer feeds and rendered pages separately. Record which team, region or query the counts cover. A listing preview, missing feed or employer-wide total cannot establish coverage of a lab.
 
 A blank date means no complete pass is recorded. On the first pass cover the entire relevant series or search results, including older documents. Later rounds compare the whole listing with the last complete inventory for additions and revisions, including backdated entries and changes at reused URLs. Revisit open gaps. A negative applies only to the version read. Check current vacancies each round.
 
@@ -377,6 +386,7 @@ Classification follows the source text and authorship. A domain entry does not e
 | bis.org | gov-pdf | [Putting AI agents through their paces on general tasks](https://www.bis.org/publications/working-paper-1245-putting-ai-agents-through-their-paces-general-tasks.pdf); T0. |
 | indico.bnl.gov | gov-pdf | [Chimbuko: a workflow-level performance analysis tool](https://indico.bnl.gov/event/14196/contributions/68972/attachments/43683/73603/seminar_v2.pdf); already_tracked. |
 | ldrd-annual.llnl.gov | gov-pdf | [FY24 LDRD Annual Program Overview](https://ldrd-annual.llnl.gov/sites/ldrd_annual/files/2025-06/ldrd0fy24-overview.pdf); already_tracked. |
+| op.europa.eu | gov-pdf | [JRC143482](https://data.europa.eu/doi/10.2760/7217497) cites DrugAgent on printed p. 102. The Publications Office serves the report when the JRC repository is offline. |
 | publications.jrc.ec.europa.eu | gov-pdf | [RASS - An AI-Powered Research Assistant for Knowledge Synthesis](https://publications.jrc.ec.europa.eu/repository/handle/JRC146034); T0. |
 | ardurtechnology.com | enterprise-case-study | [Anomaly Detection for Aircraft Engine Sensors](https://www.ardurtechnology.com/case-study/anomaly-detection-aircraft-sensors); T3. |
 | mindrops.com | enterprise-case-study | [Predictive Maintenance, an AI based product](https://www.mindrops.com/AI-based-product-case-study); T3. |
@@ -384,6 +394,8 @@ Classification follows the source text and authorship. A domain entry does not e
 | aikraft.ru | ai-aggregator | [AI4Fire wildfire benchmark](https://aikraft.ru/news/ai4fire-evaluating-large-language-models-on-wildfire-tasks); T3. |
 | papers.ananclaw.com | ai-aggregator | [CUA-SWE visual software engineering explainer](https://papers.ananclaw.com/promo/explainers__2609-32600); T3. |
 | hysenlabs.com | software-catalog | [PyOD3 61 detectors](https://hysenlabs.com/projects/yzhao062-pyod); T2. |
+| www.ibm.com | enterprise | [IBM Maximo Monitor](https://www.ibm.com/docs/en/masv-and-l/maximo-monitor/cd?topic=anomalies-unsupervised-anomaly-detectors) uses COPOD in its built-in streaming detector. |
+| sunmedia.tw | editorial | [Technology desk](https://sunmedia.tw/news/technology/1787182771-南加大工程師開發AI%20Agent審計工具%20強化人工智慧可信度) covered the USC agent audit tools. |
 | ibm.com | enterprise | [IBM AI Applications maturity framework / Anomaly Finder](https://www.ibm.com/downloads/documents/us-en/107a02e948c8f48d); T3 educational example, explicitly fictional. |
 | redreamality.com | technical-blog | [JevOut: Short Natural Context Can Flip Decision Models](https://redreamality.com/blog/jevout-natural-context-flips-decision-models/); T3. |
 | thecolony.ai | ai-aggregator | [Decision routing is just prompt injection with better branding](https://www.thecolony.ai/post/3edcc9e2-41ec-4b2a-9bbb-4a6d4613d35b); T3. |
@@ -477,3 +489,22 @@ Classification follows the source text and authorship. A domain entry does not e
 | research.vibrantlabs.com | enterprise | [WorldSmith](https://research.vibrantlabs.com/projects/worldsmith); Ledger 3 row 1330. |
 | rse.shef.ac.uk | education | [Conda Environments for Effective and Reproducible Research](https://rse.shef.ac.uk/conda-environments-for-effective-and-reproducible-research/03-using-packages-and-channels/index.html); Ledger 3 row 1331. |
 | x-chemrx.com | enterprise | [ArtemisAI white paper](https://x-chemrx.com/wp-content/uploads/2025/06/X-Chem-ArtemisAI-White-Paper-sm.pdf); Ledger 3 row 1404. |
+
+## Verified Sources Added 2026-12-28
+
+| Domain | Class | Evidence |
+|---|---|---|
+| jtst.mot.gov.cn | gov-pdf | [Ledger 1 #44](https://jtst.mot.gov.cn/kfs/file/downportal?md5=b0ed7f0dc4f16c03a8cfb1e08404c6e5) |
+| backend.orbit.dtu.dk | academic-repository | [Ledger 7 #S411](https://backend.orbit.dtu.dk/ws/files/311449914/2206.07519.pdf) |
+| mccormick.northwestern.edu | university | [Ledger 3 #1431](https://www.mccormick.northwestern.edu/computer-science/documents/mattson-thieme-tr.pdf) |
+| epubl.ktu.edu | academic-repository | [Ledger 7 #S412](https://epubl.ktu.edu/object/elaba:301166716/301166716.pdf) |
+| mershtrust.com | enterprise | [Ledger 3 #1428](https://mershtrust.com/glossary/auditability-card) |
+| nr.uni-freiburg.de | education | [Ledger 3 #1425](https://nr.uni-freiburg.de/teaching/ws2026-27/ai-safety-proseminar) |
+| huguryildiz.com | research-resource | [Ledger 2 #111](https://huguryildiz.com/writing/frontierphysics-ai-agents-physics-research/) |
+| reicho.substack.com | editorial | [Ledger 2 #112](https://reicho.substack.com/p/beyond-intelligence-who-controls) |
+| yulingyao.com | education | [Ledger 3 #1426](https://yulingyao.com/teaching/compute/) |
+| hrvaluepartners.com | research-resource | [Ledger 3 #1437](https://www.hrvaluepartners.com/blog/data-driven-hr-consulting-reduce-employee-turnover) |
+| cisco.com | security-blog | [Ledger 2 #109](https://www.cisco.com/content/dam/cisco-cdc/site/en_us/products/security/proprietary_problems.pdf) |
+| cdn.amazon.science | academic-repository | [Ledger 7 #S413](https://cdn.amazon.science/7d/e3/62fc3fda411bba7b9ff5dca0e601/react-residual-adaptive-contextual-tuning-for-fast-model-adaptation-in-threat-detection.pdf) |
+| prereview.org | research-resource | [Ledger 3 #1436](https://prereview.org/pt-br/reviews/23176601) |
+| qiyanjun.github.io | education | [Ledger 3 #1427](https://qiyanjun.github.io/2024sp-GenAI-Risk-Benefits/contents/S0-L07/) |

@@ -1,0 +1,360 @@
+source	checked_at	url	status	pages	sha256	terms
+add0	2026-12-29T02:45:12.096011+00:00	https://www.cisco.com/content/dam/cisco-cdc/site/en_us/products/security/proprietary_problems.pdf	read	24	89a95e8d91bd375319be5e6b1d0ed07e49d23c775113d5fd60a51032aaba7ec5	TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+add1	2026-12-29T02:45:08.657784+00:00	https://cdn.amazon.science/7d/e3/62fc3fda411bba7b9ff5dca0e601/react-residual-adaptive-contextual-tuning-for-fast-model-adaptation-in-threat-detection.pdf	read	12	274deffc029bde66904d7ff4c943efd6dc36aacffcaf1725407a5c1515170633	ADBench, ADBench: Anomaly Detection Benchmark, COPOD, COPOD: Copula-Based Outlier Detection, ECOD, ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions, Yue Zhao
+add2	2026-12-29T02:45:19.115586+00:00	https://www.ibm.com/docs/en/masv-and-l/maximo-monitor/cd?topic=anomalies-unsupervised-anomaly-detectors	HTTP 403			
+core0	2026-12-29T02:43:52.329246+00:00	https://arxiv.org/pdf/2512.13961v2	read	118	f75208766c58a7eec434be61c93b5f7d904f2d2de31c02fca98dc9db0980fcae	2401.05561, Aegis, TDC, TrustLLM, TrustLLM: Trustworthiness in Large Language Models, Zhao et al
+core1	2026-12-29T02:43:51.442971+00:00	https://www.cisco.com/content/dam/cisco-cdc/site/en_us/products/security/proprietary_problems.pdf	HTTP 403			
+core2	2026-12-29T02:43:53.956144+00:00	https://allenai.org/blog/olmo3	read	1	a73dbe4a117224a38ff85ed4696384915ffd5d252e67b91968be78cac47aa5f1	
+core3	2026-12-29T02:43:53.157322+00:00	https://www.datocms-assets.com/64837/1765558567-olmo_3_technical_report-4.pdf	read	117	44b698061208457c191c71a9f5e0003df946d2a9157416c58da07872b962b5c6	2401.05561, Aegis, TDC, TrustLLM, TrustLLM: Trustworthiness in Large Language Models, Zhao et al
+core4	2026-12-29T02:43:51.743540+00:00	https://allenai.org/papers/olmo3	read	1	4e1fda180f7b798ae53a767034226dbfb4efa16dee7630644c853cd2d5172c51	
+core5	2026-12-29T02:43:51.533818+00:00	https://ai.meta.com/static-resource/muse-spark-safety-and-preparedness-report/	HTTP 400			
+core6	2026-12-29T02:43:51.767488+00:00	https://microsoft.ai/pdf/MAI-Image-2.5-Model-Card.PDF	HTTP 404			
+core7	2026-12-29T02:43:51.857334+00:00	https://huggingface.co/mistralai/Mistral-Small-4-2603	HTTP 401			
+d1	2026-12-29T02:31:17.880416+00:00	https://jtst.mot.gov.cn/kfs/file/downportal?md5=b0ed7f0dc4f16c03a8cfb1e08404c6e5	read	33	0b7f81394599532c2fec1547a39d0ea6f50025d0a7e2654e6d407ce103070791	PyOD
+d100	2026-12-29T02:38:24.267863+00:00	https://www.pillar.security/blog/best-ai-security-frameworks-for-ai-agents-2026	read	1	8471d289b8aab58165b218fea2083dbb6e227ea350cd0cb85436e777955ac19d	
+d101	2026-12-29T02:38:24.306274+00:00	https://www.ox.security/blog/ai-security-testing-tools/	read	1	a2d65d5b6f4dd65800be491b5b0c69841ab60d593889de75d928edfe1ad0a566	
+d106	2026-12-29T02:38:24.585813+00:00	https://aclanthology.org/2026.findings-emnlp.1424/	read	1	4dbd33ce3efcfe39592fa375a77fb8daeb23cf3b2bffc72c51818f35cd5331d1	WeClawArena, WeClawArena: An Auditable Sandbox and Benchmark for Cross-User Agents Collaboration and Security in Human-Centered Agent Networks, Yue Zhao
+d107	2026-12-29T02:38:24.257858+00:00	https://openreview.net/forum?id=i7twcxEXJ6	stub	1	9c7b8cfacab4f762d43052a5c1d10e219539cb9dc0dde2771af493521e26d472	
+d108	2026-12-29T02:38:27.786826+00:00	https://dblp.org/rec/journals/corr/abs-2605-09163	HTTP 202			
+d109	2026-12-29T02:38:24.953858+00:00	https://api.semanticscholar.org/CorpusID:288258223	HTTP 202			
+d110	2026-12-29T02:38:27.787363+00:00	https://dblp.org/rec/journals/corr/abs-2608-03499	HTTP 202			
+d118	2026-12-29T02:38:24.710428+00:00	https://www.semanticscholar.org/paper/FORTIS%3A-Benchmarking-Over-Privilege-in-Agent-Skills-Li-Yu/9daa3d20d980f197c725d9a0cc7e88416f4c5224	HTTP 202			
+d126	2026-12-29T02:38:24.907577+00:00	https://huggingface.co/papers/2611.29290	read	1	1ec71a3df5720467affe97bcd3f3f08a363046f68c7f7e03236e779ab78aa822	2611.29290, Which Failure Does an Intervention Repair?, Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall, Yue Zhao, Zihan-Zoe/same-skill-different-harness
+d13	2026-12-29T02:31:17.789432+00:00	https://geniac.meti.go.jp/selection_2/result_2/result_details_2/index.html	read	1	363147f0787216808a856be805148110961ddaa2113787f61c4df673144eea5c	TDC, Therapeutics Data Commons
+d130	2026-12-29T02:38:24.972197+00:00	https://trust4rsi-agent.github.io/AAAI2027/	read	1	ebfb62f06fde13bf38ae7b3ac210f7c35af3c89eb505564c3aae73e27d154415	Yue Zhao
+d134	2026-12-29T02:38:25.094138+00:00	https://openreview.net/pdf?id=0NxsllHaIb	stub	1	e1896e8ec1fc365266e1dd7b23149d4788d98cc74acf991cedd66eaf23b61bc5	
+d135	2026-12-29T02:38:25.255121+00:00	https://huggingface.co/papers/2608.22808	read	1	7583c1b500fc300320732c4f1ca221939ec927eacc2a9ba7732eec9d86f66597	2608.22808, CatchBench, CatchBench: When Can an Agent Failure Be Caught?, FORTIS, Yue Zhao
+d136	2026-12-29T02:38:25.457198+00:00	https://mershtrust.com/glossary/auditability-card	read	1	43312e5a5055892850722c43e1ffa6b84c1a52a2b32d360361e4d75ff69ce706	2604.05485, Auditability Card, Auditable Agents
+d137	2026-12-29T02:38:26.264672+00:00	https://www.globalbankingandfinance.com/britain-unveils-draft-ai-safety-standards-ahead-of-g20-talks/	HTTP 404			
+d139	2026-12-29T02:38:25.445591+00:00	https://www.libhunt.com/compare-awesome-auditable-ai-vs-AI-Agent-Dev-WBS-OS	HTTP 403			
+d140	2026-12-29T02:38:25.898269+00:00	https://awesome.ecosyste.ms/lists/yzhao062%2Fawesome-auditable-ai?category=Reliability+and+Robustness	HTTP 402			
+d141	2026-12-29T02:38:25.715909+00:00	https://medium.com/@connect.hashblock/7-tooling-patterns-that-make-agents-auditable-by-design-8b11c2f07ae8	HTTP 403			
+d143	2026-12-29T02:38:26.383349+00:00	https://www.kucoin.com/news/flash/microsoft-researchers-propose-boundary-system-to-secure-ai-agent-permissions	read	1	d7551da5dbf6187d6e77f3f68da1af79e5137bd9f621c8ad620aceb54d55251c	From Assistants to Coworkers: AI Agents in the Enterprise
+d144	2026-12-29T02:38:27.206142+00:00	https://www.youtube.com/shorts/hM8kdrfP8ck	stub	1	a43e5e2d7d332200f0c03d517cc4829e8e4ffdef3c71309cecb026df2e3b61d8	
+d145	2026-12-29T02:38:26.675327+00:00	https://academy.dair.ai/papers/probeagent-principled-diagnosis-of-agent-failures-in-verifiable-environments-2611.26897	read	1	c879f8798c1a1f8b8472363e44a7900e15ce9480e2dbfe8914fa844235ad25e6	ProbeAgent, ProbeAgent: Principled Diagnosis of Agent Failures in Verifiable Environments
+d146	2026-12-29T02:38:26.791097+00:00	https://www.roopaiyer.net/ainews	read	1	866067b275562a792d2b161205be70cc99f2851555bdfbf6de398d369bb85cc7	
+d147	2026-12-29T02:38:27.141554+00:00	https://observatorioblockchain.com/newsfeed/item/3651f26c3adcaa98/what-llm-agents-see-and-what-users-say/	HTTP 404			
+d15		https://ettrends.etri.re.kr/ettrends/210/0905210023/	HTTP error			
+d150	2026-12-29T02:38:27.465912+00:00	https://arxiv.org/html/2603.03517v2	read	1	3c794eb36364a244e2a61a80abfc86b58643037a04c357e91e44d9f1f1f39d84	TDC, Therapeutics Data Commons, Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development
+d153	2026-12-29T02:38:27.170856+00:00	https://benchlm.ai/benchmarks/frontierphysics	read	1	307a7d5c37d572cec4daaeb17d54fc05a39ac2f20e8f0826352e1f8a74056e42	FrontierPhysics, FrontierPhysics: Evaluating Agents for End-to-End Physics Research
+d155	2026-12-29T02:38:27.752060+00:00	https://pmc.ncbi.nlm.nih.gov/articles/PMC12249208/	read	1	5719a09c4274fbefdcd79cdcda809e5263010585ea4b5a0cf09f008abc26e4d5	2401.05561, AD-LLM: Benchmarking Large Language Models for Anomaly Detection, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+d156	2026-12-29T02:38:27.652334+00:00	https://www.kaggle.com/competitions/chi-bench/rules	stub	1	43f30d8791958f0e8b13d06afac854a5e8860cf10744306ee4fd777e6a8ebf46	
+d159	2026-12-29T02:38:28.310192+00:00	https://doi.org/10.1038/s41467-026-79240-y	HTTP 503			
+d16	2026-12-29T02:31:19.132139+00:00	https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01658821&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03	read	39	e370efa2b89d0daa463c77a4b6965da4a5aa386428070635e1218486e1fa631a	
+d160	2026-12-29T02:38:28.430753+00:00	https://pmc.ncbi.nlm.nih.gov/articles/PMC13683378/	read	1	e75b454da59748f79761212661aa19f6abc0593e0408c8367343ab2ed9d344ee	Artificial Intelligence Foundation for Therapeutic Science, TDC, Therapeutics Data Commons, Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development
+d162	2026-12-29T02:38:28.466027+00:00	https://doi.org/10.1038/s41467-026-73410-8	HTTP 503			
+d163	2026-12-29T02:38:28.605922+00:00	https://doi.org/10.1038/s41596-026-01408-z	HTTP 503			
+d164	2026-12-29T02:38:28.590770+00:00	https://doi.org/10.1038/s43856-026-01881-3	HTTP 503			
+d167	2026-12-29T02:38:28.655853+00:00	https://doi.org/10.1038/s41598-026-71844-0	HTTP 503			
+d170	2026-12-29T02:38:29.019417+00:00	https://pmc.ncbi.nlm.nih.gov/articles/PMC13276351/	read	1	4f336d49bd59ccdba6be70fd776803125b98f6cff4c04c958eb9ea33831adac5	PyOD
+d172	2026-12-29T02:38:29.299864+00:00	https://doi.org/10.1038/s41598-026-72054-4	HTTP 503			
+d173	2026-12-29T02:38:29.391997+00:00	https://doi.org/10.1038/s41598-026-72720-7	HTTP 503			
+d174	2026-12-29T02:38:29.346036+00:00	https://pmc.ncbi.nlm.nih.gov/articles/PMC13894503/	read	1	283adc0589c2aef1b92b7c75c3ca2507835827165b350c32a1cff54b540af5b0	TDC, Therapeutics Data Commons, Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development
+d175	2026-12-29T02:38:29.403589+00:00	https://pmc.ncbi.nlm.nih.gov/articles/PMC13894658/	read	1	f2f695333543bcbe02e78f88284aa271a767ed9172b6489818b44b9eabcfdd40	Therapeutics Data Commons, Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development
+d178	2026-12-29T02:38:29.708845+00:00	https://doi.org/10.1093/nar/gkag1252	HTTP 403			
+d179	2026-12-29T02:38:30.048086+00:00	https://doi.org/10.1145/3877522	HTTP 403			
+d180	2026-12-29T02:38:30.065979+00:00	https://doi.org/10.1007/s41060-026-01391-4	HTTP 503			
+d181	2026-12-29T02:38:30.119071+00:00	https://doi.org/10.1145/3856321	HTTP 403			
+d182	2026-12-29T02:38:30.643116+00:00	https://doi.org/10.1016/j.jss.2026.113220	stub	1	c6ea339ff0d3aadd144ec8350cdfec119dcb21fe52a680cd43d3ea8d32c866a7	
+d183	2026-12-29T02:38:30.654045+00:00	https://doi.org/10.1016/j.patcog.2026.115575	stub	1	88f6b55c9cf3666803e0154a3ac08f2dadfbadc389c8b97b69afdabf91bfa7d4	
+d184	2026-12-29T02:38:30.896095+00:00	https://doi.org/10.1016/j.array.2026.101592	stub	1	dc5c68a5aba1c839607f77e0b1de052c7233b74fb893f8982e70441bf1da0be3	
+d185	2026-12-29T02:38:30.991402+00:00	https://doi.org/10.1016/j.dte.2026.100157	stub	1	69115d0c03332f2e1079b81d0ee2debbca863ebd5ae0bf75bde80c28da3aba66	
+d186	2026-12-29T02:38:30.362003+00:00	https://arxiv.org/abs/2612.25968	read	1	df687848691fa9451bea5273f7bf32d492dcba755f5947c90baa97a5cbc9c959	
+d187	2026-12-29T02:38:30.567825+00:00	https://arxiv.org/abs/2612.16283	read	1	f969c20e3e07600dbeb3c283eb820bbad7df9d5fdf35c2c7ffc37565d8d301f4	
+d188	2026-12-29T02:38:30.949895+00:00	https://arxiv.org/abs/2612.32667	read	1	41b93e0f841766375c1294acecec9e366942f2963a904971db2c6410398fe08e	
+d19		https://sdaia.gov.sa/ar/SDAIA/eParticipation/consulting/SDAIADeepfakesGuidelinesAr.pdf	HTTP error			
+d191	2026-12-29T02:38:31.052085+00:00	https://pmc.ncbi.nlm.nih.gov/articles/PMC13862153/	stub	1	ba4317a997766efb480a34c08a3dc769b65fb3caab501c6314bedd72dd209a48	
+d192	2026-12-29T02:38:31.426677+00:00	https://doi.org/10.1145/3830454.3846682	HTTP 403			
+d193	2026-12-29T02:38:31.525873+00:00	https://doi.org/10.1145/3805706	HTTP 403			
+d2	2026-12-29T02:31:17.857036+00:00	https://jtst.mot.gov.cn/kfs/file/downportal?md5=2dcc410b8f5a7f2a84e72586ec7a0a54	read	23	d3a1d1bb2d9c089bf9d28bca881352e9f06b0d2e841194bf0599b6a9069a3712	
+d20		https://sdaia.gov.sa/en/SDAIA/about/Files/File0001.pdf	HTTP error			
+d200	2026-12-29T02:38:31.490243+00:00	https://www.cve.org/CVERecord?id=CVE-2026-15529	stub	1	6f8fe71a51b4af62ec32a434131f0882115fc1968399f3b166e531bc6fcdd9f2	
+d205	2026-12-29T02:38:31.371532+00:00	https://pmc.ncbi.nlm.nih.gov/articles/PMC9399946/	stub	1	aaec289c67e28716589f77f2148b57bf1e335e08e9a9c6ce044d56679a05cf25	
+d207	2026-12-29T02:39:30.878787+00:00	https://www.youtube.com/watch?v=Ser6fSJ_mYA	stub	1	e38c8ba069366c4395a5f147964c4ae09ef2df845e62ee50427079045a7fc480	
+d208	2026-12-29T02:39:30.483150+00:00	https://www.oldnational.com/resources/insights/why-ai-agents-go-rogue-and-what-it-means-for-cfos/	read	1	9a7e88d1267f757a780d7e630b0ffbfa16e1625287e31250a1b740727faed06f	Yue Zhao
+d21	2026-12-29T02:31:18.270844+00:00	https://aikosh.indiaai.gov.in/home/models/details/txgemma_2b_predict.html	stub	1	1859cb3ffed20e7ed6238585d457af2ebb08ebe9152270c0360974578bd2b04e	
+d210	2026-12-29T02:39:30.531074+00:00	https://par.nsf.gov/biblio/10683599-defenses-against-prompt-attacks-learn-surface-heuristics	read	1	a18ed5ef4043f9e7a7dafab8ea3b7ab814b5102d894d8d07901698febe61fd92	Defenses Against Prompt Attacks Learn Surface Heuristics
+d211	2026-12-29T02:39:30.696282+00:00	https://proceedings.iclr.cc/paper_files/paper/2026/file/141ad4ee52ba0b1db87483cb8f173c4e-Paper-Conference.pdf	read	30	dfdd275157799af97a6d2420fb57e754246ac864546d644bfaef58a9b1581d61	2601.07185, Charts Are Not Images, Charts Are Not Images: On the Challenges of Scientific Chart Editing, DPU: Dynamic Prototype Updating for Multimodal Out-of-Distribution Detection, Defenses Against Prompt Attacks Learn Surface Heuristics, FORTIS, FigEdit, Secure On-Device Video OOD Detection Without Backpropagation, Treble Counterfactual VLMs: A Causal Approach to Hallucination, Yue Zhao, Zhao et al, adobe-research/figure-editing
+d212	2026-12-29T02:39:30.365810+00:00	https://www.servicenow.com/in/workflow/ai/5-rules-ai-agent-delegation.html	HTTP 403			
+d214	2026-12-29T02:44:18.135621+00:00	https://pepy.tech/projects/auditable?timeRange=threeMonths&category=version&includeCIDownloads=true&granularity=weekly&viewType=line&versions=Total%2C0.*	read	1	4ebb862b531a58521e73d0be4312490d6ae25895622f8aecbbeed3da68ca46d8	pip install auditable
+d216	2026-12-29T02:44:20.133994+00:00	https://nr.uni-freiburg.de/teaching/ws2026-27/ai-safety-proseminar	read	1	0fc8cf4ee71604a2cc8a359763b724bc395cde40b41cd5ae38cca12400c3e6ab	Agent Safety Is Action Alignment
+d217	2026-12-29T02:44:18.174958+00:00	https://github.com/anjunhu/ConnACF	read	1	3d4c672f3b60dd06832f1a3d7ffcce8af45b720656938fa746ceb4ef85569558	2512.04668, MAMA
+d22	2026-12-29T02:34:32.260656+00:00	https://docs.oracle.com/en/industries/financial-services/ofs-analytical-applications/infrastructure-common/26.11.01/ccliu/pyod.html	read	1	234b15e7cf6f98cc4fb1091dd9b1f0c35b4594c4cce31d8b03f711780664e002	PyOD, Yue Zhao
+d220	2026-12-29T02:44:18.427905+00:00	https://hub.harborframework.com/orgs/actava-ai/datasets/chi-bench	read	1	872eb703861b66e680a01c4a854521877c1bd3ddee8d6abb7b110aeff218e124	2605.16679, CHI-Bench, actava-ai/chi-bench
+d222	2026-12-29T02:44:18.266105+00:00	https://aclanthology.org/2026.findings-acl.1980.pdf	read	19	95088ca0f1e3403d9152e2f190fd72aafbd600a805e914e0fb50b4a011d54a04	MAMA, Topology Matters: Measuring Memory Leakage in Multi-Agent LLMs, Yue Zhao, llll121/mama-eval
+d223	2026-12-29T02:44:18.418778+00:00	https://neurips.cc/virtual/2026/poster/139361	read	1	3a8e329f242de9f07fa45cf5b83d6bd7e293641d787246f0c1730b2a8847abc0	CHI-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?, Yue Zhao
+d224	2026-12-29T02:44:18.605349+00:00	https://trussed.ai/	stub	1	4c817b052b8340cf6df262a3154f97dab33e950c9df91ef9ebdafc3cf44e9e58	
+d227	2026-12-29T02:44:18.816373+00:00	https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-system-	HTTP 404			
+d229	2026-12-29T02:44:18.935498+00:00	https://datatracker.ietf.org/group/audit/	read	1	122053fa46166afc2453c047757c926041d4d9d8ff06a18aa775219c43a650f0	
+d230	2026-12-29T02:44:18.735414+00:00	https://www.ietf.org/archive/id/draft-thaha-wimse-agent-evidence-binding-00.html	read	1	99cc6cc5b877586821d550ce416219fc75642dfa3c5e1f21df1c969c3a54fb22	
+d231	2026-12-29T02:44:20.188103+00:00	https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance-autonomy-guardrails	read	1	6a19042204f1271fee273d674e4f1ed07925d77a17b64049622013ecbed40eb9	
+d232	2026-12-29T02:44:21.516048+00:00	https://www.genevaassociation.org/sites/default/files/2025-10/gen_ai_report_0110.pdf	read	48	a47755fd36e8f6fd8f2644792853375d7c27d79584d181f825c8a229ea5d609f	
+d233	2026-12-29T02:44:20.004216+00:00	https://www.genevaassociation.org/sites/default/files/ai_in_insurance_web_0.pdf	read	24	8bcfedc22b9f05a265657e7c25e192cda2b1ccd1bc5aedd2f06f2ef952ebb281	
+d234	2026-12-29T02:44:19.384005+00:00	https://www.insurancejournal.com/perspectives/vertafore/ai-that-turns-unstructured-intake-into-underwriting-ready-information-for-mgas.htm	read	1	409bd75f02399389fd1cd82b6f2a751341671af816300499b4b6c4c5063acc1b	
+d235		https://www.microsoft.com/en-us/research/publication/good-papers-telling-which-research-papers-are-worth-reading/	HTTP error			
+d236	2026-12-29T02:44:19.743143+00:00	https://www.goodpapers.org/	HTTP 402			
+d237	2026-12-29T02:44:23.230173+00:00	https://picx.dev/p/PS979X	read	1	1fbf80d27d76167671886f91bb6f64df62421bba73428a6b97b5a2a118f35f10	
+d238	2026-12-29T02:44:21.482209+00:00	https://gradeone.press/news/audit-of-114-self-improving-ai-studies-finds-most-claims-untested-across/	read	1	6eb5d0dac2940f9e2590adcd20a2b64970edb807e13675bd66e482399bb3ec75	
+d239	2026-12-29T02:44:20.525924+00:00	https://arxiv.org/html/2606.16465v1	read	1	3ab895581db8461f828635867fc22872c328fe15d95167a6af5381d82b6dd032	agent-risk
+d24	2026-12-29T02:34:32.526892+00:00	https://docs.cloud.google.com/security-command-center/docs/aoss-supported-packages-premium?hl=zh-cn	read	1	c13b756a9a1e638a0ba36fa9124e7240ee431bf39b2b32ead883cc37be5a5295	PyOD
+d241	2026-12-29T02:44:20.724911+00:00	https://arxiv.org/pdf/2512.08737	read	6	442344358a0e3e081c816c26b9fa4773a7e0381ecf8f6c59282332c8c03b6b45	
+d243	2026-12-29T02:44:21.714090+00:00	https://hermes-ai.net/news/artificial-analysis-rebuilds-its-intelligence-index-to-expose-bigger-ai-gaps/	read	1	b543bc714e5104601eb575f7e6eaf4ee2bee0cef5088c73bfe1c758f53cc67c9	FrontierPhysics
+d245	2026-12-29T02:44:21.031779+00:00	https://www.benchleader.com/benchmarks/aa_frontierphysics	read	1	92d035755310b56c0e002ae3c81489ca49fb6cd1e21d25eeddf9cc4eb2eca6de	FrontierPhysics
+d246	2026-12-29T02:44:23.519810+00:00	https://llm-stats.com/benchmarks/frontierphysics	read	1	834eec32630d2ff0862aa5246140c87b0786af16e31aa8783cc7426841f578af	FrontierPhysics
+d247	2026-12-29T02:44:21.974888+00:00	https://usefulai.com/benchmarks/frontierphysics	read	1	06109e9f2cc1a7d2f53881d545faf71b2b73931c1b7824f5a4b83a027cafd2ad	FrontierPhysics
+d248	2026-12-29T02:44:22.163135+00:00	https://huguryildiz.com/writing/frontierphysics-ai-agents-physics-research/	read	1	fdded7fdba82190ecea534a8f35ad2aa45b1f10d7287b9b106ea16e9282b80a1	2611.06910, FrontierPhysics
+d249	2026-12-29T02:44:22.188704+00:00	https://jepaworld.ai/ideas/gradient-based-planning/	read	1	3e8d8386085c1d977f49a3935aac9b39305ffd6fc69426f7c5548da1be5ae076	Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models
+d250	2026-12-29T02:44:22.663551+00:00	https://github.com/a1bhinav/puzzling-bench	read	1	c8402f2c51d0b9b68eee28e0f3434704b5799189bd50012e691e246180f7319c	2611.34331, Puzzling-Bench, Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers, a1bhinav/puzzling-bench
+d251	2026-12-29T02:44:22.853452+00:00	https://github.com/Zihan-Zoe/PreplayWM	read	1	4ae61a6f61903189ff418782e6445de8aecc6d89f5f3a89c4b10d829f5519e0f	2612.21260, Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models, Yue Zhao, Zihan-Zoe/PreplayWM
+d252	2026-12-29T02:44:22.879542+00:00	https://github.com/yucheng-du/interpreting-deepstack-style-vlms	read	1	2cc6cad1e875788360d204f805a9cf22f8820a27ff454139f9bd83aeb2ce4e1b	Interpreting DeepStack-Style Vision-Language Models: Do Input or Deeper-Layer Visual Tokens Drive Answers?, Yue Zhao, yucheng-du/interpreting-deepstack-style-vlms
+d254	2026-12-29T02:44:23.850543+00:00	https://github.com/JiahongLiu21/Awesome-Personalized-Large-Language-Models	read	1	4fe4bca047b12248499ec5f747ed8140bfc67eb7e7650bcf27db91c44350d68a	A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations, Explicit Style Extraction for Personalized Long-Form Text Generation, Memory Retrieval for Changing Preferences
+d255	2026-12-29T02:44:23.754280+00:00	https://www.youtube.com/watch?v=nvAGxjpUTn0	stub	1	9f35b4b1ba669e9b2eb5576b6413b175fbdd14faacfb603ae29cdb709c7d8cd4	Puzzling-Bench, Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers
+d256	2026-12-29T02:44:23.604841+00:00	https://scholar.google.com/citations?user=iAFaIbQAAAAJ&hl=en	read	1	8f74e0c0d100446fc042f0c267f1e1baaac76ab35e5932ba052c250b91650101	2505.14106, 2611.22495, A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations, A Survey on LLM-based Conversational User Simulation, Generative Event Retiming: Context-Preserving Event-Time Control in Video, Motion-Aware Reward Modeling for Instruction-Guided Video Editing
+d257	2026-12-29T02:44:23.690643+00:00	https://arxiv.org/abs/2612.25262	read	1	3b78882d985540edbaa9b5d06c91657e5d20be9414b6e78d116f895468d32d4b	2612.25262, Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting, Yue Zhao
+d258	2026-12-29T02:44:23.916937+00:00	https://arxiv.org/abs/2611.25713	read	1	7ac91f4692adff010fe1823140edd2238b947487a64ee33546e33c41cec7c283	2611.25713, Interpreting DeepStack-Style Vision-Language Models: Do Input or Deeper-Layer Visual Tokens Drive Answers?, Yue Zhao
+d259	2026-12-29T02:44:23.926142+00:00	https://arxiv.org/abs/2612.06555	read	1	11747c7528548557738e06cc405a1bf7926c5dce4b5e2203dd7819360abc6a0e	2612.06555, Foundation Modeling for Payment Intelligence, Yue Zhao
+d261	2026-12-29T02:44:24.647132+00:00	https://agentsandhumans.ai/patterns/context	read	1	d9eb2de7165c1e688e29caf44eefdc0f30921b7cf51a11652f163527ba34d755	PersonaCUABench
+d263	2026-12-29T02:44:24.707363+00:00	https://www.opentrain.ai/papers/a-survey-on-llm-based-conversational-user-simulation--arxiv-2604.24977/	read	1	2196734857cea802ac5a714064d6492c83c55c832fb9389fbc8df7487e527cd0	A Survey on LLM-based Conversational User Simulation
+d269	2026-12-29T02:44:24.758884+00:00	https://go.nature.com/48ikyhv	read	1	d48fec00e2b05c414157aec4aa00211bc13bc744af9aa1ce35044645b48d46bb	TrustLLM
+d270	2026-12-29T02:44:25.285561+00:00	https://lamarr-institute.org/publication/modality-aware-out-of-distribution-detection-for-multi-modal-action-recognition/	read	1	d88bc4746cd8dc49e3042b40d9a4bac4aeea7c6fe6f76b098b19e20606c09bc2	MultiOOD
+d272	2026-12-29T02:44:24.078903+00:00	http://oastats.mit.edu/bitstream/handle/1721.1/162598/3711896.3736561.pdf?sequence=1&isAllowed=y	HTTP 403			
+d273	2026-12-29T02:44:24.399588+00:00	https://cset.georgetown.edu/publication/key-concepts-in-ai-safety-an-overview/	read	1	fed603d5ce7c668682b3924633ba2c88d291b3b906f2f9cc653d7ee468325cb5	
+d276	2026-12-29T02:46:01.250017+00:00	https://reicho.substack.com/p/beyond-intelligence-who-controls	read	1	c564058af33834e41a4db7edbe3627a39da5d05fc2eb3c990d1bdbba607d63ed	2612.27320, From Assistants to Coworkers: AI Agents in the Enterprise
+d277	2026-12-29T02:46:01.275612+00:00	https://agentspulse.github.io/tutorials/ai-agent-decision-making/	read	1	9a63e17f8046aad3c2a10c329897e255e379752a5122aa5b260d31a7999a65e4	2612.41429, Auditing LLM-as-a-Judge Biases in Decision Models, Yue Zhao
+d28	2026-12-29T02:34:33.072632+00:00	https://github.com/apache/beam/issues/35788	read	1	db38004e10ccc1be51d17f1311f9a9dc4fdfd2ca939584e13d67699297088e2f	PyOD
+d281	2026-12-29T02:46:01.522350+00:00	https://aclanthology.org/2025.findings-acl.1001/	read	1	25b293fdb99d8d38a41a531c76a6072684ec540abd19f64818dc02e119fc4030	
+d283	2026-12-29T02:46:01.455786+00:00	https://scholarspace.library.gwu.edu/concern/gw_etds/np193b085?locale=en	HTTP 202			
+d284	2026-12-29T02:46:01.237291+00:00	https://pmc.ncbi.nlm.nih.gov/articles/PMC12521523/	stub	1	d6073414bdcd2107cead6cbadf901569c2722fbcea648c5f31e9e20b71f1472c	
+d286	2026-12-29T02:46:01.736126+00:00	https://guides.beeksgroup.com/glossary/Scalable-Unsupervised-Outlier-Detection-(SUOD).html	read	1	dc52c7a579d836986dbd607fd65c2701265e1470dcd9f48f00191624c4a9298e	COPOD, ECOD, PyOD, SUOD
+d290	2026-12-29T02:46:01.934223+00:00	https://www.ibm.com/docs/en/masv-and-l/maximo-monitor/cd?topic=calculations-built-in-functions	HTTP 403			
+d291	2026-12-29T02:46:01.565609+00:00	https://marketplace.microsoft.com/en-us/product/mesclabsinc1701431830401.unavoids-2026	HTTP 403			
+d297	2026-12-29T02:46:01.483468+00:00	https://pmc.ncbi.nlm.nih.gov/articles/PMC9863797/	stub	1	4867ed5c65f90d5afd3272f0b87a92866549f40be6ad9a7a6ae44d159643f9d0	
+d3	2026-12-29T02:31:16.846062+00:00	https://alinklab.cn/manual/ecodoutlierstreamop.html	read	1	b5b78037442d4472f0bfbc21b3295a0943db1e68dc8b771af3e8bec551155971	ECOD, ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions
+d30	2026-12-29T02:34:32.425964+00:00	https://www.ibm.com/docs/en/masv-and-l/maximo-monitor/cd?topic=anomalies-unsupervised-anomaly-detectors	HTTP 403			
+d300	2026-12-29T02:46:02.224749+00:00	https://publications.jrc.ec.europa.eu/repository/handle/JRC128595	read	1	94a1b5c6a034af24e5b3c4ad7bc8c5eb33be9deed02fccf617e683d73f0463b8	
+d303		https://patents.google.com/patent/CN116385328B/zh	HTTP error			
+d304	2026-12-29T02:46:02.092949+00:00	https://www.osti.gov/pages/biblio/3024985	read	1	db8930a301c93b3f4aadc619b7dbe08613cac0294264fbf3a1c0010f258b2851	Diffusion Models: A Comprehensive Survey of Methods and Applications
+d305	2026-12-29T02:46:01.739453+00:00	https://pmc.ncbi.nlm.nih.gov/articles/PMC10909201/	stub	1	8a893b7532e1f34b54ff52800432f6fc8d463b69c01e719501427bf2ed10a53a	
+d306	2026-12-29T02:46:01.885550+00:00	https://yulingyao.com/teaching/compute/	read	1	9dd9f27c242e222e499b077af95ea6843d440f8687879b05372b779596fc7588	Diffusion Models: A Comprehensive Survey of Methods and Applications
+d307	2026-12-29T02:46:03.831978+00:00	https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9030110&fileOId=9030114	read	58	1577c66468ded1f35eea63e5d7bc0c9576bf58eb556e4ec8648aec390c9fb6b0	
+d310	2026-12-29T02:46:02.179545+00:00	https://par.nsf.gov/biblio/10293089	read	1	86ce79d9c6e3dde080e81f73b6fd21d6ef09cb9f3c7fa2028ceacd1abb2794fb	TDC, Therapeutics Data Commons, Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development
+d311	2026-12-29T02:46:02.255655+00:00	https://eureka.patsnap.com/resources/blog/articles/ai-drug-discovery-patent-landscape-2026-60-records/	read	1	b5485f81b8a3c0b3c5211047a333ac9207794f137b965a7be9e736017747c131	
+d312	2026-12-29T02:46:03.989492+00:00	https://www.aaup.edu/sites/default/files/2026-07/15%2BArtificial%2BIntelligence%2BTechniques.pdf	read	20	e6989a90abba07acc23f6d3136b6de75c74772676e5e655a0290aac426f7ec48	
+d313	2026-12-29T02:46:03.018431+00:00	https://www.taylorfrancis.com/chapters/edit/10.1201/9781003256083-17/employee-turnover-prediction-using-machine-learning-approach-md-ali-akbar-kamruzzaman-chowdhury-mohammed-nazim-uddin	stub	1	f2738b709664a1285e51a67d5b05d45b077bc0763030f2911da863af2db7d3cc	
+d314	2026-12-29T02:46:02.509430+00:00	https://www.hrvaluepartners.com/blog/data-driven-hr-consulting-reduce-employee-turnover	read	1	0382e3a7f7d56da277b3297fb81f31e2de125265769a43091338e3a39de08072	Employee Turnover Prediction with Machine Learning: A Reliable Approach
+d315		https://patents.google.com/patent/US10075846B1/en	HTTP error			
+d316	2026-12-29T02:46:03.043668+00:00	https://par.nsf.gov/servlets/purl/10660286	read	10	118ea1ec0652078d94f80b5052180c0c3097578bf476193c2d83135cc70f1014	PyOD, PyOD: A Python Toolbox for Scalable Outlier Detection, Yue Zhao
+d319	2026-12-29T02:46:03.525727+00:00	https://imagineallthepeople.io/en/guides/build-a-synthetic-population	read	1	c0b0650ab3d1d46181b8ce57b6e5966d72d0009dabd3188da585796ee89f8a62	
+d328	2026-12-29T02:50:01.224162+00:00	https://www.modelscope.ai/datasets/actava/chi-bench	stub	1	1f962cb06e46880db6a6a015207851853f280d111cdce88eea02f8f14dd1afe7	
+d329	2026-12-29T02:50:03.471465+00:00	https://auzzura.com/use-cases/coding-agent-alignment/	read	1	76928f731720e26d5dfec436bd1b067e5a4d649fa9c88f29a4daec3a0b31e78c	
+d330	2026-12-29T02:49:59.752019+00:00	https://wricktalukdar.technology/articles/agent-safety-alignment-trust-frameworks.html	read	1	47b20a2b060749098d1d52e798ce3be2ceb7bcf859e0c5da15061ec7e8ae2cba	
+d331	2026-12-29T02:49:59.722308+00:00	https://www.promptfoo.dev/docs/red-team/plugins/cross-session-leak/	read	1	d00b2c11f4d3701958264a1a178559ef6bfee0e08038dd2e0e48802ecd4f8ad3	
+d332	2026-12-29T02:49:59.777138+00:00	https://particle41.com/insights/threat-model-application-with-ai-agents/	read	1	cd7377bf976c75e39c0df2377f01b6a5f51f33497a6e103172841b5336cd3e3e	
+d334	2026-12-29T02:49:59.856727+00:00	https://www.nofire.ai/guides/audit-and-log-ai-agent-actions-for-compliance	read	1	b437340beac94bb243e39b4eee5121cf3d977d3814fd75cd59772766bff521e9	
+d335	2026-12-29T02:49:59.983052+00:00	https://www.pillar.security/blog/the-audit-window-what-the-eu-ai-acts-deferral-actually-bought-you	read	1	07de8742fe826dda6230e1daa07683a9e1cbbad3f920c7a40187c05284f05661	
+d336	2026-12-29T02:50:00.225037+00:00	https://www.openlayer.com/blog/ai-compliance-officer-governance-audit-evidence	read	1	eb7a26a05a7246bd090b44cc4cf116e5c00c8ff0a7ea14f335ba542a9965cf1e	
+d337	2026-12-29T02:50:00.193330+00:00	https://aclanthology.org/2026.knowfm-1.9/	read	1	f2ab2986bc56a1c631832d7981ebe9c63f6f3e21e78fca274dba009bcf2270eb	Multimodal Generative Engine Optimization: Rank Manipulation for Vision-Language Model Rankers, Yue Zhao
+d338	2026-12-29T02:50:00.491871+00:00	https://www.geoly.ai/blog/multimodal-geo-dtc-brands-visibility	read	1	26c12ba6618e0921803444c0af41a92d2bcfac5f6cea312c22c6cf4363723afb	Multimodal GEO, Multimodal Generative Engine Optimization: Rank Manipulation for Vision-Language Model Rankers
+d339	2026-12-29T02:50:00.577652+00:00	https://wandb.ai/site/articles/exploring-llm-as-a-judge/	read	1	b15ce3f640f62bc6b60a29080cb567823e3798bddb2cfd5f9cea7b8ecc05ae9a	
+d340	2026-12-29T02:50:00.839833+00:00	https://evalysis.net/library/llm-judge-bias	read	1	2446be85d48f3b1838798299d2608d5d9eede8e1ce3b1908671b8240c072f7b2	
+d342	2026-12-29T02:50:00.853864+00:00	https://aclanthology.org/2026.emnlp-main.52.pdf	read	22	f00948cff2a6b5e4fb888b7c09a17231cd65372fb9c3245dfaaf14c84b9a7581	"Someone Hid It!": Query-Agnostic Black-Box Attacks on LLM-Based Retrieval, 2503.11892, 2504.03770, 2504.06438, 2505.14106, 2508.11936, 2508.12495, 2601.07185, 2602.00364, 2602.09084, A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations, A Survey on LLM-based Conversational User Simulation, AD-LLM, AD-LLM: Benchmarking Large Language Models for Anomaly Detection, Agent Banana: High-Fidelity Image Editing with Agentic Thinking and Tooling, DPU: Dynamic Prototype Updating for Multimodal Out-of-Distribution Detection, DecAlign: Hierarchical Cross-Modal Alignment for Decoupled Multimodal Representation Learning, Defenses Against Prompt Attacks Learn Surface Heuristics, Don’t Let It Hallucinate: Premise Verification via Retrieval-Augmented Logical Reasoning, JailDAM, JailDAM: Jailbreak Detection with Adaptive Memory for Vision-Language Model, M3OOD: Automatic Selection of Multimodal OOD Detectors, Mitigating Hallucinations in Large Language Models via Causal Reasoning, PyOD, PyOD 2: A Python Library for Outlier Detection with LLM-powered Model Selection, Secure On-Device Video OOD Detection Without Backpropagation, The Autonomy Tax, The Autonomy Tax: Defense Training Breaks LLM Agents, Treble Counterfactual VLMs: A Causal Approach to Hallucination, Yue Zhao, Zhao et al
+d343	2026-12-29T02:50:01.118216+00:00	https://sites.usc.edu/ietc/tag/moral-foundations-theory/	read	1	8e4cc5442950387a0432e5d1ca3f5dd54a4fc3513602cd730f9e2c215d446822	Tracing Moral Foundations in Large Language Models, Yue Zhao
+d344	2026-12-29T02:50:01.471350+00:00	https://www.scholar-inbox.com/paper/Li2026NeurIPS_Geometry_over_Density_Few	stub	1	90f44c603c4e581ed76729c9391ec4f9bfcb0a86b2d18ab0947af5f736bc1f64	
+d345	2026-12-29T02:50:01.236680+00:00	https://www.superlines.io/articles/generative-engine-optimization-best-practices-checklist/	read	1	e55f77d47815be972b62fe6753266bbc492332e9dd007a4bb8f73eb941edb043	
+d346	2026-12-29T02:50:01.505522+00:00	https://prereview.org/pt-br/reviews/23176601	read	1	fe9e08ac79a5d0b2293e6fc1b65f0d954be59a4b0f2d577d37ae3b4ae8ca4347	FlexRouter, FlexRouter: Learning Complementary Model Sets for Flexible LLM Routing
+d347	2026-12-29T02:50:02.212586+00:00	https://cispa.de/en/research/publications/52848-model-stealing-attacks-against-inductive-graph-neural-networks	read	1	e611d25edc7dafa55b8456eccf6e9118ab0bc10fa363d76ea84347e17b8af059	
+d348	2026-12-29T02:50:02.554724+00:00	https://oecd.ai/en/catalogue/tools/trustllm	HTTP 404			
+d349	2026-12-29T02:50:02.470579+00:00	https://research.ibm.com/publications?author=190059	stub	1	c71b637b4e9ca57435517b0451638334370ba2b447fbe8d4725489a067262156	TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+d351	2026-12-29T02:50:01.921843+00:00	https://aiindexatlas.com/index/howiehwong-trustllm/	read	1	1d1150ccfaf0917da393652d44bfa96fb38cc91db04142c3b5a164a798309328	TrustLLM
+d352		https://patents.google.com/patent/EP3623964A1/fr	HTTP error			
+d353	2026-12-29T02:50:02.134674+00:00	https://www.aipotluck.org/product/pyod	read	1	98dfa874ddc92c175e54ebe4774a2378aac4e57cda896c6bb2ffa3f5651fd098	PyOD, Yue Zhao, yzhao062, yzhao062/pyod
+d354	2026-12-29T02:50:02.232121+00:00	https://mit-calc.csail.mit.edu/	read	1	fa84ac34ae915dd9c24a1d20d0009564f172217aab74f06fd77085e352b45487	The Role of Computing Resources in Publishing Foundation Model Research, Yue Zhao
+d355	2026-12-29T02:50:03.163938+00:00	https://ecpr.eu/Events/Event/PanelDetails/17991	read	1	28f7b44e524d733b611727c0bbf22d8ef9ee2f452b91bc1a910f9bebc95b9d52	
+d356	2026-12-29T02:50:02.688453+00:00	https://aclanthology.org/2025.findings-emnlp.133/	read	1	c3cf4103b33d9184df49505d7b603369a9f01a3635cf9b95dd5385b59afd0f92	ADBench, FORTIS, NLP-ADBench, NLP-ADBench: NLP Anomaly Detection Benchmark, USC-FORTIS/NLP-ADBench, Yue Zhao
+d357	2026-12-29T02:50:02.755761+00:00	https://paulvanderlaken.com/tag/tools/	read	1	1ee18910459137d29781170bc0903be2044194e83c0950e9432e2c4202c480e9	Anomaly-Detection-Resources, Yue Zhao, yzhao062, yzhao062/anomaly-detection-resources
+d358	2026-12-29T02:50:03.779085+00:00	https://hellogithub.com/tags/HXm6S9udp5	read	1	fd2948b86a9307f99bc82efe84bb4b12395b0ed2b297ebc222479a354af9cba7	CS-Paper-Checklist, yzhao062
+d359	2026-12-29T02:50:03.407082+00:00	https://proceedings.mlsys.org/paper_files/paper/2021/file/37385144cac01dff38247ab11c119e3c-Paper.pdf	read	16	2f89a78a42363e23872b1ed9e36b4aaf9048d268d13618b545b66d6f180e8b18	2009.09822, 2009.10606, COPOD, COPOD: Copula-Based Outlier Detection, LSCP, LSCP: Locally Selective Combination in Parallel Outlier Ensembles, MetaOD, PyOD, PyOD: A Python Toolbox for Scalable Outlier Detection, SUOD, SUOD: Accelerating Large-scale Unsupervised Heterogeneous Outlier Detection, TODS, TODS: An Automated Time Series Outlier Detection System, XGBOD, XGBOD: Improving Supervised Outlier Detection with Unsupervised Representation Learning, Yue Zhao, Zhao et al, yzhao062, yzhao062/SUOD, yzhao062/pyod
+d361	2026-12-29T02:50:03.017307+00:00	https://engineering.grab.com/graph-for-fraud-detection	read	1	b1c82b101561e8586c1a732e6a5410a4cf3cf38e96a3fb925e4955d6ec70bb95	
+d362	2026-12-29T02:50:03.146699+00:00	https://engineering.grab.com/graph-anomaly-model	read	1	5122ccc5050d61bf625fb530bd02f272c330c31458ebe06fed1b9ae4bcc3266d	
+d363	2026-12-29T02:50:04.492389+00:00	https://www.cs.emory.edu/~kshu5/publications.html	read	1	72a3ff0a701d8330504b78c02660a28e2cf395d36024bf14844a5c45db60b383	BOND, BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs, Can Multimodal LLMs Perform Time Series Anomaly Detection?, PyGOD, TrustLLM, TrustLLM: Trustworthiness in Large Language Models, Yue Zhao
+d364	2026-12-29T02:50:03.838402+00:00	https://par.nsf.gov/servlets/purl/10417311	read	15	5cfd8862e65a9d4562a1e271521e3b0625445a0028efe79e2d6314fdcf47c3f4	2110.14007, 2208.11727, ADBench, ADBench: Anomaly Detection Benchmark, Automatic Unsupervised Outlier Model Selection, BOND, BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs, Contrastive Attributed Network Anomaly Detection with Data Augmentation, ECOD: Unsupervised Outlier Detection Using Empirical Cumulative Distribution Functions, LSCP: Locally Selective Combination in Parallel Outlier Ensembles, PyGOD, PyOD, PyOD: A Python Toolbox for Scalable Outlier Detection, Revisiting Time Series Outlier Detection: Definitions and Benchmarks, SUOD, SUOD: Accelerating Large-scale Unsupervised Heterogeneous Outlier Detection, TODS, TODS: An Automated Time Series Outlier Detection System, Therapeutics Data Commons, Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development, Yue Zhao, pygod-team/pygod
+d365	2026-12-29T02:50:03.634010+00:00	https://arxiv.org/html/2607.25853v1	read	1	c8de067273fc06805d35e602ea15b59bd6b6fd921084cce39a35b85846e19f70	LabRAI/LangSkills, LangSkills, Zhao et al
+d366	2026-12-29T02:50:03.983232+00:00	https://arxiv.org/html/2604.05333v4	read	1	59b950acc74fe32bcb67a2d33e21906db5edb58ee060af96450128db455f8264	LangSkills, Zhao et al
+d367	2026-12-29T02:50:04.051515+00:00	https://www.skillsbench.ai/blogs/introducing-skillsbench	read	1	9b384d4ee7286085ef3ad1d743ab09986ee25d408ec688b6bd232224da896aaf	
+d368	2026-12-29T02:50:04.298243+00:00	https://debricked.com/select/package/pkg:pypi/agent-audit	stub	1	297c7566e2f6c698b7d67a19728dc9de5b45d53633c4cc362a416329be9e5ae8	
+d369	2026-12-29T02:50:04.112780+00:00	https://pypi.org/project/agent-audit/	read	1	8b9820ca44950113c2bcfac5de7d11124be62ce29e5eb7cdd6ed872e5ba25541	HeadyZhang/agent-audit, agent-audit, github.com/HeadyZhang/agent-audit
+d373	2026-12-29T02:50:04.379039+00:00	https://www.typingmind.com/skills/pchalasani-agent-style	read	1	e570fe2ffdfe6a404fba6c21a08e54924a2c335d54394e70dc7051d867d6f113	agent-style, yzhao062, yzhao062/agent-style
+d374	2026-12-29T02:52:58.578077+00:00	https://www.techradar.com/pro/why-ai-auditability-is-what-every-security-leader-should-be-talking-about	read	1	71f7728255abb03b092bd026cb6320f9074145011af4fda02dde93e5aae0e897	
+d375	2026-12-29T02:52:58.431731+00:00	https://techcrunch.com/2026/09/17/the-fix-for-rogue-ai-agents-could-be-more-ai/	read	1	cdf00c816cea786715ca67ffa3d59a96d08c923cfc6b81689e39e205e50d01a4	
+d376	2026-12-29T02:52:58.403094+00:00	https://techcrunch.com/contributor-content/verify-bound-revoke-the-control-loop-for-ai-agents-in-finance/	read	1	aa8e3d6147f891829023017627ab2230febb00e44cb4f5d45abe5c87f6a7763f	
+d377	2026-12-29T02:52:58.378330+00:00	https://techcrunch.com/contributor-content/your-next-customer-might-be-an-ai-agent-and-it-wont-tell-you/	read	1	e3c7a66d0e33ca685e1272e71180e29b61c8cd04a02f74af21b0b0ab220e0b4f	
+d378	2026-12-29T02:52:58.452610+00:00	https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network	read	1	8efb3419bdb30a3218d394b84b71fb152a3d7f3039ffd3f56521e4bcfe5cb2f1	
+d379	2026-12-29T02:52:59.592482+00:00	https://www.darkreading.com/identity-access-management-security/auditability-in-the-age-of-autonomy-preparing-for-the-next-compliance-wave	read	1	68e3c92d7b84f039bb388c6b2cd3e683cb6969ee89354155f5137b1c5cee625a	
+d380	2026-12-29T02:52:58.753576+00:00	https://awards.thehackernews.com/blog/ai-agents-new-security-risk/	read	1	b8b0e78316b9799607e66641f672a64220c4804abb7ea8df0732d392d4aaa29d	
+d381	2026-12-29T02:52:59.064623+00:00	https://thehackernews.com/2026/03/ai-agents-next-wave-identity-dark.html	read	1	f26129ce2ee218e8b9df8cee319681ab0c75e889664598d717e8972407d28dac	
+d382	2026-12-29T02:52:58.756912+00:00	https://www.securityweek.com/trump-says-top-tech-firms-have-signed-accord-to-self-police-ai-development/	read	1	d8dbaacd902ae66f86318090b39810d48549b0b1a281002b6c5ea017c02022f0	
+d383	2026-12-29T02:52:59.421246+00:00	https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital.pdf	read	127	823c932ac3185f2ace2235b8526caba6cebe0ad10a39b0da0645047148fa709f	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+d385	2026-12-29T02:52:59.220941+00:00	https://law.stanford.edu/wp-content/uploads/2025/08/2025.acl-long.341.pdf	read	27	7a9d060f28e1fa0406e983bec662d262661fc245840b48a947d295dd35091259	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models, Yue Zhao, Zhao et al
+d386	2026-12-29T02:52:59.463120+00:00	https://jmlr.csail.mit.edu/papers/v20/19-011.html	read	1	1f02dee83b37afcfadfcba241afa7e37e62a73b08b644762701b17f24bb08910	PyOD, PyOD: A Python Toolbox for Scalable Outlier Detection, Yue Zhao, yzhao062, yzhao062/pyod
+d388	2026-12-29T02:53:00.226235+00:00	https://cdfg.mit.edu/pdf/conference/2026-lo-a-genetic-algorithm-for-navigating-synthesizable.pdf	read	29	884a28a0febcd8f778957172bd3dce2d0b0efc788862f9db7d383bcad6200fc0	TDC, Therapeutics Data Commons, Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development, Yue Zhao, mims-harvard/TDC
+d389	2026-12-29T02:53:01.884550+00:00	https://api.oecd.ai/transparency-reports/40/view-pdf	read	22	a173454e9a4fd6b570130dd93da139afd380f4521597ddc1dadc9fc4e74ad2ae	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+d390	2026-12-29T02:53:02.417513+00:00	https://oecd.ai/en/catalogue/tools?terms=fairness&page=1	read	1	37bf17134949dd03ebf60715ee9c955d0e60f8de55037c61283023485380648e	HowieHwong/TrustLLM, TrustEval, TrustEval-toolkit, TrustGen, TrustGen/TrustEval-toolkit, TrustLLM
+d4	2026-12-29T02:31:16.837989+00:00	https://alinklab.cn/manual/copodoutlierstreamop.html	read	1	f1e4f9a1521be5824d157b04a5187535eca1d1882b836cd5d4b7c31ce89e1f6c	COPOD, COPOD: Copula-Based Outlier Detection
+d403	2026-12-29T02:53:00.087483+00:00	https://link.springer.com/content/pdf/10.1186/s12938-025-01412-6.pdf	HTTP 503			
+d412	2026-12-29T02:53:00.762387+00:00	https://cdn.amazon.science/fa/9d/bc272c0f4f34904dbf964fe91b7d/rethinking-temporal-graph-transformers-for-outlier-detection.pdf	read	5	ee1454410c1b1c7db280a41790f2a79d964d8c25b28eaa2bf183ced5b6f9ec88	ADBench, BOND: Benchmarking Unsupervised Outlier Node Detection on Static Attributed Graphs, PyGOD
+d413	2026-12-29T02:53:00.461286+00:00	https://www.amazon.science/publications/agent-guided-de-novo-design-of-nanobody-binders-against-a-novel-cancer-target	read	1	958c1bd225f55d41f31fdb3f04ef8d0b44815f35036c93920c81fd04c67b208f	Yue Zhao
+d414	2026-12-29T02:53:00.831945+00:00	https://dev.to/j_ko/ways-devs-are-plugging-llms-into-anomaly-detection-19c9	HTTP 404			
+d415	2026-12-29T02:53:00.832329+00:00	https://dev.to/alexmercedcoder/building-an-ioc-triage-pipeline-with-suricata-ml-docker-3h5e	HTTP 404			
+d419	2026-12-29T02:53:03.124917+00:00	https://www.analyticsvidhya.com/blog/2021/08/multivariate-time-series-anomaly-detection-using-var-model/	read	1	a2ed8a9538beac24bbed44c82f640845eb7d42d987af883bef027466e34f9176	COPOD
+d425	2026-12-29T03:02:17.149608+00:00	https://www.benchflow.ai/frontierphysics	read	1	d53c39f68e98d6ba7aa2f27fddddfedeae373fb65cb0d20bf400e8327d533683	2611.06910, FrontierPhysics, FrontierPhysics: Evaluating Agents for End-to-End Physics Research
+d427	2026-12-29T03:02:16.672984+00:00	http://cccblog.org/?cat=731	read	1	788f4cf27f4bfe271e893541b5c40d9df488805264d2afa542845a7d50573101	
+d428	2026-12-29T03:02:16.613939+00:00	https://computing.llnl.gov/casc/publications	read	1	fb2d6c991ea7a645b1e2e813de05ca75f01816b4503b6e72723f374be9cfed8e	TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+d52	2026-12-29T02:34:32.460208+00:00	https://patents.google.com/patent/CN120011208A/zh	read	1	5aa895875b218adaaff463182fb5f48cc21869f95b0c7c4432aadcfee58da92d	MetaOD
+d53	2026-12-29T02:34:32.865199+00:00	https://livebook.manning.com/book/outlier-detection-in-python/chapter-6	read	1	52920460a837eb851a576dec808154588639b80bbcc45558498420b7e455c968	COPOD, ECOD, PyOD, SUOD, yzhao062, yzhao062/pyod
+d55	2026-12-29T02:34:34.996488+00:00	https://amsdottorato.unibo.it/id/eprint/12200/1/Dissertation_Enttsel.pdf	read	141	fa3a6ae56759ce8ce1b523c9449fdabdb08b4733acbd34c78cc4a1eafef20c03	ADBench, ADBench: Anomaly Detection Benchmark, Revisiting Time Series Outlier Detection: Definitions and Benchmarks
+d56	2026-12-29T02:34:33.734220+00:00	https://www.mccormick.northwestern.edu/computer-science/documents/mattson-thieme-tr.pdf	read	199	22d0a8c47e633926cc820ca7cdac0fe3c23fe356dabb48f2916044f0a8cdba65	Artificial Intelligence Foundation for Therapeutic Science, TDC
+d58	2026-12-29T02:34:35.431203+00:00	https://epubl.ktu.edu/object/elaba:301166716/301166716.pdf	read	24	7956732e7b4ef02a02c3a0e12efd77ab243a998c24cb3bb7bbb66b75a3f1b7b1	PyOD
+d59		https://www.utrgv.edu/mecis/_files/documents/conf-8-2024-www-gpt.pdf	HTTP error			
+d6	2026-12-29T02:31:16.612998+00:00	https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e529669870&appId=PPGMS	stub	1	341277399fc7de9da513dd6bffde314c6efdfa29377324f56a4d935b971c0adb	
+d62	2026-12-29T02:34:33.395668+00:00	https://digitalcommons.fau.edu/cgi/viewcontent.cgi?article=1225&context=etd_general	HTTP 403			
+d63	2026-12-29T02:34:33.620880+00:00	https://scholar.smu.edu/cgi/viewcontent.cgi?article=1211&context=datasciencereview	HTTP 403			
+d64	2026-12-29T02:34:33.834051+00:00	https://link.springer.com/content/pdf/10.1186/s13321-022-00661-0.pdf	HTTP 503			
+d7	2026-12-29T02:31:17.261309+00:00	https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e510496686&appId=PPGMS	stub	1	dbcd66d3b6b63bc827c41ab27a6ea5463931b5ee362d986c0f6fa90d1e6d5c3c	
+d8	2026-12-29T02:31:18.021588+00:00	https://backend.orbit.dtu.dk/ws/files/311449914/2206.07519.pdf	read	15	ad2f835c906289e580d259086e6e6c37c75c8ff002bdfe23595d7039beb12392	1901.01588, PyOD, PyOD: A Python Toolbox for Scalable Outlier Detection
+d86	2026-12-29T02:38:23.693314+00:00	https://datatracker.ietf.org/doc/draft-garg-audit-authorization-in-force/02/	read	1	581990a8d79a09c99c5098d95c81c13f34edc0d47171f7bd2c24d941bbc96105	2610.07459, Auditable Claims about AI Agents, Zhao et al
+d89	2026-12-29T02:38:23.747361+00:00	https://datatracker.ietf.org/doc/draft-garg-audit-authorization-in-force/01/	read	1	88e0cba2a05678d82c255bc711db7802254a763964d020fc30ff73976122a2a2	2610.07459, Auditable Claims about AI Agents, Zhao et al
+d92	2026-12-29T02:38:23.549102+00:00	https://agorail.org/standards/	read	1	02d5dd254c2b2e6e6698134fb2c265fd8516d760da9273626a331350dd176fd2	
+d93	2026-12-29T02:38:23.726291+00:00	https://datatracker.ietf.org/doc/draft-zhao-agent-verdict-record/	read	1	dad6e8fc3b774b2c82844d979a029ee1e622ae3ed7d56889c6e15052e5b618e2	
+d94	2026-12-29T02:38:24.252113+00:00	https://vectorcertain.com/insurability/	read	1	6d13b550b83e40f794ede2baeec24d731e81c03fab984e4ddc8d2ee4ab5caa48	
+d95	2026-12-29T02:38:23.738916+00:00	https://www.openserv.ai/blog/ai-agent-auditability	read	1	d89d5f81715374496af24273a8e1db88561ebe1ed0b646f707e4c6ff47ca80f8	
+d98	2026-12-29T02:38:24.524800+00:00	https://skillfoxx.ru/en/cli/agent-audit	HTTP 403			
+eud6	2026-12-29T02:41:07.023999+00:00	https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e529669870&appId=PPGMS	read	119	3606ac43e24881bcc40cc653831b563bc277192b05ab4346c30865eca1ecd06d	
+eud7	2026-12-29T02:41:13.864412+00:00	https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e510496686&appId=PPGMS	read	84	2b1adaacd8f13dd93af4b2b9a8288f59b88c2d1098a0886947d230e3044b8dcf	
+euprev40	2026-12-29T02:41:16.781520+00:00	https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cfd6b621&appId=PPGMS	read	27	8a5f58e35bc181d41e43bea8615ac73a51fe7f48b628e70daae76639ece923f7	
+more10	2026-12-29T02:40:07.026831+00:00	https://futureoflife.org/wp-content/uploads/2026/01/FLI-AI-Safety-Index-Report-Summer-2025-Rev-Jan-2026.pdf	read	102	b7808778c464e0b18826ed3c1d92013c10ebeda4acb37d6659ac7e3949a6ae70	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+more11	2026-12-29T02:40:06.979504+00:00	https://futureoflife.org/wp-content/uploads/2025/07/AI-Safety-Index-Summer-2025-2-page-v4.pdf	read	2	818342c19c277909367a302649e8b10430084eea33e9ae49e610d419ca3a27c1	
+more12	2026-12-29T02:40:07.101166+00:00	https://futureoflife.org/wp-content/uploads/2025/07/Indicator-TrustLLM_Benchmark.pdf	read	1	8fd0941465902c96295c94963bcc652d498fb83e3ba5ba1b6b299ee5fe55795a	
+more14	2026-12-29T02:40:07.575603+00:00	https://futureoflife.org/wp-content/uploads/2025/07/Indicator-FLI_AI_Safety_Index_Survey_Engagement.pdf	stub	1	352df11195e79c1c78fb64f6ff6f2e0f4de5ac7d0609e94bbb742a4c202dbf41	
+more15	2026-12-29T02:40:07.989819+00:00	https://futureoflife.org/wp-content/uploads/2025/12/AI-Safety-Index-Report_131225_Full_Report_Digital.pdf	read	112	f1bf187e4a1e26a9fe2935a88c7aa26c5d338f8d3ccc2b14296aae6405f12bf0	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+more16	2026-12-29T02:40:08.652497+00:00	https://futureoflife.org/wp-content/uploads/2025/12/AI-Safety-Index-Report_011225_TwoPager_Digital.pdf	read	2	d2e02599927a070d7565c2f87eb2a4443ae9c4e4eba399c48504976690b8d13f	
+more17	2026-12-29T02:40:07.842145+00:00	https://futureoflife.org/wp-content/uploads/2025/11/Indicator-TrustLLM_Benchmark.pdf	read	1	e490f52d51056c6d6733793201f7e60862e0f967853dc1d83f24bd8da156527c	
+more18	2026-12-29T02:40:07.871741+00:00	https://futureoflife.org/wp-content/uploads/2025/11/Indicator-FLI_AI_Safety_Index_Survey_Engagement.pdf	read	1	0f23f6fceed2654f2938a3ad3da0638229ab3e3121f0e9fc889c9f5fb7a5e92b	
+more19	2026-12-29T02:40:08.421332+00:00	https://futureoflife.org/ai-safety-index-winter-2026/	read	1	08424833115274f365df193343e13006f771128baa12cbdeee031105bfbb848a	TrustLLM
+more20	2026-12-29T02:40:08.725591+00:00	https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital-14-Jul.pdf	read	127	51c01a49ab9064f0e7f02adbbfe6e8033793960bd3129629ad8f500e4c2b3940	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+more21	2026-12-29T02:40:09.409793+00:00	https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Report_010726_2Pager.pdf	read	2	2964713c0a991f0587b70bba20d955cafe5514eff523e9bbf945b943bae89088	
+more22	2026-12-29T02:40:10.161395+00:00	https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf	read	175	c3c445a0fc424fd18706ff27666d132a071c07ea9d5f714ef81ca235b824d4fc	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+more3	2026-12-29T02:40:05.799833+00:00	https://www.ey.com/content/dam/ey-unified-site/ey-com/fr-fr/insights/cybersecurity/documents/ey-etude-cybersecurity-for-ai.pdf	read	32	e3c93abd8c37b1d8a2dd0a3d89e7f28dcd0b3e10ce536140aee11fdf39f3a5a9	PyOD
+more4	2026-12-29T02:40:06.044942+00:00	https://docs.cloud.google.com/security-command-center/docs/aoss-supported-packages-premium	read	1	83d731e2b6ca666518d4f959580e15e5f232291dd246857a8d3efd03336ef892	
+more5	2026-12-29T02:40:05.392097+00:00	https://arxiv.org/pdf/2603.03517	read	25	09fb2fde4779b6b96c83923c828257921a64f712de9c416fdb3186a17392808c	TDC, Therapeutics Data Commons, Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development, Yue Zhao
+more6	2026-12-29T02:40:05.362875+00:00	https://www.ey.com/fr_fr/insights/financial-services/cybersecurite-ia-services-financiers	read	1	5932ebe5b28d76dedd857539f9e1c43abe55d43b3d30a09ac48247f173b69fa0	
+more7	2026-12-29T02:40:07.524510+00:00	https://www.ey.com/fr_fr/insights/tmt/barometre-europeen-de-l-intelligence-artificielle-2025	read	1	0868e2eaecdfa3a9af7a8b5e55fc03599dabdfa52ed5265b863580cb01e34e62	
+more8	2026-12-29T02:40:06.303470+00:00	https://www.ey.com/fr_fr/insights/ia-de-confiance/faire-de-l-ia-un-levier-de-valeur-en-toute-confiance	read	1	4acef1b81ed128921755c024896477943f1328643a56b56eda22200d654a6251	
+more9	2026-12-29T02:40:06.316397+00:00	https://huggingface.co/datasets/liuganghuggingface/moldata-dili_xu/raw/main/README.md	read	1	ca51e6eb9d09f0e9bd14877dc88e40692a2e5f5c003e099d8c658ac4eb3d54f2	TDC, Therapeutics Data Commons, Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development
+other0	2026-12-29T02:47:17.716899+00:00	https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026_1.pdf	read	220	e2a35f439cafade360e4df4a2f91f217a16174bd1231f97e64f7208ffa93e225	AD-LLM: Benchmarking Large Language Models for Anomaly Detection, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+other1	2026-12-29T02:47:17.896374+00:00	https://oecd.ai/en/catalogue/tools/trustgentrusteval-toolkit	read	1	2b1f4097186bfe5c96f1607d1cbb34752527fc3bb25b129701a6d92e6a8919f1	TrustEval, TrustEval-toolkit, TrustGen, TrustGen/TrustEval-toolkit
+other10	2026-12-29T02:47:19.072173+00:00	https://openreview.net/pdf?id=GV6yjHJ2W5	stub	1	2e8d811bac2a6cbe52d04af4f7c83532feecc87a1da183a5376424af6a290dad	
+other2		https://www.microsoft.com/en-us/research/blog/	HTTP error			
+other3	2026-12-29T02:47:17.027036+00:00	https://www.technologyreview.com/topic/artificial-intelligence/	read	1	d021bc3402af9fa8b78ea336f9c0175d7b85cf31529a70f21e5e25b5bdc84139	
+other4	2026-12-29T02:47:17.215135+00:00	https://www.ey.com/fr_fr/search?q=cybers%C3%A9curit%C3%A9%20intelligence%20artificielle	read	1	5ef52b3cff767fb5bb02021e6d98c2b7d197161009cf6689e76c7d0f5c4bdd38	
+other5	2026-12-29T02:47:20.056217+00:00	https://arxiv.org/pdf/2606.24404	read	25	475fcb9ed5798c0b949e1e65b2cc04aa39d300131922f53f340a9e062e80525f	DPU: Dynamic Prototype Updating for Multimodal Out-of-Distribution Detection, MultiOOD, MultiOOD: Scaling Out-of-Distribution Detection for Multiple Modalities
+other6	2026-12-29T02:47:22.769024+00:00	https://www.osti.gov/servlets/purl/3024985	read	6	92704af0a2e5525d7821fece94c3ad428131654428fc21bca3ba5ec121b3a5aa	
+other7	2026-12-29T02:47:17.715005+00:00	https://openreview.net/pdf?id=2412wDS7ZC	stub	1	f61b94808a1a17fca5dd882dc741e2c9b54dd194e4219e896e3e09db9afa8840	
+other8	2026-12-29T02:47:18.352494+00:00	https://openreview.net/pdf?id=7QDIFrtAsB	stub	1	dcdfa400606fc6970bdbddad5ea5b851e6852505631159f0f456d30b3034e529	
+other9	2026-12-29T02:47:18.767985+00:00	https://openreview.net/pdf?id=33HUq9rQlH	stub	1	00e8cc2e784208a231db599dcd36d454d6ad6399e73faca03d49c2795553833d	
+prev0	2026-12-29T02:26:54.687282+00:00	https://www.gao.gov/assets/gao-27-108458.pdf	HTTP 403			
+prev1	2026-12-29T02:26:54.696453+00:00	https://www.gao.gov/assets/gao-26-107624.pdf	HTTP 403			
+prev10	2026-12-29T02:26:55.089679+00:00	https://rosap.ntl.bts.gov/view/dot/86235/dot_86235_DS1.pdf	HTTP 403			
+prev11	2026-12-29T02:26:55.097246+00:00	https://rosap.ntl.bts.gov/view/dot/94684/dot_94684_DS1.pdf	HTTP 403			
+prev12	2026-12-29T02:26:55.158777+00:00	https://rosap.ntl.bts.gov/view/dot/89724/dot_89724_DS1.pdf	HTTP 403			
+prev13	2026-12-29T02:26:55.327913+00:00	https://repository.library.noaa.gov/view/noaa/66362/noaa_66362_DS1.pdf	HTTP 403			
+prev14	2026-12-29T02:26:56.296567+00:00	https://apo.org.au/sites/default/files/resource-files/2026-02/apo-nid333514_1.pdf	read	1	bdff5e8f9ad46c40f516aa7144a36870253fe6f74fa1ea949e90ef99133bb5e3	
+prev15	2026-12-29T02:26:55.330124+00:00	https://web-assets.bcg.com/dc/c5/1bcbfdc0405c85fb14972a57c20a/the-emerging-agentic-enterprise-how-leaders-must-navigate-a-new-age-of-ai.pdf	HTTP 403			
+prev16	2026-12-29T02:26:55.375209+00:00	https://www.pwc.com/gx/en/issues/technology/pwc-the-ai-trust-dividend-article-3-v2.pdf	HTTP 403			
+prev17		https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi-aug-2026.pdf	HTTP error			
+prev18		https://www.mckinsey.com/~/media/mckinsey/business%20functions/people%20and%20organizational%20performance/our%20insights/ai%20transformations%20run%20on%20trust/ai-transformations-run-on-trust.pdf	HTTP error			
+prev19		https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/state-of-ai-trust-in-2026-shifting-to-the-agentic-era	HTTP error			
+prev2	2026-12-29T02:26:54.675308+00:00	https://www.gao.gov/assets/gao-26-107609.pdf	HTTP 403			
+prev20	2026-12-29T02:26:55.754607+00:00	https://ieeexplore.ieee.org/document/11792850/	HTTP 202			
+prev21	2026-12-29T02:26:55.706716+00:00	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7234438	HTTP 403			
+prev22	2026-12-29T02:26:56.026024+00:00	https://www.biorxiv.org/content/10.64898/2026.02.26.708193v1.full	HTTP 429			
+prev23	2026-12-29T02:26:56.027859+00:00	https://www.biorxiv.org/content/10.1101/2025.10.14.682427v2	HTTP 429			
+prev24	2026-12-29T02:26:56.716867+00:00	https://www.preprints.org/manuscript/202605.1532/v2	stub	1	c6ac5ef393898bbfc6ec22e070ed039f3096d69c73cb2ea94432c1e4eb787d9c	
+prev25	2026-12-29T02:26:56.539021+00:00	https://link.springer.com/referenceworkentry/10.1007/978-3-030-97536-4_85-1	HTTP 503			
+prev26	2026-12-29T02:26:57.074372+00:00	https://openreview.net/forum?id=2412wDS7ZC	stub	1	338aba9d4f677b8103e4089f99c83e9b8321fbb650e9d4f2f326924146d21006	
+prev27	2026-12-29T02:26:57.139760+00:00	https://openreview.net/forum?id=7QDIFrtAsB	stub	1	cb8d290681d1c86ef7b8e650e258f2cb2f90b7f59029ffad6741ce0338571b66	
+prev28	2026-12-29T02:26:58.081900+00:00	https://doi.org/10.1016/j.aej.2026.04.037	stub	1	4c6489860212b5c02efe5e290b90b6247672b33d2c86b6fb2817a060367a8934	
+prev29	2026-12-29T02:26:57.709131+00:00	https://doi.org/10.1109/icauc68182.2026.11441036	HTTP 202			
+prev3	2026-12-29T02:26:54.718119+00:00	https://www.gao.gov/assets/900/892165.pdf	HTTP 403			
+prev30		https://ls9-www.cs.tu-dortmund.de/publications/IJCNN2023.pdf	HTTP error			
+prev31	2026-12-29T02:26:58.436007+00:00	https://zenodo.org/records/13460698/files/1-s2.0-S2666546823000964-main.pdf?download=1	HTTP 403			
+prev32	2026-12-29T02:26:58.343818+00:00	https://research-information.bris.ac.uk/en/studentTheses/interactive-agents-for-online-child-safety/	HTTP 403			
+prev33	2026-12-29T02:26:58.293926+00:00	https://scholarworks.calstate.edu/downloads/4q77g219t	HTTP 403			
+prev34	2026-12-29T02:27:00.066075+00:00	https://mediatum.ub.tum.de/doc/1773695/1773695.pdf	stub	1	847a82df1fbb83ad3bd8dc8b7bad5f1fe7ee8fc8a5ebee071a89c67cfee0480d	
+prev35	2026-12-29T02:26:59.756154+00:00	http://umu.diva-portal.org/smash/record.jsf?pid=diva2:2076930	HTTP 403			
+prev36	2026-12-29T02:26:59.048762+00:00	https://news.pchome.com.tw/science/sunmedia/20260820/index-78723859558697329005.html	HTTP 403			
+prev37	2026-12-29T02:26:59.920347+00:00	https://leho.com.tw/archives/364453	HTTP 403			
+prev38	2026-12-29T02:27:01.870013+00:00	https://docs.oracle.com/en/cloud/saas/iot-asset-cloud/licensing-guide/licensing-information-user-manual-iot-intelligent-applications-cloud.pdf	HTTP 404			
+prev39	2026-12-29T02:27:00.725624+00:00	https://apps.dtic.mil/sti/pdfs/AD1150274.pdf	stub	1	1ca0624f18160765e4eb1204b558350234e24944486e7d55d5339d33aa89a742	
+prev4	2026-12-29T02:26:54.607477+00:00	https://www.nsa.gov/Portals/75/documents/Cybersecurity/CSI_MCP_SECURITY.pdf	HTTP 403			
+prev40	2026-12-29T02:27:01.100146+00:00	https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cfd6b621&appId=PPGMS	stub	1	3b568146bc151f5961785ec6b43e69ea94f49816f9b11c322134bfdfa21b8d2c	
+prev41	2026-12-29T02:27:01.664063+00:00	https://cryptobriefing.com/google-gemini-helium-matches-claude-opus-cost/	read	1	acb8d42715c7d5923a3fb20f56846f7c8459cf3db2236538a71af9ca54899632	FrontierPhysics
+prev42	2026-12-29T02:27:01.474999+00:00	https://ieeexplore.ieee.org/document/11826792/	HTTP 202			
+prev43	2026-12-29T02:27:02.658372+00:00	https://www.jiqizhixin.com/articles/c65fb3ed-81b7-4e24-8324-e49c8944c0a1	stub	1	6a920da81bd57c933f0c9c4a7e7efb0be89737132e3a567b7d3086141375483e	
+prev44		https://theses.hal.science/tel-03681871v1	HTTP error			
+prev45	2026-12-29T02:27:02.496905+00:00	https://debono.co.jp/media/agent-audit-agent-code-kensa/	HTTP 403			
+prev46	2026-12-29T02:27:05.565626+00:00	https://doi.org/10.1016/j.icte.2026.10.014	stub	1	5ae4853d62cceb4aebe675354dda1a95684092ebcb2cc65cf01fee293cfefeca	
+prev47	2026-12-29T02:27:04.391819+00:00	https://openreview.net/forum?id=33HUq9rQlH	stub	1	b0e14b542e67894c876a33b980e6b907b1500b041fa6d823ac9bbcb36d060bc5	
+prev48	2026-12-29T02:27:06.457935+00:00	https://openreview.net/forum?id=GV6yjHJ2W5	stub	1	44f2ce015af207602ad4b811b0266646d0ec017342a4bd7c170c177e06ef5083	
+prev49	2026-12-29T02:27:06.619395+00:00	https://iogreview.skkmigas.go.id/index.php/iogjournal/article/view/28	HTTP 403			
+prev5	2026-12-29T02:26:54.580949+00:00	https://media.defense.gov/2026/Apr/30/2003922823/-1/-1/0/CAREFULADOPTIONOFAGENTICAISERVICES_FINAL.PDF	HTTP 403			
+prev6	2026-12-29T02:26:54.954480+00:00	https://media.defense.gov/2026/Jan/12/2003855671/-1/-1/0/artificial-intelligence-strategy-for-the-department-of-war.pdf	HTTP 403			
+prev7	2026-12-29T02:26:54.969214+00:00	https://media.defense.gov/2026/Mar/04/2003882809/-1/-1/0/AI_ML_SUPPLY_CHAIN_RISKS_AND_MITIGATIONS.PDF	HTTP 403			
+prev8	2026-12-29T02:26:55.001790+00:00	https://media.defense.gov/2026/Jul/02/2003957330/-1/-1/1/D2026-DEV0SI-0108.000_REDACTED_FINAL.PDF	HTTP 403			
+prev9	2026-12-29T02:26:54.999872+00:00	https://media.defense.gov/2026/Apr/29/2003921530/-1/-1/0/20260429_BOYCE_WHEATON_NAGL_CANAIPASSTHEUSAWC_FINAL.PDF	HTTP 403			
+retry0	2026-12-29T02:41:17.263339+00:00	https://mershtrust.com/docs/auditability	read	1	b175141229d306b6d561989a26839820737d1a8440ce33334a70480a76b7614a	2604.05485, 2608.22808, Auditable Agents, CatchBench
+retry1	2026-12-29T02:41:17.144917+00:00	https://www.metacareers.com/profile/job_details/1650197326550719/	HTTP 400			
+retry2	2026-12-29T02:41:17.346290+00:00	https://www.ey.com/fr_fr/insights/health/intelligence-artificielle-et-medecins-qui-va-gagner	read	1	2915c0c5c3222dd777b52ea187f54531872cb1940e88d683cd274738717fdcb6	
+retry3	2026-12-29T02:41:18.578254+00:00	https://www.ey.com/fr_fr/insights/consulting/la-transformation-digitale-au-sein-des-organisations	read	1	b36de6aaf49197def0c4103d45c64a42a163d633738cd3abd7c67c7858db7d61	
+retry4	2026-12-29T02:41:17.938324+00:00	https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-2-Pager.pdf	read	2	b3c51596b6ad720b46a7349685b1ae954403cdc74d5bc78545691a17222a4045	
+retry5	2026-12-29T02:41:18.062376+00:00	https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-pt/services/technology-risk/document/ey_ew-tech-risk-ai-grc-survey-2025.pdf	read	24	9109267e55a4745ccf47732ef820a9d72e6bb0c1e988d03034c4438fc0c3cafd	
+site0	2026-12-29T02:32:03.633300+00:00	https://www.informs.org/Recognizing-Excellence/Community-Prizes/Information-Systems-Society/The-Design-Science-Award	read	1	91f86d5ff4072f5687695638046d55ac9721a0e681bdaab25b5b2078aef5b384	
+site1	2026-12-29T02:32:03.381446+00:00	https://www.amd.com/en/corporate/university-program/donation-program.html	read	1	9180a71322cdcb1c780e3821a78ea38923e51d68d981a5087b442038ce90033f	
+site10	2026-12-29T02:32:04.452798+00:00	https://cccblog.org/?p=26864	HTTP 403			
+site11	2026-12-29T02:32:05.471896+00:00	https://www.sigspatial.org/people/award-recipients/	read	1	9ec85d510902b99e520fc2be7e9a009b786b1635754e0144ff368524c570c848	TyphoFormer, TyphoFormer: Language-Augmented Transformer for Accurate Typhoon Track Forecasting, Yue Zhao
+site12	2026-12-29T02:32:04.270521+00:00	https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2449280	read	1	a92e7432658abf11d37f20388ec8d05eb5dee516b3fee0bc626594cde3ee3e4d	
+site13	2026-12-29T02:32:04.424421+00:00	https://www.capitalone.com/tech/ai/credif-spring-2025-ai-award-fellowship-recipients/	read	1	ccb2135e03ee948913943bb641bdd356fe11d4737e619ec0b870762c0ef040c5	Yue Zhao
+site14	2026-12-29T02:32:05.244863+00:00	https://www.amazon.science/research-awards/program-updates/10-amazon-research-awards-recipients-announced	read	1	2123d7a5f043a37712151aa2a049a58dadad3b12d3516c579a2e0494f2a8fd7f	Yue Zhao
+site15	2026-12-29T02:32:04.664579+00:00	https://chuxuzhang.github.io/RelKD/	read	1	9e5ed72166689c4ac64ae1cb53dbf4685eb9f86486089d97bed8b93120e5e6cd	
+site16	2026-12-29T02:32:04.615840+00:00	https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2428039&HistoricalAwards=false	read	1	a92e7432658abf11d37f20388ec8d05eb5dee516b3fee0bc626594cde3ee3e4d	
+site17	2026-12-29T02:32:04.803019+00:00	https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2346158&HistoricalAwards=false	read	1	a92e7432658abf11d37f20388ec8d05eb5dee516b3fee0bc626594cde3ee3e4d	
+site18	2026-12-29T02:32:05.150996+00:00	https://cloud.google.com/edu/researchers/innovators?hl=en	read	1	1dd6715fcee66bc28820af58258e85acf27d3623ad829f345e906d09da1a5764	Yue Zhao
+site19	2026-12-29T02:32:05.550173+00:00	https://aaai.org/aaai-24-conference/nfh-24-program/	read	1	e85a8cd8fde0400bf0f35828dc4decc58a8f86d5fe73a9b9d4a449eec4056480	Towards Reproducible, Automated, and Scalable Anomaly Detection, Yue Zhao
+site2	2026-12-29T02:32:03.447321+00:00	https://sites.usc.edu/ietc/	read	1	9c46a1c56f6ca160bff8598a439e682e7af524fda7bb5aa99ce2c7741bb13547	
+site20	2026-12-29T02:32:05.610606+00:00	https://research.facebook.com/blog/2022/10/announcing-the-winners-of-the-2022-ai4ai-research-request-for-proposals/	HTTP 400			
+site21	2026-12-29T02:32:05.868851+00:00	https://web.archive.org/web/20240414184544/https://www.nortonlifelock.com/us/en/research-labs/news/2022-fellowship-winners/	read	1	fb0aa54895da725e241ac2fadaae47a8802bdb18e871001049c75d56183c4436	MetaOD, PyOD, Yue Zhao
+site22	2026-12-29T02:32:06.237735+00:00	https://foundation.uc.edu/mantei-center	read	1	34c549f9d994a3c43e87101d7c32d35411a3968017b39bd21094ae25a17883a6	
+site23	2026-12-29T02:32:06.206577+00:00	https://jaan.info/philanthropy/	read	1	9743280b98a82925d704d6417f477e43e139bd298ad9ac08eef59598cb0a29fc	
+site24	2026-12-29T02:32:06.396400+00:00	https://futureoflife.org/wp-content/uploads/2024/12/AI-Safety-Index-2024-Full-Report-11-Dec-24.pdf	read	79	d9adad7ac46698764a0b61200476e9bd99f4d9de25e8b2e8b7c74da16ed41893	2401.05561, TrustLLM
+site25	2026-12-29T02:32:06.281303+00:00	https://futureoflife.org/ai-policy/ai-experts-major-ai-companies-have-significant-safety-gaps/	read	1	453ce6dd9755070fbb799d3fa7d4d995260a325c6c0b3c3e3ea2e17107e04427	
+site26	2026-12-29T02:32:06.874411+00:00	https://futureoflife.org/ai-safety-index-summer-2025/	read	1	3e1d75afb411cf2535f05a0da89d636945aab566e6773be9131bf6bafa0c8495	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+site27	2026-12-29T02:32:07.941192+00:00	https://futureoflife.org/wp-content/uploads/2025/12/AI-Safety-Index-Report_131225_Full_Report_Digital.pdf	read	112	f1bf187e4a1e26a9fe2935a88c7aa26c5d338f8d3ccc2b14296aae6405f12bf0	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+site28	2026-12-29T02:32:07.086602+00:00	https://futureoflife.org/ai-safety-index-winter-2025/	read	1	d48fec00e2b05c414157aec4aa00211bc13bc744af9aa1ce35044645b48d46bb	TrustLLM
+site29	2026-12-29T02:32:08.273452+00:00	https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital-14-Jul.pdf	read	127	51c01a49ab9064f0e7f02adbbfe6e8033793960bd3129629ad8f500e4c2b3940	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+site3	2026-12-29T02:32:03.457688+00:00	https://survivalandflourishing.fund/	read	1	90e84eefd42d248306e875f22710b037f7a21ae9b27951b55dc01e83fa53ac97	
+site30	2026-12-29T02:32:08.030694+00:00	https://futureoflife.org/ai-safety-index-summer-2026/	read	1	8c41db8abe9c170e114db4d07fe4dc8dd903671e213dc4be2fd13941ffa3aac1	TrustLLM
+site31	2026-12-29T02:32:10.283716+00:00	https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf	read	175	c3c445a0fc424fd18706ff27666d132a071c07ea9d5f714ef81ca235b824d4fc	2401.05561, TrustLLM, TrustLLM: Trustworthiness in Large Language Models
+site32	2026-12-29T02:32:14.061576+00:00	https://www.osti.gov/servlets/purl/3024855	read	11	8d8d77c5e32da62b72cf8f7c45ddf7b0432e07f68abe0c8456ed1c88b2a22f04	PyOD, PyOD: A Python Toolbox for Scalable Outlier Detection, XGBOD, XGBOD: Improving Supervised Outlier Detection with Unsupervised Representation Learning, Yue Zhao
+site33	2026-12-29T02:32:10.696950+00:00	https://cse6040.gatech.edu/active/Guides/installed_modules/	read	1	2c96077956dc335ed4bd29a59e091e29089d894eb94b33c93a6912051e726d08	PyOD, combo
+site34	2026-12-29T02:32:18.929333+00:00	https://www.microsoft.com/en-us/research/blog/	read	1	d35d344d427394ca95ae7e78d48928bbc013f31731cf71c299fecba6fe021d4b	
+site35	2026-12-29T02:32:12.292450+00:00	https://www.technologyreview.com/topic/artificial-intelligence/	read	1	d021bc3402af9fa8b78ea336f9c0175d7b85cf31529a70f21e5e25b5bdc84139	
+site36	2026-12-29T02:32:12.482166+00:00	https://www.ey.com/fr_fr	read	1	99bdee867f8b80dbdb222adfad467e514b0bde202f8ab542763134e83c827f65	
+site37	2026-12-29T02:32:12.601902+00:00	https://futureoflife.org/	read	1	389b9c295564a320b432a4d932e29760733babaacc9ed2b7661b63b35852cc47	
+site38	2026-12-29T02:32:12.836846+00:00	https://www.nist.gov/publications/search	read	1	71d566747a57589644a69ca246b6ccf57dce16423b35597f2e6175e521116fd3	
+site39	2026-12-29T02:32:13.118526+00:00	https://www.osti.gov/	read	1	b7d53cd6782da4b21da9abef1f638eaaf8e1f5abb9ff560fa50a3c192f144bed	
+site4	2026-12-29T02:32:03.821131+00:00	https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2623936	read	1	a92e7432658abf11d37f20388ec8d05eb5dee516b3fee0bc626594cde3ee3e4d	
+site40	2026-12-29T02:32:13.330893+00:00	https://patents.google.com/patent/KR102991035B1/en	read	1	0cfa424fe25b9206909372d6d411dbfe169a4cec1b53c276952f4a05c7a3cb56	PyOD
+site5	2026-12-29T02:32:03.743126+00:00	https://research.facebook.com/	HTTP 400			
+site6	2026-12-29T02:32:04.068701+00:00	https://foresight.org/grantees/2026-yue-zhao/	read	1	973a590bbdb8932a85e179d10b5e99e0cfef48399a5d6614c3c01de33acfbe6c	FORTIS, Yue Zhao
+site7	2026-12-29T02:32:03.863512+00:00	https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/	read	1	9c67732867a053e2d10ecd19e2183dd84a34af270ef66ed3368e899e38b007a3	
+site8	2026-12-29T02:32:03.993097+00:00	https://www.amazon.science/research-awards/recipients/yue-zhao	read	1	051d7f6c4b5c24654444547057c3392c45152a98f8e2b0c17ed65e3e640aebed	Yue Zhao
+site9	2026-12-29T02:32:04.147653+00:00	https://dornsife.usc.edu/ccls/news/	read	1	5b6e7eb8e8d8bbed64b55d9096888e8d5ec94c787e971bedc47be5dc3f03ba21	

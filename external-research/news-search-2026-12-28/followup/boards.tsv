@@ -1,0 +1,35 @@
+item	key	url	HTTP	chars	scope	raw_hits
+S10	S10-7528270132675103027	https://zhipu-ai.jobs.feishu.cn/zhipucampus/m/position/7528270132675103027/detail	404	0	HTTP 404	0
+S8	S8-100012483002	https://talent.alibaba.com/off-campus/position-detail?positionId=100012483002	200	38	No job body in public HTML	0
+S8	alibaba	https://talent.alibaba.com/	200	10	No job body in public HTML	0
+S8	alijob	https://campus-talent.alibaba.com/campus/position/199909720005	200	8	No job body in public HTML	0
+S8	alijob2	https://campus-talent.alibaba.com/campus/position/199909680005	200	8	No job body in public HTML	0
+S8	alijob3	https://campus-talent.alibaba.com/campus/gov	200	8	No job body in public HTML	0
+S8	alijob4	https://talent.alibaba.com/off-campus/position-detail?positionId=100048220001	200	22	No job body in public HTML	0
+S8	alilist	https://talent.alibaba.com/off-campus/position-list	200	10	No job body in public HTML	0
+S8	aliyun	https://talent-holding.alibaba.com/	200	12	No job body in public HTML	0
+S8	aliyunsocial	https://careers.aliyun.com/	200	7	No job body in public HTML	0
+S8	foundry	https://careers-tongyi.alibaba.com/	200	17	No job body in public HTML	0
+S8	foundrydetail	https://careers-tongyi.alibaba.com/off-campus/position-detail?positionId=100048220001	200	22	No job body in public HTML	0
+S8	jobsali	https://jobs.alibaba.com/	200	10	No job body in public HTML	0
+S9	mini	https://vrfi1sk8a0.jobs.feishu.cn/api/v1/search/job/posts	405	0	HTTP 405	0
+S9	mini_cn	https://vrfi1sk8a0.jobs.feishu.cn/index/position/	200	9	No job body in public HTML	0
+S8	quark	https://talent.quark.cn/	200	9	No job body in public HTML	0
+S8	quarkcampus	https://talent.quark.cn/campus/home	200	9	No job body in public HTML	0
+S8	quarkhome	https://talent.quark.cn/home/	200	9	No job body in public HTML	0
+S8	quarkjobs	https://talent.quark.cn/off-campus/home?lang=zh	200	9	No job body in public HTML	0
+S8	quarklist	https://talent.quark.cn/off-campus/position-list	200	10	No job body in public HTML	0
+S8	quarkzh	https://talent.quark.cn/off-campus/position-list?lang=zh	200	10	No job body in public HTML	0
+S8	qwen	https://careers-tongyi.alibaba.com/off-campus/home?lang=zh	200	17	No job body in public HTML	0
+S8	qwenEN	https://qwen.ai/careers	200	4	No job body in public HTML	0
+S8	qwenabout	https://qwenlm.github.io/about/	200	1087	overview	0
+S8	qwenlist	https://careers-tongyi.alibaba.com/off-campus/position-list?lang=zh	200	10	No job body in public HTML	0
+S11	seed	https://jobs.bytedance.com/api/v1/search/job/posts	405	0	HTTP 405	0
+S11	seed_cn	https://jobs.bytedance.com/experienced/position?keywords=Seed	200	0	No job body in public HTML	0
+S11	seedblog	https://seed.bytedance.com/zh/blog/bytedance-seed-2027-foundation-model-campus-recruitment-is-now-open-internships-included	200	1760	overview	0
+S11	seedearly	https://seed.bytedance.com/zh/seedearlycareer	200	3842	overview	0
+S11	seededge	https://seed.bytedance.com/zh/seed-edge	200	1214	overview	0
+S11	seedenearly	https://seed.bytedance.com/en/seedearlycareer	200	11856	overview	0
+S10	zhipu	https://app.mokahr.com/social-recruitment/zphz/148983	200	29	No job body in public HTML	0
+S10	zhipulanding	https://www.zhipuai.cn/zh/joinus	200	846	overview	0
+S10	zhipunew	https://app.mokahr.com/campus-recruitment/zphz/148984	200	36	No job body in public HTML	0

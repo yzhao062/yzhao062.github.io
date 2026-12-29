@@ -24,6 +24,18 @@ Moved verbatim from `news-coverage-audit.md` on 2026-10-17, with relative links 
 
 ---
 
+## 2026-12-28 Full Impact Search
+
+The [round archive](news-search-2026-12-28/README.md) records two new T0 and two new T1 sources. The European Commission’s Joint Research Centre cites DrugAgent (JRC143482, printed p. 102). China’s draft transport standard recommends PyOD. Ai2 reports TrustLLM subset scores for four models and Cisco discusses single-turn tests. We classified Cisco’s original security study as institutional research. The study does not claim to run the benchmark.
+
+Ledger 1 gained rows 44–46. Ledger 2 gained 109–113, Ledger 3 gained 1425–1438 and Ledger 7 gained S411–S422. We extended G1, 8b and 1262 without counting those documents again. The December 13 affiliation audit was current. OpenAlex results still date to October 21.
+
+The [recruitment scan](news-search-2026-12-28/jobs/README.md) covered 22,855 descriptions across all employers. No new qualifying job posting or T0 system card surfaced. We kept unresolved redirects and [unfinished browser work](news-search-2026-12-28/CUA-HANDOFF.md) separate from verified negatives.
+
+The [December 28–29 follow-up](news-search-2026-12-28/followup/README.md) recovered the JRC report through the EU Publications Office after a split search for the G28 paper IDs. IBM Maximo Monitor uses COPOD, as both the detector guide and the built-in function table show. We counted the two manuals once. The Sun Media article and four methods papers remain in the audit.
+
+**Propagated to site.** The Selected Research Visibility card adds the JRC citation. The PyOD card and llms.txt add IBM Maximo Monitor. The JRC report also appears in llms.txt. The PyOD card adds the draft and Sandia’s XGBOD use. TrustLLM adds Ai2’s Olmo 3 evaluation, Cisco’s critique and UVA’s required reading. Agent Auditability adds the MershTrust SDK. TDC adds the MMAI Gym results. The Korean patent family brings the patent count to 260 on the impact page, biography, generated home page and llms.txt. The latter also links the draft, Olmo 3, Cisco and MershTrust.
+
 ## 2026-12-21 Government Evidence Review
 
 Scanned 169 files. 56 had keyword matches. Every decision is in [verification.tsv](news-search-2026-12-21-government/verification.tsv), and every link tried is in [documents-scanned.tsv](news-search-2026-12-21-government/documents-scanned.tsv). Fifty-three links were skipped, including all 11 AFIT documents (HTTP 403), the DTIC links and Congress.gov, so those sources are unchecked rather than negative.

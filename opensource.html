@@ -338,6 +338,11 @@
                             <td class="impact-source"><a href="https://www.bis.org/2026-07/ifcb66_08.pdf">BIS IFC PDF</a></td>
                           </tr>
                           <tr>
+                            <td><span class="impact-type type-gov">Draft Standard</span></td>
+                            <td>China&#39;s Ministry of Transport lists PyOD as a recommended tool for detecting anomalies that may indicate data poisoning in transportation datasets. The recommendation appears in a consultation draft.</td>
+                            <td class="impact-source"><a href="https://jtst.mot.gov.cn/kfs/file/downportal?md5=b0ed7f0dc4f16c03a8cfb1e08404c6e5#page=28">Draft, Table D.6</a> &middot; <a href="https://jtst.mot.gov.cn/kfs/file/downportal?md5=2dcc410b8f5a7f2a84e72586ec7a0a54">Drafting note</a></td>
+                          </tr>
+                          <tr>
                             <td><span class="impact-type type-gov">DOE Lab</span></td>
                             <td>Brookhaven National Laboratory's Chimbuko supports COPOD for detecting unusual function runtimes in scientific workflows. The 2025 scalability study used HBOS.</td>
                             <td class="impact-source"><a href="https://journals.sagepub.com/doi/10.1177/10943420251316253">Paper</a> &middot; <a href="https://wordpress.cels.anl.gov/mochi/wp-content/uploads/sites/51/2022/05/ecp-mochi-bof-2022-kelly-chimbuko.pdf#page=4">Slide 4</a></td>
@@ -349,7 +354,7 @@
                           </tr>
                           <tr>
                             <td><span class="impact-type type-gov">National Labs</span></td>
-                            <td>Eight U.S. DOE national-laboratory documents use or integrate the tools, including the Brookhaven work above. Sandia implements APT anomaly detection on PyOD, and SLAC runs PyOD&#39;s one-class SVM as the comparison baseline in its instrument anomaly-detection study. Oak Ridge verifies attack detection with LSCP and runs a TrustLLM evaluation workflow, and Idaho National Laboratory builds its trust framework on TrustLLM</td>
+                            <td>Eight U.S. DOE national-laboratory documents use or integrate the tools, including the Brookhaven work above. Sandia uses PyOD and trains an XGBOD threat detector, and SLAC runs PyOD&#39;s one-class SVM as the comparison baseline in its instrument anomaly-detection study. Oak Ridge verifies attack detection with LSCP and runs a TrustLLM evaluation workflow, and Idaho National Laboratory builds its trust framework on TrustLLM</td>
                             <td class="impact-source"><a href="https://www.osti.gov/servlets/purl/3024855">OSTI</a> &middot; <a href="https://doi.org/10.1088/2632-2153/ad64a6">SLAC</a></td>
                           </tr>
                           <tr>
@@ -381,6 +386,11 @@
                             <td><span class="impact-type type-platform">Platform</span></td>
                             <td>Apache Software Foundation / Apache Beam (8.5K+ stars) ships a first-class PyOD ModelHandler at <code>sdks/python/apache_beam/ml/anomaly/detectors/pyod_adapter.py</code>; Apache Beam underlies Google Cloud Dataflow</td>
                             <td class="impact-source"><a href="https://github.com/apache/beam/blob/master/sdks/python/apache_beam/ml/anomaly/detectors/pyod_adapter.py">apache/beam</a></td>
+                          </tr>
+                          <tr>
+                            <td><span class="impact-type type-enterprise">Enterprise</span></td>
+                            <td>IBM Maximo Monitor uses our COPOD algorithm to detect anomalies in streaming time series. Its built-in <code>COPODAnomalyScoreJava</code> function scores each sliding window of data.</td>
+                            <td class="impact-source"><a href="https://www.ibm.com/docs/en/masv-and-l/maximo-monitor/cd?topic=anomalies-unsupervised-anomaly-detectors">IBM documentation</a> &middot; <a href="https://www.ibm.com/docs/en/masv-and-l/maximo-monitor/cd?topic=calculations-built-in-functions">Built-in functions</a></td>
                           </tr>
                           <tr>
                             <td><span class="impact-type type-enterprise">Enterprise</span></td>
@@ -497,6 +507,11 @@
                             <td><span class="impact-type type-journal">Benchmark Use</span></td>
                             <td>Purdue University Northwest researchers evaluate their least-privilege policies for terminal and MCP agents, before and after training, on both <a href="fortis-benchmark.html">FORTIS</a> tasks (600 and 1,543 items).</td>
                             <td class="impact-source"><a href="https://arxiv.org/abs/2608.18351">Tu and Tu</a></td>
+                          </tr>
+                          <tr>
+                            <td><span class="impact-type type-platform">Audit Tool</span></td>
+                            <td>MershTrust documents how its SDK uses the five dimensions in <a href="auditable-agents.html">Auditable Agents</a> to produce a card from a recorded run. It also provides a worked example with CatchBench results.</td>
+                            <td class="impact-source"><a href="https://mershtrust.com/docs/auditability">SDK documentation</a></td>
                           </tr>
                           <tr>
                             <td><span class="impact-type type-platform">Downstream Code</span></td>
@@ -751,9 +766,19 @@
                             <td class="impact-source"><a href="https://www.samsungsds.com/kr/insights/llm-evaluations.html">Samsung SDS</a></td>
                           </tr>
                           <tr>
+                            <td><span class="impact-type type-institute">Security Research</span></td>
+                            <td>Cisco researchers cite TrustLLM when explaining why single-turn tests may miss risks in longer conversations.</td>
+                            <td class="impact-source"><a href="https://www.cisco.com/content/dam/cisco-cdc/site/en_us/products/security/proprietary_problems.pdf#page=5">Cisco report, p. 5</a></td>
+                          </tr>
+                          <tr>
+                            <td><span class="impact-type type-institute">Course</span></td>
+                            <td>The University of Virginia lists TrustLLM as required reading in its graduate seminar on generative AI risks and benefits.</td>
+                            <td class="impact-source"><a href="https://qiyanjun.github.io/2024sp-GenAI-Risk-Benefits/contents/S0-L07/">Week 5</a></td>
+                          </tr>
+                          <tr>
                             <td><span class="impact-type type-institute">Ai2 Evaluation</span></td>
-                            <td>Ai2 uses TrustLLM&#39;s 400-prompt JailbreakTrigger subset in its safety-evaluation suite and reports T&uuml;lu 3 results using the WildGuard classifier. This is adoption of one safety dataset.</td>
-                            <td class="impact-source"><a href="https://github.com/allenai/safety-eval">Ai2 code</a> &middot; <a href="https://arxiv.org/abs/2411.15124">Tülu 3 report</a></td>
+                            <td>Ai2 uses TrustLLM&#39;s 400-prompt JailbreakTrigger subset in its safety-evaluation suite and reports T&uuml;lu 3 results using the WildGuard classifier. Tables 52–55 of the Olmo 3 report give separate results for the same subset across four models.</td>
+                            <td class="impact-source"><a href="https://github.com/allenai/safety-eval">Ai2 code</a> &middot; <a href="https://arxiv.org/abs/2411.15124">Tülu 3 report</a> &middot; <a href="https://arxiv.org/pdf/2512.13961v2#page=115">Olmo 3 results</a></td>
                           </tr>
                         </tbody>
                       </table>
@@ -766,6 +791,11 @@
                       <table class="impact-table">
                         <colgroup><col class="col-type"><col class="col-evidence"><col class="col-source"></colgroup><thead><tr><th>Type</th><th>Evidence</th><th>Source</th></tr></thead>
                         <tbody>
+                          <tr>
+                            <td><span class="impact-type type-institute">Institute</span></td>
+                            <td>The European Commission’s Joint Research Centre cites <a href="https://arxiv.org/abs/2411.15692">DrugAgent</a> in its 2025 report <em>The Role of Artificial Intelligence in Scientific Research</em> (p. 102).</td>
+                            <td class="impact-source"><a href="https://data.europa.eu/doi/10.2760/7217497">JRC report</a></td>
+                          </tr>
                           <tr>
                             <td><span class="impact-type type-institute">Institute</span></td>
                             <td>Vector Institute highlights TrustGen in its ICLR 2026 research roundup</td>
@@ -922,6 +952,11 @@
                             <td><span class="impact-type type-journal">Journal</span></td>
                             <td>Published in Nature Chemical Biology (2022)</td>
                             <td class="impact-source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9529840/">Nature Chem. Bio.</a></td>
+                          </tr>
+                          <tr>
+                            <td><span class="impact-type type-institute">Model Evaluation</span></td>
+                            <td>Insilico Medicine and Liquid AI evaluated drug property and toxicity predictions on Therapeutics Data Commons tasks.</td>
+                            <td class="impact-source"><a href="https://arxiv.org/pdf/2603.03517#page=18">MMAI Gym, Appendix E.4</a></td>
                           </tr>
                           <tr>
                             <td><span class="impact-type type-fmco">AI Lab</span></td>

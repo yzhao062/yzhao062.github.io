@@ -1,0 +1,6 @@
+url	scope
+https://publications.jrc.ec.europa.eu/repository/	JRC publication repository maintenance message through Jan 3. Retry index after reopening.
+https://www.technologyreview.com/topic/artificial-intelligence/	MIT Technology Review AI listing, 12 cards. Load more did not advance. Separate press queries did not replace pagination.
+https://www.nist.gov/publications/search?k=agent%20security&page=136	Catalogue reached page 137 of 137, checked pages 3 through 137, 3350 displayed rows, 3045 distinct URLs. AI and anomaly title screening since 2017 plus portfolio terms in snippets selected 33 URLs. 17 linked documents saved and 16 already in the inventory. Six D records still lacked text: D44, D52, D61, D77, D81, D89. No browser session used by this worker.
+https://www.osti.gov/	Only missing text reviewed. OSTI catalogue, OpenAlex DOI/title, author or institutional alternatives, and original PDFs checked across 30 remaining items. D146 covers the relevant proceedings paper only. See individual D rows for refusals or gaps. No browser session used by this worker.
+https://calhoun.nps.edu	NPS Calhoun TLS error. Known PyGOD thesis already L3 #81. Native search incomplete.

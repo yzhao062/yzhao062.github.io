@@ -258,6 +258,8 @@ Log the exact query, engine and integer `n_results` for each attempt, including 
 | FORTIS (over-privilege benchmark for agent skills) | arXiv:2605.09163 |
 | WeClawArena (auditable sandbox and benchmark for cross-user agent collaboration and security) | arXiv:2608.03499 |
 | CatchBench (benchmark for when an agent failure can be caught: declared config, trace prefix, finished trace) | arXiv:2608.22808, `github.com/yzhao062/catchbench`, `pypi.org/project/catchbench` |
+| AuditTraceBench (evidence needed to audit an agent trace) | arXiv:2612.32716, `github.com/yucheng-du/AuditTraceBench` |
+| Auditing LLM-as-a-Judge Biases in Decision Models | arXiv:2612.41429 |
 | Which Failure Does an Intervention Repair? (when agent interventions help, and where self-evolving skills stall) | arXiv:2611.29290 |
 | Auditing Recursive Self-Improvement from Its Own Records (AgenticSE and Trust4RSI-Agent workshops at AAAI 2027) | `openreview.net/forum?id=rPgWlvf9X7` |
 | `auditable` (open-source system of record for agent decisions; its `auditable.bench` module reruns CatchBench board tables) | `github.com/yzhao062/auditable`, `pypi.org/project/auditable`, `auditable-ai.readthedocs.io` |
