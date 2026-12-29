@@ -82,10 +82,6 @@
             color: #990000;
         }
 
-        .link-list a {
-            margin-right: 5px;
-        }
-
         .content-spacing {
             margin-top: 30px;
         }
@@ -171,8 +167,7 @@
             }
         }
 
-        /* Sidebar (includes/sidebar.html): a circular headshot with a hairline ring;
-           the red follower and star counts go muted (they are set inline, hence !important). */
+        /* Sidebar (includes/sidebar.html) */
         #sidebar .headshot {
             border-radius: 50%;
             outline: 1px solid rgba(153, 0, 0, 0.30);
@@ -180,9 +175,111 @@
             margin-bottom: 12px;
         }
 
-        #sidebar span[style*="color:#990000"],
-        #sidebar span[style*="color:#990000"] a {
-            color: #6b6b6b !important;
+        #sidebar .link-list {
+            font-size: .9rem;
+            max-width: 22rem;
+            container-type: inline-size;
+        }
+
+        .profile-resources {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            column-gap: .5rem;
+            justify-items: start;
+            padding-inline: calc(.85rem + 1px);
+            align-items: baseline;
+            margin-block: .35rem;
+        }
+
+        .profile-email { color: #2b5597; }
+
+        .profile-follow {
+            margin: .8rem 0 1rem;
+            padding: .8rem .85rem;
+            border: 1px solid rgba(153, 0, 0, .19);
+            background: #fffbfa;
+            border-radius: 8px;
+            scroll-margin-top: 10rem;
+        }
+
+        .profile-label {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: .6rem;
+        }
+
+        .profile-label strong {
+            font-size: .72rem;
+            color: #990000;
+            text-transform: uppercase;
+        }
+
+        .profile-count { color: #6b6b6b; font-size: .8rem; }
+
+        .link-list i {
+            width: 1.15em;
+            text-align: center;
+        }
+
+        .profile-networks {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: .45rem .5rem;
+        }
+
+        #sidebar .link-list .profile-networks a {
+            display: flex;
+            align-items: center;
+            gap: .4rem;
+            min-height: 2rem;
+            font-weight: 700;
+            border: none;
+            text-decoration: none;
+        }
+
+        .profile-networks i {
+            display: grid;
+            place-items: center;
+            flex: none;
+            width: 1.85rem;
+            height: 1.85rem;
+            border-radius: 50%;
+            background: #f0edec;
+            font-size: 1rem;
+        }
+
+        .social-zhihu { --mark: url("../images/zhihu.svg"); }
+        .social-rednote { --mark: url("../images/xiaohongshu.svg"); }
+
+        .social-zhihu::before, .social-rednote::before {
+            content: "";
+            width: 76%;
+            height: 76%;
+            background: currentColor;
+            mask: var(--mark) center / contain no-repeat;
+        }
+
+        #sidebar .profile-networks a:is(:hover, :focus-visible) i {
+            background: #990000;
+            color: white;
+        }
+
+        #sidebar .profile-networks a:is(:hover, :focus-visible) {
+            color: #990000;
+        }
+
+        @container (max-width: 17rem) {
+            .profile-networks, .profile-resources { font-size: .8rem; }
+            .profile-follow { padding: .6rem .45rem; }
+            .profile-resources { padding: 0; grid-template-columns: 1.3fr 1fr; }
+            .profile-networks { grid-template-columns: auto auto; }
+            .profile-networks i { width: 1.5rem; height: 1.5rem; font-size: .85rem; }
+        }
+
+        @container (max-width: 12.5rem) {
+            .profile-networks, .profile-resources { grid-template-columns: 1fr; }
         }
 
         /* Research Interests list in the sidebar. */
