@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T15:59:13Z",
+  "generated_at": "2026-12-29T17:07:31Z",
   "source": "meta-finder citation-tracker, Semantic Scholar Graph API",
   "paper_count": 160,
-  "total_citations": 10461,
+  "total_citations": 10474,
   "papers": [
     {
       "id": "workshop-final-state-sufficiency-gsrvlm",
@@ -694,7 +694,7 @@
       "year": 2022,
       "venue": "NeurIPS, 2022",
       "section": "conference",
-      "citation_count": 594,
+      "citation_count": 595,
       "influential_citations": 91
     },
     {
@@ -766,7 +766,7 @@
       "year": 2021,
       "venue": "NeurIPS, 2021",
       "section": "conference",
-      "citation_count": 634,
+      "citation_count": 637,
       "influential_citations": 83
     },
     {
@@ -946,8 +946,8 @@
       "year": 2023,
       "venue": "ACM Computing Surveys, 2023",
       "section": "journal",
-      "citation_count": 2663,
-      "influential_citations": 85
+      "citation_count": 2668,
+      "influential_citations": 86
     },
     {
       "id": "journal-the-need-for-unsupervised-outlier-model-selection-a-review-and-evaluation-of-internal-evaluation-strategies",
@@ -955,7 +955,7 @@
       "year": 2023,
       "venue": "ACM SIGKDD Explorations Newsletter, 2023",
       "section": "journal",
-      "citation_count": 63,
+      "citation_count": 64,
       "influential_citations": 5
     },
     {
@@ -982,7 +982,7 @@
       "year": 2019,
       "venue": "JMLR, 2019.",
       "section": "journal",
-      "citation_count": 1023,
+      "citation_count": 1024,
       "influential_citations": 69
     },
     {
@@ -1018,7 +1018,7 @@
       "year": 2026,
       "venue": "Book chapter in Safe, Secure and Sovereign Agents (Springer), conditionally accepted pending revisions",
       "section": "book-chapter",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citations": 1
     },
     {
@@ -1225,7 +1225,7 @@
       "year": 2026,
       "venue": "arXiv preprint",
       "section": "preprint",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citations": 0
     },
     {
