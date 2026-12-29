@@ -73,7 +73,7 @@ The page look lives in `css/page-style.css`, linked after `css/common.css`. It s
 
 ## Components
 
-**Sidebar links.** Set email and WeChat in the same two-column icon layout as the academic links and GitHub. Frame the Follow me group once with a faint cardinal outline, an 8px radius and a warm white fill. Pair the cardinal label with a gray count. Social marks sit in small circles (Zhihu and Xiaohongshu from Simple Icons v14). Research Interests and the anniversary mark follow.
+**Sidebar links.** Align both edges of the contact and Follow me groups with the headshot on desktop. Below 992px, let the links use the column width up to 22rem. Set email and WeChat in the same two-column icon layout as the academic links and GitHub. Frame the Follow me group once with a faint cardinal outline, an 8px radius and a warm white fill. Pair the cardinal label with a gray count. Social marks sit in small circles (Zhihu and Xiaohongshu from Simple Icons v14). Research Interests and the anniversary mark follow.
 
 **Paper pages** (`.pg-paper`). Use the site's two-column layout, with the article before the profile on phones. Follow the marked title with the byline, publication status and text links to the paper and its resources. A thin cardinal rule sets off the research question and short answer. Keep evidence visible and let the paper determine the section order and illustration. On `insurable-agents.html` the two branches of a single refund distinguish what the agent wrote from what the database recorded. The `paper-page` skill creates the shared structure once. Edit each page directly afterward.
 

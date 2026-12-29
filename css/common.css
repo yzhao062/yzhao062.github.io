@@ -181,6 +181,19 @@
             container-type: inline-size;
         }
 
+        @media (min-width: 992px) {
+            /* Share one content width, independent of Bootstrap's row gutters. */
+            #sidebar > .row:has(.headshot), #sidebar .link-list {
+                width: clamp(216px, 82%, 300px);
+                margin-inline: 0;
+            }
+
+            #sidebar > .row > .col-md-10:has(.headshot) {
+                width: 100%;
+                padding-inline: 0;
+            }
+        }
+
         .profile-resources {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -270,12 +283,16 @@
             color: #990000;
         }
 
-        @container (max-width: 17rem) {
+        @container (max-width: 17.25rem) {
             .profile-networks, .profile-resources { font-size: .8rem; }
             .profile-follow { padding: .6rem .45rem; }
+            .profile-resources { padding-inline: calc(.45rem + 1px); }
+            .profile-networks i { width: 1.5rem; height: 1.5rem; font-size: .85rem; }
+        }
+
+        @container (max-width: 15rem) {
             .profile-resources { padding: 0; grid-template-columns: 1.3fr 1fr; }
             .profile-networks { grid-template-columns: auto auto; }
-            .profile-networks i { width: 1.5rem; height: 1.5rem; font-size: .85rem; }
         }
 
         @container (max-width: 12.5rem) {
