@@ -145,7 +145,9 @@ Keep the publication ID and the landing page slug through venue changes. If a re
 
 Prerendering also writes direct BibTeX and JSON files under `files/citations/` for unique bibliography matches. Commit them with the updated publication list. Generation preserves old URLs when an ID changes. `authors_display` in each JSON record reproduces the page credit line, which can include contribution marks or abbreviated lists. Users can still access the original BibTeX viewer and the curated `files/papers/` records. Run `python scripts/citation_exports.py --check` to detect drift.
 
-Web-Stat logs selected link clicks as events in Page Views. Separate those labels from page loads when analyzing visits. Use the page name view to group aliases under each host. The BibTeX viewer uses Plausible only, strips the query string and sends the matched publication ID as `paper_id`. Configure `bibtex_view` and `bibtex_copy` as custom event goals in Plausible to see them. A copy measures clipboard success, not a citation. Run `node scripts/test_analytics.cjs` to exercise the trackers offline.
+Web-Stat logs selected link clicks as events in Page Views. Separate those labels from page loads when analyzing visits. Use the page name view to group aliases under each host. The BibTeX viewer uses Plausible only, strips the query string and sends the matched publication ID as `paper_id`. Configure `bibtex_view` and `bibtex_copy` as custom event goals and enable the `paper_id` property. A copy measures clipboard success. Direct `.bib` clicks use File Download.
+
+Plausible keeps only approved public OpenReview and SSRN identifiers in outbound queries. When adding a paper with a query-based link, check the allowlist in `assets/js/plausible.js`. Run `node scripts/test_analytics.cjs` to exercise both hosts offline.
 
 #### Open-source projects (fully automated)
 

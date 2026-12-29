@@ -70,7 +70,10 @@ for (const base of ['https://yzhao062.github.io/', 'https://viterbi-web.usc.edu/
     emit('bibtex_view', 'preprint-agent-risk');
     let transform;
     viewer.window.plausible = Object.assign((name, options) => calls.push([name, options.props.paper_id]), {
-        init(config) { transform = config.transformRequest; }
+        init(config) {
+            transform = config.transformRequest;
+            for (const ext of ['bib', 'pdf', 'zip', 'pptx']) assert.ok(config.fileDownloads.fileExtensions.includes(ext));
+        }
     });
     viewer.scripts[0].onload();
     emit('bibtex_copy', 'preprint-agent-risk');
@@ -79,6 +82,27 @@ for (const base of ['https://yzhao062.github.io/', 'https://viterbi-web.usc.edu/
     assert.equal(transform({u: viewer.window.location.href}).u, base + 'bib-viewer.html');
     assert.equal(transform({u: base + 'index.html?utm_source=test#section'}).u, base + '?utm_source=test');
     assert.equal(transform({u: base + 'lab'}).u, base + 'lab.html');
+    const track = (url, n = 'Outbound Link: Click') => transform({n, u: base, p: {url}}).p.url;
+    const forum = 'https://openreview.net/forum';
+    const ssrn = 'https://papers.ssrn.com/sol3/papers.cfm';
+    const catalog = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/publications.json'), 'utf8'));
+    for (const p of catalog) {
+        for (const {type, url} of [{type: 'paper', url: p.paper_url}, ...p.links || []]) {
+            if (url && ['paper', 'pdf', 'doi', 'arxiv'].includes(type) && url.includes('?')) {
+                assert.equal(track(url + '&token=private#secret'), url, p.id);
+            }
+        }
+    }
+    assert.equal(track(forum + '?ref=secret&id=VBjIqgKJ7O'), forum + '?id=VBjIqgKJ7O');
+    assert.equal(track('https://openreview.net/pdf?id=%44z5eZ0Kjjg#private'), 'https://openreview.net/pdf?id=Dz5eZ0Kjjg');
+    for (const url of [
+        forum + '?id=private', forum + '?id=Dz5eZ0Kjjg&id=', forum + '/?id=Dz5eZ0Kjjg',
+        ssrn + '?abstract_id=1234', ssrn + '?abstract_id=7797978&abstract_id=7797978',
+        'https://openreview.net.example/forum?id=Dz5eZ0Kjjg', 'http://openreview.net/forum?id=Dz5eZ0Kjjg',
+        'https://openreview.net:8080/forum?id=Dz5eZ0Kjjg', 'invalid?token=private'
+    ]) assert.equal(track(url), url.split('?')[0]);
+    assert.equal(track('https://user:secret@openreview.net/forum?id=Dz5eZ0Kjjg'), '');
+    assert.equal(track(forum + '?id=Dz5eZ0Kjjg', 'File Download'), forum);
 }
 
 async function checkHistoricalViewer() {
@@ -98,9 +122,10 @@ async function checkHistoricalViewer() {
     const library = viewer.splitBibEntries(read('files/yue-zhao.bib'));
     for (const record of JSON.parse(read('data/publications.json'))) {
         const file = 'files/citations/' + record.id + '.bib';
+        const actual = viewer.findBibEntryByTitle(library, record.title, record.year);
+        assert.ok(actual, record.id);
         if (fs.existsSync(path.join(__dirname, '..', file))) {
-            const actual = viewer.findBibEntryByTitle(library, record.title, record.year);
-            assert.equal(actual && actual.trim(), read(file).trim(), record.id);
+            assert.equal(actual.trim(), read(file).trim(), record.id);
         }
     }
     assert.ok(aliases['preprint-catchbench']);
