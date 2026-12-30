@@ -27,7 +27,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10146,
+    "stars": 10147,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -195,7 +195,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 9477,
+    "stars": 9480,
     "tags": [
       "Awesome List",
       "Anomaly Detection",
@@ -214,7 +214,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 1638,
+    "stars": 1639,
     "tags": [
       "Writing",
       "Research Workflow",
@@ -250,7 +250,7 @@
     "docs_url": "https://docs.pygod.org",
     "paper_url": "http://jmlr.org/papers/v25/23-0963.html",
     "demo_url": "",
-    "stars": 1504,
+    "stars": 1503,
     "tags": [
       "Graph Anomaly Detection",
       "PyTorch Geometric",
@@ -397,7 +397,7 @@
     "docs_url": "https://anywhere-agents.readthedocs.io",
     "paper_url": "",
     "demo_url": "",
-    "stars": 312,
+    "stars": 313,
     "tags": [
       "Claude Code",
       "Codex",
@@ -417,7 +417,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html",
     "paper_url": "",
     "demo_url": "https://pypi.org/project/agent-style/",
-    "stars": 770,
+    "stars": 771,
     "tags": [
       "AI Agents",
       "Agent Configuration",
