@@ -1,13 +1,13 @@
 ---
 name: dual-update
-description: Add or update content that must appear across the website, the LaTeX CV, the GitHub profile README, and the USC-FORTIS organization page. Use when the user mentions a new paper, award, grant, service role, teaching course, PhD student, open-source project, research direction, lab name, or headline metric. Use it for any other content that overlaps those surfaces.
+description: Add or update content that must appear across the website, the LaTeX CV, GitHub profiles, ORCID and the official USC faculty directory through MyViterbi. Use when the user mentions a new paper, award, grant, service role, teaching course, PhD student, open-source project, research direction, lab name, or headline metric. Use it for any other content that overlaps those surfaces.
 ---
 
 # Dual Update: Website, CV, and GitHub Profile
 
 When the user adds or updates content that exists on more than one surface, **update every affected surface in the same pass**. Never update one and forget another.
 
-There are three surfaces, plus a fourth for lab-level content. The first two live in this repository. Because the others live elsewhere, they are the ones most easily forgotten:
+Use the website and CV in this repository to check the corresponding public profiles.
 
 | Surface | Location | Kind |
 |---|---|---|
@@ -15,8 +15,10 @@ There are three surfaces, plus a fourth for lab-level content. The first two liv
 | CV | `cv/` in this repo | LaTeX, compiled to a distributed PDF |
 | GitHub profile README | `../yzhao062/README.md`, repo `yzhao062/yzhao062` | Markdown, rendered at <https://github.com/yzhao062> |
 | USC-FORTIS organization page | the organization description, and `profile/README.md` in repo `USC-FORTIS/.github`, cloned at `../USC-FORTIS.github` | Organization metadata and Markdown, rendered at <https://github.com/USC-FORTIS> |
+| ORCID | 0000-0003-3401-4921 | Biography and keywords |
+| USC Viterbi faculty directory | MyViterbi | Professional Biography and Research Summary |
 
-Not every change touches all of them. The table below maps the first two; the **GitHub Profile README** and **USC-FORTIS Organization Page** sections after it say when the other two are in scope.
+The file mapping covers the website and CV. See the profile sections below for which external records to check and when to publish.
 
 ## Content Type → File Mapping
 
@@ -188,6 +190,14 @@ Check Ph.D. students and co-advising against `data/lab-current-phd.json`, Ph.D. 
 2. **Edit the description through the API.** Read it with `gh api orgs/USC-FORTIS --jq .description` and change it with `gh api -X PATCH orgs/USC-FORTIS -f description='...'`. The change is public at once, so it needs explicit approval, like a push.
 3. **Treat the profile README like the personal one.** Refresh `../USC-FORTIS.github` before editing (if it is missing, clone it with `git clone https://github.com/USC-FORTIS/.github.git ../USC-FORTIS.github`), and commit and push it separately, with explicit approval.
 4. **Keep the repository table current.** When a public repository is added to the organization or removed from it, update the README's table.
+
+## ORCID and MyViterbi
+
+When the biography, research areas, appointments or impact figures change, compare the public [ORCID record](https://orcid.org/0000-0003-3401-4921) and [USC faculty directory](https://viterbi.usc.edu/directory/faculty/Zhao/Yue) with `files/bio.txt` and the Research section of `index.html`. Check the personal GitHub bio as well as the README. Report differences before any unrequested publication. A site push updates neither directory.
+
+For an authorized profile edit, use the built-in browser. Confirm Yue Zhao and the target record before saving. Let Yue handle sign-in. On ORCID, compare the biography and keywords against the visible research interests, preserve relevant specialized terms and keep existing visibility settings. Leave works and identifiers untouched.
+
+For the official USC introduction, open [MyViterbi](https://myviterbi.usc.edu/) and choose Common Viterbi → Web Profile and Faculty Information Tool → Web Profile. Verify “Web Profile for Yue Zhao”. Check Professional Biography and Research Summary separately. Keep official roles, subject-specific examples and links intact. Academic Unit Research Areas is a separate tool. Leave institutional classifications and unrelated fields alone unless requested. Review the changed fields before Save Web Profile, then reopen the editor and check the public faculty directory separately. Report a pending public refresh separately from a confirmed save.
 
 ## Workflow
 
