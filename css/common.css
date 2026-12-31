@@ -209,8 +209,8 @@
         .profile-follow {
             margin: .8rem 0 1rem;
             padding: .8rem .85rem;
-            border: 1px solid rgba(153, 0, 0, .19);
-            background: #fffbfa;
+            border: 1px solid rgba(0, 0, 0, .09);
+            background: #fff;
             border-radius: 8px;
             scroll-margin-top: 10rem;
         }
@@ -259,7 +259,8 @@
             width: 1.85rem;
             height: 1.85rem;
             border-radius: 50%;
-            background: #f0edec;
+            background: #f6f6f6;
+            text-shadow: none;
             font-size: 1rem;
         }
 
