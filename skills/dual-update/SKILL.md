@@ -1,6 +1,6 @@
 ---
 name: dual-update
-description: Add or update content that must appear across the website, the LaTeX CV, GitHub profiles, ORCID and the official USC faculty directory through MyViterbi. Use when the user mentions a new paper, award, grant, service role, teaching course, PhD student, open-source project, research direction, lab name, or headline metric. Use it for any other content that overlaps those surfaces.
+description: Keep the website, CV, GitHub, ORCID, MyViterbi, Google Scholar, Hugging Face and OpenReview consistent. Use for papers, awards, grants, appointments, service, teaching, students, software, biographies, research interests, lab names, impact figures, author identity links and other content these profiles share.
 ---
 
 # Dual Update: Website, CV, and GitHub Profile
@@ -17,6 +17,7 @@ Use the website and CV in this repository to check the corresponding public prof
 | USC-FORTIS organization page | the organization description, and `profile/README.md` in repo `USC-FORTIS/.github`, cloned at `../USC-FORTIS.github` | Organization metadata and Markdown, rendered at <https://github.com/USC-FORTIS> |
 | ORCID | 0000-0003-3401-4921 | Biography and keywords |
 | USC Viterbi faculty directory | MyViterbi | Professional Biography and Research Summary |
+| Google Scholar, Hugging Face and OpenReview | Public profile URLs in `index.html` under `sameAs` | Research interests and expertise |
 
 The file mapping covers the website and CV. See the profile sections below for which external records to check and when to publish.
 
@@ -198,6 +199,19 @@ When the biography, research areas, appointments or impact figures change, compa
 For an authorized profile edit, use the built-in browser. Confirm Yue Zhao and the target record before saving. Let Yue handle sign-in. On ORCID, compare the biography and keywords against the visible research interests, preserve relevant specialized terms and keep existing visibility settings. Leave works and identifiers untouched.
 
 For the official USC introduction, open [MyViterbi](https://myviterbi.usc.edu/) and choose Common Viterbi → Web Profile and Faculty Information Tool → Web Profile. Verify “Web Profile for Yue Zhao”. Check Professional Biography and Research Summary separately. Keep official roles, subject-specific examples and links intact. Academic Unit Research Areas is a separate tool. Leave institutional classifications and unrelated fields alone unless requested. Review the changed fields before Save Web Profile, then reopen the editor and check the public faculty directory separately. Report a pending public refresh separately from a confirmed save.
+
+## Research Interests and Author Identity
+
+When a research direction changes, use the homepage questions and visible Research Interests as the source. Open the public profiles linked in the homepage's `ProfilePage.mainEntity.sameAs`. For authorized edits, use the built-in browser and let Yue sign in. Then check the account against the profile URL and USC homepage before editing. Read each field back after saving and check the public page.
+
+| Profile | What to check |
+|---|---|
+| Google Scholar | Edit profile → Areas of interest. Keep established labels such as Anomaly Detection. Use short, comma-separated terms for the homepage research directions within the form limit. |
+| Hugging Face | Edit profile → AI & ML interests. Connect PyOD and USC to the current research directions in plain language. Check the homepage link separately from paper claims. |
+| OpenReview | Check Expertise against current research and the topics Yue can review. Preserve existing topics and dates. Leave unknown dates blank when allowed. Keep conflicts, relationships and submissions unchanged. |
+| Semantic Scholar, OpenAlex, DBLP and ACL Anthology | Verify author identity and paper attribution. OpenAlex derives topics from works. Check the ORCID on the specific author entry before proposing a correction. |
+
+For an identity change, verify the public person page against independent evidence such as ORCID, affiliation and known papers. Keep verified links in `sameAs` and exclude search, account and editing URLs. A single misplaced paper calls for a work-level correction. Obtain authorization before changing attribution or contacting a curator. Distinguish a submitted correction from a verified public change.
 
 ## Workflow
 
