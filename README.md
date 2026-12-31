@@ -119,6 +119,7 @@ The rest of this document is for the repo maintainer (Yue Zhao). Before changing
 ├── cv/                             LaTeX CV sources
 │   ├── cv-full.tex                 Full academic CV
 │   ├── cv-1page.tex                1-page condensed CV
+│   ├── research.tex                Shared research slogan, questions and PDF metadata
 │   ├── open-source.tex             Auto-generated from data/open-source.json
 │   └── res.cls                     Document class
 ├── files/                          PDFs, bib file, bio

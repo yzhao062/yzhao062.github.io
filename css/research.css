@@ -1,21 +1,24 @@
-/* Corresponding numbers stay with their link or title at a line break. */
-.rq-start { white-space: nowrap; }
-.rq-num {
-  display: inline-grid;
-  place-items: center;
-  width: 1.48em;
-  height: 1.48em;
-  margin-right: .38em;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  color: var(--eco-accent);
-  font: 700 .76rem/1 Roboto, sans-serif;
-  vertical-align: .09em;
+/* Keep each phrase intact. Let the line follow the width of the research column. */
+.research-intro { container-type: inline-size; }
+.research-slogan {
+  display: flex;
+  align-items: baseline;
+  gap: .52em;
+  margin: 0 0 14px;
+  color: #222;
+  font: 400 clamp(1.5rem, 4.6cqi, 2.25rem)/1.26 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  letter-spacing: -.025em;
 }
-.research-lead a[href="#anomaly-detection"] .rq-num { color: #7a2a2a; }
-.research-lead a:is(:hover, :focus-visible) .rq-num { background: var(--eco-wash); }
-.eco-head h3 { display: flex; align-items: baseline; }
-.eco-head h3 .rq-num { font-size: .65em; flex: none; align-self: flex-start; margin-top: .15em; }
+.research-slogan span { white-space: nowrap; }
+.research-slogan em { color: var(--eco-accent); }
+.research-lead { margin-bottom: 0; text-wrap: balance; }
+@container (width < 32rem) {
+  .research-slogan {
+    flex-direction: column;
+    gap: 0;
+    font-size: 1.8rem;
+  }
+}
 
 /* Social development */
 .direction .eco-head p { text-wrap: pretty; }

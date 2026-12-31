@@ -38,14 +38,15 @@ On hover a link's underline takes the link color. Sidebar contact and profile li
 
 ### Type
 
-Two web fonts are self-hosted and loaded on every page through `css/common.css`: Roboto at weights 400 and 700, and Poppins at 700. No other weight is loaded, so a declared 500 renders as 400 and a declared 600 as 700; declare 400 or 700 in new rules. A system serif stack (`'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif`) appears only inside diagrams, for the names in circles, and downloads nothing.
+Two web fonts are self-hosted and loaded on every page through `css/common.css`: Roboto at weights 400 and 700, and Poppins at 700. No other weight is loaded, so a declared 500 renders as 400 and a declared 600 as 700; declare 400 or 700 in new rules. A system serif stack (`'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif`) sets the research slogan and the names in diagram circles without a download.
 
 | Element | Font | Size | Weight and color |
 |---|---|---|---|
 | Section heading | Roboto | 1.7rem | 400, accent |
-| Block title | Poppins | 1.55rem; 1.3rem on phones | 700, `#1f1f1f` |
+| Block title | Poppins | 1.55rem, 1.4rem on tablets, 1.3rem on phones | 700, `#1f1f1f` |
 | Block description | Roboto | 0.98rem | 400, `#6a6a6a` |
-| Stage label | Roboto caps, tracking 0.1em | 0.7rem | 700, accent |
+| Research slogan | system serif | 1.5rem to 2.25rem, 1.8rem when stacked | 400, ink with italic accent prepositions |
+| Research label | Roboto caps, tracking 0.1em | 0.7rem | 700, accent |
 | Ecosystem question | Roboto | 0.95rem | 400, `#444`; its label 700, accent |
 | Kind label | Roboto caps, tracking 0.09em | 0.68rem | 700, accent |
 | Item name | Roboto | 1.12rem | 700, link |
@@ -63,7 +64,7 @@ Figure strokes stay between 1 and 1.5 CSS pixels, so a figure reads at the weigh
 
 Main site pages use the Bootstrap container with the sidebar (`col-md-3`) and the content column (`col-md-9`); the BibTeX viewer (`bib-viewer.html`) uses a standalone container. The navbar, sidebar, and footer come from `includes/` and are styled in `css/common.css`. On `index.html`, `lab.html`, and `publications.html` they are prerendered between `PRERENDER` markers by `scripts/prerender_pages.py`: edit `includes/` and rerun the script, never the text between the markers.
 
-The page look lives in `css/page-style.css`, linked after `css/common.css`. It sets the link underline, the selection color, the section headings, the bullets, the chevrons, the background layer, and the shared page components (`pg-*`) listed under Components. The homepage also loads `css/research.css` for the numbered links, the thought experiment and the anomaly detection section.
+The page look lives in `css/page-style.css`, linked after `css/common.css`. It sets the link underline, the selection color, the section headings, the bullets, the chevrons, the background layer, and the shared page components (`pg-*`) listed under Components. On the homepage, load `css/research.css` for the research introduction, the thought experiment and the anomaly detection section.
 
 **Background.** A page opts into the gasket by placing `<div class="bg-gasket" aria-hidden="true"><img src="images/gasket.svg" alt="" decoding="async"></div>` as the first element of `<body>`, ahead of the navbar and the `.container`. The layer is fixed to the viewport at 10% opacity. A feathered white wash under the content column keeps the text clear, and sidebar text gets a white halo. `images/gasket.svg` and `images/gasket-mark.svg` come from `scripts/gen_gasket.py`.
 
@@ -77,8 +78,8 @@ The page look lives in `css/page-style.css`, linked after `css/common.css`. It s
 
 **Paper pages** (`.pg-paper`). Use the site's two-column layout, with the article before the profile on phones. Follow the marked title with the byline, publication status and text links to the paper and its resources. A thin cardinal rule sets off the research question and short answer. Keep evidence visible and let the paper determine the section order and illustration. On `insurable-agents.html` the two branches of a single refund distinguish what the agent wrote from what the database recorded. The `paper-page` skill creates the shared structure once. Edit each page directly afterward.
 
-- **Homepage research.** Start with a short first-person summary. Use matching outlined numbers in the three links and headings, in order of appearance. Keep the anchors `#ecosystem` (Current focus), `#social-development` (New direction) and `#anomaly-detection` (Established). Separate sections with the existing hairlines and gasket. Give the titles equal weight, with a small stage label and a fading left rule. The auditing ecosystem has four questions and a circle diagram. Social Development uses one interactive thought experiment followed by three pairs of papers. Anomaly Detection uses five data types, four groups of papers and three software projects. Keep the two open-source ecosystems distinct from the new research direction.
-- **Sidebar research interests** (`div.info-text.research-interests` in `includes/sidebar.html`). A bold "Research Interests" label (`id="research-interests"`) over a plain `ul.vert` of six short keywords: AI Agent Auditing, Agent Risk Modeling, Anomaly Detection, AI Agent Behavior, AI for Science, and Computational Social Science. The list is set at 0.93rem.
+- **Homepage research.** Set the slogan on one line, with *from*, *for* and *with* in italic cardinal red. Below 32rem of column width, stack the three phrases flush left. Follow with one first-person sentence linking to the sections in reading order. Pair Learning with Detection (`#anomaly-detection`), Acting with Diagnosis (`#ecosystem`) and Living with Dynamics (`#social-development`). This order follows the slogan and carries no ranking. Separate sections with the existing hairlines and gasket. Give each title the same weight, a small label, a research question and a fading left rule. The auditing ecosystem has four questions and a circle diagram. Social Development uses one interactive thought experiment followed by three pairs of papers. Anomaly Detection uses five data types, four groups of papers and three software projects. Keep the two open-source ecosystems distinct from the new research direction.
+- **Sidebar research interests** (`div.info-text.research-interests` in `includes/sidebar.html`). A bold "Research Interests" label (`id="research-interests"`) over a plain `ul.vert` of six short keywords: Anomaly Detection, AI Agent Auditing, Agent Risk Modeling, AI Agent Behavior, AI for Science, and Computational Social Science. The list is set at 0.93rem.
 
 A component used on more than one page is a shared `pg-*` class in `css/page-style.css`; a page defines its own class, under a page prefix (`eco-`, `rq-`, `.study`, `adm-`, `about-`, `aa-`), only for what no shared class covers. Bootstrap already defines `.row`, `.media`, `.mark`, `.card`, and more, and reusing one of those names changes layout without warning: a `.media` block turns into a flex row, and `.mark` gets a yellow background.
 

@@ -1,6 +1,6 @@
-# Yue Zhao at USC | AI Agent Auditing, Agent Behavior, and Anomaly Detection
+# Yue Zhao, USC | Anomaly Detection, AI Agent Auditing, and Agent Behavior
 
-> Dr. Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California, where he leads the FORTIS Lab. His research focuses on auditing AI agents and detecting anomalies in data. He is now exploring how people and agents shape one another’s behavior over time.
+> Dr. Yue Zhao is an Assistant Professor of Computer Science at the University of Southern California, where he leads the FORTIS Lab. He develops methods for anomaly detection in unlabeled data and for auditing the actions of AI agents. His lab also studies how people and AI agents shape each other’s behavior over time.
 
 ## Terminology
 
@@ -19,11 +19,22 @@ How this site uses its recurring terms:
 
 ## Research Areas
 
-Yue Zhao studies the behavior and risks of AI agents. His lab develops methods to audit their actions and is exploring how people and agents adapt to each other. Anomaly detection is a longstanding focus of his research.
+Learning from Us. Acting for Us. Living with Us.
+
+### The Anomaly Detection Ecosystem
+
+**Detection.** How can AI learn to spot anomalies in the unlabeled data we collect? Yue Zhao’s work on unsupervised anomaly detection studies what makes outliers detectable and how to choose a detector without labels. Related work on out-of-distribution detection asks whether an input comes from the training distribution.
+
+- **Algorithms**: ECOD and COPOD identify which features make an observation unusual.
+- **Evaluation**: ADBench, BOND, NLP-ADBench, and AD-LLM test detectors and language models across data types.
+- **Model selection**: MetaOD, ELECT, MetaOOD, and M3OOD address how to choose outlier or out-of-distribution detectors when labels are scarce.
+- **Systems and agents**: SUOD and the GPU-accelerated TOD reduce the cost of running detectors at scale. AD-AGENT turns a written request into an anomaly detection pipeline.
+
+Software includes [PyOD](https://viterbi-web.usc.edu/~yzhao010/pyod.html) (current major release: PyOD 3) for outlier detection, PyGOD for anomalous nodes in graphs, and [TODS](https://github.com/datamllab/tods) for automated time series outlier detection. The lab also studies out-of-distribution detection for graphs, multimodal data, and video, including few-shot detection across domains.
 
 ### The Auditable AI Ecosystem
 
-The lab develops the science of auditing AI agents to verify their actions and assess the risks of deploying them. Four questions guide this work:
+**Diagnosis.** How can we audit AI agents to explain failures and assess risk? Four questions guide the lab’s work on AI agent auditing and risk modeling.
 
 - **Evidence**: What must an agent record so we can reconstruct its actions?
 - **Verification**: Can we verify that the agent had permission to act?
@@ -36,18 +47,7 @@ The lab develops the science of auditing AI agents to verify their actions and a
 
 ### The Social Development of AI Agents
 
-How do people and AI agents change one another over time? The lab studies which [past interactions](https://arxiv.org/abs/2606.02976) matter when a user’s preferences change and how [one user’s information](https://arxiv.org/abs/2604.01350) can affect an agent’s decisions for someone else. [MetaPersona](https://arxiv.org/abs/2609.38392) uses evidence from social science studies to construct synthetic populations for specific simulation tasks. A [homepage thought experiment](https://viterbi-web.usc.edu/~yzhao010/#social-development) asks whether a habit follows an assistant to a new team and whether the original team can teach it to a replacement.
-
-### The Anomaly Detection Ecosystem
-
-The lab develops the science of anomaly detection to explain what makes outliers detectable and predict which methods work best without labels. Related work on out-of-distribution detection asks whether an input comes from the training distribution.
-
-- **Detection**: ECOD and COPOD identify which features make an observation unusual.
-- **Evaluation**: ADBench, BOND, NLP-ADBench, and AD-LLM test detectors and language models across data types.
-- **Model selection**: MetaOD, ELECT, MetaOOD, and M3OOD address how to choose outlier or out-of-distribution detectors when labels are scarce.
-- **Systems and agents**: SUOD and the GPU-accelerated TOD reduce the cost of running detectors at scale. AD-AGENT turns a written request into an anomaly detection pipeline.
-
-Software includes PyOD (current major release: PyOD 3) for outlier detection, PyGOD for anomalous nodes in graphs, and [TODS](https://github.com/datamllab/tods) for automated time series outlier detection. The lab also studies out-of-distribution detection for graphs, multimodal data, and video, including few-shot detection across domains.
+**Dynamics.** How do people and AI agents change one another over time? The lab studies which [past interactions](https://arxiv.org/abs/2606.02976) matter when a user’s preferences change and how [one user’s information](https://arxiv.org/abs/2604.01350) can affect an agent’s decisions for someone else. [MetaPersona](https://arxiv.org/abs/2609.38392) uses evidence from social science studies to construct synthetic populations for specific simulation tasks. A [homepage thought experiment](https://viterbi-web.usc.edu/~yzhao010/#social-development) asks whether a habit follows an assistant to a new team and whether the original team can teach it to a replacement.
 
 ### LLM Evaluation
 
@@ -71,9 +71,9 @@ The lab applies these methods to specific application domains: retrieval-augment
 - [Publications](https://viterbi-web.usc.edu/~yzhao010/publications.html): publication list with original links and direct BibTeX and JSON downloads for matched records. Use the links in each article rather than guessing a filename.
 - [Complete bibliography](https://viterbi-web.usc.edu/~yzhao010/files/yue-zhao.bib)
 - [Open Source](https://viterbi-web.usc.edu/~yzhao010/opensource.html): open-source projects with GitHub stars, docs, and paper links
+- [Anomaly Detection Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection): research by data type, four research areas, and three software projects (PyOD, PyGOD, TODS)
 - [Auditable AI Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#ecosystem): the homepage overview of position papers, theory, benchmarks, methods, software, and media
 - [The Social Development of AI Agents](https://viterbi-web.usc.edu/~yzhao010/#social-development): how people and agents adapt to each other, with related papers on memory, social influence, and user simulation
-- [Anomaly Detection Ecosystem](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection): research by data type, four research areas, and three software projects (PyOD, PyGOD, TODS)
 - [Auditable Claims about AI Agents](https://arxiv.org/abs/2610.07459): a method for checking agent claims against obtainable records, extending Auditable Agents' Policy Checkability
 - [auditable](https://viterbi-web.usc.edu/~yzhao010/auditable.html): Python library for comparing AI agent auditing methods on CatchBench. [GitHub](https://github.com/yzhao062/auditable) and [CatchBench notebook](https://colab.research.google.com/github/yzhao062/auditable/blob/main/examples/leaderboard.ipynb)
 - [anywhere-agents](https://viterbi-web.usc.edu/~yzhao010/anywhere-agents.html): one config to rule all your AI agents; portable, effective, safer; maintained configuration for Claude Code and Codex
