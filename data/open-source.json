@@ -27,7 +27,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10147,
+    "stars": 10148,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -84,7 +84,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 174,
+    "stars": 173,
     "tags": [
       "Agent Auditability",
       "Agent Reliability",
@@ -195,7 +195,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 9480,
+    "stars": 9481,
     "tags": [
       "Awesome List",
       "Anomaly Detection",
@@ -397,7 +397,7 @@
     "docs_url": "https://anywhere-agents.readthedocs.io",
     "paper_url": "",
     "demo_url": "",
-    "stars": 313,
+    "stars": 314,
     "tags": [
       "Claude Code",
       "Codex",
