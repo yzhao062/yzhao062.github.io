@@ -1,4 +1,4 @@
-"""Hourly public checks. Only the GitHub runner needs the gh CLI."""
+"""Check releases and scheduled heartbeats from a GitHub runner."""
 
 import datetime as dt
 import hashlib
@@ -72,19 +72,34 @@ def read(site, name):
         conn.close()
 
 
-def compare(allowed):
+def usc_paths(event):
+    if event in ("push", "workflow_run"):
+        return ("site-deploy.json",)
+    if event == "schedule":
+        return ("site-deploy.json", "index.html")
+    return ("site-deploy.json", *CORE)
+
+
+def compare(allowed, event="workflow_dispatch"):
     trees = [tree(sha) for sha in allowed]
     for name in CORE:
         if name not in trees[0]:
             raise CheckError(f"Missing required file in main: {name}")
     errors = []
     for site in SITES:
-        paths = ("site-deploy.json", *CORE) if site == "USC" else CORE
+        paths = usc_paths(event) if site == "USC" else CORE
         for name in paths:
             try:
                 body = read(site, name)
                 if name == "site-deploy.json":
-                    actual = json.loads(body)["sha"]
+                    marker = json.loads(body)
+                    actual = marker["sha"]
+                    verified = dt.datetime.strptime(marker["verified_at"], "%Y-%m-%dT%H:%M:%SZ").replace(
+                        tzinfo=dt.timezone.utc
+                    )
+                    age = dt.datetime.now(dt.timezone.utc) - verified
+                    if not -dt.timedelta(minutes=5) <= age <= dt.timedelta(hours=30):
+                        raise CheckError("USC verification timestamp outside daily check window")
                     expected = allowed
                 else:
                     actual = hashlib.sha1(f"blob {len(body)}\0".encode() + body, usedforsecurity=False).hexdigest()
@@ -100,12 +115,12 @@ def compare(allowed):
     return errors
 
 
-def main():
+def main(event="workflow_dispatch"):
     for attempt in range(2):
         try:
             allowed = revisions(dt.datetime.now(dt.timezone.utc))
             print(f"main {allowed[0]}, oldest accepted revision {allowed[-1]}")
-            errors = compare(allowed)
+            errors = compare(allowed, event)
         except (subprocess.SubprocessError, OSError, KeyError, TypeError, ValueError) as exc:
             errors = [f"Cannot verify GitHub reference or tree ({reason(exc)})"]
         if not errors:
@@ -119,4 +134,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(*sys.argv[1:])

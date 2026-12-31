@@ -59,10 +59,20 @@ Use the following commands on the server only after deciding which action to tak
 
 If storage is tight, check available space before activation. Keep room for the active, previous and incoming private editions and the retirement archive. Do not delete a release while it appears in `state.json`.
 
-## Hourly Public Monitor
+## Public Sync Monitor
 
-[Website sync](.github/workflows/website-sync.yml) runs at minute 43 each hour on GitHub Actions. It reads the USC revision marker and compares both hosts with GitHub main for the homepage, publications, sitemap, CV and the two tracker scripts. A healthy check makes seven serial public requests to USC. No campus login or deployment credentials are needed.
+[Website sync](.github/workflows/website-sync.yml) checks main after each push and successful Build CV PDF run. The latter covers [bot pushes that do not trigger another push workflow](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow). A GitHub runner waits until 31 minutes after run creation without polling USC. During a burst, GitHub keeps one release check running and at most one pending. Each checks the current main, including changes since the trigger. A newer pending check can replace an older one and delay detection of that change.
+
+Every check compares the homepage, publications, sitemap, CV and both tracker scripts on GitHub Pages. For USC the request budget per successful attempt depends on the trigger.
+
+| Trigger | USC reads | What it checks |
+| --- | ---: | --- |
+| Push or CV build | 1 | Release marker |
+| Best-effort hourly schedule at minute 43 | 2 | Marker and homepage |
+| Manual dispatch | 7 | Marker and all six files |
+
+The USC publisher already verifies all six public files before writing the marker and again daily. The monitor checks the revision and flags verification timestamps older than 30 hours or more than five minutes ahead of the runner. Daily publication may repair drift before a check sees it. Use a manual run for an independent comparison of all six files. No campus login or deployment credentials are needed.
 
 The monitor accepts the main revision from 30 minutes ago and any newer revision, using [GitHub push times](https://docs.github.com/en/rest/repos/repos#list-repository-activities). An unrelated push cannot excuse an older missing change. After a mismatch or read failure it waits ten seconds and checks once more. A persistent mismatch or inability to verify fails the run. The log identifies the affected host and path when available. It never publishes or rolls back.
 
-Keep [Actions email notifications](https://github.com/settings/notifications) enabled for failed runs on the account that last edited the cron schedule. GitHub sends [scheduled workflow notifications](https://docs.github.com/en/actions/concepts/workflows-and-actions/notifications-for-workflow-runs) to that user. Expect an alert on the first check after the grace period, normally 30 to 90 minutes after a push. A continuing failure can trigger another email each hour. [GitHub may delay scheduled checks or suspend them after 60 days of repository inactivity](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
+Keep [Actions email notifications](https://github.com/settings/notifications) enabled for failed runs. [Notification recipients](https://docs.github.com/en/actions/concepts/workflows-and-actions/notifications-for-workflow-runs) depend on who triggered the workflow or last edited its schedule. Check the Actions tab for bot runs. Queueing can delay checks. [GitHub can delay or drop scheduled runs](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) and disables schedules after 60 days of inactivity in public repositories. The 30-minute allowance sets the failure threshold, with no delivery deadline.

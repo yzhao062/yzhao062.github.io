@@ -1,24 +1,49 @@
 name: Website sync (USC and GitHub Pages)
 
 on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Build CV PDF"]
+    types: [completed]
+    branches: [main]
   schedule:
     - cron: "43 * * * *"
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
 
 jobs:
   monitor:
-    if: github.repository == 'yzhao062/yzhao062.github.io' && github.ref == 'refs/heads/main'
+    if: >-
+      github.repository == 'yzhao062/yzhao062.github.io' && github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
+    concurrency:
+      group: website-sync-${{ (github.event_name == 'push' || github.event_name == 'workflow_run') && 'release' || github.event_name }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 40
     steps:
+      - name: Wait until 31 minutes after the release event on GitHub
+        if: github.event_name == 'push' || github.event_name == 'workflow_run'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          created=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          created_epoch=$(date -d "${created:?Missing run creation time}" +%s)
+          due=$(( created_epoch + 31 * 60 ))
+          remaining=$(( due - $(date +%s) ))
+          if (( remaining > 0 )); then sleep "$remaining"; fi
       - uses: actions/checkout@v5
         with:
+          ref: main
           persist-credentials: false
           sparse-checkout: scripts
       - name: Compare public files and USC deployment with main
         env:
           GH_TOKEN: ${{ github.token }}
-        run: timeout -k 5 240 python3 scripts/check_website_sync.py
+        run: timeout -k 5 240 python3 scripts/check_website_sync.py "$GITHUB_EVENT_NAME"
