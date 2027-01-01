@@ -1,0 +1,10 @@
+{
+  "id": "preprint-attention-residuals",
+  "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "paper_url": "https://arxiv.org/abs/2612.47402",
+  "authors_display": "Yucheng Yuan†, Yi Du†, Shuying Cao†, Yuanbo Pang, Haotian Yuan, Yuanyuan Tan, Peilin Cai, Zhihao Dou, Jing Dong, Wang Bill Zhu, Jieyu Zhao, Yue Zhao, Defu Cao.",
+  "bibtex_key": "yuan2026attentionresiduals",
+  "bibtex_url": "https://viterbi-web.usc.edu/~yzhao010/files/citations/preprint-attention-residuals.bib"
+}
